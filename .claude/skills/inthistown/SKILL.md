@@ -28,7 +28,7 @@ Below, `PY` is `~/.town-story/venv/bin/python` (or whichever Python passed the c
 ## 2. Script
 
 Write it with `town-story-scripts` (hook, second rule, ending, its checklist). Length: what they asked for; otherwise
-**30 seconds, about 125 words**, on a machine with no graphics card, and 60 seconds with one. Show them the title and
+**1 minute, about 250 words**. Show them the title and
 script in your message, then keep going. Pick a short folder name (`nose_grows`) that is not already in
 `bounce/clips/`.
 
@@ -63,7 +63,7 @@ PY make_video.py voice <name> --target <seconds>
 Tell them how long it will take, then run it in the background:
 
 - **No graphics card:** `PY make_video.py preview <name>` (540x960). With 4 processor cores that is about 5 seconds a
-  frame, 24 frames a second: about 1 hour for 30 seconds of video. Do full size only if they ask; it takes far longer.
+  frame, 24 frames a second: about 2 hours for 1 minute of video. Do full size only if they ask; it takes far longer.
 - **Graphics card:** `PY make_video.py final <name>` (1080x1920).
 
 ## 7. Look again and send
