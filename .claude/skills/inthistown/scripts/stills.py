@@ -30,7 +30,7 @@ def main():
     ap.add_argument("--beats", help="only these beats, counted from 0, e.g. 2,3")
     a = ap.parse_args()
     clip = make_video.clip_dir(a.name)
-    out = os.path.join(clip, "stills")
+    out = os.path.join(clip, os.environ.get("STILLS_DIR", "stills"))
     shutil.rmtree(out, ignore_errors=True)
     blender = settings.blender_exe()
     story = make_video._story(clip)
