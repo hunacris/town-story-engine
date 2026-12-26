@@ -19,6 +19,7 @@ plan.json
             {"who": "leo", "do": "fall", "at": "w9"}],                          fall: the IMPACT lands at that word
      "shots": [{"at": "w0", "on": "leo", "size": "medium", "height": "chest", "az": 45, "follow": true}],  optional
      "life": [4, 2],            extras: walkers, idle groups (default from the set; [0, 0] = nobody)
+     "life_faces": ["cry"],     faces for the idle groups (default: cheerful)
      "bus": "w2",               a school bus passes behind (school_front)
      "sfx": [["sparkle", "w5", 0.5]],
      "look": "hall_night"}      optional look override
@@ -842,9 +843,12 @@ def build_beat(plan, i):
         if life[0]:
             crowd.walkers(S, 0.0, dur, n=life[0], seed=11 + i, keep_out=ko, avoid=avoid)
         if life[1]:
-            crowd.groups(S, 0.0, dur, n=life[1], seed=61 + i, avoid=avoid)
+            crowd.groups(S, 0.0, dur, n=life[1], seed=61 + i, avoid=avoid,
+                         **({"faces": tuple(b["life_faces"])} if b.get("life_faces") else {}))
     if b.get("bus") is not None:
         bus_pass(S, at(b["bus"]), direction=b.get("bus_dir", 1))
+    if b.get("flash_at") is not None:                # "flash_at": "w8" = one full-screen camera flash
+        S.effect(at(b["flash_at"]), "flash", color="#ffffff", half=3.0, peak=1.0, frames=8)
     for name, tt, g in b.get("sfx", []):
         S.effect(at(tt), "sfx", name=name, gain=g)
     # shots

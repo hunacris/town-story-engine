@@ -1,0 +1,3615 @@
+{
+ "cast": {
+  "leo": "rocco",
+  "toby": "toby",
+  "grandma": "nana_bea",
+  "mayor": "mayor_plum",
+  "principal": "principal_stone",
+  "blaze": "blaze",
+  "dash": "dash",
+  "sal": "big_sal",
+  "luna": "luna",
+  "sunny": "sunny",
+  "hank": "hank",
+  "daisy": "daisy",
+  "walt": "old_walt",
+  "hazel": "hazel"
+ },
+ "beats": [
+  {
+   "text": "In this town, if your streak dies, your best friend forgets you forever.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     -9,
+     1,
+     -90
+    ],
+    "toby": [
+     5.5,
+     0.5,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -5,
+      0.8
+     ],
+     "stop": true
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "toby",
+     "do": "wave",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "turn",
+     "at": "w4",
+     "yaw": -35
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "terror"
+    },
+    {
+     "who": "toby",
+     "do": "face",
+     "at": "w7",
+     "face": "blank"
+    },
+    {
+     "who": "toby",
+     "do": "turn",
+     "at": "w7",
+     "yaw": 10
+    },
+    {
+     "who": "toby",
+     "do": "pose",
+     "at": "w10",
+     "pose": "shrug",
+     "face": "blank"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w11",
+     "pose": "hands_on_head",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prop:coffin"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": -35,
+     "kick": "w2",
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "prop:coffin",
+     "size": "medium",
+     "height": "high",
+     "az": 10,
+     "punch": "w6"
+    },
+    {
+     "at": "w7",
+     "on": [
+      "leo",
+      "toby"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "toby",
+     "size": "medium",
+     "height": "chest",
+     "az": 5
+    },
+    {
+     "at": "w11",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -5
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "props": [
+    {
+     "prop": "coffin",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "path": [
+      [
+       0,
+       0,
+       -1,
+       0,
+       12
+      ],
+      [
+       "w2-0.1",
+       0,
+       -1,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "coffin_lid",
+     "name": "lid",
+     "pos": [
+      0,
+      -1.95,
+      2.7
+     ],
+     "path": [
+      [
+       0,
+       0,
+       -1.95,
+       0,
+       14.7,
+       70
+      ],
+      [
+       "w2-0.1",
+       0,
+       -1.95,
+       0,
+       2.7,
+       95
+      ],
+      [
+       "w5+0.1",
+       0,
+       -1.95,
+       0,
+       2.7,
+       95
+      ],
+      [
+       "w6",
+       0,
+       -1.95,
+       0,
+       2.7,
+       0
+      ]
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "WHO?",
+     "over": "toby",
+     "show": "w9",
+     "color": "#f87171",
+     "sfx": "ui_question"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.8
+    ],
+    [
+     "thud",
+     "w2-0.1",
+     1.0
+    ],
+    [
+     "wood_knock",
+     "w2-0.05",
+     0.9
+    ],
+    [
+     "thud",
+     "w6",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "And yes, there's a funeral. Tiny coffin. Free pizza.",
+   "set": "funeral",
+   "place": {
+    "principal": [
+     4.2,
+     -1.5,
+     20
+    ],
+    "mayor": [
+     -4.4,
+     -1.5,
+     -20
+    ],
+    "sal": [
+     9.5,
+     2.5,
+     20
+    ],
+    "blaze": [
+     4.6,
+     3.0,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hands_on_face",
+     "face": "sob",
+     "keep": true
+    },
+    {
+     "who": "sal",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_box_open"
+    },
+    {
+     "who": "sal",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "blaze",
+     "do": "eat",
+     "at": "w6",
+     "item": "pizza_slice"
+    },
+    {
+     "who": "blaze",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "principal",
+      "mayor",
+      "prop:coffin"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w5",
+     "on": "prop:coffin",
+     "size": "medium",
+     "height": "high",
+     "az": 8
+    },
+    {
+     "at": "w7",
+     "on": [
+      "sal",
+      "blaze"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    7
+   ],
+   "props": [
+    {
+     "prop": "coffin",
+     "pos": [
+      0,
+      -3,
+      0
+     ]
+    },
+    {
+     "prop": "coffin_lid",
+     "name": "lid",
+     "pos": [
+      0,
+      -3.95,
+      2.7
+     ],
+     "path": [
+      [
+       0,
+       0,
+       -3.95,
+       0,
+       2.7,
+       105
+      ]
+     ]
+    }
+   ],
+   "life_faces": [
+    "cry",
+    "sob",
+    "teary",
+    "sad"
+   ],
+   "sfx": []
+  },
+  {
+   "text": "Blaze lost a three-day streak. Now his best friend calls him \"sir.\"",
+   "set": "school_hall",
+   "place": {
+    "blaze": [
+     -2.6,
+     0.5,
+     -40
+    ],
+    "dash": [
+     2.6,
+     0.5,
+     28
+    ]
+   },
+   "do": [
+    {
+     "who": "blaze",
+     "do": "hold",
+     "at": 0,
+     "item": "phone",
+     "until": "w5"
+    },
+    {
+     "who": "blaze",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "blaze",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "blaze",
+     "do": "face",
+     "at": "w5",
+     "face": "cry"
+    },
+    {
+     "who": "dash",
+     "do": "face",
+     "at": "w4",
+     "face": "blank"
+    },
+    {
+     "who": "dash",
+     "do": "pose",
+     "at": "w10",
+     "pose": {
+      "rarm.swing": 150,
+      "rarm.twist": 60,
+      "rarm.raise": 18
+     },
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "dash",
+     "do": "nod",
+     "at": "w11"
+    },
+    {
+     "who": "blaze",
+     "do": "face",
+     "at": "w11",
+     "face": "sob"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "blaze",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w4",
+     "on": "blaze",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w6",
+     "on": [
+      "blaze",
+      "dash"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "dash",
+     "size": "medium",
+     "height": "chest",
+     "az": -22
+    },
+    {
+     "at": "w11",
+     "on": [
+      "blaze",
+      "dash"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 5,
+     "world_az": true
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "signs": [
+    {
+     "text": "3 DAYS",
+     "over": "blaze",
+     "show": "w3",
+     "hide": "w4+0.5",
+     "color": "#fb923c"
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "text": "So everyone sends a picture every single day.",
+   "set": "park",
+   "place": {
+    "luna": [
+     -5.2,
+     1,
+     -10
+    ],
+    "sunny": [
+     -1.8,
+     -0.6,
+     0
+    ],
+    "hank": [
+     1.8,
+     1,
+     8
+    ],
+    "daisy": [
+     5.4,
+     -0.4,
+     12
+    ],
+    "walt": [
+     9.6,
+     1.2,
+     15
+    ],
+    "hazel": [
+     -8.4,
+     -0.2,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "sunny",
+     "do": "selfie",
+     "at": 0.4,
+     "sink": 0,
+     "face": "joy",
+     "flash": 0.3
+    },
+    {
+     "who": "luna",
+     "do": "selfie",
+     "at": "w2",
+     "sink": 0,
+     "face": "smug",
+     "flash": 0.3
+    },
+    {
+     "who": "hank",
+     "do": "selfie",
+     "at": "w4",
+     "sink": 0,
+     "face": "grin",
+     "flash": 0.3
+    },
+    {
+     "who": "hazel",
+     "do": "selfie",
+     "at": "w5",
+     "sink": 0,
+     "face": "joy",
+     "flash": 0.3
+    },
+    {
+     "who": "daisy",
+     "do": "selfie",
+     "at": "w6",
+     "sink": 0,
+     "face": "love",
+     "flash": 0.3
+    },
+    {
+     "who": "walt",
+     "do": "selfie",
+     "at": "w7",
+     "sink": 0,
+     "face": "grin",
+     "flash": 0.3
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "sunny",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w2",
+     "on": [
+      "luna",
+      "sunny",
+      "hank"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": [
+      "hank",
+      "daisy",
+      "walt"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": []
+  },
+  {
+   "text": "Grandma sends forty before breakfast.",
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     0,
+     -0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "selfie",
+     "at": 0.35,
+     "sink": 0,
+     "face": "joy",
+     "flash": 0.3
+    },
+    {
+     "who": "grandma",
+     "do": "selfie",
+     "at": 0.75,
+     "sink": 0,
+     "face": "smug",
+     "flash": 0.3
+    },
+    {
+     "who": "grandma",
+     "do": "selfie",
+     "at": 1.15,
+     "sink": 0,
+     "face": "love",
+     "flash": 0.3
+    },
+    {
+     "who": "grandma",
+     "do": "selfie",
+     "at": 1.55,
+     "sink": 0,
+     "face": "grin",
+     "flash": 0.3
+    },
+    {
+     "who": "grandma",
+     "do": "selfie",
+     "at": 1.95,
+     "sink": 0,
+     "face": "evil",
+     "flash": 0.3
+    },
+    {
+     "who": "grandma",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": 12
+    },
+    {
+     "at": "w3",
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": -12
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "40",
+     "over": "grandma",
+     "z": 7.0,
+     "show": "w2",
+     "color": "#22c55e"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cereal_bowl",
+     "on": "dining_table",
+     "x": -2.5
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "text": "Me? I only send blurry ceilings.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": "w1",
+     "item": "phone"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "rarm.swing": 165,
+      "head.nod": -24
+     },
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "do": "sfx",
+     "name": "ui_toggle",
+     "at": "w3",
+     "gain": 0.7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w1",
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w4",
+     "on": "prop:ceilings",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "ceiling_photo",
+     "name": "ceilings",
+     "pos": [
+      4.2,
+      -2.5,
+      1.6
+     ],
+     "scale": 1.7,
+     "show": "w4-0.1"
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "text": "But my best friend Toby never cared.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     -1.9,
+     0.5,
+     -25
+    ],
+    "toby": [
+     1.9,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "toby",
+     "do": "hold",
+     "at": 0,
+     "item": "phone",
+     "until": "w5"
+    },
+    {
+     "who": "toby",
+     "do": "face",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "toby",
+     "do": "high_five",
+     "at": "w6",
+     "to": "leo",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "toby"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "toby",
+     "size": "close",
+     "height": "chest",
+     "az": -5
+    },
+    {
+     "at": "w5",
+     "on": [
+      "leo",
+      "toby"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "sfx": []
+  },
+  {
+   "text": "Eight hundred forty-three days. Eight hundred forty-three ceilings.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -3.2,
+     1.6,
+     -15
+    ],
+    "toby": [
+     3.2,
+     1.6,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "toby",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "toby",
+     "do": "pose",
+     "at": "w1",
+     "pose": "ta-da",
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w4",
+     "pose": "arms_crossed",
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "who": "toby",
+     "do": "hop",
+     "at": "w5"
+    },
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": "w7"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "toby"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "prop:ceilings",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": [
+      "leo",
+      "toby"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "ceiling_wall",
+     "name": "ceilings",
+     "pos": [
+      0,
+      -2.2,
+      0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "DAY 843",
+     "pos": [
+      0,
+      -1.6,
+      10.6
+     ],
+     "show": "w2",
+     "color": "#fb923c",
+     "size": 1.2
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "text": "Oh, and one more rule. A streak isn't dead until the coffin closes.",
+   "set": "funeral",
+   "place": {
+    "principal": [
+     4.4,
+     -1.5,
+     25
+    ],
+    "mayor": [
+     -4.6,
+     -1.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "principal",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "rarm.swing": 160,
+      "rarm.raise": -6
+     },
+     "face": "sus"
+    },
+    {
+     "who": "mayor",
+     "do": "look",
+     "at": "w3",
+     "turn": -25
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "mayor",
+     "do": "shock",
+     "at": "w12"
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "at": "w12",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": 5
+    },
+    {
+     "at": "w5",
+     "on": "prop:coffin",
+     "size": "medium",
+     "height": "high",
+     "az": -12
+    },
+    {
+     "at": "w9",
+     "on": [
+      "principal",
+      "mayor",
+      "prop:coffin"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "kick": "w12",
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    7
+   ],
+   "props": [
+    {
+     "prop": "coffin",
+     "pos": [
+      0,
+      -3,
+      0
+     ]
+    },
+    {
+     "prop": "coffin_lid",
+     "name": "lid",
+     "pos": [
+      0,
+      -3.95,
+      2.7
+     ],
+     "path": [
+      [
+       0,
+       0,
+       -3.95,
+       0,
+       2.7,
+       105
+      ],
+      [
+       "w10",
+       0,
+       -3.95,
+       0,
+       2.7,
+       105
+      ],
+      [
+       "w12+0.15",
+       0,
+       -3.95,
+       0,
+       2.7,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w12+0.15",
+     1.0
+    ]
+   ],
+   "life_faces": [
+    "cry",
+    "teary",
+    "sad"
+   ]
+  },
+  {
+   "text": "Last night, I fell asleep at 11:58.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     -8.6,
+     -3.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "sleep",
+     "at": 0,
+     "on": "bed"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "wide",
+     "height": "high",
+     "az": -35
+    },
+    {
+     "at": "w3",
+     "on": "leo",
+     "size": "medium",
+     "height": "high",
+     "az": -15
+    },
+    {
+     "at": "w6",
+     "on": "leo",
+     "size": "wide",
+     "height": "high",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "signs": [
+    {
+     "text": "11:58",
+     "pos": [
+      -8.0,
+      -4.5,
+      7.2
+     ],
+     "show": "w5",
+     "hide": "w6+0.75",
+     "color": "#22c55e",
+     "size": 1.1
+    },
+    {
+     "text": "12:00",
+     "pos": [
+      -8.0,
+      -4.5,
+      7.2
+     ],
+     "show": "w6+0.75",
+     "color": "#ef4444",
+     "size": 1.1,
+     "sfx": "ui_error"
+    }
+   ],
+   "not_shown": {
+    "fell": "'fell asleep' is falling asleep, not falling down"
+   },
+   "sfx": []
+  },
+  {
+   "text": "I'm so cooked.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": 0.05
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hands_on_head",
+     "face": "scream",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 8
+    },
+    {
+     "at": "w2",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -6,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "STREAK: 0",
+     "over": "leo",
+     "show": "w1",
+     "color": "#ef4444",
+     "sfx": "ui_error",
+     "z": 7.2
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "text": "I ran straight to Toby. He said, \"Can I help you, sir?\"",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -12,
+     1.4,
+     -90
+    ],
+    "toby": [
+     3.6,
+     1.5,
+     28
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -2.8,
+      1.4
+     ],
+     "stop": true
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "turn",
+     "at": "w4",
+     "yaw": -45
+    },
+    {
+     "who": "toby",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "toby",
+     "do": "look",
+     "at": "w5",
+     "turn": 10
+    },
+    {
+     "who": "toby",
+     "do": "pose",
+     "at": "w7",
+     "pose": "shrug",
+     "face": "blank"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w9",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w11",
+     "pose": "hands_on_face",
+     "face": "cry",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "follow": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "leo",
+      "toby"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "toby",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w10",
+     "on": [
+      "leo",
+      "toby"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -6,
+     "world_az": true
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "over": "toby",
+     "show": "w7",
+     "color": "#f87171",
+     "sfx": "ui_question"
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "text": "The funeral was at noon.",
+   "set": "funeral",
+   "place": {
+    "principal": [
+     4.4,
+     -1.5,
+     20
+    ],
+    "mayor": [
+     -4.6,
+     -1.5,
+     -20
+    ],
+    "grandma": [
+     -8.8,
+     0.8,
+     -30
+    ],
+    "toby": [
+     8.6,
+     0.8,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "toby",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": 0.3,
+     "pose": "hands_on_face",
+     "face": "sob",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "principal",
+      "mayor",
+      "prop:coffin"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "amount": 0.5,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    7
+   ],
+   "props": [
+    {
+     "prop": "coffin",
+     "pos": [
+      0,
+      -3,
+      0
+     ]
+    },
+    {
+     "prop": "coffin_lid",
+     "name": "lid",
+     "pos": [
+      0,
+      -3.95,
+      2.7
+     ],
+     "path": [
+      [
+       0,
+       0,
+       -3.95,
+       0,
+       2.7,
+       105
+      ]
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "12:00",
+     "pos": [
+      0,
+      -3,
+      6.6
+     ],
+     "show": "w4",
+     "color": "#facc15"
+    }
+   ],
+   "life_faces": [
+    "cry",
+    "sob",
+    "teary"
+   ],
+   "sfx": []
+  },
+  {
+   "text": "The principal held up our final picture. \"It's... a ceiling.\"",
+   "set": "funeral",
+   "place": {
+    "principal": [
+     4.2,
+     -0.5,
+     8
+    ],
+    "mayor": [
+     -4.6,
+     -1.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "principal",
+     "do": "hold",
+     "at": "w2",
+     "item": "ceiling_photo"
+    },
+    {
+     "who": "principal",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "rarm.swing": 100,
+      "rarm.raise": -4
+     },
+     "face": "sad",
+     "keep": true
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "at": "w7",
+     "face": "sus"
+    },
+    {
+     "who": "principal",
+     "do": "look",
+     "at": "w7",
+     "turn": -14,
+     "nod": 8
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "at": "w8",
+     "face": "teary"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "principal",
+     "size": "close",
+     "height": "chest",
+     "az": -14
+    },
+    {
+     "at": "w7",
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w8",
+     "on": "principal",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    7
+   ],
+   "props": [
+    {
+     "prop": "coffin",
+     "pos": [
+      0,
+      -3,
+      0
+     ]
+    },
+    {
+     "prop": "coffin_lid",
+     "name": "lid",
+     "pos": [
+      0,
+      -3.95,
+      2.7
+     ],
+     "path": [
+      [
+       0,
+       0,
+       -3.95,
+       0,
+       2.7,
+       105
+      ]
+     ]
+    }
+   ],
+   "life_faces": [
+    "cry",
+    "sob",
+    "teary"
+   ],
+   "sfx": []
+  },
+  {
+   "text": "Everybody lost it.",
+   "set": "funeral",
+   "place": {
+    "mayor": [
+     -3,
+     1,
+     -12
+    ],
+    "hank": [
+     2.2,
+     1.6,
+     5
+    ],
+    "luna": [
+     6.8,
+     1,
+     14
+    ],
+    "grandma": [
+     -8.6,
+     0.2,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "fall_back",
+     "at": "w1"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "hank",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "both_arms_up",
+     "face": "sob",
+     "keep": true
+    },
+    {
+     "who": "luna",
+     "do": "pose",
+     "at": 0.15,
+     "pose": "hands_on_face",
+     "face": "sob",
+     "keep": true
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "hands_on_head",
+     "face": "sob",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mayor",
+      "hank",
+      "luna"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "kick": "w1",
+     "world_az": true
+    },
+    {
+     "at": "w2",
+     "on": [
+      "hank",
+      "luna"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    7
+   ],
+   "props": [
+    {
+     "prop": "coffin",
+     "pos": [
+      0,
+      -3,
+      0
+     ]
+    },
+    {
+     "prop": "coffin_lid",
+     "name": "lid",
+     "pos": [
+      0,
+      -3.95,
+      2.7
+     ],
+     "path": [
+      [
+       0,
+       0,
+       -3.95,
+       0,
+       2.7,
+       105
+      ]
+     ]
+    }
+   ],
+   "life_faces": [
+    "sob",
+    "cry"
+   ],
+   "sfx": []
+  },
+  {
+   "text": "Then the coffin started closing.",
+   "set": "funeral",
+   "place": {
+    "principal": [
+     4.6,
+     -1.6,
+     40
+    ],
+    "leo": [
+     -6.5,
+     2.2,
+     -50
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:coffin",
+     "size": "medium",
+     "height": "high",
+     "az": -10
+    },
+    {
+     "at": "w3",
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 5
+    }
+   ],
+   "life": [
+    0,
+    7
+   ],
+   "props": [
+    {
+     "prop": "coffin",
+     "pos": [
+      0,
+      -3,
+      0
+     ]
+    },
+    {
+     "prop": "coffin_lid",
+     "name": "lid",
+     "pos": [
+      0,
+      -3.95,
+      2.7
+     ],
+     "path": [
+      [
+       0,
+       0,
+       -3.95,
+       0,
+       2.7,
+       105
+      ],
+      [
+       "w4+0.6",
+       0,
+       -3.95,
+       0,
+       2.7,
+       72
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "door_open",
+     0.2,
+     0.6
+    ]
+   ],
+   "life_faces": [
+    "cry",
+    "teary",
+    "sad"
+   ]
+  },
+  {
+   "text": "I grabbed my phone. One percent.",
+   "set": "funeral",
+   "place": {
+    "leo": [
+     -6.5,
+     2.2,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": "w1",
+     "item": "phone"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "rarm.swing": 105,
+      "rarm.raise": -14,
+      "head.nod": 8
+     },
+     "face": "worried",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 12
+    },
+    {
+     "at": "w4",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -8
+    }
+   ],
+   "life": [
+    0,
+    7
+   ],
+   "props": [
+    {
+     "prop": "coffin",
+     "pos": [
+      0,
+      -3,
+      0
+     ]
+    },
+    {
+     "prop": "coffin_lid",
+     "name": "lid",
+     "pos": [
+      0,
+      -3.95,
+      2.7
+     ],
+     "path": [
+      [
+       0,
+       0,
+       -3.95,
+       0,
+       2.7,
+       72
+      ]
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "1%",
+     "over": "leo",
+     "show": "w4",
+     "color": "#ef4444",
+     "sfx": "ui_error"
+    }
+   ],
+   "life_faces": [
+    "cry",
+    "teary",
+    "sad"
+   ],
+   "sfx": []
+  },
+  {
+   "text": "I ran. The mayor yelled, \"Stop that kid!\"",
+   "set": "funeral",
+   "place": {
+    "leo": [
+     -13,
+     4,
+     -90
+    ],
+    "mayor": [
+     3.5,
+     1,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -3.5,
+      4
+     ],
+     "stop": true
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "phone",
+     "arm": "down"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "rarm.swing": 95,
+      "rarm.raise": -6,
+      "torso.pitch": 6
+     },
+     "face": "furious",
+     "keep": true
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w5",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "follow": true
+    },
+    {
+     "at": "w3",
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": -8,
+     "punch": "w5"
+    },
+    {
+     "at": "w5",
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": 6
+    }
+   ],
+   "life": [
+    0,
+    7
+   ],
+   "props": [
+    {
+     "prop": "coffin",
+     "pos": [
+      0,
+      -3,
+      0
+     ]
+    },
+    {
+     "prop": "coffin_lid",
+     "name": "lid",
+     "pos": [
+      0,
+      -3.95,
+      2.7
+     ],
+     "path": [
+      [
+       0,
+       0,
+       -3.95,
+       0,
+       2.7,
+       72
+      ]
+     ]
+    }
+   ],
+   "life_faces": [
+    "shock",
+    "worried"
+   ],
+   "sfx": []
+  },
+  {
+   "text": "So Grandma tackled the mayor.",
+   "set": "funeral",
+   "place": {
+    "grandma": [
+     -11,
+     3,
+     -90
+    ],
+    "mayor": [
+     2.5,
+     3,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0.6,
+      3
+     ],
+     "stop": true
+    },
+    {
+     "who": "grandma",
+     "do": "turn",
+     "at": "w3",
+     "yaw": -10
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w1",
+     "face": "terror"
+    },
+    {
+     "who": "mayor",
+     "do": "fall_back",
+     "at": "w2+0.1"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w4",
+     "face": "dizzy"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": "w4",
+     "pose": "flex_r",
+     "face": "smug",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": 40,
+     "follow": true
+    },
+    {
+     "at": "w2",
+     "on": [
+      "grandma",
+      "mayor"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": -20,
+     "kick": "w2+0.1",
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": 55
+    }
+   ],
+   "life": [
+    0,
+    7
+   ],
+   "props": [
+    {
+     "prop": "coffin",
+     "pos": [
+      0,
+      -3,
+      0
+     ]
+    },
+    {
+     "prop": "coffin_lid",
+     "name": "lid",
+     "pos": [
+      0,
+      -3.95,
+      2.7
+     ],
+     "path": [
+      [
+       0,
+       0,
+       -3.95,
+       0,
+       2.7,
+       72
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "punch",
+     "w2+0.1",
+     0.9
+    ]
+   ],
+   "life_faces": [
+    "shock",
+    "joy"
+   ],
+   "contacts": [
+    [
+     "grandma",
+     "mayor",
+     0,
+     "end"
+    ]
+   ]
+  },
+  {
+   "text": "Three. Two. I tripped, and hit the button. Flash!",
+   "set": "funeral",
+   "place": {
+    "leo": [
+     -12,
+     3.6,
+     -90
+    ],
+    "principal": [
+     4.8,
+     -1.8,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1.5,
+      3.6
+     ],
+     "stop": true
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "phone",
+     "arm": "down"
+    },
+    {
+     "who": "leo",
+     "do": "fall",
+     "at": "w3",
+     "face": "scream"
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "principal",
+     "do": "shock",
+     "at": "w8"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:coffin",
+     "size": "medium",
+     "height": "high",
+     "az": 10
+    },
+    {
+     "at": "w1",
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 35,
+     "follow": true
+    },
+    {
+     "at": "w3-0.1",
+     "on": "leo",
+     "size": "wide",
+     "height": "ground",
+     "az": 35,
+     "kick": "w3"
+    },
+    {
+     "at": "w5",
+     "on": [
+      "leo",
+      "prop:coffin"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    7
+   ],
+   "props": [
+    {
+     "prop": "coffin",
+     "pos": [
+      0,
+      -3,
+      0
+     ]
+    },
+    {
+     "prop": "coffin_lid",
+     "name": "lid",
+     "pos": [
+      0,
+      -3.95,
+      2.7
+     ],
+     "path": [
+      [
+       0,
+       0,
+       -3.95,
+       0,
+       2.7,
+       55
+      ],
+      [
+       "w2",
+       0,
+       -3.95,
+       0,
+       2.7,
+       30
+      ],
+      [
+       "w7",
+       0,
+       -3.95,
+       0,
+       2.7,
+       12
+      ],
+      [
+       "w8",
+       0,
+       -3.95,
+       0,
+       2.7,
+       10
+      ]
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "3",
+     "pos": [
+      0,
+      -3,
+      6.4
+     ],
+     "show": 0,
+     "hide": "w1",
+     "color": "#ef4444"
+    },
+    {
+     "text": "2",
+     "pos": [
+      0,
+      -3,
+      6.4
+     ],
+     "show": "w1",
+     "hide": "w2",
+     "color": "#ef4444"
+    }
+   ],
+   "flash_at": "w8",
+   "life_faces": [
+    "shock",
+    "worried"
+   ],
+   "sfx": [
+    [
+     "ui_toggle",
+     "w8",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "Toby looked at the picture.",
+   "set": "funeral",
+   "place": {
+    "toby": [
+     2,
+     2,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "toby",
+     "do": "hold",
+     "at": 0,
+     "item": "phone"
+    },
+    {
+     "who": "toby",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 100,
+      "rarm.raise": -14,
+      "head.nod": 10
+     },
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "toby",
+     "do": "face",
+     "at": "w3",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "toby",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "life": [
+    0,
+    7
+   ],
+   "props": [
+    {
+     "prop": "coffin",
+     "pos": [
+      0,
+      -3,
+      0
+     ]
+    },
+    {
+     "prop": "coffin_lid",
+     "name": "lid",
+     "pos": [
+      0,
+      -3.95,
+      2.7
+     ],
+     "path": [
+      [
+       0,
+       0,
+       -3.95,
+       0,
+       2.7,
+       10
+      ]
+     ]
+    }
+   ],
+   "life_faces": [
+    "shock",
+    "worried"
+   ],
+   "sfx": []
+  },
+  {
+   "text": "Blurry. Crooked. Half my thumb.",
+   "set": "funeral",
+   "place": {
+    "toby": [
+     -4.4,
+     -0.2,
+     -20
+    ],
+    "leo": [
+     4.6,
+     0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "toby",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "toby",
+     "do": "pose",
+     "at": "w1",
+     "pose": "think",
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w3",
+     "pose": "shrug",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:picture",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w1",
+     "on": [
+      "toby",
+      "prop:picture"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w2",
+     "on": [
+      "toby",
+      "leo",
+      "prop:picture"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "punch": "w4",
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    4
+   ],
+   "props": [
+    {
+     "prop": "last_photo",
+     "name": "picture",
+     "pos": [
+      0,
+      -1.5,
+      0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0,
+     0.5
+    ],
+    [
+     "ui_pop",
+     "w1",
+     0.5
+    ],
+    [
+     "boing",
+     "w4",
+     0.6
+    ]
+   ],
+   "life_faces": [
+    "shock",
+    "worried"
+   ]
+  },
+  {
+   "text": "His lip started shaking. \"That's the worst picture I've ever seen.\"",
+   "set": "funeral",
+   "place": {
+    "toby": [
+     2.4,
+     2,
+     20
+    ],
+    "leo": [
+     -3.4,
+     2,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "toby",
+     "do": "hold",
+     "at": 0,
+     "item": "phone",
+     "until": "w8"
+    },
+    {
+     "who": "toby",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "toby",
+     "do": "face",
+     "at": "w3",
+     "face": "teary"
+    },
+    {
+     "who": "toby",
+     "do": "face",
+     "at": "w8",
+     "face": "cry"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w5",
+     "turn": -8
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w9",
+     "face": "teary"
+    },
+    {
+     "who": "toby",
+     "do": "nod",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "toby",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": [
+      "leo",
+      "toby"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "toby",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w10",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 5
+    }
+   ],
+   "life": [
+    0,
+    7
+   ],
+   "props": [
+    {
+     "prop": "coffin",
+     "pos": [
+      0,
+      -3,
+      0
+     ]
+    },
+    {
+     "prop": "coffin_lid",
+     "name": "lid",
+     "pos": [
+      0,
+      -3.95,
+      2.7
+     ],
+     "path": [
+      [
+       0,
+       0,
+       -3.95,
+       0,
+       2.7,
+       10
+      ]
+     ]
+    }
+   ],
+   "life_faces": [
+    "shock",
+    "worried"
+   ],
+   "sfx": []
+  },
+  {
+   "text": "Then he hugged me. \"It's you!\"",
+   "set": "funeral",
+   "place": {
+    "toby": [
+     4.6,
+     2.2,
+     20
+    ],
+    "leo": [
+     -1.2,
+     2,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "toby",
+     "do": "run",
+     "at": 0,
+     "to": [
+      1.5,
+      3.2
+     ],
+     "stop": true
+    },
+    {
+     "who": "toby",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "toby",
+     "do": "hug",
+     "at": "w2",
+     "to": "leo",
+     "face": "joy",
+     "until": 9
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "toby",
+     "do": "face",
+     "at": "w5",
+     "face": "love"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "toby"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 14,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "leo",
+      "toby"
+     ],
+     "size": "close",
+     "height": "chest",
+     "az": 6,
+     "punch": "w5",
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    7
+   ],
+   "props": [
+    {
+     "prop": "coffin",
+     "pos": [
+      0,
+      -3,
+      0
+     ]
+    },
+    {
+     "prop": "coffin_lid",
+     "name": "lid",
+     "pos": [
+      0,
+      -3.95,
+      2.7
+     ],
+     "path": [
+      [
+       0,
+       0,
+       -3.95,
+       0,
+       2.7,
+       10
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.7
+    ]
+   ],
+   "life_faces": [
+    "joy",
+    "love",
+    "teary"
+   ]
+  },
+  {
+   "text": "Day eight hundred forty-four. The whole town went crazy.",
+   "set": "funeral",
+   "place": {
+    "leo": [
+     -2.4,
+     3,
+     -8
+    ],
+    "toby": [
+     2.4,
+     3,
+     8
+    ],
+    "principal": [
+     7,
+     0.6,
+     15
+    ],
+    "hank": [
+     -7,
+     0.6,
+     -15
+    ],
+    "luna": [
+     -11.6,
+     1.8,
+     -20
+    ],
+    "sal": [
+     11.6,
+     1.8,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "toby",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "hank",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "luna",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "sal",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": 0.3
+    },
+    {
+     "who": "toby",
+     "do": "hop",
+     "at": 0.4
+    },
+    {
+     "who": "hank",
+     "do": "hop",
+     "at": "w4"
+    },
+    {
+     "who": "principal",
+     "do": "hop",
+     "at": "w5"
+    },
+    {
+     "who": "luna",
+     "do": "hop",
+     "at": "w5"
+    },
+    {
+     "who": "sal",
+     "do": "hop",
+     "at": "w6"
+    },
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": "w7"
+    },
+    {
+     "who": "toby",
+     "do": "hop",
+     "at": "w7"
+    },
+    {
+     "who": "hank",
+     "do": "hop",
+     "at": "w8"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "toby",
+     "do": "pose",
+     "at": 0.2,
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "hank",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "principal",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "luna",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "sal",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "toby"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "leo",
+      "toby",
+      "principal",
+      "hank"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": [
+      "leo",
+      "toby",
+      "luna",
+      "hank"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -8,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    7
+   ],
+   "props": [
+    {
+     "prop": "coffin",
+     "pos": [
+      0,
+      -3,
+      0
+     ]
+    },
+    {
+     "prop": "coffin_lid",
+     "name": "lid",
+     "pos": [
+      0,
+      -3.95,
+      2.7
+     ],
+     "path": [
+      [
+       0,
+       0,
+       -3.95,
+       0,
+       2.7,
+       10
+      ],
+      [
+       0.35,
+       0,
+       -3.95,
+       0,
+       2.7,
+       120
+      ],
+      [
+       0.5,
+       0,
+       -3.95,
+       0,
+       2.7,
+       105
+      ]
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "DAY 844",
+     "pos": [
+      0,
+      -2.5,
+      8.0
+     ],
+     "show": "w1",
+     "color": "#22c55e",
+     "size": 1.2,
+     "sfx": "ui_confirm"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.35,
+     0.7
+    ],
+    [
+     "rise",
+     "w4",
+     0.5
+    ]
+   ],
+   "life_faces": [
+    "joy",
+    "grin",
+    "happy"
+   ]
+  },
+  {
+   "text": "I ran over to thank Grandma.",
+   "set": "funeral",
+   "place": {
+    "leo": [
+     -10,
+     3,
+     -90
+    ],
+    "grandma": [
+     4,
+     2.5,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1,
+      3
+     ],
+     "stop": true
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "turn",
+     "at": "w5",
+     "yaw": -45
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": [
+      "leo",
+      "grandma"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    7
+   ],
+   "props": [
+    {
+     "prop": "coffin",
+     "pos": [
+      0,
+      -3,
+      0
+     ]
+    },
+    {
+     "prop": "coffin_lid",
+     "name": "lid",
+     "pos": [
+      0,
+      -3.95,
+      2.7
+     ],
+     "path": [
+      [
+       0,
+       0,
+       -3.95,
+       0,
+       2.7,
+       105
+      ]
+     ]
+    }
+   ],
+   "life_faces": [
+    "joy",
+    "happy",
+    "grin"
+   ],
+   "sfx": []
+  },
+  {
+   "text": "But she was so busy saving my streak, she forgot ours.",
+   "set": "funeral",
+   "place": {
+    "leo": [
+     -2.4,
+     3,
+     -30
+    ],
+    "grandma": [
+     2.6,
+     2.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "grandma",
+     "do": "hold",
+     "at": 0,
+     "item": "phone",
+     "until": "w8"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w5",
+     "face": "sus"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w8",
+     "face": "blank"
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w9"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w10",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "grandma"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": 8
+    },
+    {
+     "at": "w8",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -5,
+     "punch": "w9"
+    }
+   ],
+   "life": [
+    0,
+    7
+   ],
+   "signs": [
+    {
+     "text": "STREAK: 0",
+     "over": "grandma",
+     "show": "w8",
+     "color": "#ef4444",
+     "sfx": "ui_error"
+    }
+   ],
+   "props": [
+    {
+     "prop": "coffin",
+     "pos": [
+      0,
+      -3,
+      0
+     ]
+    },
+    {
+     "prop": "coffin_lid",
+     "name": "lid",
+     "pos": [
+      0,
+      -3.95,
+      2.7
+     ],
+     "path": [
+      [
+       0,
+       0,
+       -3.95,
+       0,
+       2.7,
+       105
+      ]
+     ]
+    }
+   ],
+   "life_faces": [
+    "joy",
+    "happy",
+    "grin"
+   ],
+   "sfx": []
+  },
+  {
+   "text": "She smiled at me and said, \"Can I help you, sir?\"",
+   "set": "funeral",
+   "place": {
+    "leo": [
+     -2.4,
+     3,
+     -40
+    ],
+    "grandma": [
+     2.6,
+     2.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w1",
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": "w6",
+     "pose": "shrug",
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w9",
+     "pose": "hands_on_head",
+     "face": "scream",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": [
+      "leo",
+      "grandma"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": 5
+    },
+    {
+     "at": "w9",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -5,
+     "punch": "w10"
+    }
+   ],
+   "life": [
+    0,
+    7
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "over": "grandma",
+     "show": "w8",
+     "color": "#f87171",
+     "sfx": "ui_question"
+    }
+   ],
+   "props": [
+    {
+     "prop": "coffin",
+     "pos": [
+      0,
+      -3,
+      0
+     ]
+    },
+    {
+     "prop": "coffin_lid",
+     "name": "lid",
+     "pos": [
+      0,
+      -3.95,
+      2.7
+     ],
+     "path": [
+      [
+       0,
+       0,
+       -3.95,
+       0,
+       2.7,
+       105
+      ]
+     ]
+    }
+   ],
+   "life_faces": [
+    "shock"
+   ],
+   "sfx": []
+  }
+ ]
+}

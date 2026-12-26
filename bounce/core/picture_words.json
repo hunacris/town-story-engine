@@ -890,7 +890,11 @@
    "need": [
     "verb:photo",
     "prop:shelf_photo",
-    "held:camera"
+    "held:camera",
+    "held:phone",
+    "held:ceiling_photo",
+    "prop:ceiling_photo",
+    "prop:last_photo"
    ]
   },
   {
@@ -994,6 +998,44 @@
     "verb:rock_race",
     "verb:run",
     "prop:finish_ribbon"
+   ]
+  },
+  {
+   "words": [
+    "coffin"
+   ],
+   "need": [
+    "prop:coffin"
+   ]
+  },
+  {
+   "words": [
+    "funeral"
+   ],
+   "need": [
+    "set:funeral"
+   ]
+  },
+  {
+   "words": [
+    "ceiling",
+    "ceilings"
+   ],
+   "need": [
+    "prop:ceiling_photo",
+    "held:ceiling_photo",
+    "prop:ceiling_wall"
+   ]
+  },
+  {
+   "words": [
+    "thumb",
+    "blurry",
+    "crooked"
+   ],
+   "need": [
+    "prop:last_photo",
+    "prop:ceiling_photo"
    ]
   }
  ]

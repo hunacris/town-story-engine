@@ -507,7 +507,7 @@ def _round_tree(B, x, y, s, leaf, trunk, rng):
         B.cone((x + ox, y + oy, z + 1.4 * s), r * 0.9, r * 0.35, 1.2 * s, leaf, 9, rng.uniform(0, 1))
 
 
-def park(rng, lk):
+def park(rng, lk, benches=True):
     lawn = grass_mat("park_lawn")
     plane("park_lawn", -900, -900, 900, 900, 0.0, lawn)
     path = _noise_mat("park_path", "#e6d6b8", "#efe2c6", scale=30.0, rough=0.9, speck="#b9a888", bump=0.1)
@@ -526,7 +526,17 @@ def park(rng, lk):
     G.build()
     place("playground", (2.0, -40.0, 0.0), yaw=0, scale=0.42)
     for x in (-22.0, -6.0, 10.0, 34.0):
-        place("park_bench", (x, -4.6, 0.0), yaw=180, occ=True)
+        if benches:                                  # built from slats (the catalogue bench is one brown block)
+            BB = Batch("park_bench")
+            slat, iron = mat("bench_slat", "#c08a4d", 0.7), mat("bench_iron", "#334155", 0.5)
+            for dy in (-0.5, 0.0, 0.5):
+                BB.box((x, -4.6 + dy, 1.36), (5.0, 0.42, 0.16), slat)
+            for dz in (2.0, 2.55):
+                BB.box((x, -5.35, dz), (5.0, 0.14, 0.42), slat)
+            for dx in (-2.1, 2.1):
+                BB.box((x + dx, -4.6, 0.65), (0.2, 1.3, 1.3), iron)
+                BB.box((x + dx, -5.45, 1.5), (0.2, 0.14, 2.6), iron)
+            occluder(BB.build())
     for x in (-18.0, 18.0):
         place("bin", (x + 3.0, -4.5, 0.0), yaw=0, occ=True)
     for (x, y) in ((-16.0, 16.0), (14.0, 18.0), (40.0, 14.0)):

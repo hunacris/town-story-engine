@@ -71,6 +71,13 @@ PROPS = {
     "map_pile":     dict(size=(3.0, 2.0, 0.4)),
     "pizza_box_open": dict(size=(2.4, 2.4, 2.6), hand=True),
     "finish_ribbon": dict(size=(8.4, 0.6, 4.8)),
+    # the streak funeral (2026-12-26)
+    "coffin":       dict(size=(4.4, 2.2, 3.6)),
+    "coffin_lid":   dict(size=(4.6, 2.4, 1.0)),                # hinge at its origin: path pitch 0 shut, 105 open
+    "ceiling_photo": dict(size=(2.6, 0.1, 2.15), hand=True),
+    "ceiling_wall": dict(size=(12.4, 0.4, 8.8)),
+    "last_photo":   dict(size=(4.3, 0.4, 7.1)),
+    "funeral_flowers": dict(size=(2.5, 0.6, 4.4)),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 
