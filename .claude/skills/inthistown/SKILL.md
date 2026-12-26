@@ -20,7 +20,8 @@ Talk the way CLAUDE.md says: short, friendly, no jargon.
   - Niche means oddly specific, everyday things people recognise but nobody makes videos about (the one squeaky
     cafeteria chair, a group project, "seen" messages), not the usual lying / lava / wishes rules.
   - Each idea: the rule, plus the funniest thing it causes. It must be something the engine can show (its places,
-    characters and actions). Fresh ideas every time: skip any in `bounce/clips/` or already pitched in this chat.
+    characters and actions). Write the ideas in Gen Z slang
+    (aura, rizz, cooked, ate, lowkey...), kid-safe. Fresh ideas every time: skip any in `bounce/clips/` or already pitched in this chat.
 - **Extras in the message** (length, voice, characters, an attached voice recording): follow them.
 
 ## 1. Get ready
