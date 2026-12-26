@@ -1,5 +1,5 @@
 # Touch GRASS
-length: under 60 s | words: see script (limit 160)
+length: 65 s | words: 156
 rule: get told "touch grass" and you're launched and eaten by a lawn
 loophole: touch grass first, on purpose, and it bounces back -> Leo dives, and the Mayor gets launched
 cast: I (Leo = red), Jax (jax), teacher, Grandma (grandma), the Mayor (mayor)

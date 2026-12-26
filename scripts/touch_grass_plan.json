@@ -1,0 +1,1787 @@
+{
+ "cast": {
+  "leo": "red",
+  "jax": "jax",
+  "mia": "mia",
+  "ben": "ben",
+  "nora": "nora",
+  "kai": "kai",
+  "tess": "tess",
+  "zoe": "zoe",
+  "teacher": "teacher",
+  "mayor": "mayor",
+  "grandma": "grandma"
+ },
+ "belly": false,
+ "beats": [
+  {
+   "text": "In this town, \"touch grass\" gets you launched and eaten by a lawn. No cap.",
+   "set": "driveway",
+   "place": {
+    "ben": [
+     -15,
+     3,
+     0
+    ],
+    "nora": [
+     -25,
+     3,
+     0
+    ],
+    "mia": [
+     -21,
+     -8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "launch",
+     "at": 0.04,
+     "land": [
+      -17,
+      -1
+     ],
+     "land_at": "w4",
+     "height": 9,
+     "eat": "w6"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "nora",
+     "do": "launch",
+     "at": "w7-0.1",
+     "land": [
+      -25,
+      -1.5
+     ],
+     "land_at": "w9",
+     "height": 9,
+     "eat": "w12"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "shock",
+     "at": "w13"
+    }
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -16.5,
+      "y": 1,
+      "yaw": 0
+     },
+     "at": 0,
+     "size": "wide",
+     "height": "chest",
+     "az": 25
+    },
+    {
+     "on": {
+      "x": -17,
+      "y": -1,
+      "yaw": 0
+     },
+     "at": "w4-0.1",
+     "size": "wide",
+     "height": "chest",
+     "az": -15,
+     "punch": "w4"
+    },
+    {
+     "on": {
+      "x": -25,
+      "y": 1,
+      "yaw": 0
+     },
+     "at": "w7-0.25",
+     "size": "wide",
+     "height": "chest",
+     "az": -25
+    },
+    {
+     "on": {
+      "x": -25,
+      "y": -1.5,
+      "yaw": 0
+     },
+     "at": "w9-0.15",
+     "size": "wide",
+     "height": "chest",
+     "az": 15,
+     "punch": "w12"
+    },
+    {
+     "on": "mia",
+     "at": "w13-0.1",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "punch": "w13"
+    }
+   ],
+   "lawn_monsters": [
+    {
+     "at": [
+      -17,
+      -1
+     ],
+     "gulp": "w6"
+    },
+    {
+     "at": [
+      -25,
+      -1.5
+     ],
+     "rise": "w7+0.15",
+     "gulp": "w12"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "Jax flexed his screen time. Launched. Eaten.",
+   "set": "driveway",
+   "place": {
+    "jax": [
+     -18,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": 0,
+     "item": "phone",
+     "until": "w5"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "rarm.swing": 150,
+      "rarm.raise": -8
+     },
+     "face": "smug",
+     "hold": 9
+    },
+    {
+     "who": "jax",
+     "do": "launch",
+     "at": "w5",
+     "land": [
+      -19,
+      -1
+     ],
+     "land_at": "w6-0.05",
+     "height": 11,
+     "eat": "w6+0.35"
+    }
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "on": {
+      "x": -18.5,
+      "y": 1,
+      "yaw": 0
+     },
+     "at": "w5-0.12",
+     "size": "wide",
+     "height": "chest",
+     "az": -25
+    },
+    {
+     "on": {
+      "x": -19,
+      "y": -1,
+      "yaw": 0
+     },
+     "at": "w6-0.2",
+     "size": "wide",
+     "height": "chest",
+     "az": 10,
+     "punch": "w6"
+    }
+   ],
+   "signs": [
+    {
+     "text": "19 HOURS",
+     "over": "jax",
+     "show": "w3",
+     "hide": "w5",
+     "size": 0.6,
+     "z": 7
+    }
+   ],
+   "lawn_monsters": [
+    {
+     "at": [
+      -19,
+      -1
+     ],
+     "rise": "w5+0.3",
+     "gulp": "w6+0.35"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "My teacher said \"skibidi.\" Launched. Honestly? Deserved.",
+   "set": "school_front",
+   "place": {
+    "teacher": [
+     -3,
+     2,
+     0
+    ],
+    "zoe": [
+     8,
+     1.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "arms.swing": [
+       90,
+       60
+      ],
+      "arms.raise": [
+       40,
+       60
+      ]
+     },
+     "face": "grin"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "arms.swing": [
+       60,
+       95
+      ],
+      "arms.raise": [
+       60,
+       40
+      ],
+      "torso.roll": 10
+     },
+     "face": "joy"
+    },
+    {
+     "who": "teacher",
+     "do": "launch",
+     "at": "w4",
+     "land": [
+      -3,
+      9.5
+     ],
+     "land_at": "w5",
+     "height": 11,
+     "eat": "w5+0.45"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w6-0.2",
+     "face": "smug"
+    },
+    {
+     "who": "zoe",
+     "do": "nod",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "on": "teacher",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 12
+    },
+    {
+     "on": {
+      "x": -3,
+      "y": 4,
+      "yaw": 0
+     },
+     "at": "w4-0.12",
+     "size": "wide",
+     "height": "chest",
+     "az": 30
+    },
+    {
+     "on": {
+      "x": -3,
+      "y": 9.5,
+      "yaw": 0
+     },
+     "at": "w5-0.15",
+     "size": "wide",
+     "height": "high",
+     "az": -15,
+     "punch": "w5"
+    },
+    {
+     "on": "zoe",
+     "at": "w6-0.1",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "lawn_monsters": [
+    {
+     "at": [
+      -3,
+      9.5
+     ],
+     "rise": "w4+0.2",
+     "gulp": "w5+0.45"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "I'm Leo. I haven't been outside since June, so I'm basically cooked.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     -5,
+     -3,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "sit",
+     "at": 0,
+     "on": "bed"
+    },
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0.3,
+     "item": "controller"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0.2,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w11",
+     "face": "cry"
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 40
+    },
+    {
+     "on": "leo",
+     "at": "w2",
+     "size": "wide",
+     "height": "chest",
+     "az": 60
+    },
+    {
+     "on": "leo",
+     "at": "w8",
+     "size": "close",
+     "height": "chest",
+     "az": 25
+    }
+   ],
+   "props": [
+    {
+     "prop": "console",
+     "pos": [
+      2.5,
+      -3,
+      0.1
+     ],
+     "yaw": 90
+    }
+   ]
+  },
+  {
+   "text": "But here's the lore. If you touch grass first, on purpose, it bounces back.",
+   "set": "driveway",
+   "place": {
+    "kai": [
+     -20.5,
+     2,
+     -25
+    ],
+    "tess": [
+     -14,
+     1,
+     5
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "sit",
+     "at": "w4",
+     "on": "floor",
+     "face": "smug"
+    },
+    {
+     "who": "kai",
+     "do": "sfx",
+     "at": "w7",
+     "name": "sparkle",
+     "gain": 0.6
+    },
+    {
+     "who": "tess",
+     "do": "point",
+     "at": "w8",
+     "xy": [
+      -20.5,
+      6
+     ],
+     "face": "evil"
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "at": "w11",
+     "face": "shock"
+    },
+    {
+     "who": "tess",
+     "do": "launch",
+     "at": "w12",
+     "land": [
+      -10,
+      -14
+     ],
+     "land_at": "w13+0.5",
+     "height": 13
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "kai",
+      "tess"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "on": "kai",
+     "at": "w4+0.1",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "pose_at": "w6"
+    },
+    {
+     "on": "tess",
+     "at": "w8-0.1",
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "on": {
+      "x": -14,
+      "y": 1,
+      "yaw": 0
+     },
+     "at": "w12-0.12",
+     "size": "wide",
+     "height": "ground",
+     "az": 10
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "Then the Mayor went full villain.",
+   "set": "driveway",
+   "place": {
+    "mayor": [
+     0,
+     -3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      0,
+      3
+     ]
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "arms.swing": [
+       20,
+       20
+      ],
+      "arms.raise": [
+       75,
+       75
+      ],
+      "head.nod": -10
+     },
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "on": "mayor",
+     "at": 0,
+     "size": "medium",
+     "height": "ground",
+     "az": 10,
+     "follow": true
+    },
+    {
+     "on": "mayor",
+     "at": "w4-0.05",
+     "size": "close",
+     "height": "ground",
+     "az": -12,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "He pointed at my grandma. \"Touch grass.\"",
+   "set": "driveway",
+   "place": {
+    "mayor": [
+     -11,
+     2,
+     30
+    ],
+    "grandma": [
+     -19,
+     2,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "mayor",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      -19,
+      8
+     ],
+     "face": "evil"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "grandma",
+     "do": "wave",
+     "at": 0.1
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "grandma",
+     "do": "launch",
+     "at": "w6+0.3",
+     "land": [
+      -19,
+      -1
+     ],
+     "land_at": "w6+2.5",
+     "height": 26
+    }
+   ],
+   "shots": [
+    {
+     "on": [
+      "mayor",
+      "grandma"
+     ],
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "on": "grandma",
+     "at": "w4-0.05",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "on": "mayor",
+     "at": "w5-0.05",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "on": {
+      "x": -19,
+      "y": 2,
+      "yaw": 0
+     },
+     "at": "w6+0.15",
+     "size": "wide",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "Bro.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "controller"
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": 0.12
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "at": 0,
+     "size": "close",
+     "height": "chest",
+     "az": 8,
+     "punch": 0.15
+    }
+   ]
+  },
+  {
+   "text": "GRANDMA. Straight into the dirt.",
+   "set": "driveway",
+   "place": {
+    "grandma": [
+     -19,
+     -1,
+     0
+    ],
+    "mayor": [
+     -26,
+     -3,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "launch",
+     "at": 0,
+     "start_z": 13,
+     "land": [
+      -19,
+      0
+     ],
+     "land_at": "w1",
+     "height": 0,
+     "eat": "w4"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "arms.raise": [
+       70,
+       70
+      ],
+      "head.nod": -12
+     },
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -19,
+      "y": 0,
+      "yaw": 0
+     },
+     "at": 0,
+     "size": "wide",
+     "height": "chest",
+     "az": 10,
+     "punch": "w1"
+    },
+    {
+     "on": {
+      "x": -19,
+      "y": 0,
+      "yaw": 0
+     },
+     "at": "w2-0.1",
+     "size": "wide",
+     "height": "high",
+     "az": 20,
+     "punch": "w4"
+    }
+   ],
+   "lawn_monsters": [
+    {
+     "at": [
+      -19,
+      0
+     ],
+     "gulp": "w4"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "Oh, it's on. I put my controller down. First time ever.",
+   "set": "bedroom",
+   "place": {
+    "leo": [
+     5.5,
+     2,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "controller",
+     "until": "w7"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w7-0.25",
+     "xy": [
+      9.5,
+      3
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w8",
+     "pose": {
+      "arms.swing": [
+       165,
+       165
+      ],
+      "arms.raise": [
+       15,
+       15
+      ]
+     },
+     "face": "joy",
+     "hold": 9
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "at": "w8",
+     "name": "sparkle",
+     "gain": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "at": 0,
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "punch": 0.3
+    },
+    {
+     "on": [
+      "leo",
+      "prop:controller"
+     ],
+     "at": "w3",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "on": "leo",
+     "at": "w8-0.05",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "controller",
+     "on": "desk",
+     "x": 9.6,
+     "y": 2.4,
+     "yaw": 90,
+     "scale": 1.3,
+     "show": "w7"
+    }
+   ],
+   "signs": [
+    {
+     "text": "NEW BADGE!",
+     "over": "leo",
+     "show": "w8",
+     "size": 0.5,
+     "z": 6.8
+    }
+   ]
+  },
+  {
+   "text": "I ran outside. The Mayor was already pointing. \"Hey, little bro. Touch...\"",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -4,
+     -20,
+     0
+    ],
+    "mayor": [
+     4,
+     2,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -4,
+      5
+     ],
+     "stop": true
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "leo",
+     "do": "turn",
+     "at": "w5",
+     "yaw": -25
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "mayor",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      -4,
+      9
+     ],
+     "face": "evil"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w8",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "follow": true
+    },
+    {
+     "on": "mayor",
+     "at": "w3-0.05",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "on": "leo",
+     "at": "w8-0.05",
+     "size": "close",
+     "height": "chest",
+     "az": 5
+    },
+    {
+     "on": "mayor",
+     "at": "w11-0.1",
+     "size": "close",
+     "height": "ground",
+     "az": -10
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "I dove. One finger hit the lawn. It was itchy. Zero out of ten.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -7,
+     2,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "fall",
+     "at": "w1+0.35",
+     "face": "scream"
+    },
+    {
+     "who": "leo",
+     "do": "slide",
+     "at": "w1+0.35",
+     "dist": 4.5,
+     "dur": 0.6
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "at": "w4",
+     "name": "sparkle",
+     "gain": 0.8
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "head.nod": -55
+     },
+     "face": "shock",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w7",
+     "face": "teary"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w10",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -10,
+      "y": 3,
+      "yaw": 0
+     },
+     "at": 0,
+     "size": "wide",
+     "height": "chest",
+     "az": 10,
+     "kick": "w1+0.35"
+    },
+    {
+     "on": "leo",
+     "at": "w3-0.1",
+     "size": "medium",
+     "height": "ground",
+     "az": -15
+    },
+    {
+     "on": "leo",
+     "at": "w7-0.05",
+     "size": "close",
+     "height": "ground",
+     "az": 20
+    },
+    {
+     "on": "leo",
+     "at": "w10-0.05",
+     "size": "medium",
+     "height": "chest",
+     "az": -38
+    }
+   ],
+   "signs": [
+    {
+     "text": "0/10",
+     "pos": [
+      -14,
+      6,
+      4.0
+     ],
+     "show": "w10",
+     "size": 0.8,
+     "color": "#ef4444"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "\"...grass.\" Nothing happened. I looked up. \"I already did, twin.\"",
+   "set": "driveway",
+   "place": {
+    "mayor": [
+     -4,
+     2,
+     30
+    ],
+    "leo": [
+     -12.5,
+     2,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "point",
+     "at": 0.02,
+     "xy": [
+      -12.5,
+      9
+     ],
+     "face": "evil"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w1",
+     "face": "sus"
+    },
+    {
+     "who": "mayor",
+     "do": "look",
+     "at": "w2-0.2",
+     "turn": 15
+    },
+    {
+     "who": "leo",
+     "do": "sit",
+     "at": 0,
+     "on": "floor",
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": 0.5,
+     "nod": 30
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w4",
+     "nod": -12
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "smug"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w7",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "on": "mayor",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": -12
+    },
+    {
+     "on": [
+      "leo",
+      "mayor"
+     ],
+     "at": "w1",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "on": "leo",
+     "at": "w3",
+     "size": "close",
+     "height": "chest",
+     "az": 12
+    },
+    {
+     "on": "mayor",
+     "at": "w8",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "BOOM.",
+   "set": "driveway",
+   "place": {
+    "mayor": [
+     -4,
+     2,
+     20
+    ],
+    "leo": [
+     -14,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "launch",
+     "at": 0.02,
+     "land": [
+      -8,
+      -4
+     ],
+     "land_at": 2.2,
+     "height": 45
+    },
+    {
+     "who": "leo",
+     "do": "sit",
+     "at": 0,
+     "on": "floor",
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": 0.4,
+     "nod": -18
+    }
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -4,
+      "y": 2,
+      "yaw": 0
+     },
+     "at": 0,
+     "size": "wide",
+     "height": "chest",
+     "az": 5,
+     "punch": 0.05
+    },
+    {
+     "on": "leo",
+     "at": 0.38,
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "The Mayor hit orbit,",
+   "set": "baseplate_night",
+   "place": {
+    "mayor": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       120,
+       120
+      ],
+      "legs.raise": 20
+     },
+     "face": "terror",
+     "hold": 9
+    },
+    {
+     "who": "mayor",
+     "do": "turn",
+     "at": "w2",
+     "yaw": 25
+    }
+   ],
+   "shots": [
+    {
+     "on": "mayor",
+     "at": 0,
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "flying": {
+    "mayor": 500
+   },
+   "props": [
+    {
+     "prop": "moon",
+     "pos": [
+      -4,
+      -14,
+      500
+     ],
+     "scale": 1.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "came down screaming, and got absolutely swallowed.",
+   "set": "driveway",
+   "place": {
+    "mayor": [
+     -18,
+     0,
+     0
+    ],
+    "leo": [
+     -23.5,
+     -5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "launch",
+     "at": 0,
+     "start_z": 15,
+     "land": [
+      -18,
+      0
+     ],
+     "land_at": "w3",
+     "height": 0,
+     "eat": "w6"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "arms.swing": [
+       165,
+       165
+      ],
+      "arms.raise": [
+       15,
+       15
+      ]
+     },
+     "face": "joy",
+     "hold": 9
+    }
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -18,
+      "y": 0,
+      "yaw": 0
+     },
+     "at": 0,
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "punch": "w3"
+    },
+    {
+     "on": {
+      "x": -18,
+      "y": 0,
+      "yaw": 0
+     },
+     "at": "w4-0.05",
+     "size": "wide",
+     "height": "high",
+     "az": 15,
+     "punch": "w6"
+    }
+   ],
+   "lawn_monsters": [
+    {
+     "at": [
+      -18,
+      0
+     ],
+     "rise": 0.05,
+     "gulp": "w6"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "Everybody popped back out. Grandma had ten thousand aura.",
+   "set": "driveway",
+   "place": {
+    "grandma": [
+     -19,
+     3,
+     0,
+     6.5
+    ],
+    "jax": [
+     -25,
+     -1,
+     -10,
+     6.5
+    ],
+    "teacher": [
+     -13,
+     -1,
+     10,
+     6.5
+    ],
+    "nora": [
+     -22,
+     -6,
+     0,
+     6.5
+    ],
+    "ben": [
+     -16,
+     -6,
+     0,
+     6.5
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "pop",
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "pop",
+     "at": "w1+0.12"
+    },
+    {
+     "who": "teacher",
+     "do": "pop",
+     "at": "w2"
+    },
+    {
+     "who": "nora",
+     "do": "pop",
+     "at": "w2+0.12"
+    },
+    {
+     "who": "ben",
+     "do": "pop",
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "arms.swing": [
+       10,
+       10
+      ],
+      "arms.raise": [
+       80,
+       80
+      ],
+      "head.nod": -8
+     },
+     "face": "smug",
+     "hold": 9
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "jax",
+     "do": "shock",
+     "at": "w7"
+    }
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -19,
+      "y": -1,
+      "yaw": 0
+     },
+     "at": 0,
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "on": "grandma",
+     "at": "w4-0.05",
+     "size": "medium",
+     "height": "ground",
+     "az": -10,
+     "punch": "w6"
+    }
+   ],
+   "signs": [
+    {
+     "text": "+10,000 AURA",
+     "over": "grandma",
+     "show": "w6",
+     "size": 0.42,
+     "z": 6.7
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "Now I go outside every single day. Gameplay's mid, but the graphics are insane.",
+   "set": "park",
+   "place": {
+    "leo": [
+     -12,
+     3,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -2,
+      6
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "turn",
+     "at": "w6",
+     "yaw": 0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w7",
+     "pose": {
+      "arms.swing": [
+       35,
+       35
+      ],
+      "arms.raise": [
+       45,
+       45
+      ],
+      "head.tilt": 14
+     },
+     "face": "blank",
+     "hold": 1.0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w11",
+     "pose": {
+      "arms.swing": [
+       20,
+       20
+      ],
+      "arms.raise": [
+       100,
+       100
+      ],
+      "head.nod": -10
+     },
+     "face": "joy",
+     "hold": 9
+    },
+    {
+     "who": "leo",
+     "do": "sfx",
+     "at": "w13",
+     "name": "sparkle",
+     "gain": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "at": 0,
+     "size": "medium",
+     "height": "chest",
+     "az": 60,
+     "follow": true
+    },
+    {
+     "on": "leo",
+     "at": "w7-0.05",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "on": {
+      "x": 0.5,
+      "y": 6,
+      "yaw": 0
+     },
+     "at": "w11-0.1",
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "lawn_monsters": [
+    {
+     "at": [
+      4,
+      5
+     ],
+     "gulp": 0
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  }
+ ]
+}

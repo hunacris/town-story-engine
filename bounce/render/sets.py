@@ -388,7 +388,7 @@ def _noise_mat(name, c1, c2, scale=40.0, rough=0.85, speck=None, speck_scale=260
 TEX = os.path.join(ROOT, "assets", "textures")
 
 
-def tex_mat(name, kind, tile=10.0, tint="#ffffff", tint_mix=0.0, bright=1.0, rough=0.85, normal=0.6):
+def tex_mat(name, kind, tile=10.0, tint="#ffffff", tint_mix=0.0, bright=1.0, rough=0.85, normal=0.6, flat=0.0):
     """Image-textured ground (assets/textures/<kind>_col.jpg + _nrm.jpg, CC0), tiled every `tile` studs in object
     space (planes/batches sit at the origin, so this is world space), optionally tinted toward a Roblox colour."""
     m = bpy.data.materials.new(name)
@@ -421,6 +421,13 @@ def tex_mat(name, kind, tile=10.0, tint="#ffffff", tint_mix=0.0, bright=1.0, rou
         bc.inputs["Bright"].default_value = bright - 1.0
         nt.links.new(out, bc.inputs["Color"])
         out = bc.outputs["Color"]
+    if flat > 0:                                 # part plain tint colour: vivid Roblox ground, texture still shows
+        fm = nt.nodes.new("ShaderNodeMix")
+        fm.data_type = "RGBA"
+        fm.inputs[0].default_value = flat
+        nt.links.new(out, fm.inputs[6])
+        fm.inputs[7].default_value = hexcol(tint)
+        out = fm.outputs[2]
     nt.links.new(out, b.inputs["Base Color"])
     np_ = os.path.join(TEX, kind + "_nrm.jpg")
     if normal and os.path.exists(np_):
@@ -436,7 +443,7 @@ def tex_mat(name, kind, tile=10.0, tint="#ffffff", tint_mix=0.0, bright=1.0, rou
 
 
 def grass_mat(name="grass"):
-    return tex_mat(name, "grass", tile=9.0, tint="#7fd13b", tint_mix=0.5, bright=1.28, rough=0.95, normal=0.8)
+    return tex_mat(name, "grass", tile=9.0, tint="#6cc434", tint_mix=0.8, bright=1.05, rough=0.95, normal=0.8, flat=0.5)
 
 
 def concrete_mat(name="concrete", tint="#c9c5cf"):

@@ -71,6 +71,10 @@ PROPS = {
     "map_pile":     dict(size=(3.0, 2.0, 0.4)),
     "pizza_box_open": dict(size=(2.4, 2.4, 2.6), hand=True),
     "finish_ribbon": dict(size=(8.4, 0.6, 4.8)),
+    # touch grass (2026-12-26). Flat size on purpose: people fall INTO it, so it must never count as a blocker
+    "lawn_monster": dict(size=(7.0, 7.0, 0.25)),
+    "moon": dict(size=(12.0, 12.0, 12.0)),
+    "lawn_monster_shut": dict(size=(7.0, 7.0, 0.25)),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 

@@ -606,12 +606,61 @@ def finish_ribbon(k):
         k.box((0.45, 0.22, 0.45), (x * 1.1, 0.02, 4.3), "#111827" if x % 2 else "#ffffff", rough=0.6, bevel=0.0)
 
 
+def _lawn_face(k, lid):
+    """Grassy lips, eyes and brows shared by the two lawn monster states (touch_grass, 2026-12-26)."""
+    g, g2 = "#6cc434", "#4f9e27"
+    r = random.Random(5)
+    k.torus(2.75, 0.62, (0, 0, 0.12), g, rough=0.95)                                      # lip
+    for i in range(34):                                                                   # grass blades on the lip
+        a = 2 * math.pi * i / 34 + r.uniform(-0.06, 0.06)
+        R = r.uniform(2.95, 3.4)
+        k.cyl(0.13, r.uniform(0.7, 1.15), (R * math.cos(a), R * math.sin(a), 0.75), r.choice((g, g2)),
+              rot=(-22 * math.sin(a), 22 * math.cos(a), 0), r2=0.02, sides=5, rough=0.95, bevel=0.0)
+    for sx in (-1, 1):                                                                    # eyes on the back lip
+        k.sphere(1.05, (sx * 1.35, -3.0, 1.2), g, rough=0.95)
+        k.sphere(0.86, (sx * 1.35, -2.72, 1.55), "#ffffff", rough=0.25)
+        k.sphere(0.42, (sx * 1.2, -2.05, 1.62), "#111318", rough=0.2)
+        k.sphere(0.13, (sx * 1.2 + 0.14, -1.68, 1.82), "#ffffff", rough=0.2, emit=0.5)
+        k.box((1.7, 0.4, 0.34), (sx * 1.35, -2.35, 2.42 - lid), g2, rot=(0, sx * 20, 0), rough=0.95, bevel=0.1)
+
+
+def lawn_monster(k):
+    """The lawn with its mouth wide open: a dark pit ringed with teeth. Drop someone in, then swap to _shut."""
+    _lawn_face(k, 0.0)
+    k.cyl(2.5, 0.06, (0, 0, 0.10), "#3b0d14", rough=0.9, sides=32, bevel=0.0)
+    k.cyl(1.7, 0.06, (0, 0, 0.13), "#12040a", rough=0.95, sides=32, bevel=0.0)
+    for i in range(14):
+        a = 2 * math.pi * (i + 0.5) / 14
+        k.cyl(0.36, 1.15, (2.25 * math.cos(a), 2.25 * math.sin(a), 0.75), "#fffdf2",
+              rot=(14 * math.sin(a), -14 * math.cos(a), 0), r2=0.04, sides=8, rough=0.3, bevel=0.0)
+
+
+def lawn_monster_shut(k):
+    """Mouth closed on its snack: a stuffed grassy mound with a toothy grin."""
+    _lawn_face(k, 0.35)
+    k.sphere(2.6, (0, 0, 0.1), "#6cc434", scale=(1, 1, 0.55), rough=0.95)
+    k.box((3.4, 0.5, 0.62), (0, 2.35, 0.72), "#fffdf2", rot=(-32, 0, 0), rough=0.3, bevel=0.1)     # grin
+    for i in range(-3, 4):
+        k.box((0.05, 0.52, 0.64), (i * 0.46, 2.36, 0.72), "#6b7280", rot=(-32, 0, 0), rough=0.5, bevel=0.0)
+    k.box((3.4, 0.53, 0.05), (0, 2.36, 0.72), "#6b7280", rot=(-32, 0, 0), rough=0.5, bevel=0.0)
+
+
+def moon(k):
+    """A chunky cratered moon (diameter 12)."""
+    k.sphere(6.0, (0, 0, 6.0), "#d9dce6", rough=0.9, emit=0.25)
+    for (ax, az, r) in ((-25, 20, 1.5), (20, 35, 1.0), (10, -15, 1.7), (-40, -25, 1.0), (38, 0, 0.8), (-5, 50, 0.7)):
+        a, b = math.radians(ax), math.radians(az)
+        k.sphere(r, (5.75 * math.sin(a) * math.cos(b), 5.75 * math.cos(a) * math.cos(b), 6 + 5.75 * math.sin(b)),
+                 "#a9aebf", scale=(1, 0.25, 1), rough=0.95, emit=0.12)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}
+    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon "
+    "lawn_monster lawn_monster_shut moon").split()}
 
 
 def build(name, parent=None):

@@ -30,7 +30,8 @@ Verbs: walk run scurry carry (to [x,y], "stop": false keeps walking), fall (face
 drop (height: falls out of the sky, impact at "at"), sink (to/by, slam), pop (out of the floor), slide (dist, after a fall), backwards (dist, dur), get_up,
 help_up (target), jump (dx, dy, height), hop, pose (pose, face), look (turn, nod), nod, shock, wave (side),
 point (xy), face (face), turn (yaw), alive (until), hide, show, sfx (name, gain), hold (item), sit (on), stand,
-lie, sleep (on: bed), eat (item, until), ride (to, until), give (to, item). See STORY_PIPELINE "Using the set".
+launch (land [x, y], land_at, height, eat, spins, start_z: blasted into the sky, headfirst into a beat "lawn_monsters"
+{"at", "rise", "gulp"}), lie, sleep (on: bed), eat (item, until), ride (to, until), give (to, item). See STORY_PIPELINE "Using the set".
 Actors with no actions in a beat stay alive (breathing). Shots: omitted -> automatic coverage (a cut every
 <= 2.2 s, size/angle variety, follow on walkers, a low kick shot on every fall, a punch on reactions).
 """
@@ -144,6 +145,82 @@ def drop_from(a, s, e, h):
             return {}
         u = (t - s) / (e - s)
         return {"root.z": h * (1 - u * u)}
+
+
+def launch(S, a, t, land, t_land, height=14.0, eat=None, spins=1, stuck=0.0, start_z=0.0):
+    """Blasted into the sky, tumbling, then headfirst down at `land`. start_z > 0: begins in the air already.
+    eat: time the lawn swallows them (they stick out legs-up and kick from t_land until then, then are gone)."""
+    x0, y0 = a.value("root.x", t), a.value("root.y", t)
+    W.release(a, t - F)
+    A.pose(a, t, {"arms.swing": (150, 165), "arms.raise": (22, 14), "legs.swing": (22, -26), "head.nod": -12},
+           dur=2 * F, face="scream")
+    air = max(0.2, t_land - t)
+    a.no_hole = True                                   # the lawn's mouth is the hole
+    end = eat if eat is not None else S.duration + 1
+
+    @a.layer
+    def fn(actor, tt):
+        if tt <= t:
+            return {"root.z": start_z} if start_z else {}
+        u = min(1.0, (tt - t) / air)
+        p = {"root.x": (land[0] - x0) * u, "root.y": (land[1] - y0) * u}
+        z = start_z * (1 - u * u) if start_z else height * 4 * u * (1 - u)
+        # torso.pitch turns the whole body about the torso centre (3 studs up): 180 = head down
+        p["torso.pitch"] = (180.0 + 360.0 * spins) * (u if u < 1 else 1.0)
+        dip = 0.0
+        if u >= 1:                                     # chest deep: only the legs are left kicking
+            k = min(1.0, (tt - t_land) / 0.08)
+            dip = 2.6 * k
+            if tt > end:
+                dip += 5.0 * min(1.0, (tt - end) / 0.12) ** 2
+            kick = math.sin((tt - t_land) * 26)
+            p.update({"lleg.swing": 34 * kick, "rleg.swing": -34 * kick, "torso.roll": 7 * math.sin((tt - t_land) * 13)})
+        else:
+            fl = math.sin((tt - t) * 22)
+            p.update({"larm.raise": 20 * fl, "rarm.raise": -20 * fl, "lleg.swing": 16 * fl, "rleg.swing": -16 * fl})
+        p["root.z"] = z - dip
+        return p
+    if not start_z:
+        S.effect(t, "dust", pos=(x0, y0, 0.0), n=12, spread=2.6)
+        S.effect(t, "sfx", name="whoosh", gain=0.9)
+        S.effect(t, "sfx", name="punch", gain=0.7)
+    if t_land < S.duration:
+        S.effect(t_land, "sfx", name="thud", gain=1.0)
+        S.effect(t_land, "dust", pos=(land[0], land[1], 0.2), n=5, spread=3.4, size=0.4)
+    if eat is not None and eat < S.duration:
+        S.effect(eat, "sfx", name="ui_drop", gain=0.8)
+        S.effect(eat + 0.08, "sfx", name="bodyfall", gain=0.6)
+        a.show(eat + 0.13, False)
+
+
+def lawn_monsters(S, b, at):
+    """beat["lawn_monsters"]: [{"at": [x, y], "gulp": "w9", "rise": "w5", "yaw": 0}] -> the lawn opens its mouth
+    (grows out of the grass at `rise`, or is there from the start), then snaps shut and chews at `gulp`."""
+    for m in b.get("lawn_monsters", []):
+        x, y = m["at"]
+        yaw = m.get("yaw", 0)
+        g = at(m["gulp"]) + 0.1 if "gulp" in m else S.duration + 1
+        size = propinfo.size("lawn_monster")
+        sc = m.get("scale", 1.0)
+        base = dict(kind="lib", pos=(x, y, 0.0), yaw=yaw, scale=sc, size=size, said=False)
+        keys = []
+        if "rise" in m:
+            r = at(m["rise"])
+            keys = [(0.0, x, y, yaw, -4.0, 0.0, 0.05), (r, x, y, yaw, -0.6, 0.0, 0.3 * sc),
+                    (r + 0.14, x, y, yaw, 0.0, 0.0, 1.15 * sc), (r + 0.26, x, y, yaw, 0.0, 0.0, sc)]
+            S.effect(r, "sfx", name="boing", gain=0.5)
+        n, t0 = int(S.duration * 12) + 2, (keys[-1][0] if keys else -1)
+        keys += [(i / 12, x, y, yaw + 2.0 * math.sin(i * 0.9), 0.0, 0.0, sc * (1 + 0.03 * math.sin(i * 0.7)))
+                 for i in range(n) if i / 12 > t0]
+        S.props.append(dict(base, prop="lawn_monster", name="lawn", path=keys, vis=[[0.0, True], [g, False]]))
+        if g < S.duration:                             # snap: big bulge, then chewing
+            ck = [(0.0, x, y, yaw, 0.0, 0.0, 0.7 * sc), (g, x, y, yaw, 0.0, 0.0, 0.75 * sc),
+                  (g + 0.1, x, y, yaw, 0.0, 0.0, 1.22 * sc)]
+            for i in range(int((S.duration - g) * 12) + 1):
+                tt = g + 0.2 + i / 12
+                ck.append((tt, x, y, yaw + 4 * math.sin(i * 1.5), 0.0, 0.0, sc * (1.03 + 0.07 * math.sin(i * 1.5))))
+            S.props.append(dict(base, prop="lawn_monster_shut", name="lawn full", path=ck,
+                                vis=[[0.0, False], [g, True]]))
 
 
 def slide(a, s, dist, dur=0.45):
@@ -514,6 +591,9 @@ def build_beat(plan, i):
             S.effect(t, "sfx", name="thud", gain=1.0)
             S.effect(t, "impact", pos=(a.value("root.x", t), a.value("root.y", t), 0.3))
             falls.append((t, a))
+        elif verb == "launch":                       # {"land": [x, y], "land_at": "w6", "height", "eat": "w8",
+            launch(S, a, t, d["land"], at(d["land_at"]), height=d.get("height", 14.0),   # "spins", "start_z"}
+                   eat=at(d["eat"]) if "eat" in d else None, spins=d.get("spins", 1), start_z=d.get("start_z", 0.0))
         elif verb == "fall_back":
             FL.fall_back(a, t, scene=S)
             S.effect(t + 0.2, "sfx", name="thud", gain=0.8)
@@ -621,6 +701,7 @@ def build_beat(plan, i):
             on = d.get("on", "floor")
             if on == "floor":
                 st_ = dict(h=0.0)
+                a.no_hole = True                     # lowered hips are not a body sinking into the floor
             else:
                 st_ = propinfo.seat(b.get("set", "baseplate"), on, S.props)
             st_["box"] = False
@@ -784,6 +865,7 @@ def build_beat(plan, i):
         if tr < nxt - 0.3 and tr < dur - 0.4:
             A.pose(actors[d["who"]], tr, "neutral")
     add_turkeys(S, b, at, actors)
+    lawn_monsters(S, b, at)
     add_followers(S, b, at, actors, cast, i)
     for (na, nb, c0, c1) in b.get("contacts", []):  # intended touching: [["kai", "red", "w8", "w12"]] (holding hands)
         _contact(S, actors[na], actors[nb], at(c0), at(c1) if c1 != "end" else dur)
@@ -848,6 +930,8 @@ def build_beat(plan, i):
     for name, tt, g in b.get("sfx", []):
         S.effect(at(tt), "sfx", name=name, gain=g)
     # shots
+    for a in actors.values():                        # only a real `sink` digs a pit: not lying, sitting, landing
+        a.no_hole = getattr(a, "no_hole", False) or not hasattr(a, "sink_keys")
     group = list(actors.values())
     if b.get("shots"):
         for sh in b["shots"]:
