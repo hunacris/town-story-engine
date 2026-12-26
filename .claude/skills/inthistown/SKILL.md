@@ -1,6 +1,6 @@
 ---
 name: inthistown
-description: One command from idea to finished video. "/inthistown <idea>" installs whatever is missing, writes the script, picks characters, stages, voices, checks, renders and sends an "In this town..." Short without stopping for approval. Use when the user types /inthistown, with or without an idea or script. Also covers setup on a Linux cloud machine where blender.org or the Microsoft voice is blocked.
+description: One command from idea to finished video. "/inthistown <idea>" installs whatever is missing, writes the script, picks characters, stages, voices, checks, renders and sends an "In this town..." Short. The only stop is for the user's own ElevenLabs voiceover of the script. Use when the user types /inthistown, with or without an idea or script. Also covers setup on a Linux cloud machine where blender.org or the Microsoft voice is blocked.
 argument-hint: <your idea, or a full script>
 ---
 
@@ -8,15 +8,15 @@ argument-hint: <your idea, or a full script>
 
 The user's idea: $ARGUMENTS
 
-**Do the whole job in one go.** Typing the command is the go-ahead for every step below: don't ask them to approve
-the script, the cast, the voice or the preview. This replaces the "wait for a yes" steps in `make-town-video` and
+**One stop only: the voiceover.** The user makes the voice themselves in ElevenLabs, so give them the script, wait for
+their recording, then do everything else in one go. Don't ask them to approve the cast, the staging or the preview. This replaces the "wait for a yes" steps in `make-town-video` and
 `town-story-scripts`; everything else in those skills still applies. Make sensible choices and say what you picked.
 Talk the way CLAUDE.md says: short, friendly, no jargon.
 
 - **An idea:** write the script yourself. A half-idea is fine ("nose grows when you lie"): turn it into a rule.
 - **A full script:** use it word for word.
 - **Nothing given:** give **ten hilarious, niche ideas**, numbered, one or two short lines each, and let them pick a
-  number. This is the only question to ask; once they pick, do the whole job.
+  number. Once they pick, go to the script.
   - Niche means oddly specific, everyday things people recognise but nobody makes videos about (the one squeaky
     cafeteria chair, a group project, "seen" messages), not the usual lying / lava / wishes rules.
   - Each idea: the rule, plus the funniest thing it causes. It must be something the engine can show (its places,
@@ -33,9 +33,12 @@ Below, `PY` is `~/.town-story/venv/bin/python` (or whichever Python passed the c
 ## 2. Script
 
 Write it with `town-story-scripts` (hook, second rule, ending, its checklist). Length: what they asked for; otherwise
-**1 minute, about 250 words**. Show them the title and
-script in your message, then keep going. Pick a short folder name (`nose_grows`) that is not already in
+**1 minute, about 250 words**. Pick a short folder name (`nose_grows`) that is not already in
 `bounce/clips/`.
+
+Then **give them the script and stop**: the title, and the script alone in one code block so it is easy to copy (only the
+words to say: no headings, no stage directions). Ask them to make it in ElevenLabs without changing the words, download
+it as MP3, voice only with no music, and attach it here. If they'd rather use a built-in voice this time, carry on.
 
 ## 3. Stage it
 
@@ -48,8 +51,10 @@ face away from each other. If one of them falls, about 7 studs between them avoi
 
 ## 4. Voice
 
-If they attached a recording, save it as `bounce/clips/<name>/audio/vo_raw.mp3` (or `.wav`) and make `script.txt`
-match the words in it. Otherwise the voice in `settings.json` is used. Then:
+Save their recording as `bounce/clips/<name>/audio/vo_raw.mp3` (or `.wav`; only one `vo_raw.*` file). If the words in
+it differ from the script, make `script.txt` and the beats match what is said. `<seconds>` is the recording's own length
+(`ffprobe`), so their voice is not sped up or slowed down. Only if they asked for a built-in voice, skip the file and
+the one in `settings.json` is used.
 
 ```
 PY make_video.py voice <name> --target <seconds>
