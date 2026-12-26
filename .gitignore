@@ -1,6 +1,8 @@
 # your private stuff
 keys.env
 settings.json
+# your usual background music (used in every video that has no audio/music.* of its own)
+assets/my_music/
 # made while rendering
 __pycache__/
 bounce/clips/*/
