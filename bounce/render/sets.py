@@ -91,6 +91,10 @@ LOOKS["dusk"] = dict(          # sunset: orange-pink sky, low warm sun, long sha
     clouds=[(0.5, "#d9879a"), (0.75, "#ffd2a8")])
 LOOKS["aerial"] = dict(LOOKS["day"], haze=None,
                        dof=((18.0, 0.0), (10.0, 0.0), (5.5, 0.0)))     # high aerials: no haze wash, no blur
+LOOKS["space"] = dict(LOOKS["night"], haze=None, exposure=0.1, night=True,
+                      dof=((18.0, 0.0), (10.0, 0.0), (5.5, 0.0)),
+                      sun=dict(energy=3.6, elev=35.0, az=-35.0, color="#fff6e8", angle=2.0),
+                      ambient=dict(color="#8088d8", strength=0.75))      # launched people floating over the Earth
 SET_LOOK = {"baseplate": "day", "baseplate_night": "night", "driveway": "day", "interior": "interior",
             "school_hall": "hall", "school_hall_night": "hall_night", "cafeteria": "hall", "bedroom": "room",
             "park": "day", "school_front": "day"}

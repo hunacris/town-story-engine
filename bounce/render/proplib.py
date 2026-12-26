@@ -194,6 +194,24 @@ def homework(k):
     k.box((0.08, 0.9, 0.08), (0.3, -0.1, 0.16), "#facc15", rot=(0, 0, 30), bevel=0.02)  # pencil
 
 
+def clipboard(k):
+    """The Rizz Inspector's clipboard: paper side (+y and -y both) with a big red X."""
+    k.box((1.4, 0.1, 1.9), (0, 0, 0.95), "#8b5a2b", bevel=0.05)
+    k.box((0.6, 0.2, 0.2), (0, 0, 1.86), "#9ca3af", bevel=0.04)
+    for s in (-1, 1):
+        k.box((1.18, 0.03, 1.55), (0, s * 0.06, 0.92), "#f8fafc", bevel=0.01)
+        for r in (45, -45):
+            k.box((1.15, 0.03, 0.17), (0, s * 0.085, 0.9), "#dc2626", rot=(0, r, 0), bevel=0.01)
+
+
+def bouquet(k):
+    k.cyl(0.12, 1.0, (0, 0, 0.5), "#16a34a", r2=0.42, bevel=0.02)
+    for i, (x, y, z, c) in enumerate(((0, 0, 1.45, "#ef4444"), (0.32, 0.1, 1.25, "#f472b6"), (-0.32, 0.1, 1.25, "#ef4444"),
+                                      (0.05, 0.34, 1.2, "#f472b6"), (0.0, -0.34, 1.2, "#ef4444"))):
+        k.sphere(0.27, (x, y, z), c, rough=0.8)
+        k.sphere(0.1, (x, y, z + 0.2), "#fde047")
+
+
 def homework_desk(k):
     for i, (dx, dy, r) in enumerate(((0, 0, 0), (0.25, 0.1, 12), (-0.3, -0.05, -9))):
         k.box((1.2, 1.55, 0.02), (dx, dy, 0.012 + i * 0.022), "#f8fafc", rot=(0, 0, r), bevel=0.0)
@@ -735,6 +753,160 @@ def party_banner(k):
 for _n in "pigeon group none sunny vince teacher mayor principal blaze final turkey".split():
     globals()["pfp_" + _n] = (lambda w: lambda k: _pfp(k, w))(_n)
 
+# ------------------------------------------------------------------ the camera roll museum (2026-12-26)
+
+def _txt(k, body, loc, size, color, emit=0.8):
+    import sets_school
+    t = sets_school.text(body, loc, size, color, emit=emit)
+    t.parent = k.root
+    return t
+
+
+def _gallery(k, which, w=9.0, h=11.57):
+    """A giant gold frame holding a whole camera roll, hung on the wall."""
+    z = 1.0 + h / 2
+    for sx in (-1, 1):
+        k.box((0.5, 0.45, h + 1.0), (sx * (w / 2 + 0.25), 0, z), "#d9a531", rough=0.3)
+    for sz in (-1, 1):
+        k.box((w + 1.0, 0.45, 0.5), (0, 0, z + sz * (h / 2 + 0.25)), "#d9a531", rough=0.3)
+    k.box((w, 0.2, h), (0, -0.1, z), "#f7f2e6", bevel=0)
+    k.pic(w, h, (0, 0.06, z), "museum_%s.png" % which, glow=0.85)
+
+
+for _n, _wh in dict(finn=(9.0, 11.57), mayor=(9.0, 11.57), sandwich=(9.0, 11.57), turkey=(7.4, 11.8), screens=(8.4, 11.55)).items():
+    globals()["wall_" + _n] = (lambda n, wh: lambda k: _gallery(k, n, *wh))(_n, _wh)
+
+
+def _delphone(k, which):
+    """A giant phone asking "Delete photo?"."""
+    k.box((4.1, 0.4, 7.1), (0, 0, 3.55), "#15161a", rough=0.3, bevel=0.25)
+    k.pic(3.75, 6.67, (0, 0.22, 3.55), "museum_%s.png" % which, glow=0.95)
+
+
+for _n in "turkey sunny mom finn sandwich".split():
+    globals()["del_" + _n] = (lambda n: lambda k: _delphone(k, "del_" + n))(_n)
+
+
+def wink_poster(k):
+    k.box((1.75, 0.05, 2.4), (0, 0, 1.2), "#111827", bevel=0)
+    k.pic(1.7, 2.32, (0, 0.04, 1.2), "museum_poster.png")
+
+
+def wink_poster_flat(k):
+    k.box((2.6, 3.55, 0.06), (0, 0, 0.03), "#111827", bevel=0)
+    p = k.pic(2.5, 3.42, (0, 0, 0.075), "museum_poster.png")
+    p.rotation_euler = (math.radians(-90), 0, 0)
+    p.rotation_euler = (math.radians(90), 0, 0)
+
+
+def museum_front(k):
+    """The museum's front: columns, a gold roof line and a giant phone (the camera roll) for a door."""
+    st, wh, gold = "#e9e2d0", "#fbf7ec", "#d9a531"
+    k.box((17.0, 4.0, 0.7), (0, 0.6, 0.35), st, rough=0.8)
+    k.box((15.6, 2.8, 0.7), (0, 0.2, 1.0), st, rough=0.8)
+    k.box((14.6, 1.4, 11.0), (0, -0.6, 6.4), "#c9bfa6", rough=0.85)
+    for x in (-6.4, -4.0, 4.0, 6.4):
+        k.cyl(0.62, 9.2, (x, 0.8, 5.95), wh, sides=20, rough=0.6)
+        k.box((1.7, 1.7, 0.5), (x, 0.8, 1.55), wh)
+        k.box((1.7, 1.7, 0.5), (x, 0.8, 10.6), wh)
+    k.box((16.0, 3.4, 2.3), (0, 0.4, 12.0), wh, rough=0.6)
+    k.box((16.6, 3.8, 0.4), (0, 0.4, 13.3), gold, rough=0.3)
+    k.cyl(8.6, 3.4, (0, 0.4, 13.4), wh, rot=(90, 0, 0), sides=3, rough=0.6).scale = (1, 0.36, 1)
+    _txt(k, "MUSEUM", (0, 2.2, 12.0), 2.1, "#b45309", emit=0.5)
+    k.box((5.6, 0.5, 9.4), (0, 0.7, 6.0), "#15161a", rough=0.3, bevel=0.3)
+    k.pic(5.1, 9.0, (0, 0.98, 6.0), "museum_roll.png", glow=0.95)
+
+
+def gym_front(k):
+    """A gym: brick front, glass door, a big sign, cobwebs on the handle (nobody has been in)."""
+    k.box((13.0, 1.5, 10.0), (0, -0.6, 5.0), "#475569", rough=0.8)
+    k.box((13.6, 1.9, 0.6), (0, -0.6, 10.2), "#1e293b")
+    k.box((9.0, 0.4, 2.8), (0, 0.35, 8.2), "#dc2626", rough=0.4, bevel=0.15)
+    _txt(k, "GYM", (0, 0.6, 8.2), 2.4, "#ffffff", emit=1.0)
+    k.box((4.6, 0.3, 5.8), (0, 0.25, 2.9), "#1e293b")
+    for sx in (-1, 1):
+        k.box((1.9, 0.12, 5.2), (sx * 1.05, 0.42, 2.9), "#a5d8f3", rough=0.1, emit=0.25)
+        k.box((0.12, 0.2, 1.4), (sx * 0.25, 0.55, 2.8), "#cbd5e1", rough=0.2)
+        k.box((2.6, 0.12, 3.4), (sx * 4.6, 0.25, 4.0), "#a5d8f3", rough=0.1, emit=0.25)
+        k.cyl(0.55, 0.4, (sx * 4.6 - 0.8, 0.6, 2.9), "#111827", rot=(0, 90, 0))
+        k.cyl(0.55, 0.4, (sx * 4.6 + 0.8, 0.6, 2.9), "#111827", rot=(0, 90, 0))
+        k.cyl(0.12, 1.8, (sx * 4.6, 0.6, 2.9), "#cbd5e1", rot=(0, 90, 0))
+
+
+def big_button(k):
+    """The giant RECOVER ALL button on its wall plate."""
+    k.box((7.4, 0.5, 9.4), (0, 0, 4.9), "#334155", rough=0.4, bevel=0.3)
+    for sx in (-1, 1):
+        for z in (0.8, 9.0):
+            k.cyl(0.2, 0.2, (sx * 3.2, 0.3, z), "#cbd5e1", rot=(90, 0, 0), rough=0.2)
+    k.box((6.6, 0.2, 2.4), (0, 0.3, 7.8), "#0b0d12", bevel=0.15)
+    _txt(k, "RECOVER", (0, 0.45, 8.3), 1.1, "#4ade80", emit=2.0)
+    _txt(k, "ALL", (0, 0.45, 7.2), 1.1, "#4ade80", emit=2.0)
+    k.cyl(2.7, 0.5, (0, 0.4, 3.5), "#facc15", rot=(90, 0, 0), sides=40, rough=0.35)
+    k.cyl(2.2, 1.0, (0, 0.9, 3.5), "#22c55e", rot=(90, 0, 0), sides=40, rough=0.25, emit=0.5, bevel=0.15)
+
+
+def floor_hole(k):
+    """A burst hole in the floor: dark inside, broken tiles around the rim."""
+    r = random.Random(3)
+    k.cyl(2.0, 0.05, (0, 0, 0.045), "#0a0a0f", rough=1.0, bevel=0, sides=11)
+    for i in range(12):
+        a = 2 * math.pi * i / 12 + r.uniform(-0.1, 0.1)
+        k.box((r.uniform(0.7, 1.1), r.uniform(0.5, 0.8), 0.25), (2.1 * math.cos(a), 2.1 * math.sin(a), 0.25), r.choice(("#f3ead6", "#8f3b46")),
+              rot=(r.uniform(-25, 25), r.uniform(-25, 25), math.degrees(a) + 90), rough=0.6)
+
+
+def popcorn(k):
+    r = random.Random(1)
+    k.cyl(0.42, 1.1, (0, 0, 0.55), "#ffffff", r2=0.62, sides=12, bevel=0.02)
+    for i in range(6):
+        a = math.pi * 2 * i / 6
+        k.box((0.24, 0.05, 1.08), (0.53 * math.cos(a), 0.53 * math.sin(a), 0.55), "#dc2626", rot=(0, 0, math.degrees(a) + 90), bevel=0)
+    for i in range(16):
+        k.sphere(0.2, (r.uniform(-0.4, 0.4), r.uniform(-0.4, 0.4), 1.15 + r.uniform(0, 0.3)), r.choice(("#fff7d6", "#fde68a", "#ffffff")), rough=0.9)
+
+
+def sandwich(k):
+    for z, h, w, c in ((0.0, 0.25, 1.3, "#d9984f"), (0.25, 0.12, 1.4, "#e8788a"), (0.37, 0.08, 1.45, "#ffd23c"), (0.45, 0.14, 1.5, "#58b947"),
+                       (0.59, 0.12, 1.35, "#e23a32"), (0.71, 0.4, 1.3, "#d9984f")):
+        k.box((w, w * 0.8, h), (0, 0, z + h / 2), c, bevel=0.06)
+
+
+def curtain(k):
+    """A red velvet curtain over the forbidden wing, SCREENSHOTS in gold on top."""
+    for i in range(16):
+        k.cyl(0.42, 10.6, (-4.9 + i * 0.653, 0, 5.4), "#b91c1c" if i % 2 else "#991b1b", sides=10, rough=0.8, bevel=0)
+    k.box((11.4, 1.4, 0.5), (0, 0, 10.8), "#d9a531", rough=0.3)
+    k.box((10.6, 0.5, 1.9), (0, 0.6, 12.1), "#111827", bevel=0.1)
+    _txt(k, "SCREENSHOTS", (0, 0.95, 12.1), 1.2, "#facc15", emit=1.6)
+
+
+def red_cover(k):
+    """A red velvet cover that is whipped off a giant frame."""
+    for i in range(16):
+        k.cyl(0.42, 12.6, (-4.9 + i * 0.653, 0, 6.6), "#b91c1c" if i % 2 else "#991b1b", sides=10, rough=0.8, bevel=0)
+
+
+def deleted_sign(k):
+    """Glowing sign: RECENTLY DELETED / 30 DAYS LEFT."""
+    k.box((9.0, 0.4, 7.2), (0, 0, 3.6), "#ef4444", rough=0.4, emit=0.6, bevel=0.2)
+    k.box((8.5, 0.5, 6.7), (0, 0.04, 3.6), "#0b0d12", rough=0.4, bevel=0.2)
+    _txt(k, "RECENTLY", (0, 0.34, 5.8), 1.45, "#ffffff", emit=2.0)
+    _txt(k, "DELETED", (0, 0.34, 4.2), 1.6, "#ff5a5a", emit=2.5)
+    _txt(k, "30 DAYS LEFT", (0, 0.34, 1.8), 1.05, "#facc15", emit=2.0)
+
+
+def dark_eyes(k):
+    """Pitch black, and pairs of glowing eyes staring out of it."""
+    r = random.Random(12)
+    k.box((18.0, 0.3, 13.0), (0, 0, 6.5), "#05060a", rough=1.0, bevel=0)
+    for i in range(17):
+        x, z, s = -6.4 + (i % 6) * 2.5 + r.uniform(-0.5, 0.5), 1.6 + (i // 6) * 2.6 + r.uniform(-0.5, 0.5), r.uniform(0.8, 1.25)
+        for sx in (-1, 1):
+            k.sphere(0.3 * s, (x + sx * 0.42 * s, 0.25, z), "#fde047", scale=(1, 0.4, 1), emit=2.5)
+            k.sphere(0.12 * s, (x + sx * 0.42 * s, 0.38, z), "#000000", scale=(1, 0.5, 1.4))
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
@@ -742,7 +914,8 @@ BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name 
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
     "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon coffin coffin_awake coffin_lid ceiling_photo "
     "ceiling_wall last_photo funeral_flowers balloons party_banner pfp_pigeon pfp_group pfp_none pfp_sunny pfp_vince pfp_teacher "
-    "pfp_mayor pfp_principal pfp_final pfp_turkey pfp_blaze").split()}
+    "pfp_mayor pfp_principal pfp_final pfp_turkey pfp_blaze clipboard bouquet "
+    "wall_finn wall_mayor wall_sandwich wall_turkey wall_screens del_turkey del_sunny del_mom del_finn del_sandwich wink_poster wink_poster_flat museum_front gym_front big_button floor_hole popcorn sandwich curtain red_cover deleted_sign dark_eyes").split()}
 
 
 def build(name, parent=None):

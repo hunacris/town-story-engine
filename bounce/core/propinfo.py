@@ -24,6 +24,8 @@ PROPS = {
     "homework":     dict(size=(1.3, 1.7, 0.12), hand=True),
     "phone":        dict(size=(0.55, 0.12, 0.95), hand=True),          # built in blender_render._hand_item
     "camera":       dict(size=(1.0, 0.6, 0.65), hand=True),
+    "clipboard":    dict(size=(1.4, 0.16, 1.9), hand=True),
+    "bouquet":      dict(size=(1.1, 1.1, 1.8), hand=True),
     # table / floor props
     "lamp":         dict(size=(1.4, 1.4, 3.2)),
     "lamp_broken":  dict(size=(3.0, 2.4, 0.6)),
@@ -82,6 +84,21 @@ PROPS = {
     # profile pictures (2026-12-26): a big social-media card; pfp_<x> shows assets/textures/pfp_<x>.png
     **{"pfp_" + n: dict(size=(4.4, 0.4, 5.4), hand=False) for n in
        "pigeon group none sunny vince teacher mayor principal blaze final turkey".split()},
+    # the camera roll museum (2026-12-26)
+    **{"wall_" + n: dict(size=(10.0, 0.5, 13.1)) for n in "finn mayor sandwich turkey screens".split()},
+    **{"del_" + n: dict(size=(4.1, 0.5, 7.1)) for n in "turkey sunny mom finn sandwich".split()},
+    "wink_poster":  dict(size=(1.75, 0.06, 2.4), hand=True),
+    "wink_poster_flat": dict(size=(2.6, 3.55, 0.08)),
+    "museum_front": dict(size=(17.0, 4.0, 16.0)),
+    "gym_front":    dict(size=(13.6, 2.0, 10.6)),
+    "big_button":   dict(size=(7.4, 1.6, 9.6)),
+    "floor_hole":   dict(size=(4.4, 4.4, 0.3)),
+    "popcorn":      dict(size=(1.2, 1.2, 1.5), hand=True),
+    "sandwich":     dict(size=(1.5, 1.2, 1.1), hand=True),
+    "red_cover":    dict(size=(10.8, 0.9, 13.0)),
+    "deleted_sign": dict(size=(9.0, 0.5, 7.2)),
+    "dark_eyes":    dict(size=(12.0, 0.5, 9.0)),
+    "curtain":      dict(size=(11.4, 1.4, 13.1)),
     "balloons":     dict(size=(3.0, 3.0, 8.0)),
     "party_banner": dict(size=(15.0, 0.6, 9.5)),
 }

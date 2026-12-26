@@ -447,6 +447,31 @@ def _depth_at(a, t):
     return d
 
 
+def launch_layer(a, t0, v=7.0, acc=34.0):
+    @a.layer
+    def fn(actor, t):
+        u = t - t0
+        return {"root.z": v * u + acc * u * u} if u > 0 else {}
+
+
+def zmove_layer(a, t0, z0, z1, dur):
+    @a.layer
+    def fn(actor, t):
+        u = min(1.0, max(0.0, (t - t0) / dur))
+        return {"root.z": z0 + (z1 - z0) * (1 - (1 - u) ** 3)}
+
+
+def float_layer(a, seed, amp=1.0):
+    ph = seed * 1.7
+
+    @a.layer
+    def fn(actor, t):
+        s1, s2 = math.sin(t * 1.9 + ph), math.sin(t * 1.4 + ph * 2)
+        return {"root.z": 0.35 * s1, "torso.roll": amp * (14 * s2 + 8 * math.sin(ph)), "torso.pitch": amp * 8 * s1,
+                "larm.raise": 48 + 14 * s2, "rarm.raise": 52 - 14 * s1, "larm.swing": 22 * s1, "rarm.swing": 24 * s2,
+                "lleg.swing": 20 * s2, "rleg.swing": -18 * s1}
+
+
 # ------------------------------------------------------------------ build one beat
 
 def build_beat(plan, i):
@@ -761,6 +786,25 @@ def build_beat(plan, i):
             S.effect(t, "sfx", name="ui_pop", gain=0.7)
             S.effect(t, "sfx", name="sparkle", gain=0.4)
             reactions.append((t, tg))
+        elif verb == "launch":                       # fired into the sky like a rocket: {"delay": 0.0, "face"}
+            px, py = a.value("root.x", t), a.value("root.y", t)
+            launch_layer(a, t, d.get("v", 7.0), d.get("acc", 34.0))
+            a.face(t, d.get("face", "scream"))
+            A.loop(a, t, dur, kind="tantrum")
+            S.effect(t, "impact", pos=(px, py, 0.05), style="ground", radius=2.4)
+            S.effect(t, "dust", pos=(px, py, 0.0), n=12, spread=3.2, size=0.8)
+            for k_ in range(1, 9):                   # smoke trail
+                u_ = k_ * 0.07
+                if t + u_ < dur - 0.05:
+                    S.effect(t + u_, "dust", pos=(px, py, d.get("v", 7.0) * u_ + d.get("acc", 34.0) * u_ * u_ - 0.6),
+                             n=5, spread=0.7, size=0.5)
+            S.effect(t, "sfx", name="punch", gain=0.8)
+            S.effect(t, "sfx", name="whoosh", gain=1.0)
+        elif verb == "zmove":                        # {"from": -14, "to": 0, "dur": 0.6}: slide in/out vertically
+            zmove_layer(a, t, d.get("from", 0.0), d.get("to", 0.0), d.get("dur", 0.6))
+            S.effect(t, "sfx", name="whoosh", gain=0.7)
+        elif verb == "float":                        # weightless in space: slow bob, tumble, loose limbs
+            float_layer(a, d.get("seed", len(a.name)), d.get("amp", 1.0))
         elif verb == "hide":
             a.show(t, False)
         elif verb == "vanish":                       # gone forever: poof of sparkles and the person disappears

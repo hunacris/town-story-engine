@@ -789,7 +789,8 @@
     "verb:land",
     "creature:firefly",
     "creature:pigeon",
-    "prop:sunny picture"
+    "prop:sunny picture",
+    "verb:drop"
    ]
   },
   {
@@ -954,7 +955,8 @@
     "set:maze_deadend",
     "set:maze_exit",
     "set:maze_aerial",
-    "prop:maze_slab"
+    "prop:maze_slab",
+    "set:museum_basement"
    ]
   },
   {
@@ -1040,6 +1042,14 @@
    "need": [
     "prop:last_photo",
     "prop:ceiling_photo"
+   ]
+  },
+  {
+   "words": [
+    "space"
+   ],
+   "need": [
+    "set:space"
    ]
   }
  ]
