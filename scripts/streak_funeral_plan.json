@@ -1639,17 +1639,14 @@
     },
     {
      "at": "w4",
-     "on": "principal",
-     "size": "close",
-     "height": "chest",
-     "az": -14
-    },
-    {
-     "at": "w7",
-     "on": "principal",
+     "on": {
+      "x": 5.3,
+      "y": -0.5
+     },
      "size": "medium",
      "height": "chest",
-     "az": 10
+     "az": 20,
+     "amount": 0.3
     },
     {
      "at": "w8",
