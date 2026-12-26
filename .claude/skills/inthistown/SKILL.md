@@ -1,63 +1,84 @@
 ---
 name: inthistown
-description: Install and run the Town Story Engine on a Linux cloud machine (Claude Code on the web, a container, any headless box) with no graphics card, where blender.org or the Microsoft voice is blocked. Use when setting up "In this town" videos in a cloud session, when the normal setup skill can't download Blender or make a voice, or when the user says "inthistown".
+description: One command from idea to finished video. "/inthistown <idea>" installs whatever is missing, writes the script, picks characters, stages, voices, checks, renders and sends an "In this town..." Short without stopping for approval. Use when the user types /inthistown, with or without an idea or script. Also covers setup on a Linux cloud machine where blender.org or the Microsoft voice is blocked.
+argument-hint: <your idea, or a full script>
 ---
 
-# In this town: cloud setup and first video
+# /inthistown: idea in, finished video out
 
-For a Windows PC or Mac, use the `setup` skill instead. This one is for Linux cloud machines. Talk to the user the
-way CLAUDE.md says: short, friendly, no jargon.
+The user's idea: $ARGUMENTS
 
-## 1. Install
+**Do the whole job in one go.** Typing the command is the go-ahead for every step below: don't ask them to approve
+the script, the cast, the voice or the preview. This replaces the "wait for a yes" steps in `make-town-video` and
+`town-story-scripts`; everything else in those skills still applies. Make sensible choices and say what you picked.
+Talk the way CLAUDE.md says: short, friendly, no jargon.
 
-```
-bash .claude/skills/inthistown/scripts/install.sh
-```
+- **An idea:** write the script yourself. A half-idea is fine ("nose grows when you lie"): turn it into a rule.
+- **A full script:** use it word for word.
+- **Nothing given:** pitch 3 ideas in one line each and let them pick. This is the only question to ask.
+- **Extras in the message** (length, voice, characters, an attached voice recording): follow them.
 
-It needs Python 3.13 and only reaches the apt mirrors, PyPI and GitHub. It is done when it prints **ALL READY**.
+## 1. Get ready
 
-| part | how | why not the usual way |
-|---|---|---|
-| Python packages | `requirements.txt` + `kokoro-onnx` in `~/.town-story/venv` | keeps the system Python clean |
-| Blender 5.2.6 | the official `bpy` package from PyPI, with a small `blender` launcher | download.blender.org can be blocked; Ubuntu's own Blender is 4.0, too old |
-| voice | Kokoro (offline; model comes from GitHub) | the Microsoft voice needs speech.platform.bing.com, which can be blocked |
+Linux: if `settings.json` or `~/.town-story/blender` is missing and `python setup_check.py` does not already say ALL
+READY, run `bash .claude/skills/inthistown/scripts/install.sh`. Windows or Mac: use the `setup` skill.
 
-`settings.json` gets the launcher's path and the Kokoro voice. A voice other than the Microsoft default is kept.
-The launcher only knows `-b`, `--factory-startup`, `--python`, `--python-expr` and `--version`: enough for this engine.
+Below, `PY` is `~/.town-story/venv/bin/python` (or whichever Python passed the check).
 
-## 2. Test video
+## 2. Script
 
-```
-~/.town-story/venv/bin/python make_video.py demo
-```
+Write it with `town-story-scripts` (hook, second rule, ending, its checklist). Length: what they asked for; otherwise
+**30 seconds, about 125 words**, on a machine with no graphics card, and 60 seconds with one. Show them the title and
+script in your message, then keep going. Pick a short folder name (`nose_grows`) that is not already in
+`bounce/clips/`.
 
-Run it in the background. With 4 processor cores and no graphics card, a 540x960 frame takes about 5 seconds overall:
-the 12-second demo (285 frames) takes about 25 minutes, not the 1-5 minutes it prints. Tell the user that up front.
-Full 1080x1920 is far slower; suggest a computer with a graphics card for finals.
+## 3. Stage it
 
-`demo` copies `examples/demo/plan.json` over `bounce/clips/demo/plan.json` every time, so edits there are lost.
-
-## 3. Look before you render, and before you send
-
-`make_video.py check` saying 0 problems is not proof. It reads which way a body faces, not the twist added by actions
-such as `point`, so a character can show the back of the head and still pass. Before a long render:
-
-1. Bake one beat (N = beat number from 0):
-   `SEG=N ~/.town-story/venv/bin/python bounce/run.py bounce/clips/<name>/story.py --fps 24 --curves --out /tmp/beatN`
-2. Draw single frames of it (F = frame number from 1):
-   `~/.town-story/blender -b --python bounce/render/blender_render.py -- /tmp/beatN/bake.json /tmp/beatN/f --res 270x480 --samples 4 --blur 0.0 --dof 0 --frames F-F`
-3. Look at the pictures. Then run `check` again after any change.
+Follow `make-town-video` steps 2 and 3: read `bounce/STORY_PIPELINE.md` and the top of `bounce/tools/plan_story.py`,
+run `PY make_video.py new <name> --text "..."`, then fill in every beat of `plan.json`.
 
 Facing: yaw 0 looks at the camera, **negative yaw turns toward +x, positive toward -x**. For two people talking, the
-one at -x needs a negative yaw and the one at +x a positive yaw (for example -45 and 45). The other way round, they
+one at -x needs a negative yaw and the one at +x a positive one (for example -45 and 45). The other way round, they
 face away from each other. If one of them falls, about 7 studs between them avoids an overlap.
 
-## 4. The user's own voiceover
+## 4. Voice
 
-Put it at `bounce/clips/<name>/audio/vo_raw.mp3` (or `.wav`; remove any other `vo_raw.*`), with `script.txt` holding
-the words it says. Then run `voice`, `check` and `preview`. New timing means every scene is drawn again.
+If they attached a recording, save it as `bounce/clips/<name>/audio/vo_raw.mp3` (or `.wav`) and make `script.txt`
+match the words in it. Otherwise the voice in `settings.json` is used. Then:
 
-## 5. Finish
+```
+PY make_video.py voice <name> --target <seconds>
+```
 
-Cloud machines are temporary: send the user `bounce/clips/<name>/out.mp4` and `plan.json` when done. You can't hear
-audio, so ask them to listen to it.
+## 5. Check, then look
+
+1. `PY make_video.py check <name>`: fix everything until it says 0 problems.
+2. `PY .claude/skills/inthistown/scripts/stills.py <name>`: draws small test pictures of every shot. **Look at
+   `bounce/clips/<name>/stills/sheet.jpg`.** Faces visible, nobody blocked or cut off, right place, the thing the line
+   names is on screen. `check` misses some of this (a body twisted by `point` can show the back of the head and pass).
+3. Fix, and repeat both until both are clean. `--beats 2,3` redraws only those beats.
+
+## 6. Draw the video
+
+Tell them how long it will take, then run it in the background:
+
+- **No graphics card:** `PY make_video.py preview <name>` (540x960). With 4 processor cores that is about 5 seconds a
+  frame, 24 frames a second: about 1 hour for 30 seconds of video. Do full size only if they ask; it takes far longer.
+- **Graphics card:** `PY make_video.py final <name>` (1080x1920).
+
+## 7. Look again and send
+
+Look at the new `bounce/clips/<name>/sheet_*.jpg`. If a scene is wrong, fix it before sending. Then send
+`bounce/clips/<name>/out.mp4` and `plan.json` (cloud machines are temporary). Give the title, the size, and anything
+that is still not perfect. You can't hear audio, so ask them to listen.
+
+## Good to know
+
+| part on Linux | how | why not the usual way |
+|---|---|---|
+| Blender 5.2.6 | the official `bpy` package from PyPI behind a small `blender` launcher | download.blender.org can be blocked; Ubuntu's own Blender is too old |
+| voice | Kokoro, offline, downloaded from GitHub | the Microsoft voice's site can be blocked |
+
+- The installer needs Python 3.13 and only reaches the apt mirrors, PyPI and GitHub.
+- `make_video.py demo` copies its plan from `examples/demo` every time, so edits to the demo's plan are lost.
+- `EGL_BAD_MATCH` lines are harmless on a machine with no graphics card.
