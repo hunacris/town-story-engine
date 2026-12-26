@@ -374,6 +374,8 @@ def _make_hole(aname):
 
 
 for aname in rigs:
+    if SET_NAME == "space":             # no floor in space, so no hole
+        break
     if any(fr["actors"].get(aname, {}).get("loc", (0, 0, 0))[2] < -0.08 for fr in frames):
         _make_hole(aname)
 
