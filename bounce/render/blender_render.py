@@ -373,8 +373,8 @@ def _make_hole(aname):
     HOLES[aname] = (root, objs)
 
 
-for aname in rigs:
-    if any(fr["actors"].get(aname, {}).get("loc", (0, 0, 0))[2] < -0.08 for fr in frames):
+for aname in rigs:                               # a pit only for people who sink (a crouch or run dip is not sinking)
+    if aname in data.get("sinkers", list(rigs)) and any(fr["actors"].get(aname, {}).get("loc", (0, 0, 0))[2] < -0.08 for fr in frames):
         _make_hole(aname)
 
 GROUND = {}      # (round x, round y) -> top of the floor there (sidewalks and paths sit above z = 0)
@@ -595,7 +595,7 @@ def _apply_frame(scn, *_):
             BELLY[name].hide_render = (not vis) or g < 0.03
             BELLY[name].scale = (1.0 + 0.22 * g, 1.0 + 1.25 * g, 0.92 - 0.05 * g)   # x wide, y = belly out
         fn = st.get("face")
-        if name in face_nodes:
+        if name in face_nodes and not data["actors"][name].startswith("grey"):   # grey people have no face
             node, orig = face_nodes[name]
             node.image = (face_image(fn) if fn else None) or orig   # None = the avatar's own face
     bsets.update_effects(scn.frame_current, data, fr)

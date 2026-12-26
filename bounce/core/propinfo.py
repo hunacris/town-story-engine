@@ -71,6 +71,19 @@ PROPS = {
     "map_pile":     dict(size=(3.0, 2.0, 0.4)),
     "pizza_box_open": dict(size=(2.4, 2.4, 2.6), hand=True),
     "finish_ribbon": dict(size=(8.4, 0.6, 4.8)),
+    # the streak funeral (2026-12-26)
+    "coffin":       dict(size=(4.4, 2.2, 3.6)),
+    "coffin_awake": dict(size=(4.4, 2.2, 3.6)),
+    "coffin_lid":   dict(size=(4.6, 2.4, 1.0)),                # hinge at its origin: path pitch 0 shut, 105 open
+    "ceiling_photo": dict(size=(2.6, 0.1, 2.15), hand=True),
+    "ceiling_wall": dict(size=(12.4, 0.4, 8.8)),
+    "last_photo":   dict(size=(4.3, 0.4, 7.1)),
+    "funeral_flowers": dict(size=(2.5, 0.6, 4.4)),
+    # profile pictures (2026-12-26): a big social-media card; pfp_<x> shows assets/textures/pfp_<x>.png
+    **{"pfp_" + n: dict(size=(4.4, 0.4, 5.4), hand=False) for n in
+       "pigeon group none sunny vince teacher mayor principal blaze final turkey".split()},
+    "balloons":     dict(size=(3.0, 3.0, 8.0)),
+    "party_banner": dict(size=(15.0, 0.6, 9.5)),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 

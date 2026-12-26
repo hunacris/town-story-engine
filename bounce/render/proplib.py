@@ -87,6 +87,28 @@ class Kit:
         return self._ob(bm, color, loc, (0, 0, 0), rough, emit, 0.0, True)
 
 
+    def pic(self, w, h, loc, image, glow=0.9):
+        """A picture (assets/textures/<image>) on an upright rectangle facing +y, readable from the front."""
+        import os
+        me = bpy.data.meshes.new(self.name + "_pic")
+        me.from_pydata([(w / 2, 0, -h / 2), (-w / 2, 0, -h / 2), (-w / 2, 0, h / 2), (w / 2, 0, h / 2)], [], [(0, 1, 2, 3)])
+        uv = me.uv_layers.new(name="uv")
+        for i, c in enumerate(((0, 0), (1, 0), (1, 1), (0, 1))):
+            uv.data[i].uv = c
+        m = S.emit_mat(self.name + "_pic", "#ffffff", glow)
+        nt = m.node_tree
+        tx = nt.nodes.new("ShaderNodeTexImage")
+        tx.image = bpy.data.images.load(os.path.join(S.ROOT, "assets", "textures", image), check_existing=True)
+        em = next(n for n in nt.nodes if n.type == "EMISSION")
+        nt.links.new(tx.outputs["Color"], em.inputs["Color"])
+        me.materials.append(m)
+        ob = bpy.data.objects.new(self.name + "_pic", me)
+        bpy.context.scene.collection.objects.link(ob)
+        ob.parent = self.root
+        ob.location = loc
+        return ob
+
+
 # ------------------------------------------------------------------ hand props
 
 def controller(k):
@@ -606,12 +628,121 @@ def finish_ribbon(k):
         k.box((0.45, 0.22, 0.45), (x * 1.1, 0.02, 4.3), "#111827" if x % 2 else "#ffffff", rough=0.6, bevel=0.0)
 
 
+# ------------------------------------------------------------------ the streak funeral (2026-12-26)
+
+def coffin(k, awake=False):
+    """A tiny open coffin on a draped stand, a sleepy streak flame tucked in. The lid is its own prop (coffin_lid)."""
+    k.box((3.6, 1.7, 1.5), (0, 0, 0.75), "#6d28d9", rough=0.8, bevel=0.08)           # draped stand
+    k.box((3.7, 1.8, 0.14), (0, 0, 1.45), "#facc15", rough=0.5, bevel=0.03)
+    wood, W, D, H, z = "#7a4522", 4.4, 2.2, 1.15, 1.55
+    k.box((W, D, 0.14), (0, 0, z + 0.07), wood)
+    for y in (-D / 2 + 0.08, D / 2 - 0.08):
+        k.box((W, 0.16, H), (0, y, z + H / 2), wood)
+    for x in (-W / 2 + 0.08, W / 2 - 0.08):
+        k.box((0.16, D, H), (x, 0, z + H / 2), wood)
+    k.box((W - 0.3, D - 0.3, 0.5), (0, 0, z + 0.4), "#fdf2f8", rough=0.9, bevel=0.15)  # pillow
+    for x in (-1.3, 1.3):                                                              # gold handles
+        k.box((0.7, 0.12, 0.16), (x, D / 2 + 0.1, z + 0.6), "#facc15", rough=0.3)
+    fz = z + 1.05
+    k.sphere(0.62, (0, 0.1, fz), "#f97316", scale=(1, 0.8, 1), emit=0.5)               # the flame
+    k.cyl(0.5, 0.8, (0.05, 0.1, fz + 0.62), "#f97316", r2=0.02, emit=0.5)
+    k.sphere(0.36, (0, 0.42, fz - 0.12), "#fde047", scale=(1, 0.6, 1), emit=0.6)
+    for x in (-0.22, 0.22):                                                            # x x eyes (awake: big round ones)
+        if awake:
+            k.sphere(0.17, (x, 0.62, fz + 0.12), "#1f2937", scale=(0.8, 0.5, 1.2))
+            k.sphere(0.06, (x - 0.04, 0.72, fz + 0.2), "#ffffff", emit=1.0)
+            continue
+        for a in (45, -45):
+            k.box((0.26, 0.05, 0.07), (x, 0.7, fz + 0.12), "#1f2937", rot=(0, a, 0), bevel=0.0)
+
+
+def coffin_awake(k):
+    """The coffin after the streak is saved: the flame is alive again."""
+    coffin(k, awake=True)
+
+
+def coffin_lid(k):
+    """The lid: origin on the hinge (the coffin's back top edge). pitch 0 = shut, about 105 = wide open."""
+    wood, W, D, H = "#8a5028", 4.6, 2.4, 0.95
+    k.box((W, D, 0.16), (0, D / 2 - 0.1, H), wood)
+    for y in (0.0, D - 0.2):
+        k.box((W, 0.16, H), (0, y, H / 2), wood)
+    for x in (-W / 2 + 0.08, W / 2 - 0.08):
+        k.box((0.16, D, H), (x, D / 2 - 0.1, H / 2), wood)
+    k.box((W - 0.4, D - 0.4, 0.06), (0, D / 2 - 0.1, H - 0.12), "#fbcfe8", rough=0.9, bevel=0.0)
+    k.box((0.5, 0.08, 0.5), (0, D - 0.06, H / 2), "#facc15", rough=0.3, rot=(0, 45, 0))
+
+
+def ceiling_photo(k):
+    k.box((2.6, 0.1, 2.15), (0, 0, 1.075), "#ffffff", rough=0.6, bevel=0.03)
+    k.pic(2.36, 1.88, (0, 0.06, 1.1), "streak_ceiling.png")
+
+
+def ceiling_wall(k):
+    """A big corkboard with rows and rows of blurry ceiling pictures."""
+    k.box((12.4, 0.3, 8.4), (0, 0, 4.6), "#5b3a1e", rough=0.7, bevel=0.08)
+    k.pic(12.0, 8.0, (0, 0.17, 4.6), "streak_wall.png")
+    for x in (-5.0, 5.0):
+        k.box((0.4, 0.4, 1.0), (x, -0.1, 0.5), "#5b3a1e", rough=0.7)
+
+
+def last_photo(k):
+    """A giant phone showing the last picture: blurry, crooked, half a thumb."""
+    k.box((4.3, 0.4, 7.1), (0, 0, 3.55), "#15161a", rough=0.3, bevel=0.2)
+    k.pic(3.9, 6.5, (0, 0.22, 3.55), "streak_final.png")
+
+
+def funeral_flowers(k):
+    """A round flower wreath on a stand."""
+    for x in (-0.5, 0.5):
+        k.box((0.12, 0.12, 3.4), (x, -0.25, 1.7), "#8a5a33", rot=(8, 0, 0), rough=0.7)
+    k.torus(0.95, 0.3, (0, 0, 3.2), "#2f8f46", rot=(90, 0, 0), rough=0.8)
+    for i in range(12):
+        a = 2 * math.pi * i / 12
+        k.sphere(0.27, (0.95 * math.cos(a), 0.22, 3.2 + 0.95 * math.sin(a)), ("#f9a8d4", "#ffffff", "#c4b5fd")[i % 3],
+                 rough=0.7)
+
+
+def _pfp(k, which):
+    """A big profile-picture card: photo, name bar, blue tick."""
+    k.box((4.4, 0.3, 5.4), (0, 0, 2.7), "#ffffff", rough=0.5, bevel=0.15)
+    k.pic(4.0, 4.0, (0, 0.17, 3.2), "pfp_%s.png" % which, glow=0.85)
+    k.box((2.3, 0.1, 0.3), (0.65, 0.14, 0.78), "#334155", bevel=0.05)
+    k.box((1.5, 0.1, 0.2), (1.05, 0.14, 0.38), "#cbd5e1", bevel=0.05)
+    k.cyl(0.26, 0.1, (-1.65, 0.16, 0.65), "#3b82f6", rot=(90, 0, 0), emit=0.3)
+
+
+def balloons(k):
+    for i, (x, y, z, c) in enumerate(((-0.9, 0, 6.0, "#ef4444"), (0.1, 0.3, 7.0, "#facc15"), (1.0, 0, 5.9, "#3b82f6"),
+                                      (0.2, -0.5, 5.4, "#22c55e"))):
+        k.sphere(0.72, (x, y, z), c, scale=(1, 1, 1.2), rough=0.25)
+        k.cyl(0.03, z - 0.8, (x * 0.5, y * 0.5, (z - 0.8) / 2 + 0.1), "#f8fafc", rot=(0, math.degrees(math.atan2(x, z)), 0), sides=6, bevel=0)
+    k.box((0.7, 0.7, 0.5), (0, 0, 0.25), "#a855f7")
+
+
+def party_banner(k):
+    """Two poles, a string of coloured flags."""
+    for x in (-7.2, 7.2):
+        k.box((0.35, 0.35, 9.4), (x, 0, 4.7), "#f8fafc", rough=0.5)
+    cols = ("#ef4444", "#facc15", "#22c55e", "#3b82f6", "#ec4899")
+    for i in range(13):
+        x = -6.6 + i * 1.1
+        z = 8.7 - 0.9 * (1 - (x / 7.2) ** 2)
+        k.box((1.15, 0.06, 0.08), (x, 0, z), "#ffffff", bevel=0.0)
+        k.cyl(0.55, 0.08, (x, 0.05, z - 0.5), cols[i % 5], rot=(90, 180, 0), sides=3, bevel=0)
+
+
+for _n in "pigeon group none sunny vince teacher mayor principal blaze final turkey".split():
+    globals()["pfp_" + _n] = (lambda w: lambda k: _pfp(k, w))(_n)
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}
+    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon coffin coffin_awake coffin_lid ceiling_photo "
+    "ceiling_wall last_photo funeral_flowers balloons party_banner pfp_pigeon pfp_group pfp_none pfp_sunny pfp_vince pfp_teacher "
+    "pfp_mayor pfp_principal pfp_final pfp_turkey pfp_blaze").split()}
 
 
 def build(name, parent=None):
