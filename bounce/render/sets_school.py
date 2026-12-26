@@ -507,7 +507,7 @@ def _round_tree(B, x, y, s, leaf, trunk, rng):
         B.cone((x + ox, y + oy, z + 1.4 * s), r * 0.9, r * 0.35, 1.2 * s, leaf, 9, rng.uniform(0, 1))
 
 
-def park(rng, lk):
+def park(rng, lk, benches=True):
     lawn = grass_mat("park_lawn")
     plane("park_lawn", -900, -900, 900, 900, 0.0, lawn)
     path = _noise_mat("park_path", "#e6d6b8", "#efe2c6", scale=30.0, rough=0.9, speck="#b9a888", bump=0.1)
@@ -526,7 +526,17 @@ def park(rng, lk):
     G.build()
     place("playground", (2.0, -40.0, 0.0), yaw=0, scale=0.42)
     for x in (-22.0, -6.0, 10.0, 34.0):
-        place("park_bench", (x, -4.6, 0.0), yaw=180, occ=True)
+        if benches:                                  # built from slats (the catalogue bench is one brown block)
+            BB = Batch("park_bench")
+            slat, iron = mat("bench_slat", "#c08a4d", 0.7), mat("bench_iron", "#334155", 0.5)
+            for dy in (-0.5, 0.0, 0.5):
+                BB.box((x, -4.6 + dy, 1.36), (5.0, 0.42, 0.16), slat)
+            for dz in (2.0, 2.55):
+                BB.box((x, -5.35, dz), (5.0, 0.14, 0.42), slat)
+            for dx in (-2.1, 2.1):
+                BB.box((x + dx, -4.6, 0.65), (0.2, 1.3, 1.3), iron)
+                BB.box((x + dx, -5.45, 1.5), (0.2, 0.14, 2.6), iron)
+            occluder(BB.build())
     for x in (-18.0, 18.0):
         place("bin", (x + 3.0, -4.5, 0.0), yaw=0, occ=True)
     for (x, y) in ((-16.0, 16.0), (14.0, 18.0), (40.0, 14.0)):
@@ -716,6 +726,7 @@ def turkey(loc=(0, 0, 0), yaw=0.0, scale=1.0, style="turkey"):
     """Blocky Roblox-style turkey, faces +y at yaw 0, ~3.6 studs tall (a kid-sized character). Root empty."""
     root = bpy.data.objects.new("turkey", None)
     bpy.context.scene.collection.objects.link(root)
+    style, _, look = style.partition(":")                   # "pigeon:nana" | "pigeon:jingle" (dressed-up pigeons)
     if style == "pigeon":                                   # grey pigeon: same build, no fan, pink feet
         brown, dark = mat("pg_body", "#8c94a3", 0.7), mat("pg_dark", "#5d6573", 0.7)
     else:
@@ -728,7 +739,26 @@ def turkey(loc=(0, 0, 0), yaw=0.0, scale=1.0, style="turkey"):
     B.box((0, 0.95, 2.75), (0.7, 0.7, 1.2), brown)                 # neck
     B.box((0, 1.1, 3.45), (0.85, 0.85, 0.8), dark)                 # head
     B.box((0, 1.65, 3.4), (0.3, 0.45, 0.25), orange)               # beak
-    B.box((0, 1.6, 3.05), (0.22, 0.2, 0.55), red)                  # wattle
+    if style != "pigeon":
+        B.box((0, 1.6, 3.05), (0.22, 0.2, 0.55), red)              # wattle
+    else:
+        B.box((0, 0.95, 2.62), (0.78, 0.78, 0.3), mat("pg_neck", "#3fa58c", 0.4))      # shiny neck band
+        B.box((0, -1.35, 2.0), (1.1, 1.0, 0.25), dark)             # tail
+    if look == "nana":                                             # Grandma: silver buns, glasses, blue shawl
+        silver, gold = mat("pg_silver", "#e6e1f2", 0.7), mat("pg_gold", "#d9a441", 0.4)
+        B.box((0, 0.95, 3.95), (0.95, 0.9, 0.3), silver)
+        for sx in (-1, 1):
+            B.box((sx * 0.5, 0.85, 4.25), (0.5, 0.5, 0.5), silver)
+            for dx, dz, w, h in ((0, 0.19, 0.44, 0.06), (0, -0.19, 0.44, 0.06), (0.19, 0, 0.06, 0.44), (-0.19, 0, 0.06, 0.44)):
+                B.box((sx * 0.3 + dx, 1.62, 3.62 + dz), (w, 0.06, h), gold)
+        B.box((0, 0.1, 2.35), (2.1, 1.9, 0.5), mat("pg_shawl", "#6f8fd6", 0.8))
+    elif look == "jingle":                                         # Jingle: his elf hat
+        green, red2 = mat("pg_elf", "#36c43a", 0.7), mat("pg_elf_r", "#c0262d", 0.7)
+        B.box((0, 1.1, 3.95), (1.1, 1.1, 0.35), red2)
+        B.box((0, 1.05, 4.3), (0.9, 0.9, 0.45), green)
+        B.box((0.2, 0.95, 4.65), (0.6, 0.6, 0.4), green)
+        B.box((0.55, 0.9, 4.75), (0.5, 0.4, 0.3), green)
+        B.box((0.9, 0.9, 4.6), (0.3, 0.3, 0.3), yel)
     for sx in (-1, 1):
         B.box((sx * 0.3, 1.5, 3.62), (0.2, 0.06, 0.2), white)      # eyes
         B.box((sx * 0.3, 1.53, 3.62), (0.1, 0.04, 0.12), blk)
