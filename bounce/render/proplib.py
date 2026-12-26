@@ -172,6 +172,24 @@ def homework(k):
     k.box((0.08, 0.9, 0.08), (0.3, -0.1, 0.16), "#facc15", rot=(0, 0, 30), bevel=0.02)  # pencil
 
 
+def clipboard(k):
+    """The Rizz Inspector's clipboard: paper side (+y and -y both) with a big red X."""
+    k.box((1.4, 0.1, 1.9), (0, 0, 0.95), "#8b5a2b", bevel=0.05)
+    k.box((0.6, 0.2, 0.2), (0, 0, 1.86), "#9ca3af", bevel=0.04)
+    for s in (-1, 1):
+        k.box((1.18, 0.03, 1.55), (0, s * 0.06, 0.92), "#f8fafc", bevel=0.01)
+        for r in (45, -45):
+            k.box((1.15, 0.03, 0.17), (0, s * 0.085, 0.9), "#dc2626", rot=(0, r, 0), bevel=0.01)
+
+
+def bouquet(k):
+    k.cyl(0.12, 1.0, (0, 0, 0.5), "#16a34a", r2=0.42, bevel=0.02)
+    for i, (x, y, z, c) in enumerate(((0, 0, 1.45, "#ef4444"), (0.32, 0.1, 1.25, "#f472b6"), (-0.32, 0.1, 1.25, "#ef4444"),
+                                      (0.05, 0.34, 1.2, "#f472b6"), (0.0, -0.34, 1.2, "#ef4444"))):
+        k.sphere(0.27, (x, y, z), c, rough=0.8)
+        k.sphere(0.1, (x, y, z + 0.2), "#fde047")
+
+
 def homework_desk(k):
     for i, (dx, dy, r) in enumerate(((0, 0, 0), (0.25, 0.1, 12), (-0.3, -0.05, -9))):
         k.box((1.2, 1.55, 0.02), (dx, dy, 0.012 + i * 0.022), "#f8fafc", rot=(0, 0, r), bevel=0.0)
@@ -611,7 +629,8 @@ BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name 
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}
+    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon "
+    "clipboard bouquet").split()}
 
 
 def build(name, parent=None):

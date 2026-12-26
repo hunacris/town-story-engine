@@ -787,7 +787,8 @@
    "need": [
     "verb:fly",
     "verb:land",
-    "creature:firefly"
+    "creature:firefly",
+    "verb:drop"
    ]
   },
   {
@@ -994,6 +995,14 @@
     "verb:rock_race",
     "verb:run",
     "prop:finish_ribbon"
+   ]
+  },
+  {
+   "words": [
+    "space"
+   ],
+   "need": [
+    "set:space"
    ]
   }
  ]
