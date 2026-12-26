@@ -71,7 +71,8 @@ def walkers(S, t0, t1, n=6, seed=1, lanes=None, avatars=None, gait="walk", avoid
     return out
 
 
-def groups(S, t0, t1, n=3, seed=2, spots=None, avatars=None, avoid=("rocco", "sunny")):
+def groups(S, t0, t1, n=3, seed=2, spots=None, avatars=None, avoid=("rocco", "sunny"),
+           faces=("happy", "neutral", "joy", "smug")):
     """Idle extras standing at spots, breathing, looking around, now and then a gesture."""
     info = setinfo.get(S.set)
     spots = list(spots or info["spots"])
@@ -91,7 +92,7 @@ def groups(S, t0, t1, n=3, seed=2, spots=None, avatars=None, avoid=("rocco", "su
             elif r < 0.7:
                 A.pose(a, tt, rng.choice(("shrug", "hips", "arms_crossed")))
             tt += rng.uniform(0.9, 1.8)
-        a.face(t0, rng.choice(("happy", "neutral", "joy", "smug")))
+        a.face(t0, rng.choice(faces))
         a.extra = True
         out.append(a)
     return out

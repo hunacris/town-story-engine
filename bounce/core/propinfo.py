@@ -73,7 +73,33 @@ PROPS = {
     "map_pile":     dict(size=(3.0, 2.0, 0.4)),
     "pizza_box_open": dict(size=(2.4, 2.4, 2.6), hand=True),
     "finish_ribbon": dict(size=(8.4, 0.6, 4.8)),
+    # the streak funeral (2026-12-26)
+    "coffin":       dict(size=(4.4, 2.2, 3.6)),
+    "coffin_awake": dict(size=(4.4, 2.2, 3.6)),
+    "coffin_lid":   dict(size=(4.6, 2.4, 1.0)),                # hinge at its origin: path pitch 0 shut, 105 open
+    "ceiling_photo": dict(size=(2.6, 0.1, 2.15), hand=True),
+    "ceiling_wall": dict(size=(12.4, 0.4, 8.8)),
+    "last_photo":   dict(size=(4.3, 0.4, 7.1)),
+    "funeral_flowers": dict(size=(2.5, 0.6, 4.4)),
+    # "On My Way" (2026-12-26)
+    "beam":         dict(size=(3.0, 3.0, 11.0)),
+    "toilet":       dict(size=(2.5, 3.0, 3.7)),
+    "toilet_paper": dict(size=(1.0, 1.0, 1.0), hand=True),
+    "rubber_duck":  dict(size=(1.2, 1.7, 1.7), hand=True, grip=(0.0, 0.4, -1.5)),
+    "birthday_cake": dict(size=(6.6, 6.6, 6.5)),
+    "cake_smashed": dict(size=(7.0, 7.0, 2.0)),
+    "cake_chunk":   dict(size=(0.9, 0.9, 1.2)),
+    "foam_blob":    dict(size=(1.0, 0.9, 0.9)),
+    "shower_water": dict(size=(0.3, 0.3, 0.3)),
+    "bed_cover":    dict(size=(5.9, 6.4, 1.3)),
+    # worn items (see WEAR): origin = the centre of the body part
+    "foam": dict(size=(1.8, 1.8, 2.0)), "cake_hat": dict(size=(1.8, 1.8, 2.0)), "nightcap": dict(size=(1.8, 1.6, 1.6)),
+    "party_hat": dict(size=(1.1, 1.1, 1.4)), "sock_hat": dict(size=(1.2, 0.5, 1.2)),
+    "blanket": dict(size=(3.3, 2.0, 4.3)),
 }
+# items worn on a body part instead of held: {"who", "do": "wear", "item": "foam", "at", "until"}
+WEAR = {"foam": "Head", "cake_hat": "Head", "nightcap": "Head", "party_hat": "Head", "sock_hat": "Head",
+        "blanket": "Torso"}
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 
 # Furniture tops per set: name -> (x0, y0, x1, y1, z). A prop "on" one gets z = top and x/y clamped inside.
@@ -93,6 +119,7 @@ SEATS = {
     "bedroom": {"bed": (-5.9, -3.0, -90.0, 2.5)},
     "map_room": {"chair": (0.0, -6.4, 0.0, 1.6)},
 }
+SEATS["classroom"] = {"chair1": (-6.0, -1.5, -40.0, 1.5), "chair2": (6.0, -1.5, 40.0, 1.5)}
 SWING_SEATS = ((-2.2, 0.0), (2.2, 0.0))       # seat offsets inside a swing_set prop; seat top 1.66
 
 

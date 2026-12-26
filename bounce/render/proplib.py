@@ -87,6 +87,28 @@ class Kit:
         return self._ob(bm, color, loc, (0, 0, 0), rough, emit, 0.0, True)
 
 
+    def pic(self, w, h, loc, image, glow=0.9):
+        """A picture (assets/textures/<image>) on an upright rectangle facing +y, readable from the front."""
+        import os
+        me = bpy.data.meshes.new(self.name + "_pic")
+        me.from_pydata([(w / 2, 0, -h / 2), (-w / 2, 0, -h / 2), (-w / 2, 0, h / 2), (w / 2, 0, h / 2)], [], [(0, 1, 2, 3)])
+        uv = me.uv_layers.new(name="uv")
+        for i, c in enumerate(((0, 0), (1, 0), (1, 1), (0, 1))):
+            uv.data[i].uv = c
+        m = S.emit_mat(self.name + "_pic", "#ffffff", glow)
+        nt = m.node_tree
+        tx = nt.nodes.new("ShaderNodeTexImage")
+        tx.image = bpy.data.images.load(os.path.join(S.ROOT, "assets", "textures", image), check_existing=True)
+        em = next(n for n in nt.nodes if n.type == "EMISSION")
+        nt.links.new(tx.outputs["Color"], em.inputs["Color"])
+        me.materials.append(m)
+        ob = bpy.data.objects.new(self.name + "_pic", me)
+        bpy.context.scene.collection.objects.link(ob)
+        ob.parent = self.root
+        ob.location = loc
+        return ob
+
+
 # ------------------------------------------------------------------ hand props
 
 def controller(k):
@@ -624,13 +646,253 @@ def finish_ribbon(k):
         k.box((0.45, 0.22, 0.45), (x * 1.1, 0.02, 4.3), "#111827" if x % 2 else "#ffffff", rough=0.6, bevel=0.0)
 
 
+# ------------------------------------------------------------------ the streak funeral (2026-12-26)
+
+def coffin(k, awake=False):
+    """A tiny open coffin on a draped stand, a sleepy streak flame tucked in. The lid is its own prop (coffin_lid)."""
+    k.box((3.6, 1.7, 1.5), (0, 0, 0.75), "#6d28d9", rough=0.8, bevel=0.08)           # draped stand
+    k.box((3.7, 1.8, 0.14), (0, 0, 1.45), "#facc15", rough=0.5, bevel=0.03)
+    wood, W, D, H, z = "#7a4522", 4.4, 2.2, 1.15, 1.55
+    k.box((W, D, 0.14), (0, 0, z + 0.07), wood)
+    for y in (-D / 2 + 0.08, D / 2 - 0.08):
+        k.box((W, 0.16, H), (0, y, z + H / 2), wood)
+    for x in (-W / 2 + 0.08, W / 2 - 0.08):
+        k.box((0.16, D, H), (x, 0, z + H / 2), wood)
+    k.box((W - 0.3, D - 0.3, 0.5), (0, 0, z + 0.4), "#fdf2f8", rough=0.9, bevel=0.15)  # pillow
+    for x in (-1.3, 1.3):                                                              # gold handles
+        k.box((0.7, 0.12, 0.16), (x, D / 2 + 0.1, z + 0.6), "#facc15", rough=0.3)
+    fz = z + 1.05
+    k.sphere(0.62, (0, 0.1, fz), "#f97316", scale=(1, 0.8, 1), emit=0.5)               # the flame
+    k.cyl(0.5, 0.8, (0.05, 0.1, fz + 0.62), "#f97316", r2=0.02, emit=0.5)
+    k.sphere(0.36, (0, 0.42, fz - 0.12), "#fde047", scale=(1, 0.6, 1), emit=0.6)
+    for x in (-0.22, 0.22):                                                            # x x eyes (awake: big round ones)
+        if awake:
+            k.sphere(0.17, (x, 0.62, fz + 0.12), "#1f2937", scale=(0.8, 0.5, 1.2))
+            k.sphere(0.06, (x - 0.04, 0.72, fz + 0.2), "#ffffff", emit=1.0)
+            continue
+        for a in (45, -45):
+            k.box((0.26, 0.05, 0.07), (x, 0.7, fz + 0.12), "#1f2937", rot=(0, a, 0), bevel=0.0)
+
+
+def coffin_awake(k):
+    """The coffin after the streak is saved: the flame is alive again."""
+    coffin(k, awake=True)
+
+
+def coffin_lid(k):
+    """The lid: origin on the hinge (the coffin's back top edge). pitch 0 = shut, about 105 = wide open."""
+    wood, W, D, H = "#8a5028", 4.6, 2.4, 0.95
+    k.box((W, D, 0.16), (0, D / 2 - 0.1, H), wood)
+    for y in (0.0, D - 0.2):
+        k.box((W, 0.16, H), (0, y, H / 2), wood)
+    for x in (-W / 2 + 0.08, W / 2 - 0.08):
+        k.box((0.16, D, H), (x, D / 2 - 0.1, H / 2), wood)
+    k.box((W - 0.4, D - 0.4, 0.06), (0, D / 2 - 0.1, H - 0.12), "#fbcfe8", rough=0.9, bevel=0.0)
+    k.box((0.5, 0.08, 0.5), (0, D - 0.06, H / 2), "#facc15", rough=0.3, rot=(0, 45, 0))
+
+
+def ceiling_photo(k):
+    k.box((2.6, 0.1, 2.15), (0, 0, 1.075), "#ffffff", rough=0.6, bevel=0.03)
+    k.pic(2.36, 1.88, (0, 0.06, 1.1), "streak_ceiling.png")
+
+
+def ceiling_wall(k):
+    """A big corkboard with rows and rows of blurry ceiling pictures."""
+    k.box((12.4, 0.3, 8.4), (0, 0, 4.6), "#5b3a1e", rough=0.7, bevel=0.08)
+    k.pic(12.0, 8.0, (0, 0.17, 4.6), "streak_wall.png")
+    for x in (-5.0, 5.0):
+        k.box((0.4, 0.4, 1.0), (x, -0.1, 0.5), "#5b3a1e", rough=0.7)
+
+
+def last_photo(k):
+    """A giant phone showing the last picture: blurry, crooked, half a thumb."""
+    k.box((4.3, 0.4, 7.1), (0, 0, 3.55), "#15161a", rough=0.3, bevel=0.2)
+    k.pic(3.9, 6.5, (0, 0.22, 3.55), "streak_final.png")
+
+
+def funeral_flowers(k):
+    """A round flower wreath on a stand."""
+    for x in (-0.5, 0.5):
+        k.box((0.12, 0.12, 3.4), (x, -0.25, 1.7), "#8a5a33", rot=(8, 0, 0), rough=0.7)
+    k.torus(0.95, 0.3, (0, 0, 3.2), "#2f8f46", rot=(90, 0, 0), rough=0.8)
+    for i in range(12):
+        a = 2 * math.pi * i / 12
+        k.sphere(0.27, (0.95 * math.cos(a), 0.22, 3.2 + 0.95 * math.sin(a)), ("#f9a8d4", "#ffffff", "#c4b5fd")[i % 3],
+                 rough=0.7)
+
+
+# ------------------------------------------------------------------ "On My Way" kit (teleports, bathroom, birthday)
+
+def beam(k):
+    """The teleport beam: a bright cyan column with two rings (scaled up and down by its path)."""
+    k.cyl(1.55, 11.0, (0, 0, 5.5), "#8ff3ff", emit=2.6, bevel=0.0, sides=20)
+    for z in (0.3, 3.4, 6.6):
+        k.torus(2.1, 0.13, (0, 0, z), "#ffffff", emit=4.0)
+
+
+def toilet(k):
+    """Bowl + seat + tank, front +y. Seat top 1.5."""
+    w, g = "#fbfdff", "#dbe4ec"
+    k.box((1.3, 1.7, 0.35), (0, 0.1, 0.18), g, bevel=0.1)
+    k.cyl(0.62, 0.8, (0, 0.15, 0.65), w, r2=0.85, rough=0.15)
+    k.cyl(1.02, 0.35, (0, 0.2, 1.15), w, rough=0.12, bevel=0.08)
+    k.torus(0.82, 0.2, (0, 0.2, 1.38), "#ffffff", rough=0.12)
+    k.cyl(0.62, 0.04, (0, 0.2, 1.3), "#7fd4ff", rough=0.05, bevel=0.0)
+    k.box((2.3, 0.85, 2.0), (0, -1.3, 2.5), w, rough=0.15, bevel=0.12)
+    k.box((2.5, 1.05, 0.25), (0, -1.3, 3.6), "#ffffff", rough=0.15, bevel=0.08)
+    k.box((0.6, 0.14, 0.18), (-0.65, -0.82, 3.0), "#c4ccd6", rough=0.2)
+
+
+def toilet_paper(k):
+    k.cyl(0.48, 0.9, (0, 0, 0.5), "#ffffff", rough=0.9)
+    k.cyl(0.17, 0.94, (0, 0, 0.5), "#b98a5a", rough=0.9, bevel=0.0)
+    k.box((0.04, 0.8, 1.5), (0.47, 0.0, -0.3), "#ffffff", rough=0.9, bevel=0.0)
+
+
+def rubber_duck(k):
+    y = "#ffd92e"
+    b = k.sphere(0.62, (0, -0.1, 0.55), y, rough=0.25)
+    b.scale = (1.0, 1.25, 0.85)
+    k.sphere(0.42, (0, 0.38, 1.25), y, rough=0.25)
+    k.box((0.42, 0.42, 0.16), (0, 0.85, 1.18), "#ff8a1f", rough=0.3, bevel=0.05)
+    for x in (-0.2, 0.2):
+        k.sphere(0.085, (x, 0.71, 1.4), "#15161a", rough=0.1)
+    k.box((0.4, 0.35, 0.3), (0, -0.9, 0.85), y, rot=(35, 0, 0), rough=0.25, bevel=0.08)
+
+
+CAKE = ("#ff9ccf", "#fff4e0", "#8fdcff")
+
+
+def birthday_cake(k):
+    """A giant three-tier birthday cake on a silver board (about 7 studs with the candles)."""
+    k.cyl(3.3, 0.25, (0, 0, 0.13), "#dfe5ee", rough=0.2, sides=36)
+    z = 0.25
+    for r, h, c in ((2.8, 2.0, CAKE[0]), (2.05, 1.7, CAKE[1]), (1.3, 1.4, CAKE[2])):
+        k.cyl(r, h, (0, 0, z + h / 2), c, rough=0.6, sides=36, bevel=0.12)
+        k.torus(r - 0.03, 0.17, (0, 0, z + 0.12), "#ffffff", rough=0.6, seg=36)
+        n = int(r * 6)
+        for i in range(n):
+            a = 2 * math.pi * i / n
+            k.sphere(0.2, (r * math.cos(a) * 0.97, r * math.sin(a) * 0.97, z + h), "#ffffff", rough=0.6)
+            k.box((0.1, 0.1, 0.3), ((r + 0.02) * math.cos(a + .2), (r + 0.02) * math.sin(a + .2), z + h * 0.5),
+                  ("#ff4d6d", "#ffd23f", "#3a86ff", "#2ec27e")[i % 4], rot=(i * 40, 0, i * 25), bevel=0.0)
+        z += h
+    for i in range(5):
+        a = 2 * math.pi * i / 5
+        x, y = 0.75 * math.cos(a), 0.75 * math.sin(a)
+        k.cyl(0.1, 0.9, (x, y, z + 0.45), ("#ff4d6d", "#ffd23f", "#3a86ff", "#2ec27e", "#b45cff")[i], bevel=0.0, sides=12)
+        k.sphere(0.13, (x, y, z + 1.05), "#ffb52e", emit=5.0)
+
+
+def cake_smashed(k):
+    """What is left after two people land in it: a broken ring of cake with room to stand in the middle."""
+    r = random.Random(5)
+    k.cyl(3.5, 0.25, (0, 0, 0.13), "#dfe5ee", rough=0.2, sides=36)
+    k.cyl(3.1, 0.35, (0, 0, 0.35), CAKE[1], rough=0.7, sides=30)
+    for i in range(22):
+        a = 2 * math.pi * i / 22
+        h = r.uniform(0.7, 1.7)
+        k.box((0.95, 0.8, h), (2.65 * math.cos(a), 2.65 * math.sin(a), 0.3 + h / 2), CAKE[i % 3],
+              rot=(r.uniform(-14, 14), r.uniform(-14, 14), math.degrees(a)), rough=0.7, bevel=0.14)
+        k.sphere(r.uniform(0.2, 0.42), (2.5 * math.cos(a + .1), 2.5 * math.sin(a + .1), 0.4 + h), "#ffffff", rough=0.6)
+    for i in range(16):
+        a, d = r.uniform(0, 6.28), r.uniform(3.7, 5.4)
+        o = k.sphere(r.uniform(0.25, 0.6), (d * math.cos(a), d * math.sin(a), 0.1), r.choice(CAKE + ("#ffffff",)), rough=0.6)
+        o.scale = (1.0, 1.0, 0.4)
+
+
+def cake_chunk(k):
+    k.box((0.8, 0.8, 0.7), (0, 0, 0.4), CAKE[0], rot=(15, 10, 20), rough=0.7, bevel=0.12)
+    k.sphere(0.36, (0.05, 0, 0.85), "#ffffff", rough=0.6)
+
+
+def _suds(k, spots):
+    for (x, y, z, r) in spots:
+        k.sphere(r, (x, y, z), "#ffffff", rough=0.25, emit=0.12)
+
+
+def foam_blob(k):
+    _suds(k, ((0, 0, .3, .42), (.35, .1, .25, .3), (-.3, .15, .25, .28), (.05, -.3, .3, .3), (.1, .1, .62, .25)))
+
+
+def foam(k):
+    """Worn on the head: a tall swirl of shampoo foam (origin = head centre)."""
+    r = random.Random(8)
+    sp = []
+    for ring, (R, z, n, rad) in enumerate(((0.72, 0.5, 9, 0.36), (0.6, 0.88, 8, 0.36), (0.38, 1.2, 5, 0.34), (0.1, 1.5, 2, 0.3))):
+        for i in range(n):
+            a = 2 * math.pi * i / n + ring * 0.4
+            sp.append((R * math.cos(a), R * math.sin(a) - 0.05, z + r.uniform(-.06, .06), rad * r.uniform(.85, 1.15)))
+    sp += [(0.1, 0.02, 1.85, 0.2), (0.78, 0.1, 0.05, 0.24), (-0.78, 0.0, 0.0, 0.22), (0.0, 0.0, 0.8, 0.6)]
+    _suds(k, sp)
+
+
+def shower_water(k):
+    r = random.Random(2)
+    for i in range(34):
+        x, y = r.uniform(-1.0, 1.0), r.uniform(-0.8, 0.8)
+        k.box((0.05, 0.05, r.uniform(0.5, 1.1)), (x, y, r.uniform(0.6, 7.4)), "#a9e4ff", rough=0.1, emit=0.5, bevel=0.0)
+
+
+def bed_cover(k):
+    """The puffy blanket pulled over someone lying in the bedroom set's bed."""
+    k.box((5.9, 6.4, 1.2), (0, 0, 0.6), "#7c5cff", rough=0.9, bevel=0.3)
+    k.box((5.9, 1.2, 0.35), (0, -2.9, 1.15), "#efe9ff", rough=0.9, bevel=0.12)
+
+
+def cake_hat(k):
+    """Worn on the head after the landing: a lump of cake with one candle."""
+    k.cyl(0.85, 0.55, (0, 0, 0.85), CAKE[0], rough=0.7, sides=20, bevel=0.1)
+    for i in range(9):
+        a = 2 * math.pi * i / 9
+        k.sphere(0.2, (0.82 * math.cos(a), 0.82 * math.sin(a), 0.62 - 0.1 * (i % 3)), "#ffffff", rough=0.6)
+    k.sphere(0.45, (0.1, 0, 1.15), "#ffffff", rough=0.6)
+    k.cyl(0.09, 0.7, (0.1, 0, 1.75), "#3a86ff", sides=10, bevel=0.0)
+    k.sphere(0.12, (0.1, 0, 2.18), "#ffb52e", emit=5.0)
+
+
+def nightcap(k):
+    k.cyl(0.8, 0.3, (0, 0, 0.62), "#ffffff", rough=0.95, sides=20)
+    k.cyl(0.74, 1.1, (0.12, 0, 1.2), "#4f6fd8", r2=0.3, rot=(0, 14, 0), rough=0.9, sides=20)
+    k.cyl(0.3, 0.9, (0.62, 0, 1.6), "#4f6fd8", r2=0.12, rot=(0, 110, 0), rough=0.9, sides=16)
+    k.sphere(0.26, (1.08, 0, 1.42), "#ffffff", rough=0.95)
+
+
+def blanket(k):
+    """Worn round the shoulders (origin = torso centre): a purple blanket, open at the front, dragging behind."""
+    c, e = "#7c5cff", "#efe9ff"
+    k.box((3.3, 0.35, 4.3), (0, -0.78, -0.95), c, rot=(-4, 0, 0), rough=0.9, bevel=0.12)
+    k.box((3.3, 0.37, 0.35), (0, -0.92, -2.95), e, rough=0.9, bevel=0.08)
+    k.box((2.5, 1.5, 0.35), (0, -0.1, 1.02), c, rough=0.9, bevel=0.12)
+    for x in (-0.82, 0.82):
+        k.box((0.75, 0.22, 3.4), (x, 0.66, -0.6), c, rot=(0, 5 if x > 0 else -5, 0), rough=0.9, bevel=0.08)
+        k.box((0.16, 0.25, 3.4), (x * 0.52, 0.67, -0.6), e, rot=(0, 5 if x > 0 else -5, 0), rough=0.9, bevel=0.04)
+
+
+def party_hat(k):
+    k.cyl(0.55, 1.2, (0, 0, 1.35), "#ff4d9d", r2=0.03, sides=20, bevel=0.0)
+    for z, r in ((1.0, 0.47), (1.4, 0.29)):
+        k.torus(r, 0.06, (0, 0, z), "#ffe14d")
+    k.sphere(0.2, (0, 0, 1.98), "#ffffff", rough=0.9)
+
+
+def sock_hat(k):
+    """The missing sock (it has been on his head the whole time)."""
+    k.box((0.55, 0.5, 1.0), (0.1, 0, 1.15), "#ffffff", rot=(0, 12, 0), rough=0.95, bevel=0.15)
+    k.box((1.15, 0.52, 0.5), (0.5, 0, 0.78), "#ffffff", rot=(0, 14, 0), rough=0.95, bevel=0.18)
+    for z in (1.35, 1.52):
+        k.box((0.58, 0.53, 0.09), (0.16, 0, z), "#ff3b3b", rot=(0, 12, 0), rough=0.95, bevel=0.0)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon "
-    "clipboard bouquet").split()}
+    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon coffin coffin_awake coffin_lid ceiling_photo "
+    "ceiling_wall last_photo funeral_flowers clipboard bouquet "
+    "beam toilet toilet_paper rubber_duck birthday_cake cake_smashed cake_chunk foam_blob shower_water bed_cover "
+    "foam cake_hat nightcap blanket party_hat sock_hat").split()}
 
 
 def build(name, parent=None):

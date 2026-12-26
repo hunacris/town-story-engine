@@ -151,6 +151,8 @@ def _hand_item(kind, arm):
         import propinfo
         loc, rot = propinfo.grip(kind)
         root = proplib.build(kind, parent=arm)
+        if kind in propinfo.WEAR:             # worn on the head / torso: built around that part's centre
+            return [root] + list(root.children_recursive)
         root.location = loc
         root.rotation_euler = tuple(math.radians(a) for a in rot)
         return [root] + list(root.children_recursive)
@@ -164,12 +166,15 @@ def _hand_item(kind, arm):
             bx("camera_flash", (0.3, 0.1, 0.18), (-0.55, 0.78, -0.8), "#f8fafc", 0.6)]
 
 
+sys.path.insert(0, os.path.join(os.path.dirname(HERE), "core"))
 for aname, items in (data.get("held") or {}).items():
     arm = rigs[aname]["parts"].get("Right Arm")
     if arm is None:
         continue
     for kind, t0, t1 in items:
-        HELD.setdefault(aname, []).append((_hand_item(kind, arm), t0, t1))
+        import propinfo as _pi
+        on = rigs[aname]["parts"].get(_pi.WEAR.get(kind, "Right Arm"), arm)
+        HELD.setdefault(aname, []).append((_hand_item(kind, on), t0, t1))
 
 for aname, rig in rigs.items():
     if any("girth" in fr["actors"].get(aname, {}) for fr in frames[:: max(1, len(frames) // 40)] + frames[-1:]):
@@ -373,10 +378,8 @@ def _make_hole(aname):
     HOLES[aname] = (root, objs)
 
 
-for aname in rigs:
-    if SET_NAME == "space":             # no floor in space, so no hole
-        break
-    if any(fr["actors"].get(aname, {}).get("loc", (0, 0, 0))[2] < -0.08 for fr in frames):
+for aname in rigs:                               # a pit only for people who sink (a crouch or run dip is not sinking)
+    if SET_NAME != "space" and aname in data.get("sinkers", list(rigs)) and any(fr["actors"].get(aname, {}).get("loc", (0, 0, 0))[2] < -0.08 for fr in frames):
         _make_hole(aname)
 
 GROUND = {}      # (round x, round y) -> top of the floor there (sidewalks and paths sit above z = 0)
