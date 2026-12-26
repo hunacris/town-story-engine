@@ -15,7 +15,12 @@ Talk the way CLAUDE.md says: short, friendly, no jargon.
 
 - **An idea:** write the script yourself. A half-idea is fine ("nose grows when you lie"): turn it into a rule.
 - **A full script:** use it word for word.
-- **Nothing given:** pitch 3 ideas in one line each and let them pick. This is the only question to ask.
+- **Nothing given:** give **ten hilarious, niche ideas**, numbered, one or two short lines each, and let them pick a
+  number. This is the only question to ask; once they pick, do the whole job.
+  - Niche means oddly specific, everyday things people recognise but nobody makes videos about (the one squeaky
+    cafeteria chair, a group project, "seen" messages), not the usual lying / lava / wishes rules.
+  - Each idea: the rule, plus the funniest thing it causes. It must be something the engine can show (its places,
+    characters and actions). Fresh ideas every time: skip any in `bounce/clips/` or already pitched in this chat.
 - **Extras in the message** (length, voice, characters, an attached voice recording): follow them.
 
 ## 1. Get ready
