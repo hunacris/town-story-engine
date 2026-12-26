@@ -630,7 +630,7 @@ def finish_ribbon(k):
 
 # ------------------------------------------------------------------ the streak funeral (2026-12-26)
 
-def coffin(k):
+def coffin(k, awake=False):
     """A tiny open coffin on a draped stand, a sleepy streak flame tucked in. The lid is its own prop (coffin_lid)."""
     k.box((3.6, 1.7, 1.5), (0, 0, 0.75), "#6d28d9", rough=0.8, bevel=0.08)           # draped stand
     k.box((3.7, 1.8, 0.14), (0, 0, 1.45), "#facc15", rough=0.5, bevel=0.03)
@@ -647,9 +647,18 @@ def coffin(k):
     k.sphere(0.62, (0, 0.1, fz), "#f97316", scale=(1, 0.8, 1), emit=0.5)               # the flame
     k.cyl(0.5, 0.8, (0.05, 0.1, fz + 0.62), "#f97316", r2=0.02, emit=0.5)
     k.sphere(0.36, (0, 0.42, fz - 0.12), "#fde047", scale=(1, 0.6, 1), emit=0.6)
-    for x in (-0.22, 0.22):                                                            # x x eyes
+    for x in (-0.22, 0.22):                                                            # x x eyes (awake: big round ones)
+        if awake:
+            k.sphere(0.17, (x, 0.62, fz + 0.12), "#1f2937", scale=(0.8, 0.5, 1.2))
+            k.sphere(0.06, (x - 0.04, 0.72, fz + 0.2), "#ffffff", emit=1.0)
+            continue
         for a in (45, -45):
             k.box((0.26, 0.05, 0.07), (x, 0.7, fz + 0.12), "#1f2937", rot=(0, a, 0), bevel=0.0)
+
+
+def coffin_awake(k):
+    """The coffin after the streak is saved: the flame is alive again."""
+    coffin(k, awake=True)
 
 
 def coffin_lid(k):
@@ -699,7 +708,7 @@ BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name 
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon coffin coffin_lid ceiling_photo "
+    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon coffin coffin_awake coffin_lid ceiling_photo "
     "ceiling_wall last_photo funeral_flowers").split()}
 
 

@@ -73,6 +73,7 @@ PROPS = {
     "finish_ribbon": dict(size=(8.4, 0.6, 4.8)),
     # the streak funeral (2026-12-26)
     "coffin":       dict(size=(4.4, 2.2, 3.6)),
+    "coffin_awake": dict(size=(4.4, 2.2, 3.6)),
     "coffin_lid":   dict(size=(4.6, 2.4, 1.0)),                # hinge at its origin: path pitch 0 shut, 105 open
     "ceiling_photo": dict(size=(2.6, 0.1, 2.15), hand=True),
     "ceiling_wall": dict(size=(12.4, 0.4, 8.8)),

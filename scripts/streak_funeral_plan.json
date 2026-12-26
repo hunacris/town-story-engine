@@ -105,9 +105,9 @@
       "leo",
       "prop:coffin"
      ],
-     "size": "wide",
+     "size": "medium",
      "height": "chest",
-     "az": -35,
+     "az": -30,
      "kick": "w2",
      "world_az": true
     },
@@ -125,7 +125,7 @@
       "leo",
       "toby"
      ],
-     "size": "wide",
+     "size": "medium",
      "height": "chest",
      "az": 0,
      "world_az": true
@@ -294,7 +294,7 @@
      "who": "sal",
      "do": "hold",
      "at": 0,
-     "item": "pizza_box_open"
+     "item": "pizza_box"
     },
     {
      "who": "sal",
@@ -446,9 +446,9 @@
      "do": "pose",
      "at": "w10",
      "pose": {
-      "rarm.swing": 150,
-      "rarm.twist": 60,
-      "rarm.raise": 18
+      "rarm.swing": 152,
+      "rarm.twist": 15,
+      "rarm.raise": 4
      },
      "face": "blank",
      "keep": true
@@ -822,7 +822,7 @@
       -2.5,
       1.6
      ],
-     "scale": 1.7,
+     "scale": 1.35,
      "show": "w4-0.1"
     }
    ],
@@ -1200,8 +1200,8 @@
      "at": "w3",
      "on": "leo",
      "size": "medium",
-     "height": "high",
-     "az": -15
+     "height": "top",
+     "az": 0
     },
     {
      "at": "w6",
@@ -1301,12 +1301,13 @@
    ],
    "signs": [
     {
-     "text": "STREAK: 0",
+     "text": "0 DAYS",
      "over": "leo",
      "show": "w1",
      "color": "#ef4444",
      "sfx": "ui_error",
-     "z": 7.2
+     "z": 6.5,
+     "size": 0.7
     }
    ],
    "sfx": []
@@ -1763,16 +1764,11 @@
    "shots": [
     {
      "at": 0,
-     "on": [
-      "mayor",
-      "hank",
-      "luna"
-     ],
-     "size": "wide",
+     "on": "mayor",
+     "size": "medium",
      "height": "chest",
      "az": 0,
-     "kick": "w1",
-     "world_az": true
+     "kick": "w1"
     },
     {
      "at": "w2",
@@ -2317,7 +2313,7 @@
     {
      "who": "leo",
      "do": "run",
-     "at": 0,
+     "at": "w1-0.25",
      "to": [
       -1.5,
       3.6
@@ -2375,17 +2371,15 @@
      "at": "w3-0.1",
      "on": "leo",
      "size": "wide",
-     "height": "ground",
-     "az": 35,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
      "kick": "w3"
     },
     {
      "at": "w5",
-     "on": [
-      "leo",
-      "prop:coffin"
-     ],
-     "size": "wide",
+     "on": "leo",
+     "size": "medium",
      "height": "high",
      "az": 0,
      "world_az": true
@@ -2393,9 +2387,9 @@
     {
      "at": "w8",
      "on": "principal",
-     "size": "medium",
+     "size": "close",
      "height": "chest",
-     "az": 0
+     "az": -10
     }
    ],
    "life": [
@@ -2458,10 +2452,11 @@
    "signs": [
     {
      "text": "3",
+     "size": 0.7,
      "pos": [
       0,
-      -3,
-      6.4
+      -3.4,
+      5.6
      ],
      "show": 0,
      "hide": "w1",
@@ -2629,23 +2624,18 @@
     },
     {
      "at": "w1",
-     "on": [
-      "toby",
-      "prop:picture"
-     ],
-     "size": "wide",
+     "on": "prop:picture",
+     "size": "medium",
      "height": "chest",
-     "az": 0,
-     "world_az": true
+     "az": 28
     },
     {
      "at": "w2",
      "on": [
       "toby",
-      "leo",
-      "prop:picture"
+      "leo"
      ],
-     "size": "wide",
+     "size": "medium",
      "height": "chest",
      "az": 0,
      "punch": "w4",
@@ -2832,14 +2822,14 @@
    "set": "funeral",
    "place": {
     "toby": [
-     4.6,
-     2.2,
+     4.8,
+     0.8,
      20
     ],
     "leo": [
      -1.2,
      2,
-     -40
+     0
     ]
    },
    "do": [
@@ -2848,8 +2838,8 @@
      "do": "run",
      "at": 0,
      "to": [
-      1.5,
-      3.2
+      1.4,
+      1.3
      ],
      "stop": true
     },
@@ -2889,7 +2879,7 @@
      ],
      "size": "medium",
      "height": "chest",
-     "az": 14,
+     "az": 5,
      "world_az": true
     },
     {
@@ -3146,9 +3136,7 @@
      "at": "w7",
      "on": [
       "leo",
-      "toby",
-      "luna",
-      "hank"
+      "toby"
      ],
      "size": "medium",
      "height": "chest",
@@ -3162,7 +3150,7 @@
    ],
    "props": [
     {
-     "prop": "coffin",
+     "prop": "coffin_awake",
      "pos": [
       0,
       -3,
@@ -3309,7 +3297,7 @@
    ],
    "props": [
     {
-     "prop": "coffin",
+     "prop": "coffin_awake",
      "pos": [
       0,
       -3,
@@ -3382,7 +3370,7 @@
      "who": "leo",
      "do": "face",
      "at": "w5",
-     "face": "sus"
+     "face": "worried"
     },
     {
      "who": "grandma",
@@ -3423,11 +3411,17 @@
     },
     {
      "at": "w8",
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": -8
+    },
+    {
+     "at": "w10",
      "on": "leo",
      "size": "close",
      "height": "chest",
-     "az": -5,
-     "punch": "w9"
+     "az": -5
     }
    ],
    "life": [
@@ -3436,16 +3430,18 @@
    ],
    "signs": [
     {
-     "text": "STREAK: 0",
+     "text": "0 DAYS",
+     "size": 0.8,
      "over": "grandma",
      "show": "w8",
+     "hide": "w10",
      "color": "#ef4444",
      "sfx": "ui_error"
     }
    ],
    "props": [
     {
-     "prop": "coffin",
+     "prop": "coffin_awake",
      "pos": [
       0,
       -3,
@@ -3579,7 +3575,7 @@
    ],
    "props": [
     {
-     "prop": "coffin",
+     "prop": "coffin_awake",
      "pos": [
       0,
       -3,

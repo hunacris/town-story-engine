@@ -373,8 +373,8 @@ def _make_hole(aname):
     HOLES[aname] = (root, objs)
 
 
-for aname in rigs:
-    if any(fr["actors"].get(aname, {}).get("loc", (0, 0, 0))[2] < -0.08 for fr in frames):
+for aname in rigs:                               # a pit only for people who sink (a crouch or run dip is not sinking)
+    if aname in data.get("sinkers", list(rigs)) and any(fr["actors"].get(aname, {}).get("loc", (0, 0, 0))[2] < -0.08 for fr in frames):
         _make_hole(aname)
 
 GROUND = {}      # (round x, round y) -> top of the floor there (sidewalks and paths sit above z = 0)
