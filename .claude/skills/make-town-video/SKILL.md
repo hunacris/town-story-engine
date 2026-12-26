@@ -41,7 +41,7 @@ Before the first video in a session, read:
 3. `examples/demo/plan.json` (a small working example).
 
 Then fill in every beat:
-- `"cast"`: role -> character name (`{"leo": "red", "mia": "mia"}`).
+- `"cast"`: role -> character name (`{"leo": "rocco", "mia": "sunny"}`).
 - Each beat: `"set"` (the place the line names: school_front, school_hall, cafeteria, bedroom, driveway, park,
   playground, dining_room, doctor_office, north_pole, baseplate, ...), `"place"` (where everyone stands:
   `[x, y, yaw]`, yaw 0 faces the camera), `"do"` (actions on words: `"at": "w3"` = the 4th word of that beat).

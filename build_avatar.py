@@ -89,8 +89,6 @@ def build(spec_path, out_root=None):
     else:                          # real catalog shirt and pants
         atlas = composite.build_atlas(colors, template(spec.get("shirt"), "ShirtTemplate"),
                                       template(spec.get("pants"), "PantsTemplate"), scale=2)
-    atlas.save(os.path.join(out, "body.png"))
-
     face = spec.get("face")
     if isinstance(face, str) and os.path.exists(os.path.join(ROOT, face)):          # local image file
         save_image(os.path.join(ROOT, face), os.path.join(out, "face.png"))
@@ -113,6 +111,11 @@ def build(spec_path, out_root=None):
             tex = "face.png"
         parts[name] = dict(center=d["center"], pivot=d["pivot"], parent=d["parent"], texture=tex, **geo(m))
     parts["Head"]["color"] = colors["head"]
+    worn = spec.get("wardrobe") or {}
+    if worn:                       # our own drawn clothes, over plain skin (see rbx/wardrobe.py)
+        from rbx import wardrobe
+        atlas = wardrobe.paint(atlas, parts, worn.get("top"), worn.get("bottom"), spec["body_colors"]["head"])
+    atlas.save(os.path.join(out, "body.png"))
 
     accessories = []
     for aid in spec.get("accessories", []):
@@ -147,6 +150,10 @@ def build(spec_path, out_root=None):
         if tex_ref:
             tex = "acc_%d.png" % aid
             save_image(fetch.fetch(tex_ref), os.path.join(out, tex))
+            how = (spec.get("recolor") or {}).get(str(aid))
+            if how:
+                from rbx import wardrobe
+                wardrobe.recolor(Image.open(os.path.join(out, tex)), how).save(os.path.join(out, tex))
         accessories.append(dict(id=aid, name=root.name, part=part, texture=tex, tint=list(tint), **g))
         print("  accessory %-28s -> %s  (%d verts, mesh v%s)" % (root.name, part, len(m["verts"]), m["version"]))
 

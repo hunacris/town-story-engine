@@ -1,0 +1,49 @@
+{
+  "name": "elena",
+  "role": "finn's mom",
+  "height": 1.16,
+  "body_colors": {
+    "head": "#C68A5E",
+    "torso": "#C68A5E",
+    "left_arm": "#C68A5E",
+    "right_arm": "#C68A5E",
+    "left_leg": "#C68A5E",
+    "right_leg": "#C68A5E"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    112754742554681
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#A9C6E8",
+      "trim": "#4A6C9B",
+      "neck": "v",
+      "pattern": [
+        {
+          "type": "band",
+          "color": "#FFFFFF",
+          "at": -0.35,
+          "width": 0.12
+        },
+        {
+          "type": "zigzag",
+          "color": "#D9607A",
+          "at": -0.35,
+          "width": 0.04
+        }
+      ]
+    },
+    "bottom": {
+      "color": "#2B2B38",
+      "shoes": "#D9607A"
+    }
+  },
+  "recolor": {
+    "112754742554681": {
+      "tint": "#3B2723"
+    }
+  }
+}

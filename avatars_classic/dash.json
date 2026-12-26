@@ -1,0 +1,58 @@
+{
+  "name": "dash",
+  "role": "classmate",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#8D5A3B",
+    "torso": "#8D5A3B",
+    "left_arm": "#8D5A3B",
+    "right_arm": "#8D5A3B",
+    "left_leg": "#8D5A3B",
+    "right_leg": "#8D5A3B"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    15069727041
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#7A3FC4",
+      "sleeves": "none",
+      "trim": "#F6C433",
+      "neck": "v",
+      "pattern": {
+        "type": "band",
+        "color": "#F6C433",
+        "at": -0.05,
+        "width": 0.13,
+        "edge": "#FFFFFF"
+      },
+      "emblem": {
+        "kind": "star",
+        "color": "#7A3FC4",
+        "at": [
+          0,
+          -0.05
+        ],
+        "size": 0.11
+      }
+    },
+    "bottom": {
+      "color": "#7A3FC4",
+      "length": "shorts",
+      "stripe": "#F6C433",
+      "socks": "#FFFFFF",
+      "sock_top": -0.3,
+      "sock_band": "#7A3FC4",
+      "shoes": "#F6C433"
+    }
+  },
+  "recolor": {
+    "15069727041": {
+      "tint": "#33211C",
+      "strands": false
+    }
+  }
+}

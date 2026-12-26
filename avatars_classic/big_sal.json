@@ -1,0 +1,48 @@
+{
+  "name": "big_sal",
+  "role": "pizza delivery guy with a long beard, Big Sal",
+  "height": 1.2,
+  "body_colors": {
+    "head": "#E0AC69",
+    "torso": "#E0AC69",
+    "left_arm": "#E0AC69",
+    "right_arm": "#E0AC69",
+    "left_leg": "#E0AC69",
+    "right_leg": "#E0AC69"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    95848089772705,
+    18612807700
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#D93A2B",
+      "sleeves": "short",
+      "neck": "collar",
+      "collar": "#2E7D4A",
+      "trim": "#2E7D4A",
+      "apron": "#FFF4DD",
+      "emblem": {
+        "kind": "slice",
+        "color": "#E8902B",
+        "at": [
+          0,
+          0.08
+        ],
+        "size": 0.24
+      }
+    },
+    "bottom": {
+      "color": "#2B2B2F",
+      "shoes": "#2E7D4A"
+    }
+  },
+  "recolor": {
+    "95848089772705": {
+      "sethue": 140
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "name": "hazel",
+  "role": "quiet girl with a camera",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#F5CDB0",
+    "torso": "#F5CDB0",
+    "left_arm": "#F5CDB0",
+    "right_arm": "#F5CDB0",
+    "left_leg": "#F5CDB0",
+    "right_leg": "#F5CDB0"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    74692916709346,
+    114139072462798
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#6E7F45",
+      "trim": "#48552B",
+      "inner": "#F3EAD3",
+      "inner_pattern": {
+        "type": "stripes",
+        "color": "#2F3440",
+        "size": 0.09
+      },
+      "pocket": "#5F6F3A"
+    },
+    "bottom": {
+      "color": "#2A3358",
+      "length": "skirt",
+      "pattern": {
+        "type": "check",
+        "color": "#7080B8",
+        "size": 0.3
+      },
+      "socks": "#2F3440",
+      "sock_top": -0.1,
+      "shoes": "#7A3E2B",
+      "sole": "#3E2017"
+    }
+  },
+  "recolor": {
+    "74692916709346": {
+      "tint": "#A8482A"
+    }
+  }
+}

@@ -2,17 +2,17 @@
 
 Mix and match from the characters you already have (works offline, no account needed):
 
-    python new_character.py sam --like ben --shirt-from mia --pants-from dad --hair-from zoe --skin tan
-    python new_character.py coach --like dad --role "the gym coach" --height 1.1
+    python new_character.py sam --like toby --shirt-from sunny --pants-from hank --hair-from poppy --skin tan
+    python new_character.py coach --like hank --role "the gym coach" --height 1.1
 
 Use any Roblox catalog item or account (needs the free ROBLOX_API_KEY in keys.env, see CHARACTERS.md):
 
-    python new_character.py sam --like ben --shirt 6456894334 --hair 119537025570923
+    python new_character.py sam --like toby --shirt 6456894334 --hair 119537025570923
     python new_character.py sam --copy-user SomeRobloxName
 
 Use your own clothing picture (a Roblox shirt/pants template .png, 585x559):
 
-    python new_character.py sam --like ben --shirt my_shirt.png --pants my_pants.png
+    python new_character.py sam --like toby --shirt my_shirt.png --pants my_pants.png
 
     --skin      a colour like "#E0AC86", or one of: light, fair, tan, brown, dark, yellow (classic Roblox), green, blue
     --hair-from copies ALL hats/hair/accessories from that character; --hair <id> adds one item; --bald removes all
@@ -41,6 +41,15 @@ def spec_of(name):
         have = sorted(f[:-5] for f in os.listdir(SPECS) if f.endswith(".json") and f != "picks.json")
         sys.exit("There is no character called %r. You have: %s" % (name, ", ".join(have)))
     return json.load(open(p, encoding="utf8"))
+
+
+def wear(spec, kind, src):
+    """Put src's shirt or pants on: either drawn clothes ("wardrobe") or a catalog item / your own picture."""
+    piece = {"shirt": "top", "pants": "bottom"}[kind]
+    drawn = dict(spec.get("wardrobe") or {})
+    drawn[piece] = (src.get("wardrobe") or {}).get(piece)
+    spec["wardrobe"] = {k: v for k, v in drawn.items() if v}
+    spec[kind] = src.get(kind)
 
 
 def item(value):
@@ -94,17 +103,18 @@ def main():
             sys.exit("--skin must be a colour like #E0AC86 or one of: " + ", ".join(SKINS))
         spec["body_colors"] = {p: col for p in PARTS}
     if a.shirt_from:
-        spec["shirt"] = spec_of(a.shirt_from).get("shirt")
+        wear(spec, "shirt", spec_of(a.shirt_from))
     if a.pants_from:
-        spec["pants"] = spec_of(a.pants_from).get("pants")
+        wear(spec, "pants", spec_of(a.pants_from))
     if a.hair_from:
         spec["accessories"] = list(spec_of(a.hair_from).get("accessories", []))
+        spec["recolor"] = dict(spec_of(a.hair_from).get("recolor") or {})
     if a.bald:
         spec["accessories"] = []
     if a.shirt:
-        spec["shirt"] = item(a.shirt)
+        wear(spec, "shirt", dict(shirt=item(a.shirt)))
     if a.pants:
-        spec["pants"] = item(a.pants)
+        wear(spec, "pants", dict(pants=item(a.pants)))
     spec["accessories"] = list(spec.get("accessories", [])) + [int(h) for h in a.hair]
     spec.setdefault("face", "assets/generated/faces_classic/neutral.png")
 

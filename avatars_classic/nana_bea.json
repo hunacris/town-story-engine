@@ -1,0 +1,51 @@
+{
+  "name": "nana_bea",
+  "role": "grandma",
+  "height": 1.1,
+  "body_colors": {
+    "head": "#F2C6A8",
+    "torso": "#F2C6A8",
+    "left_arm": "#F2C6A8",
+    "right_arm": "#F2C6A8",
+    "left_leg": "#F2C6A8",
+    "right_leg": "#F2C6A8"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    101712749746998,
+    82104552249669
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#6E8FCB",
+      "trim": "#F4EBDD",
+      "neck": "collar",
+      "collar": "#F4EBDD",
+      "buttons": "#F4EBDD",
+      "pattern": {
+        "type": "flowers",
+        "color": "#FBE3EC",
+        "size": 0.36
+      }
+    },
+    "bottom": {
+      "color": "#7D5A8C",
+      "length": "longskirt",
+      "pattern": {
+        "type": "dots",
+        "color": "#C9A9D6",
+        "size": 0.24
+      },
+      "socks": "#EBD9C6",
+      "shoes": "#5A3A4A",
+      "sole": "#33202A"
+    }
+  },
+  "recolor": {
+    "101712749746998": {
+      "tint": "#C9C4D2"
+    }
+  }
+}

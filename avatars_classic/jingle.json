@@ -1,0 +1,40 @@
+{
+  "name": "jingle",
+  "role": "elf (boy)",
+  "height": 0.85,
+  "body_colors": {
+    "head": "#F5CDB0",
+    "torso": "#F5CDB0",
+    "left_arm": "#F5CDB0",
+    "right_arm": "#F5CDB0",
+    "left_leg": "#F5CDB0",
+    "right_leg": "#F5CDB0"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    89711929575333
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#2F9A4E",
+      "neck": "zigzag",
+      "trim": "#D9342F",
+      "belt": "#5A3A22",
+      "pattern": {
+        "type": "stripes",
+        "color": "#F7F4EC",
+        "size": 0.14,
+        "on": "sleeves"
+      }
+    },
+    "bottom": {
+      "color": "#D9342F",
+      "boots": true,
+      "shoes": "#1F6A35",
+      "boot_trim": "#F2C94C",
+      "sole": "#5A3A22"
+    }
+  }
+}

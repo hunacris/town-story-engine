@@ -16,7 +16,7 @@ import walk as W
 import act as A
 import sit as SI
 
-EXTRAS = ["ben", "zoe", "theo", "nora", "kai", "lily", "milo", "ivy", "dex", "teacher", "principal", "mayor", "jax"]
+EXTRAS = ["toby", "poppy", "oscar", "luna", "cody", "daisy", "dash", "jade", "vince", "mr_pickett", "principal_stone", "mayor_plum", "blaze"]
 _count = {}
 
 
@@ -31,7 +31,7 @@ def _pick(rng, avatars, avoid):
     return rng.choice(pool)
 
 
-def walkers(S, t0, t1, n=6, seed=1, lanes=None, avatars=None, gait="walk", avoid=("red", "mia"), speed=4.6,
+def walkers(S, t0, t1, n=6, seed=1, lanes=None, avatars=None, gait="walk", avoid=("rocco", "sunny"), speed=4.6,
             keep_out=None):
     """n extras on the lanes. keep_out=(x0, y0, x1, y1): never start inside this box (e.g. the hero's mark)."""
     info = setinfo.get(S.set)
@@ -71,7 +71,7 @@ def walkers(S, t0, t1, n=6, seed=1, lanes=None, avatars=None, gait="walk", avoid
     return out
 
 
-def groups(S, t0, t1, n=3, seed=2, spots=None, avatars=None, avoid=("red", "mia")):
+def groups(S, t0, t1, n=3, seed=2, spots=None, avatars=None, avoid=("rocco", "sunny")):
     """Idle extras standing at spots, breathing, looking around, now and then a gesture."""
     info = setinfo.get(S.set)
     spots = list(spots or info["spots"])

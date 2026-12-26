@@ -1,0 +1,48 @@
+{
+  "name": "finn",
+  "role": "main kid (selfies)",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#C68A5E",
+    "torso": "#C68A5E",
+    "left_arm": "#C68A5E",
+    "right_arm": "#C68A5E",
+    "left_leg": "#C68A5E",
+    "right_leg": "#C68A5E"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    139952763739095
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#E8772E",
+      "neck": "hood",
+      "sleeve_color": "#F3DFC0",
+      "trim": "#8A3B12",
+      "pocket": "#D0611D",
+      "emblem": {
+        "kind": "mountain",
+        "color": "#FFF3DC",
+        "at": [
+          0,
+          0
+        ],
+        "size": 0.3
+      }
+    },
+    "bottom": {
+      "color": "#3B3F4A",
+      "patch": "#E8772E",
+      "shoes": "#F3DFC0",
+      "sole": "#E8772E"
+    }
+  },
+  "recolor": {
+    "139952763739095": {
+      "tint": "#3A2A22"
+    }
+  }
+}

@@ -37,13 +37,13 @@ OUT = os.path.join(B, "out", "thumbs")
 
 # name: avatar, pose, face, body yaw toward camera (deg, + = turns to its left), camera azimuth (deg)
 CHARS = {
-    "smug": dict(avatar="red", face="smug",
+    "smug": dict(avatar="rocco", face="smug",
                  pose={"arms.swing": (72, 80), "arms.twist": (62, 58), "head.tilt": -9, "head.nod": -6,
                        "torso.roll": -4}, yaw=-12),
-    "angry": dict(avatar="nora", face="angry",
+    "angry": dict(avatar="luna", face="angry",
                   pose={"arms.raise": (26.2, 26.2), "arms.swing": (-5.3, -5.3), "arms.twist": (22.7, 22.7),
                         "torso.roll": 5, "head.tilt": 8, "head.nod": 5}, yaw=8),
-    "shock": dict(avatar="jax", face="shock",
+    "shock": dict(avatar="blaze", face="shock",
                   pose={"arms.swing": (150, 150), "arms.twist": (30, 30), "arms.raise": (12, 12),
                         "head.nod": -6, "torso.pitch": -4}, yaw=10),
 }

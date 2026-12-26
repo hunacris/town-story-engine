@@ -1,0 +1,44 @@
+{
+  "name": "hank",
+  "role": "dad",
+  "height": 1.2,
+  "body_colors": {
+    "head": "#F5CDB0",
+    "torso": "#F5CDB0",
+    "left_arm": "#F5CDB0",
+    "right_arm": "#F5CDB0",
+    "left_leg": "#F5CDB0",
+    "right_leg": "#F5CDB0"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    14603381296
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#7F93A8",
+      "sleeves": "short",
+      "neck": "collar",
+      "collar": "#33475C",
+      "trim": "#33475C",
+      "buttons": "#33475C",
+      "pattern": {
+        "type": "check",
+        "color": "#DCE5EC",
+        "size": 0.4
+      }
+    },
+    "bottom": {
+      "color": "#3D4C66",
+      "shoes": "#7A5233",
+      "sole": "#E8DCC8"
+    }
+  },
+  "recolor": {
+    "14603381296": {
+      "tint": "#6B4128"
+    }
+  }
+}

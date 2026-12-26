@@ -1,7 +1,7 @@
 # Town Story Engine
 
 Make **"In this town..."** story videos: the vertical Roblox-style Shorts where a weird rule runs a whole town.
-Blocky characters in real Roblox clothing, bouncy animation, a narrator, one-word captions, fast cuts. You
+Blocky Roblox-style characters in our own clothes, bouncy animation, a narrator, one-word captions, fast cuts. You
 describe the idea; **Claude writes it, stages it, voices it and renders it** on your own computer.
 
 ![The 33 characters that come with it](assets/cast_lineup.jpg)

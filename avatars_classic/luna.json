@@ -1,0 +1,48 @@
+{
+  "name": "luna",
+  "role": "best friend (girl, purple moon hoodie)",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#EDBE98",
+    "torso": "#EDBE98",
+    "left_arm": "#EDBE98",
+    "right_arm": "#EDBE98",
+    "left_leg": "#EDBE98",
+    "right_leg": "#EDBE98"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    10154313766
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#B79AE8",
+      "neck": "hood",
+      "trim": "#5B3E96",
+      "sleeve_color": "#7A58BD",
+      "pocket": "#A585DD",
+      "emblem": {
+        "kind": "moon",
+        "color": "#FFF0B8",
+        "at": [
+          0,
+          0.02
+        ],
+        "size": 0.22
+      }
+    },
+    "bottom": {
+      "color": "#34466E",
+      "stripe": "#B79AE8",
+      "shoes": "#FFFFFF",
+      "sole": "#B79AE8"
+    }
+  },
+  "recolor": {
+    "10154313766": {
+      "tint": "#7B4A32"
+    }
+  }
+}

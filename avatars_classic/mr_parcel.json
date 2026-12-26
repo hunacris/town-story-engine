@@ -1,0 +1,49 @@
+{
+  "name": "mr_parcel",
+  "role": "mailman, Mr. Parcel",
+  "height": 1.2,
+  "body_colors": {
+    "head": "#F5CDB0",
+    "torso": "#F5CDB0",
+    "left_arm": "#F5CDB0",
+    "right_arm": "#F5CDB0",
+    "left_leg": "#F5CDB0",
+    "right_leg": "#F5CDB0"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    129917196677493
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#3E6FB5",
+      "sleeves": "short",
+      "neck": "collar",
+      "collar": "#24457A",
+      "trim": "#24457A",
+      "strap": "#8A5A34",
+      "emblem": {
+        "kind": "envelope",
+        "color": "#FFFFFF",
+        "at": [
+          0.5,
+          0.28
+        ],
+        "size": 0.2
+      }
+    },
+    "bottom": {
+      "color": "#24304A",
+      "stripe": "#E8505B",
+      "shoes": "#2B2B2F"
+    }
+  },
+  "recolor": {
+    "129917196677493": {
+      "tint": "#8D8780",
+      "strands": false
+    }
+  }
+}

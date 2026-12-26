@@ -1,0 +1,44 @@
+{
+  "name": "miss_dolly",
+  "role": "lunch lady, Miss Dolly",
+  "height": 1.15,
+  "body_colors": {
+    "head": "#EDBE98",
+    "torso": "#EDBE98",
+    "left_arm": "#EDBE98",
+    "right_arm": "#EDBE98",
+    "left_leg": "#EDBE98",
+    "right_leg": "#EDBE98"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    96968594526885
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#FFFFFF",
+      "sleeves": "short",
+      "neck": "collar",
+      "collar": "#3FA796",
+      "trim": "#3FA796",
+      "apron": "#8FD6C6",
+      "emblem": {
+        "kind": "heart",
+        "color": "#E8505B",
+        "at": [
+          0,
+          0.12
+        ],
+        "size": 0.16
+      }
+    },
+    "bottom": {
+      "color": "#5E6B73",
+      "shoes": "#FFFFFF",
+      "sole": "#3FA796"
+    }
+  },
+  "recolor": {}
+}

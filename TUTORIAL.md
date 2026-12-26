@@ -101,7 +101,7 @@ Or:
 **Step 11. Approve the script**
 Claude writes the script and shows it to you. Read it and answer:
 - *"Looks good, make it"*, or
-- *"Make the ending funnier"* / *"Use Mia instead of Zoe"*, or anything else you want changed.
+- *"Make the ending funnier"* / *"Use Sunny instead of Poppy"*, or anything else you want changed.
 
 **Step 12. Wait while Claude builds it**
 Claude does everything itself and tells you what it's doing:

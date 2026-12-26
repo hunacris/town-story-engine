@@ -1,0 +1,55 @@
+{
+  "name": "tinsel",
+  "role": "elf (girl)",
+  "height": 0.85,
+  "body_colors": {
+    "head": "#EDBE98",
+    "torso": "#EDBE98",
+    "left_arm": "#EDBE98",
+    "right_arm": "#EDBE98",
+    "left_leg": "#EDBE98",
+    "right_leg": "#EDBE98"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    5919566275,
+    16768366082
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#C92F38",
+      "neck": "zigzag",
+      "trim": "#1F7A45",
+      "belt": "#1F7A45",
+      "buttons": "#F2C94C",
+      "pattern": {
+        "type": "dots",
+        "color": "#FFFFFF",
+        "size": 0.26,
+        "on": "sleeves"
+      }
+    },
+    "bottom": {
+      "color": "#1F7A45",
+      "length": "skirt",
+      "cuff": "#FFFFFF",
+      "pattern": {
+        "type": "dots",
+        "color": "#8AD0A0",
+        "size": 0.24
+      },
+      "socks": "#FFFFFF",
+      "sock_top": 0.1,
+      "sock_band": "#C92F38",
+      "shoes": "#C92F38",
+      "sole": "#7E1B22"
+    }
+  },
+  "recolor": {
+    "16768366082": {
+      "hue": 16
+    }
+  }
+}

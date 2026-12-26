@@ -23,8 +23,8 @@ CUTS = []      # (time, label) for the log
 
 def build():
     S = anim.Scene("demo", duration=14.0, set_name="baseplate")
-    red = S.actor("red", avatar="red", x=-11.0, y=0.0, yaw=-90)
-    ben = S.actor("ben", avatar="ben", x=9.0, y=7.0, yaw=200)
+    red = S.actor("red", avatar="rocco", x=-11.0, y=0.0, yaw=-90)
+    ben = S.actor("ben", avatar="toby", x=9.0, y=7.0, yaw=200)
 
     # ------------------------------------------------------------- red's performance
     t = 0.15

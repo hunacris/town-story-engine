@@ -1,0 +1,47 @@
+{
+  "name": "toby",
+  "role": "classmate",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#E0AC86",
+    "torso": "#E0AC86",
+    "left_arm": "#E0AC86",
+    "right_arm": "#E0AC86",
+    "left_leg": "#E0AC86",
+    "right_leg": "#E0AC86"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    119537025570923
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#F28C28",
+      "sleeves": "short",
+      "trim": "#FFF1D6",
+      "sleeve_color": "#FFF1D6",
+      "pattern": {
+        "type": "diagonal",
+        "color": "#FFF1D6",
+        "at": 0,
+        "width": 0.15,
+        "on": "body"
+      }
+    },
+    "bottom": {
+      "color": "#7D8794",
+      "length": "shorts",
+      "stripe": "#F28C28",
+      "socks": "#FFFFFF",
+      "sock_band": "#F28C28",
+      "shoes": "#3A4454"
+    }
+  },
+  "recolor": {
+    "119537025570923": {
+      "tint": "#5A3420"
+    }
+  }
+}

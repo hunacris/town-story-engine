@@ -1,0 +1,63 @@
+{
+  "name": "dr_finch_suit",
+  "role": "Dr. Finch in a space suit",
+  "height": 1.2,
+  "body_colors": {
+    "head": "#C68A5E",
+    "torso": "#C68A5E",
+    "left_arm": "#C68A5E",
+    "right_arm": "#C68A5E",
+    "left_leg": "#C68A5E",
+    "right_leg": "#C68A5E"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    1081366
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#F1F3F6",
+      "trim": "#F2832B",
+      "neck": "crew",
+      "gloves": "#4C5567",
+      "shoulder": "#F2832B",
+      "pattern": {
+        "type": "band",
+        "color": "#4C5567",
+        "at": -0.5,
+        "width": 0.09
+      },
+      "zip": "#F2832B",
+      "emblem": {
+        "kind": "orbit",
+        "color": "#F2832B",
+        "at": [
+          0.52,
+          0.28
+        ],
+        "size": 0.24
+      }
+    },
+    "bottom": {
+      "color": "#F1F3F6",
+      "stripe": "#F2832B",
+      "pattern": {
+        "type": "band",
+        "color": "#C9CFD8",
+        "at": 0,
+        "width": 0.12
+      },
+      "boots": true,
+      "shoes": "#4C5567",
+      "boot_trim": "#F2832B",
+      "sole": "#2B303B"
+    }
+  },
+  "recolor": {
+    "1081366": {
+      "sethue": 25
+    }
+  }
+}

@@ -19,17 +19,17 @@ def build():
     S = anim.Scene("bugtest", duration=n / 24, set_name=os.environ.get("SET", "park"))
     k = 0
     for i, st in enumerate(STAGES):                     # one kid per stage, side by side
-        a = S.actor("k%d" % i, avatar="lily", x=-12.0 + i * 6.0, y=0.0, yaw=0)
+        a = S.actor("k%d" % i, avatar="daisy", x=-12.0 + i * 6.0, y=0.0, yaw=0)
         P.bug_to(a, 0.0, st, 0.0)
         A.pose(a, 0.0, {"larm.swing": 40})
         C.shot(S, k / 24, a, size="medium", height="chest", az=25 if i % 2 else -25, move="hold")
         k += 1
-    fl = S.actor("flyer", avatar="red", x=14.0, y=0.0, yaw=0)
+    fl = S.actor("flyer", avatar="rocco", x=14.0, y=0.0, yaw=0)
     P.bug_to(fl, 0.0, 3.0, 0.0)
     P.fly_to(fl, 0.0, 4.0, 0.0)
     C.shot(S, k / 24, fl, size="wide", height="chest", az=10, move="hold")
     k += 1
-    cu = S.actor("cured", avatar="red", x=20.0, y=0.0, yaw=0)
+    cu = S.actor("cured", avatar="rocco", x=20.0, y=0.0, yaw=0)
     P.bug_to(cu, 0.0, 3.0, 0.0)
     P.bug_to(cu, k / 24 - 0.01, 0.0, 0.0)
     C.shot(S, k / 24, cu, size="medium", height="chest", az=0, move="hold")

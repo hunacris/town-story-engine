@@ -14,7 +14,7 @@ beginners. Show them the script as plain text and ask before building.
 2. Length: ask, or suggest **45-60 s for a first video** (faster to render). Longer stories (90-140 s) are where this
    format usually does best once they're comfortable.
 3. Cast: use the bundled characters (`python make_video.py cast`, picture `assets/cast_lineup.jpg`). Use short,
-   original names (Leo, Mia, Jax...).
+   original names (Rocco, Sunny, Blaze...): normally the character's own name from that list.
 4. If `my-notes/what-works.md` exists, read it first: the user's own results beat anything in this file.
 
 ## 2. The numbers

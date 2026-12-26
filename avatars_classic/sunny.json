@@ -1,0 +1,52 @@
+{
+  "name": "sunny",
+  "role": "classmate (girl)",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#C68A5E",
+    "torso": "#C68A5E",
+    "left_arm": "#C68A5E",
+    "right_arm": "#C68A5E",
+    "left_leg": "#C68A5E",
+    "right_leg": "#C68A5E"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    6794704014
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#FBD13C",
+      "sleeves": "short",
+      "trim": "#F28C28",
+      "pattern": {
+        "type": "stripes",
+        "color": "#FFF4CC",
+        "size": 0.12,
+        "on": "sleeves"
+      },
+      "emblem": {
+        "kind": "sun",
+        "color": "#F0702A",
+        "at": [
+          0,
+          0.05
+        ],
+        "size": 0.4
+      }
+    },
+    "bottom": {
+      "color": "#5C93C9",
+      "length": "shorts",
+      "cuff": "#CFE3F5",
+      "shoes": "#F28C28"
+    }
+  },
+  "recolor": {
+    "6794704014": {
+      "tint": "#4A2C20"
+    }
+  }
+}

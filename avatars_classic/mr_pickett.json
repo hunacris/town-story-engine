@@ -1,0 +1,42 @@
+{
+  "name": "mr_pickett",
+  "role": "teacher, Mr. Pickett",
+  "height": 1.2,
+  "body_colors": {
+    "head": "#E0AC86",
+    "torso": "#E0AC86",
+    "left_arm": "#E0AC86",
+    "right_arm": "#E0AC86",
+    "left_leg": "#E0AC86",
+    "right_leg": "#E0AC86"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    14921100234,
+    82104552249669
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#E9F0F7",
+      "neck": "collar",
+      "collar": "#FFFFFF",
+      "trim": "#B9C8D8",
+      "tie": "#23406B",
+      "vest": {
+        "color": "#8E3B46",
+        "pattern": {
+          "type": "argyle",
+          "color": "#C98A6B",
+          "size": 0.24
+        }
+      }
+    },
+    "bottom": {
+      "color": "#5A5148",
+      "shoes": "#3B2A20",
+      "sole": "#1F1611"
+    }
+  }
+}

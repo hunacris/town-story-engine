@@ -90,12 +90,13 @@ Saved sets: `north_pole` (Santa's Workshop, snow, tree, sleigh, reindeer).
 
 ## 0e. Characters
 
-`python make_video.py cast` lists every character (picture: `assets/cast_lineup.jpg`). 33 come bundled, in real
-catalogue clothing:
-- **Kids:** red (Leo), mia, jax, nora, theo, zoe, ben, kai, lily, remy, tess, skye, rosa, milo, ivy, dex.
-- **Adults:** mom, dad, dad_rain, teacher, principal, lunchlady, mayor, grandma, doctor, doctor_suit, fogg, gary,
-  pizza_guy.
-- **Christmas:** santa, mrsclaus, and the elves pip and holly.
+`python make_video.py cast` lists every character (picture: `assets/cast_lineup.jpg`). 33 come bundled, in our own
+drawn clothes (`tools/house_style.py`). Always use these names:
+- **Kids:** rocco, sunny, blaze, luna, oscar, poppy, toby, cody, daisy, finn, hazel, coral, dash, jade, vince.
+- **Adults:** joy (mom), hank (dad), hank_rain, elena (finn's mom), nana_bea (grandma), mr_pickett (teacher),
+  principal_stone, miss_dolly (lunch lady), mayor_plum, dr_finch (doctor), dr_finch_suit, mr_parcel (mailman),
+  old_walt (long grey beard), big_sal (pizza guy).
+- **Christmas:** st_nick, mrs_nick, and the elves jingle and tinsel.
 
 To add a character: `python new_character.py` (see CHARACTERS.md).
 
@@ -226,9 +227,9 @@ actor and the distance to the camera.
 
 ### v3 rules (review 2026-11-18): apply to every video
 
-- **Roblox clothing:** actors render from `assets/avatars_classic/<name>` (real catalogue shirts/pants, built by
-  `tools/classic_cast.py`) when it exists; painted outfits only as a fallback (`PAINTED=1` forces them).
-  New cast members get classic clothing too.
+- **Roblox clothing:** actors render from `assets/avatars_classic/<name>` (clothes drawn by `tools/house_style.py`)
+  when it exists; painted outfits only as a fallback (`PAINTED=1` forces them).
+  New cast members get drawn clothing too.
 - **Textured ground:** lawns, sidewalks and roads use `sets.grass_mat / concrete_mat / asphalt_mat` (CC0 ambientCG
   textures in `assets/textures`, tinted to Roblox greens and greys). Never flat noise for ground.
 - **Collisions:** run `S.collisions()` on every segment before rendering and fix every pair it reports. Falls need
@@ -290,7 +291,7 @@ the translation runs within about 15 % of the original length.
     already sunk.
   - `selfie` (arm up, flash, shutter; `sink` per snap).
   - `photo` (camera to the eye, flash; the `target` rises by `lift`).
-- **Characters:** 26 in catalogue clothing. New this video: remy, tess, skye, rosa, milo, ivy, dex. Milo, ivy and dex
+- **Characters:** finn, hazel, coral, elena, dash, jade and vince. Dash, jade and vince
   also join the crowd pool. Reuse a few familiar faces per video, but give every new story its own leads.
 
 ### Hand props and belly (2026-11-18)
@@ -326,7 +327,7 @@ Built for the "cooties" video; reusable for any creature or transformation premi
   rocking_chair, shelf_photo, sandbox, slide, jungle_gym, exam_bed, medical_cabinet (placed).
 - **New sets:** `playground` (night by default; sandbox at (0, -10) right behind the stage, slide, jungle gym,
   swings, fence, lamps; `"look": "day"` for daytime) and `doctor_office` (exam bed, cabinet, eye and height charts).
-- **New cast:** grandma, doctor, fogg (Mr. Fogg the mailman).
+- **New cast:** nana_bea, dr_finch, mr_parcel (the mailman).
 - **Checks:** `picture_words.json` knows spots, antennae, wings, beetle, ladybug, firefly, bug/cooties, queen,
   marker, draw, high-five, fly, sandbox, doctor, wedding, noodles, mitts, tv, announcements, soccer, breakfast.
 - **Tests:** `python bounce/run.py bounce/scenes/bugtest.py --fps 24 --sheet-only` (stages + every bug);
@@ -364,7 +365,7 @@ walls with ivy, a real random grid maze, lanterns, moon fills, houses, the tiny 
 - **Verb** `rock_race`: `{"to": [x, y], "dur": 3}`. The person sits in a rocking chair that rocks itself along.
 - **Aerial**: add a beat `"frames": [{"name": "maze_ring", "pos": [0, 0, 0], "size": [470, 470, 36]}]`. It is an
   invisible framing box. Shoot it with `{"on": "prop:maze_ring", "size": "wide", "height": "top"}`.
-- **Cast**: `gary` (long grey beard) and `pizza_guy` (red cap, beard).
+- **Cast**: `old_walt` (long grey beard) and `big_sal` (green cap, beard).
 - **Test**: `python bounce/run.py bounce/scenes/gktest.py ...` renders the Gatekeeper.
 
 ## 4. Render

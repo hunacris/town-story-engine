@@ -1,0 +1,56 @@
+{
+  "name": "daisy",
+  "role": "classmate (girl)",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#F5CDB0",
+    "torso": "#F5CDB0",
+    "left_arm": "#F5CDB0",
+    "right_arm": "#F5CDB0",
+    "left_leg": "#F5CDB0",
+    "right_leg": "#F5CDB0"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    76933646020995
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#8CC4F0",
+      "sleeves": "short",
+      "neck": "collar",
+      "collar": "#FFFFFF",
+      "trim": "#FFFFFF",
+      "buttons": "#FFFFFF",
+      "emblem": {
+        "kind": "flower",
+        "color": "#FFE27A",
+        "at": [
+          0.52,
+          0.2
+        ],
+        "size": 0.18
+      }
+    },
+    "bottom": {
+      "color": "#F5A9C4",
+      "length": "skirt",
+      "pattern": {
+        "type": "dots",
+        "color": "#FFFFFF",
+        "size": 0.22
+      },
+      "socks": "#FFFFFF",
+      "sock_top": -0.2,
+      "sock_band": "#8CC4F0",
+      "shoes": "#5B8FC4"
+    }
+  },
+  "recolor": {
+    "76933646020995": {
+      "tint": "#F0C27C"
+    }
+  }
+}

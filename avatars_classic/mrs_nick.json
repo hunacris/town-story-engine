@@ -1,0 +1,51 @@
+{
+  "name": "mrs_nick",
+  "role": "mrs claus",
+  "height": 1.15,
+  "body_colors": {
+    "head": "#F2C6A8",
+    "torso": "#F2C6A8",
+    "left_arm": "#F2C6A8",
+    "right_arm": "#F2C6A8",
+    "left_leg": "#F2C6A8",
+    "right_leg": "#F2C6A8"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    91787485086383,
+    84479358119746
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#B9202B",
+      "trim": "#FFFDF7",
+      "neck": "collar",
+      "collar": "#FFFDF7",
+      "apron": "#FFFDF7",
+      "pattern": {
+        "type": "dots",
+        "color": "#F7D9D5",
+        "size": 0.28
+      },
+      "emblem": {
+        "kind": "heart",
+        "color": "#23472F",
+        "at": [
+          0,
+          0.1
+        ],
+        "size": 0.15
+      }
+    },
+    "bottom": {
+      "color": "#B9202B",
+      "length": "longskirt",
+      "cuff": "#FFFDF7",
+      "socks": "#FFFFFF",
+      "shoes": "#23472F",
+      "sole": "#14291B"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "dr_finch",
+  "role": "doctor, Dr. Finch",
+  "height": 1.2,
+  "body_colors": {
+    "head": "#C68A5E",
+    "torso": "#C68A5E",
+    "left_arm": "#C68A5E",
+    "right_arm": "#C68A5E",
+    "left_leg": "#C68A5E",
+    "right_leg": "#C68A5E"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    11111488248
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#FAFBFC",
+      "trim": "#D5DEE6",
+      "inner": "#2FA4A0",
+      "pocket": "#EDF2F5",
+      "emblem": {
+        "kind": "heart",
+        "color": "#E8505B",
+        "at": [
+          0.6,
+          0.32
+        ],
+        "size": 0.14
+      }
+    },
+    "bottom": {
+      "color": "#2FA4A0",
+      "shoes": "#FFFFFF",
+      "sole": "#2FA4A0"
+    }
+  },
+  "recolor": {
+    "11111488248": {
+      "tint": "#2D2422"
+    }
+  }
+}

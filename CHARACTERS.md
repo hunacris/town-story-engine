@@ -9,20 +9,24 @@ below for you. This page is for when you're curious, or want to use your own Rob
 python make_video.py cast
 ```
 
+Their clothes are our own designs, drawn by code: change colours and patterns in `tools/house_style.py`, then run
+`python tools/house_style.py <name>` (this works without Roblox installed). Hair and hat shapes are still Roblox
+catalog items, in our own colours.
+
 ## Way 1: Mix and match (easiest, no account, works offline)
 
 Take a character and swap their shirt, pants, hair or skin with pieces from other characters:
 
 ```
-python new_character.py coach --like dad --shirt-from principal --hair-from gary --skin brown --height 1.15
+python new_character.py coach --like hank --shirt-from principal_stone --hair-from old_walt --skin brown --height 1.15
 ```
 
 | option | what it does |
 |---|---|
-| `--like ben` | start from Ben |
-| `--shirt-from mia` | wear Mia's shirt |
-| `--pants-from dad` | wear Dad's pants |
-| `--hair-from zoe` | Zoe's hair (and hats) |
+| `--like toby` | start from Toby |
+| `--shirt-from sunny` | wear Sunny's shirt |
+| `--pants-from hank` | wear Hank's pants |
+| `--hair-from poppy` | Poppy's hair (and hats) |
 | `--bald` | no hair or hat |
 | `--skin tan` | light, fair, tan, brown, dark, yellow (classic Roblox), green, blue, or a colour like `#E0AC86` |
 | `--height 1.15` | 1.0 = kid, 1.1-1.2 = grown-up |
@@ -38,7 +42,7 @@ Then see them: `python tools/cast_picture.py coach` (saves `cast_lineup.png`).
 If you have a Roblox shirt or pants template image (a .png, 585x559 pixels; you can draw your own):
 
 ```
-python new_character.py sam --like ben --shirt my_shirt.png --pants my_pants.png
+python new_character.py sam --like toby --shirt my_shirt.png --pants my_pants.png
 ```
 
 ## Way 3: Use any Roblox item (needs a free Roblox API key)
@@ -68,7 +72,7 @@ It must be a key on **your own** account (keys made for a group don't work for t
 **Use it:** the catalog id is the number in an item's web address: roblox.com/catalog/**6456894334**/Cool-Shirt
 
 ```
-python new_character.py sam --like ben --shirt 6456894334 --pants 6460587931 --hair 119537025570923
+python new_character.py sam --like toby --shirt 6456894334 --pants 6460587931 --hair 119537025570923
 python new_character.py sam --copy-user SomeRobloxName      # copies what that account is wearing
 ```
 

@@ -1,0 +1,57 @@
+{
+  "name": "coral",
+  "role": "influencer girl",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#EDBE98",
+    "torso": "#EDBE98",
+    "left_arm": "#EDBE98",
+    "right_arm": "#EDBE98",
+    "left_leg": "#EDBE98",
+    "right_leg": "#EDBE98"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    5645317235,
+    13395037201
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#FFF6F2",
+      "sleeves": "short",
+      "trim": "#FF7E87",
+      "neck": "v",
+      "pattern": [
+        {
+          "type": "diagonal",
+          "color": "#FF9FA0",
+          "at": -0.1,
+          "width": 0.16,
+          "on": "body"
+        },
+        {
+          "type": "diagonal",
+          "color": "#FFD0A8",
+          "at": -0.42,
+          "width": 0.1,
+          "on": "body"
+        }
+      ]
+    },
+    "bottom": {
+      "color": "#FF8E95",
+      "length": "skirt",
+      "socks": "#FFFFFF",
+      "sock_band": "#FF8E95",
+      "shoes": "#FFFFFF",
+      "sole": "#FF8E95"
+    }
+  },
+  "recolor": {
+    "5645317235": {
+      "tint": "#E9BE72"
+    }
+  }
+}
