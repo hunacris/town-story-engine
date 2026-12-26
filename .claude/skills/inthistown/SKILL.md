@@ -33,7 +33,7 @@ Below, `PY` is `~/.town-story/venv/bin/python` (or whichever Python passed the c
 ## 2. Script
 
 Write it with `town-story-scripts` (hook, second rule, ending, its checklist). Length: what they asked for; otherwise
-**1 minute, about 250 words**. Pick a short folder name (`nose_grows`) that is not already in
+**45 seconds, about 130 words** (ElevenLabs voices read about 2.8 words a second). Pick a short folder name (`nose_grows`) that is not already in
 `bounce/clips/`.
 
 Then **give them the script and stop**: the title, and the script alone in one code block so it is easy to copy (only the
