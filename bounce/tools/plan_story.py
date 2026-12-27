@@ -31,6 +31,7 @@ Verbs: walk run scurry carry (to [x,y], "stop": false keeps walking), fall (face
 drop (height: falls out of the sky, impact at "at"), sink (to/by, slam), pop (out of the floor), slide (dist, after a fall), backwards (dist, dur), get_up,
 help_up (target), jump (dx, dy, height), hop, pose (pose, face), look (turn, nod), nod, shock, wave (side),
 point (xy), face (face), turn (yaw), alive (until), hide, show, sfx (name, gain), hold (item), sit (on), stand,
+wear (item: foam/blanket/...), teleport_in / teleport_out (z), clap (until); "pre": true = done before the beat starts,
 lie, sleep (on: bed), eat (item, until), ride (to, until), give (to, item). See STORY_PIPELINE "Using the set".
 Actors with no actions in a beat stay alive (breathing). Shots: omitted -> automatic coverage (a cut every
 <= 2.2 s, size/angle variety, follow on walkers, a low kick shot on every fall, a punch on reactions).
@@ -509,7 +510,7 @@ def build_beat(plan, i):
     busy, falls, walkers, reactions = set(), [], [], []
     for d in b.get("do", []):
         verb = d["do"]
-        t = at(d.get("at", 0.0))
+        t = (-1.5 if verb in ("sit", "lie", "sleep") else -0.5) if d.get("pre") else at(d.get("at", 0.0))   # "pre": already done when the beat starts
         if verb == "sfx":
             S.effect(t, "sfx", name=d["name"], gain=d.get("gain", 0.8), dur=d.get("dur"))
             continue
@@ -645,7 +646,9 @@ def build_beat(plan, i):
             A.loop(a, t, at(d["until"]) if "until" in d else dur, kind=d.get("kind", "scrub"))
         elif verb == "sit":                          # {"on": "chair2" | "bench1" | "bed" | "swing1" | "floor", "h"}
             on = d.get("on", "floor")
-            if on == "floor":
+            if isinstance(on, dict):                 # any spot: {"x", "y", "yaw", "h"} (e.g. a toilet prop)
+                st_, on = dict(on), "spot"
+            elif on == "floor":
                 st_ = dict(h=0.0)
             else:
                 st_ = propinfo.seat(b.get("set", "baseplate"), on, S.props)
@@ -805,6 +808,35 @@ def build_beat(plan, i):
             S.effect(t, "sfx", name="whoosh", gain=0.7)
         elif verb == "float":                        # weightless in space: slow bob, tumble, loose limbs
             float_layer(a, d.get("seed", len(a.name)), d.get("amp", 1.0))
+        elif verb == "wear":                         # {"item": propinfo.WEAR name, "until"}
+            hold_item(a, d["item"], max(0.0, t), at(d["until"]) if "until" in d else dur)
+        elif verb in ("teleport_in", "teleport_out"):   # a cyan beam snaps on; the person is there / gone behind it
+            tv = t + 0.04 if verb == "teleport_in" else t + 0.06
+            if verb == "teleport_in":
+                a.visible = [(0.0, False), (tv, True)]
+            else:
+                a.show(tv, False)
+            px, py, pz = a.value("root.x", tv), a.value("root.y", tv), d.get("z", 0.0)
+            if not d.get("silent"):
+                b0 = max(0.0, t - 0.04)
+                S.props.append(dict(kind="lib", prop="beam", name="beam", said=False, pos=(px, py, pz), yaw=0, scale=1.0,
+                                    size=propinfo.size("beam"), vis=[[0.0, b0 <= 0.0]] + ([[b0, True]] if b0 > 0 else []) +
+                                    [[t + 0.32, False]],
+                                    path=[(b0, px, py, 0, pz, 0, 0.35), (t + 0.04, px, py, 20, pz, 0, 1.0),
+                                          (t + 0.12, px, py, 60, pz, 0, 0.9), (t + 0.32, px, py, 180, pz, 0, 0.05)]))
+                S.effect(t + 0.04, "sparkle", pos=(px, py, pz + 3.0), n=6, area=2.0)
+                S.effect(t + 0.04, "dust", pos=(px, py, pz), n=8, spread=2.6)
+                S.effect(max(0.0, t - 0.03), "sfx", name="whoosh", gain=0.7)
+                S.effect(t + 0.02, "sfx", name="ui_maximize" if verb == "teleport_in" else "ui_drop", gain=0.6)
+            reactions.append((t, a))
+        elif verb == "clap":                         # hands together in front of the chest, on and off
+            t_end = at(d["until"]) if "until" in d else dur
+            u = t
+            while u < t_end:
+                A.pose(a, u, {"arms.swing": (82, 82), "arms.raise": (12, 12)}, dur=0.09, face=d.get("face", "happy"), dip=False)
+                A.pose(a, u + 0.14, {"arms.swing": (82, 82), "arms.raise": (-24, -24)}, dur=0.09, dip=False)
+                S.effect(u + 0.2, "sfx", name="cloth", gain=0.7)
+                u += 0.3
         elif verb == "hide":
             a.show(t, False)
         elif verb == "vanish":                       # gone forever: poof of sparkles and the person disappears
@@ -832,7 +864,7 @@ def build_beat(plan, i):
             U.alive_layer(a, 0.0, dur)               # busy characters never freeze between actions
     # held reaction poses relax back to rest after ~1.6 s unless something else moves the arms first
     UPPER = ("pose", "point", "wave", "shock", "selfie", "photo", "hold", "eat", "give", "sit", "lie", "sleep",
-             "ride", "loop", "fall", "drop", "fall_back")
+             "ride", "clap", "loop", "fall", "drop", "fall_back")
     evs = [(at(d.get("at", 0.0)), d) for d in b.get("do", []) if d.get("do") in UPPER and "who" in d]
     for t_, d in evs:
         if d["do"] != "pose" or d.get("keep"):
