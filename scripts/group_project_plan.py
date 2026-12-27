@@ -100,7 +100,7 @@ beat("Then Maya's legs went flat.", CL, {"maya": [0, 1.0, 0]}, [F("maya", "worri
      [S(0, "maya", "medium", 6, punch="w4")], signs=[pc(1, "maya", 0)])
 # ---- the eruption
 beat("So Vince showed off.", CL, {"vince": [0, .6, 0]}, [PO("vince", "flex_r", .1, "smug"), PO("vince", "flex_l", "w2+0.1", "grin")], [S(0, "vince", "medium", -8, "ground", punch="w2")], props=[VOL], signs=[pc(98, "vince", 0)])
-beat("He poured in the whole bottle.", CL, {"vince": [-1.5, -6.3, 0]}, [D("vince", "hold", 0, item="vinegar", face="evil"), D("vince", "pose", 0, pose={"rarm.swing": 122, "rarm.raise": 0}, keep=True, pre=True), F("vince", "joy", "w4")], [S(0, "prop:volcano", "medium", -4, "shoulder"), S("w4-0.05", "prop:volcano", "medium", 6, "shoulder", punch="w5")],
+beat("He poured in the whole bottle.", CL, {"vince": [-1.5, -6.3, 0]}, [D("vince", "hold", 0, item="vinegar", face="evil"), D("vince", "pose", 0, pose={"rarm.swing": 122, "rarm.raise": 0}, keep=True, pre=True), F("vince", "joy", "w4")], [S(0, "prop:volcano", "medium", 16, "shoulder"), S("w4-0.05", "prop:volcano", "medium", 24, "shoulder", punch="w5")],
      props=[VOL, pr("pour_stream", 0, -3.5, 4.9, "pour", show=.15, scale=.5)], sfx=[["ui_drop", .2, .7], ["ui_drop", .6, .7], ["ui_drop", 1.0, .7]])
 SHAKE = [["w1+%.2f" % (i * .08), .16 * (-1) ** i, -3.4, 2.5 * (-1) ** i, .05 * (i % 2), 1.6 * (-1) ** (i // 2)] for i in range(18)]
 beat("The volcano shook.", CL, {"vince": [4.1, -.2, 20], "me": [-4.1, -.2, -20]}, [F("vince", "sus"), F("vince", "worried", "w2"), F("me", "shock"), PO("me", "cover", "w2", "terror")], [S(0, ["vince", "prop:volcano", "me"], "medium", 0), S("w2-0.05", "prop:volcano", "medium", 8, kick="w2")],

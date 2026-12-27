@@ -3151,7 +3151,7 @@
      "on": "prop:volcano",
      "size": "medium",
      "height": "shoulder",
-     "az": -4,
+     "az": 16,
      "world_az": true
     },
     {
@@ -3159,7 +3159,7 @@
      "on": "prop:volcano",
      "size": "medium",
      "height": "shoulder",
-     "az": 6,
+     "az": 24,
      "world_az": true,
      "punch": "w5"
     }
