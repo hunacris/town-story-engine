@@ -63,7 +63,7 @@ scene.render.resolution_percentage = 100
 scene.render.fps = data["fps"]
 scene.frame_start, scene.frame_end = 1, len(frames)
 if FR:
-    a, b = FR.split("-")
+    a, b = FR.split("-") if "-" in FR else (FR.split(",")[0], FR.split(",")[-1])       # "3,9,20" = just these frames
     scene.frame_start, scene.frame_end = int(a), int(b)
 ee = scene.eevee
 ee.taa_render_samples = SAMPLES
@@ -584,6 +584,43 @@ if dof_log:
     print("DOF (frame, framed h, px, f-stop):", dof_log[:: max(1, len(dof_log) // 8)])
 
 
+# missing limbs (plan verb "gone"): every kept length is a copy of the limb, cut off below, with a glowing edge
+STUMPS = {}
+
+
+def _stump(name, part, keep):
+    if (name, part, keep) not in STUMPS:
+        import bmesh
+        src = rigs[name]["parts"][part]
+        me = src.data.copy()
+        bm = bmesh.new()
+        bm.from_mesh(me)
+        zs = [v.co.z for v in bm.verts]
+        z = max(zs) - (max(zs) - min(zs)) * keep
+        r_ = bmesh.ops.bisect_plane(bm, geom=bm.verts[:] + bm.edges[:] + bm.faces[:], plane_co=(0, 0, z), plane_no=(0, 0, 1), clear_inner=True)
+        eds = [e for e in r_["geom_cut"] if isinstance(e, bmesh.types.BMEdge)]
+        n0 = len(me.materials)
+        me.materials.append(bsets.emit_mat("gone_edge", "#8ff5ff", 3.0))
+        for f_ in bmesh.ops.contextual_create(bm, geom=eds)["faces"]:
+            f_.material_index = n0
+        bm.to_mesh(me)
+        bm.free()
+        ob = src.copy()
+        ob.data = me
+        ob.animation_data_clear()
+        scene.collection.objects.link(ob)
+        ob.hide_render = True
+        STUMPS[(name, part, keep)] = ob
+    return STUMPS[(name, part, keep)]
+
+
+for fr in frames:
+    for n_, st_ in fr["actors"].items():
+        for p_, k_ in (st_.get("gone") or {}).items():
+            if k_ > 0.02:
+                _stump(n_, p_, k_)
+
+
 # visibility of children follows root via a handler (hide_render does not inherit)
 def _apply_frame(scn, *_):
     i = max(0, min(len(frames) - 1, scn.frame_current - 1))
@@ -597,6 +634,11 @@ def _apply_frame(scn, *_):
             show = vis and t0 <= t_now <= t1
             for o in objs:
                 o.hide_render = not show
+        for (n_, p_, k_), o in STUMPS.items():
+            if n_ == name:
+                o.hide_render = not (vis and (st.get("gone") or {}).get(p_) == k_)
+        for p_ in (st.get("gone") or {}):
+            rigs[name]["parts"][p_].hide_render = True
         if name in HOLES:
             root, objs = HOLES[name]
             depth = -st["loc"][2]
@@ -658,5 +700,12 @@ os.makedirs(outdir, exist_ok=True)
 scene.render.filepath = os.path.join(outdir, "")
 scene.render.use_file_extension = True
 print("LOOK", LOOK["name"], "quality", QUALITY, "dof", "auto" if DOF == 0 else DOF)
-bpy.ops.render.render(animation=True)
+if FR and "-" not in FR:
+    for f_ in FR.split(","):
+        scene.frame_set(int(f_))
+        _apply_frame(scene)
+        scene.render.filepath = os.path.join(outdir, "%04d" % int(f_))
+        bpy.ops.render.render(write_still=True)
+else:
+    bpy.ops.render.render(animation=True)
 print("RENDERED", scene.frame_start, scene.frame_end, "->", outdir)

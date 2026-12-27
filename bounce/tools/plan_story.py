@@ -933,6 +933,15 @@ def build_beat(plan, i):
                 S.effect(t, "sfx", name="ui_pop", gain=0.6)
                 S.effect(t, "sparkle", pos=(a.value("root.x", t), a.value("root.y", t) + 0.6, 2.0), n=4, area=1.6)
                 reactions.append((t, a))
+        elif verb == "gone":                         # limbs disappear: {"parts": ["Left Arm"], "keep": 0.6 = how much is left (0 = all gone)}
+            if not hasattr(a, "gone_keys"):
+                a.gone_keys = []
+            for p_ in d["parts"]:
+                a.gone_keys.append((t, p_, float(d.get("keep", 0.0)), at(d["until"]) if "until" in d else dur + 1))
+            if not d.get("pre"):
+                S.effect(t, "sparkle", pos=(a.value("root.x", t), a.value("root.y", t) + 0.6, 2.4 if "Arm" in d["parts"][0] else 1.0), n=4, area=1.8)
+                S.effect(t, "sfx", name="ui_drop", gain=0.7)
+                reactions.append((t, a))
         elif verb == "vanish":                       # gone forever: poof of sparkles and the person disappears
             a.show(t, False)
             S.effect(t, "sparkle", pos=(a.value("root.x", t), a.value("root.y", t), 2.5), n=6, area=1.6)

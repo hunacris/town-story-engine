@@ -1,0 +1,6603 @@
+{
+ "title": "New Year, New Me",
+ "cast": {
+  "me": "finn",
+  "nf": "finn_new",
+  "mom": "elena",
+  "dad": "hank",
+  "nana": "nana_bea",
+  "c1": "blaze",
+  "n1": "blaze",
+  "o1": "sunny",
+  "o2": "oscar",
+  "m1": "mayor_plum",
+  "nm": "mayor_plum",
+  "ps": "big_sal",
+  "ns": "big_sal",
+  "k1": "cody",
+  "k2": "toby"
+ },
+ "beats": [
+  {
+   "text": "In this town, if you say",
+   "set": "party",
+   "place": {
+    "c1": [
+     6.4,
+     3.4,
+     110
+    ],
+    "o1": [
+     -4.4,
+     -1.8,
+     -20
+    ],
+    "o2": [
+     4.4,
+     -1.8,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "c1",
+     "do": "wear",
+     "at": 0,
+     "item": "party_hat"
+    },
+    {
+     "who": "o1",
+     "do": "wear",
+     "at": 0,
+     "item": "party_hat"
+    },
+    {
+     "who": "o2",
+     "do": "wear",
+     "at": 0,
+     "item": "party_hat"
+    },
+    {
+     "who": "c1",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      0.6
+     ],
+     "stop": true
+    },
+    {
+     "who": "c1",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "o1",
+     "do": "hop",
+     "at": 0.1
+    },
+    {
+     "who": "o2",
+     "do": "hop",
+     "at": 0.3
+    },
+    {
+     "who": "o1",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "o2",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "c1",
+     "do": "turn",
+     "at": "w4",
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "c1",
+     "size": "medium",
+     "height": "chest",
+     "az": 62,
+     "world_az": true,
+     "follow": true
+    },
+    {
+     "at": "w4-0.05",
+     "on": [
+      "c1",
+      "o1",
+      "o2"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "\"new year, new me,\"",
+   "set": "party",
+   "place": {
+    "c1": [
+     0,
+     0.6,
+     0
+    ],
+    "o1": [
+     -4.4,
+     -1.8,
+     -20
+    ],
+    "o2": [
+     4.4,
+     -1.8,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "c1",
+     "do": "wear",
+     "at": 0,
+     "item": "party_hat"
+    },
+    {
+     "who": "o1",
+     "do": "wear",
+     "at": 0,
+     "item": "party_hat"
+    },
+    {
+     "who": "o2",
+     "do": "wear",
+     "at": 0,
+     "item": "party_hat"
+    },
+    {
+     "who": "c1",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "c1",
+     "do": "hop",
+     "at": "w2"
+    },
+    {
+     "who": "o1",
+     "do": "face",
+     "at": "w1",
+     "face": "terror"
+    },
+    {
+     "who": "o2",
+     "do": "face",
+     "at": "w1",
+     "face": "terror"
+    },
+    {
+     "who": "o1",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "o2",
+     "do": "shock",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "c1",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.05,
+     "amount": 0.35
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "NEW YEAR",
+     "show": 0,
+     "color": "#facc15",
+     "sfx": "ding",
+     "z": 8.6,
+     "size": 0.62,
+     "over": "c1"
+    },
+    {
+     "text": "NEW ME!",
+     "show": "w2",
+     "color": "#facc15",
+     "sfx": "ding",
+     "z": 7.4,
+     "size": 0.62,
+     "over": "c1"
+    }
+   ]
+  },
+  {
+   "text": "he shows up.",
+   "set": "party",
+   "place": {
+    "c1": [
+     2.6,
+     0.6,
+     40
+    ],
+    "n1": [
+     -2.4,
+     0.8,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "c1",
+     "do": "wear",
+     "at": 0,
+     "item": "party_hat"
+    },
+    {
+     "who": "n1",
+     "do": "wear",
+     "at": 0,
+     "item": "abs_blue"
+    },
+    {
+     "who": "n1",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "n1",
+     "do": "unturkey",
+     "at": 0.04
+    },
+    {
+     "who": "n1",
+     "do": "zmove",
+     "at": 0.04,
+     "from": 2.4,
+     "to": 0,
+     "dur": 0.2
+    },
+    {
+     "who": "n1",
+     "do": "pose",
+     "at": 0.3,
+     "pose": "hips",
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "c1",
+     "do": "shock",
+     "at": 0.15
+    },
+    {
+     "who": "c1",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "c1",
+      "n1"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.12
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "poof_cloud",
+     "name": "poof",
+     "pos": [
+      -2.4,
+      -1.8,
+      0.2
+     ],
+     "yaw": 0,
+     "show": 0.04,
+     "hide": 0.45999999999999996,
+     "path": [
+      [
+       0.04,
+       -2.4,
+       -1.8,
+       0,
+       0.2,
+       0,
+       0.8
+      ],
+      [
+       0.11000000000000001,
+       -2.4,
+       -1.8,
+       20,
+       0.3,
+       0,
+       1.4
+      ],
+      [
+       0.24000000000000002,
+       -2.4,
+       -1.8,
+       40,
+       1.0,
+       0,
+       1.15
+      ],
+      [
+       0.45999999999999996,
+       -2.4,
+       -1.8,
+       70,
+       2.4,
+       0,
+       0.05
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0.1,
+     0.9
+    ],
+    [
+     "sparkle",
+     0.1,
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "And he takes your life.",
+   "set": "party",
+   "place": {
+    "c1": [
+     2.6,
+     0.6,
+     40
+    ],
+    "n1": [
+     -2.4,
+     0.8,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "c1",
+     "do": "wear",
+     "at": 0,
+     "item": "party_hat"
+    },
+    {
+     "who": "n1",
+     "do": "wear",
+     "at": 0,
+     "item": "abs_blue"
+    },
+    {
+     "who": "n1",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "n1",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "n1",
+     "do": "pose",
+     "at": 0.02,
+     "pose": "point",
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "c1",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "c1",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "arms.swing": [
+       75,
+       75
+      ],
+      "arms.raise": [
+       25,
+       25
+      ]
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "c1",
+     "do": "gone",
+     "at": "w1",
+     "parts": [
+      "Left Arm",
+      "Right Arm"
+     ],
+     "keep": 0.4
+    },
+    {
+     "who": "c1",
+     "do": "gone",
+     "at": "w2",
+     "parts": [
+      "Left Leg",
+      "Right Leg"
+     ]
+    },
+    {
+     "who": "c1",
+     "do": "vanish",
+     "at": "w4+0.25"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "c1",
+      "n1"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w2",
+     "amount": 0.1
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "pixels",
+     "name": "pixels",
+     "pos": [
+      2.6,
+      1.6,
+      2.6
+     ],
+     "yaw": 0,
+     "show": "w1",
+     "path": [
+      [
+       "w1",
+       2.6,
+       1.6,
+       0,
+       2.2,
+       0,
+       0.5
+      ],
+      [
+       "w4+0.6",
+       2.6,
+       1.6,
+       90,
+       6.5,
+       0,
+       1.6
+      ]
+     ]
+    },
+    {
+     "prop": "poof_cloud",
+     "name": "poof",
+     "pos": [
+      2.6,
+      -2.0,
+      0.2
+     ],
+     "yaw": 0,
+     "show": "w4+0.22",
+     "hide": "w4+0.22+0.42",
+     "path": [
+      [
+       "w4+0.22",
+       2.6,
+       -2.0,
+       0,
+       0.2,
+       0,
+       0.6400000000000001
+      ],
+      [
+       "w4+0.22+0.07",
+       2.6,
+       -2.0,
+       20,
+       0.3,
+       0,
+       1.1199999999999999
+      ],
+      [
+       "w4+0.22+0.20",
+       2.6,
+       -2.0,
+       40,
+       1.0,
+       0,
+       0.9199999999999999
+      ],
+      [
+       "w4+0.22+0.42",
+       2.6,
+       -2.0,
+       70,
+       2.4,
+       0,
+       0.05
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Forever.",
+   "set": "party",
+   "place": {
+    "n1": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "n1",
+     "do": "wear",
+     "at": 0,
+     "item": "abs_blue"
+    },
+    {
+     "who": "n1",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "n1",
+     "do": "wear",
+     "at": 0,
+     "item": "party_hat"
+    },
+    {
+     "who": "n1",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "arms.swing": [
+       0,
+       0
+      ],
+      "arms.raise": [
+       118,
+       118
+      ],
+      "torso.pitch": -6
+     },
+     "keep": true,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "n1",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.06
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.05,
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "The mayor said it.",
+   "set": "school_front",
+   "place": {
+    "m1": [
+     0,
+     -1.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "m1",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "m1",
+     "size": "medium",
+     "height": "chest",
+     "az": 6,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "props": [
+    {
+     "prop": "podium",
+     "name": "podium",
+     "pos": [
+      0,
+      0.7,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "NEW YEAR, NEW ME!",
+     "show": 0.1,
+     "color": "#facc15",
+     "sfx": "ding",
+     "z": 7.0,
+     "size": 0.34,
+     "over": "m1"
+    }
+   ]
+  },
+  {
+   "text": "The new mayor has abs.",
+   "set": "school_front",
+   "place": {
+    "nm": [
+     0,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nm",
+     "do": "wear",
+     "at": 0,
+     "item": "abs_purple"
+    },
+    {
+     "who": "nm",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "nm",
+     "do": "unturkey",
+     "at": 0.02
+    },
+    {
+     "who": "nm",
+     "do": "zmove",
+     "at": 0.02,
+     "from": 2.4,
+     "to": 0,
+     "dur": 0.2
+    },
+    {
+     "who": "nm",
+     "do": "pose",
+     "at": 0.3,
+     "pose": {
+      "arms.swing": [
+       -14,
+       -14
+      ],
+      "arms.raise": [
+       34,
+       34
+      ],
+      "torso.pitch": -10
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "nm",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "arms.swing": [
+       0,
+       0
+      ],
+      "arms.raise": [
+       118,
+       118
+      ],
+      "torso.pitch": -6
+     },
+     "keep": true,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nm",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.2
+    },
+    {
+     "at": "w4-0.05",
+     "on": "prop:absbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 6,
+     "world_az": true,
+     "kick": "w4",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "props": [
+    {
+     "prop": "poof_cloud",
+     "name": "poof",
+     "pos": [
+      0,
+      -2.2,
+      0.2
+     ],
+     "yaw": 0,
+     "show": 0.02,
+     "hide": 0.44,
+     "path": [
+      [
+       0.02,
+       0,
+       -2.2,
+       0,
+       0.2,
+       0,
+       0.8
+      ],
+      [
+       0.09000000000000001,
+       0,
+       -2.2,
+       20,
+       0.3,
+       0,
+       1.4
+      ],
+      [
+       0.22,
+       0,
+       -2.2,
+       40,
+       1.0,
+       0,
+       1.15
+      ],
+      [
+       0.44,
+       0,
+       -2.2,
+       70,
+       2.4,
+       0,
+       0.05
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "absbox",
+     "pos": [
+      0,
+      0.6,
+      1.8
+     ],
+     "size": [
+      2.6,
+      1.2,
+      2.8
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0.1,
+     0.9
+    ],
+    [
+     "sparkle",
+     0.1,
+     0.5
+    ],
+    [
+     "metal_heavy",
+     "w4",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Nobody's seen the old one.",
+   "set": "school_front",
+   "place": {
+    "k1": [
+     3.6,
+     0.6,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "k1",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "k1",
+     "do": "look",
+     "at": "w1",
+     "turn": -30
+    },
+    {
+     "who": "k1",
+     "do": "pose",
+     "at": "w3",
+     "pose": "shrug",
+     "keep": true,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "k1",
+      "prop:missing"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "props": [
+    {
+     "prop": "missing_board",
+     "name": "missing",
+     "pos": [
+      -1.6,
+      -1.2,
+      0
+     ],
+     "yaw": -6
+    }
+   ]
+  },
+  {
+   "text": "The pizza guy said it.",
+   "set": "driveway",
+   "place": {
+    "ps": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ps",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_box",
+     "face": "joy",
+     "pre": true
+    },
+    {
+     "who": "ps",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "ps",
+     "do": "hop",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ps",
+     "size": "medium",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "signs": [
+    {
+     "text": "NEW ME!",
+     "show": 0.2,
+     "color": "#facc15",
+     "sfx": "ding",
+     "z": 6.9,
+     "size": 0.5,
+     "over": "ps"
+    }
+   ]
+  },
+  {
+   "text": "Now he only delivers salad.",
+   "set": "driveway",
+   "place": {
+    "ns": [
+     -2.6,
+     0.6,
+     -30
+    ],
+    "k2": [
+     2.8,
+     0.8,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "ns",
+     "do": "wear",
+     "at": 0,
+     "item": "abs_cream"
+    },
+    {
+     "who": "ns",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "ns",
+     "do": "hold",
+     "at": 0,
+     "item": "salad_box",
+     "face": "grin",
+     "pre": true
+    },
+    {
+     "who": "ns",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "k2",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "k2",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "k2",
+     "do": "pose",
+     "at": "w4",
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "sob"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ns",
+      "k2"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4-0.1",
+     "on": [
+      "prop:salad",
+      "k2"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": -10,
+     "world_az": true,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "props": [
+    {
+     "prop": "salad_big",
+     "name": "salad",
+     "pos": [
+      0.2,
+      2.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ]
+  },
+  {
+   "text": "But if the new you gives up",
+   "set": "bedroom",
+   "place": {
+    "n1": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "n1",
+     "do": "wear",
+     "at": 0,
+     "item": "abs_blue"
+    },
+    {
+     "who": "n1",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "n1",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "n1",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "torso.pitch": 24,
+      "head.nod": 12,
+      "arms.swing": [
+       18,
+       18
+      ]
+     },
+     "keep": true,
+     "face": "pain"
+    },
+    {
+     "who": "n1",
+     "do": "fall_back",
+     "at": "w5",
+     "face": "dizzy"
+    },
+    {
+     "who": "n1",
+     "do": "face",
+     "at": "w5",
+     "face": "dizzy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "n1",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true
+    },
+    {
+     "at": "w5-0.15",
+     "on": "n1",
+     "size": "wide",
+     "height": "high",
+     "az": 40,
+     "world_az": true,
+     "kick": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "RULE 2",
+     "show": 0.05,
+     "color": "#facc15",
+     "sfx": "ding",
+     "z": 6.4,
+     "hide": "w5-0.15",
+     "size": 0.75,
+     "over": "n1"
+    }
+   ]
+  },
+  {
+   "text": "before January fourth, he's gone.",
+   "set": "bedroom",
+   "place": {
+    "n1": [
+     3.4,
+     0.6,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "n1",
+     "do": "wear",
+     "at": 0,
+     "item": "abs_blue"
+    },
+    {
+     "who": "n1",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "n1",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "n1",
+     "do": "look",
+     "at": "w1",
+     "turn": -30
+    },
+    {
+     "who": "n1",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "n1",
+     "do": "face",
+     "at": "w3",
+     "face": "terror"
+    },
+    {
+     "who": "n1",
+     "do": "gone",
+     "at": "w3",
+     "parts": [
+      "Left Arm",
+      "Right Arm"
+     ],
+     "keep": 0.4
+    },
+    {
+     "who": "n1",
+     "do": "vanish",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "n1",
+      "prop:calendar"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2",
+     "amount": 0.12
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "calendar_4",
+     "name": "calendar",
+     "pos": [
+      -2.2,
+      -0.8,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "poof_cloud",
+     "name": "poof",
+     "pos": [
+      3.4,
+      -2.0,
+      0.2
+     ],
+     "yaw": 0,
+     "show": "w4-0.03",
+     "hide": "w4-0.03+0.42",
+     "path": [
+      [
+       "w4-0.03",
+       3.4,
+       -2.0,
+       0,
+       0.2,
+       0,
+       0.8
+      ],
+      [
+       "w4-0.03+0.07",
+       3.4,
+       -2.0,
+       20,
+       0.3,
+       0,
+       1.4
+      ],
+      [
+       "w4-0.03+0.20",
+       3.4,
+       -2.0,
+       40,
+       1.0,
+       0,
+       1.15
+      ],
+      [
+       "w4-0.03+0.42",
+       3.4,
+       -2.0,
+       70,
+       2.4,
+       0,
+       0.05
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w4",
+     0.9
+    ],
+    [
+     "sparkle",
+     "w4",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "I'm Finn.",
+   "set": "kitchen",
+   "place": {
+    "me": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wave",
+     "at": 0.02,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "room_eve"
+  },
+  {
+   "text": "At midnight, I had a pizza in each hand.",
+   "set": "kitchen",
+   "place": {
+    "me": [
+     0,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "pizza_r"
+    },
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "pizza_l"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       88,
+       88
+      ],
+      "arms.raise": [
+       26,
+       26
+      ]
+     },
+     "keep": true,
+     "face": "joy",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w5",
+     "turn": 28
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w7",
+     "turn": -28
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "high",
+     "az": -6,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "me",
+     "size": "medium",
+     "height": "high",
+     "az": 14,
+     "world_az": true,
+     "punch": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "12:00",
+     "show": 0.05,
+     "color": "#2ee6da",
+     "sfx": "ding",
+     "z": 7.0,
+     "size": 0.7,
+     "over": "me"
+    }
+   ],
+   "not_shown": {
+    "pizza": "one in each hand"
+   },
+   "look": "room_eve"
+  },
+  {
+   "text": "\"New year, new me!\"",
+   "set": "kitchen",
+   "place": {
+    "me": [
+     0,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "pizza_r"
+    },
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "pizza_l"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "arms.swing": [
+       112,
+       112
+      ],
+      "arms.raise": [
+       30,
+       30
+      ],
+      "torso.pitch": -6
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "hop",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "NEW YEAR, NEW ME!",
+     "show": 0.1,
+     "color": "#facc15",
+     "sfx": "ding",
+     "z": 7.4,
+     "size": 0.36,
+     "over": "me"
+    }
+   ],
+   "look": "room_eve"
+  },
+  {
+   "text": "Ding dong.",
+   "set": "kitchen",
+   "place": {
+    "me": [
+     0,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "pizza_r"
+    },
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "pizza_l"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       88,
+       88
+      ],
+      "arms.raise": [
+       26,
+       26
+      ]
+     },
+     "keep": true,
+     "face": "joy",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0.1,
+     "turn": 30
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w1",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "close",
+     "height": "chest",
+     "az": 6,
+     "world_az": true,
+     "punch": 0.05
+    },
+    {
+     "at": "w1+0.15",
+     "on": "prop:doorway",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.05,
+      -9.8,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.18
+    }
+   ],
+   "frames": [
+    {
+     "name": "doorway",
+     "pos": [
+      6.1,
+      -9.8,
+      0
+     ],
+     "size": [
+      5.0,
+      1,
+      7.2
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0,
+     1.0
+    ],
+    [
+     "ding",
+     "w1",
+     1.0
+    ],
+    [
+     "ding",
+     "w1+0.25",
+     0.7
+    ]
+   ],
+   "look": "room_eve"
+  },
+  {
+   "text": "It was me.",
+   "set": "kitchen",
+   "place": {
+    "nf": [
+     6.1,
+     -12.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "abs_teal"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "nf",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "keep": true,
+     "face": "smug",
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "nf",
+     "do": "walk",
+     "at": 0.45,
+     "to": [
+      6.1,
+      -8.8
+     ],
+     "stop": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:doorway",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.2,
+     "amount": 0.45
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.05,
+      -9.8,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.18,
+     "path": [
+      [
+       0,
+       4.05,
+       -9.8,
+       0,
+       0,
+       0,
+       1.18
+      ],
+      [
+       0.08,
+       4.05,
+       -9.8,
+       0,
+       0,
+       0,
+       1.18
+      ],
+      [
+       0.24,
+       4.05,
+       -9.8,
+       122,
+       0,
+       0,
+       1.18
+      ],
+      [
+       0.36,
+       4.05,
+       -9.8,
+       104,
+       0,
+       0,
+       1.18
+      ],
+      [
+       0.5,
+       4.05,
+       -9.8,
+       110,
+       0,
+       0,
+       1.18
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "doorway",
+     "pos": [
+      6.1,
+      -9.8,
+      0
+     ],
+     "size": [
+      5.0,
+      1,
+      7.2
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "punch",
+     0.1,
+     0.9
+    ],
+    [
+     "wood_knock",
+     0.15,
+     0.9
+    ],
+    [
+     "rise",
+     0.2,
+     0.6
+    ]
+   ],
+   "look": "room_eve"
+  },
+  {
+   "text": "With abs.",
+   "set": "kitchen",
+   "place": {
+    "nf": [
+     6.0,
+     -6.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "abs_teal"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "nf",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       -14,
+       -14
+      ],
+      "arms.raise": [
+       34,
+       34
+      ],
+      "torso.pitch": -10
+     },
+     "keep": true,
+     "face": "smug",
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "nf",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "arms.swing": [
+       0,
+       0
+      ],
+      "arms.raise": [
+       118,
+       118
+      ],
+      "torso.pitch": -6
+     },
+     "keep": true,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nf",
+     "size": "medium",
+     "height": "ground",
+     "az": -6,
+     "world_az": true
+    },
+    {
+     "at": "w1-0.05",
+     "on": "prop:absbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 4,
+     "world_az": true,
+     "kick": "w1",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.05,
+      -9.8,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.18,
+     "path": [
+      [
+       0,
+       4.05,
+       -9.8,
+       110,
+       0,
+       0,
+       1.18
+      ],
+      [
+       1,
+       4.05,
+       -9.8,
+       110,
+       0,
+       0,
+       1.18
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "absbox",
+     "pos": [
+      6.0,
+      -5.9,
+      1.8
+     ],
+     "size": [
+      2.6,
+      1.2,
+      2.8
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w1",
+     1.0
+    ],
+    [
+     "metal_heavy",
+     "w1",
+     0.5
+    ]
+   ],
+   "look": "room_eve"
+  },
+  {
+   "text": "\"Hi, Finn. I drink water.\"",
+   "set": "kitchen",
+   "place": {
+    "nf": [
+     -2.6,
+     0.4,
+     -14
+    ],
+    "me": [
+     3.0,
+     0.6,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "abs_teal"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "pizza_r"
+    },
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "pizza_l"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       88,
+       88
+      ],
+      "arms.raise": [
+       26,
+       26
+      ]
+     },
+     "keep": true,
+     "face": "shock",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "nf",
+     "do": "wave",
+     "at": 0.02,
+     "side": "l",
+     "face": "happy"
+    },
+    {
+     "who": "nf",
+     "do": "hold",
+     "at": "w2",
+     "item": "water_jug",
+     "face": "grin"
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": "w2",
+     "face": "grin"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w4",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nf",
+      "me"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w2+0.1",
+     "on": "nf",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "ME",
+     "show": 0.05,
+     "color": "#ff9a3c",
+     "sfx": "ding",
+     "z": 6.2,
+     "size": 0.5,
+     "hide": "w2+0.1",
+     "over": "me"
+    },
+    {
+     "text": "ALSO ME",
+     "show": 0.05,
+     "color": "#2ee6da",
+     "sfx": "ding",
+     "z": 6.6,
+     "size": 0.45,
+     "hide": "w2+0.1",
+     "over": "nf"
+    }
+   ],
+   "not_shown": {
+    "drink": "he holds up his giant water bottle"
+   },
+   "look": "room_eve"
+  },
+  {
+   "text": "At five a.m.,",
+   "set": "bedroom",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:clock",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.1,
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "clock_5am",
+     "name": "clock",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0,
+     1.0
+    ],
+    [
+     "ding",
+     0.3,
+     1.0
+    ],
+    [
+     "ding",
+     0.6,
+     1.0
+    ]
+   ],
+   "look": "room_night"
+  },
+  {
+   "text": "he made my bed.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     -8.6,
+     -5.6,
+     0
+    ],
+    "nf": [
+     -3.4,
+     -3.6,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": -8.6,
+      "y": -6.2,
+      "yaw": -14,
+      "h": 2.6
+     },
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "abs_teal"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "nf",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       150,
+       150
+      ]
+     },
+     "keep": true,
+     "face": "joy",
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "arms.swing": [
+       62,
+       62
+      ],
+      "torso.pitch": 16
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "nf"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {},
+   "props": [
+    {
+     "prop": "bed_cover",
+     "name": "cover",
+     "pos": [
+      -8.6,
+      -1.6,
+      2.75
+     ],
+     "yaw": 0,
+     "show": "w1-0.05",
+     "path": [
+      [
+       0,
+       -8.6,
+       -1.0,
+       0,
+       7.5,
+       12
+      ],
+      [
+       "w1",
+       -8.6,
+       -1.0,
+       0,
+       7.0,
+       8
+      ],
+      [
+       "w2+0.1",
+       -8.6,
+       -1.6,
+       0,
+       2.75,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "cloth",
+     "w1",
+     1.0
+    ],
+    [
+     "whoosh",
+     "w1",
+     0.7
+    ]
+   ],
+   "look": "room_night"
+  },
+  {
+   "text": "I was still in it.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     -8.6,
+     -5.6,
+     0
+    ],
+    "nf": [
+     -3.0,
+     -2.4,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": -8.6,
+      "y": -6.2,
+      "yaw": -14,
+      "h": 2.6
+     },
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "abs_teal"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w1",
+     "face": "blank"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w3",
+     "face": "terror"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w3",
+     "turn": -20
+    },
+    {
+     "who": "nf",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "keep": true,
+     "face": "smug",
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "high",
+     "az": -8,
+     "world_az": true,
+     "punch": "w2"
+    },
+    {
+     "at": "w3-0.02",
+     "on": [
+      "me",
+      "nf"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "bed_cover",
+     "name": "cover",
+     "pos": [
+      -8.6,
+      -2.6,
+      3.5
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "room_night"
+  },
+  {
+   "text": "He did my homework. For March.",
+   "set": "bedroom",
+   "place": {
+    "nf": [
+     -2.6,
+     0.4,
+     -10
+    ],
+    "me": [
+     4.8,
+     -2.4,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "abs_teal"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "nf",
+     "do": "hold",
+     "at": 0,
+     "item": "marker",
+     "face": "grin",
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "nf",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "arms.swing": [
+       0,
+       0
+      ],
+      "arms.raise": [
+       118,
+       118
+      ],
+      "torso.pitch": -6
+     },
+     "keep": true,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nf",
+     "size": "medium",
+     "height": "chest",
+     "az": -8,
+     "world_az": true
+    },
+    {
+     "at": "w3-0.05",
+     "on": [
+      "nf",
+      "prop:homework",
+      "me"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "homework_tower",
+     "name": "homework",
+     "pos": [
+      1.2,
+      -0.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ]
+  },
+  {
+   "text": "He called Nana.",
+   "set": "bedroom",
+   "place": {
+    "nf": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "abs_teal"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "nf",
+     "do": "hold",
+     "at": 0,
+     "item": "phone",
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 134,
+      "rarm.raise": -13,
+      "rarm.twist": 12,
+      "head.tilt": -6
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nf",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Just to talk.",
+   "set": "dining_room",
+   "place": {
+    "nana": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nana",
+     "do": "hold",
+     "at": 0,
+     "item": "phone",
+     "pre": true
+    },
+    {
+     "who": "nana",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 134,
+      "rarm.raise": -13,
+      "rarm.twist": 12,
+      "head.tilt": -6
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "nana",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "nana",
+     "do": "face",
+     "at": "w1",
+     "face": "love"
+    },
+    {
+     "who": "nana",
+     "do": "face",
+     "at": "w2+0.2",
+     "face": "teary"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nana",
+     "size": "medium",
+     "height": "chest",
+     "az": -6,
+     "world_az": true,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Mom cried.",
+   "set": "kitchen",
+   "place": {
+    "mom": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "hands_on_face",
+     "keep": true,
+     "face": "sob"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 6,
+     "world_az": true,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"I finally have a son.\"",
+   "set": "kitchen",
+   "place": {
+    "mom": [
+     1.7,
+     0.6,
+     60
+    ],
+    "nf": [
+     -1.7,
+     0.6,
+     -60
+    ],
+    "me": [
+     6.6,
+     -2.4,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "abs_teal"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "mom",
+     "do": "hug",
+     "at": 0.1,
+     "to": "nf",
+     "until": 9.0,
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w2",
+     "face": "love"
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": "w2",
+     "face": "smug"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w4",
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "nf"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": [
+      "nf",
+      "mom",
+      "me"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Mom. I'm right here.\"",
+   "set": "kitchen",
+   "place": {
+    "me": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "arms.swing": [
+       60,
+       60
+      ],
+      "arms.raise": [
+       44,
+       44
+      ]
+     },
+     "keep": true,
+     "face": "sob"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": -8,
+     "world_az": true,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Dad looked at me. \"Who's that?\"",
+   "set": "kitchen",
+   "place": {
+    "dad": [
+     -2.8,
+     0.6,
+     -30
+    ],
+    "me": [
+     2.8,
+     0.6,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "hold",
+     "at": 0,
+     "item": "mug",
+     "face": "neutral",
+     "pre": true
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "at": "w1",
+     "turn": -12
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": "w1",
+     "face": "sus"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "me",
+     "do": "wave",
+     "at": 0.3,
+     "face": "worried"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": "w4",
+     "face": "blank"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "shock",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dad",
+      "me"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4-0.05",
+     "on": "dad",
+     "size": "close",
+     "height": "chest",
+     "az": -8,
+     "world_az": true,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "By January third,",
+   "set": "bedroom",
+   "place": {
+    "nf": [
+     2.8,
+     0.2,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "abs_teal"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "nf",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "arms.swing": [
+       0,
+       0
+      ],
+      "arms.raise": [
+       118,
+       118
+      ],
+      "torso.pitch": -6
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nf",
+      "prop:calendar"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.06,
+     "amount": 0.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "calendar_3",
+     "name": "calendar",
+     "pos": [
+      -2.8,
+      -0.8,
+      0
+     ],
+     "yaw": 0
+    }
+   ]
+  },
+  {
+   "text": "he had my room.",
+   "set": "bedroom",
+   "place": {
+    "nf": [
+     4.2,
+     0.4,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "abs_teal"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "nf",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "keep": true,
+     "face": "smug",
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "nf",
+     "do": "nod",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nf",
+      "prop:board"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.25
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "room_board",
+     "name": "board",
+     "pos": [
+      -1.4,
+      -2.2,
+      0
+     ],
+     "yaw": 0
+    }
+   ]
+  },
+  {
+   "text": "I lived in the garage.",
+   "set": "garage",
+   "place": {
+    "me": [
+     0,
+     1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 1.0,
+      "yaw": 0,
+      "h": 0.9
+     },
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "blanket"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w1",
+     "turn": 30
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w4",
+     "face": "sob"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "prop:homebox"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w4",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "home_box",
+     "name": "homebox",
+     "pos": [
+      0,
+      1.8,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "metal_heavy",
+     0,
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "One hour left.",
+   "set": "garage",
+   "place": {
+    "me": [
+     3.8,
+     -0.2,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0.1,
+     "turn": -30
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w2",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "prop:timer"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "timer_60",
+     "name": "timer",
+     "pos": [
+      -1.6,
+      0.6,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     0,
+     0.6
+    ],
+    [
+     "wood_knock",
+     0.5,
+     0.6
+    ],
+    [
+     "wood_knock",
+     1.0,
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "My hands started to disappear.",
+   "set": "garage",
+   "place": {
+    "me": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       78,
+       78
+      ],
+      "arms.raise": [
+       22,
+       22
+      ],
+      "head.nod": 8
+     },
+     "keep": true,
+     "face": "worried",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "gone",
+     "at": "w2",
+     "parts": [
+      "Left Arm"
+     ],
+     "keep": 0.55
+    },
+    {
+     "who": "me",
+     "do": "gone",
+     "at": "w3",
+     "parts": [
+      "Right Arm"
+     ],
+     "keep": 0.55,
+     "until": "w4"
+    },
+    {
+     "who": "me",
+     "do": "gone",
+     "at": "w4+0.25",
+     "parts": [
+      "Right Arm"
+     ],
+     "keep": 0.75,
+     "until": "w4+0.6"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w4",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "high",
+     "az": 14,
+     "world_az": true
+    },
+    {
+     "at": "w3+0.1",
+     "on": "me",
+     "size": "medium",
+     "height": "high",
+     "az": -12,
+     "world_az": true,
+     "kick": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "pixels",
+     "name": "pixels",
+     "pos": [
+      1.6,
+      2.4,
+      3.0
+     ],
+     "yaw": 0,
+     "show": "w2",
+     "path": [
+      [
+       "w2",
+       1.5,
+       2.6,
+       0,
+       3.0,
+       0,
+       0.3
+      ],
+      [
+       "w4+0.8",
+       1.7,
+       2.8,
+       80,
+       6.4,
+       0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "not_shown": {
+    "hands": "they fade away"
+   }
+  },
+  {
+   "text": "So I brought him pizza.",
+   "set": "bedroom",
+   "place": {
+    "nf": [
+     -2.7,
+     0.4,
+     -30
+    ],
+    "me": [
+     2.9,
+     0.6,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "abs_teal"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "me",
+     "do": "gone",
+     "at": 0,
+     "parts": [
+      "Left Arm"
+     ],
+     "keep": 0.55,
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_box",
+     "face": "evil",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "nf",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "keep": true,
+     "face": "sus",
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "nf"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He ate the box.",
+   "set": "bedroom",
+   "place": {
+    "nf": [
+     -2.7,
+     0.4,
+     -30
+    ],
+    "me": [
+     2.9,
+     0.6,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "abs_teal"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "me",
+     "do": "gone",
+     "at": 0,
+     "parts": [
+      "Left Arm"
+     ],
+     "keep": 0.55,
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "eat",
+     "at": 0,
+     "item": "box_bitten"
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "torso.pitch": -8,
+      "head.nod": -4
+     },
+     "keep": true,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nf",
+     "size": "medium",
+     "height": "chest",
+     "az": -14,
+     "world_az": true
+    },
+    {
+     "at": "w3-0.05",
+     "on": [
+      "me",
+      "nf"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "hit_soft_light",
+     0.15,
+     0.9
+    ],
+    [
+     "hit_soft_light",
+     0.5,
+     0.9
+    ],
+    [
+     "hit_soft_light",
+     0.85,
+     0.9
+    ]
+   ],
+   "not_shown": {
+    "box": "he is eating it"
+   }
+  },
+  {
+   "text": "For the fiber.",
+   "set": "bedroom",
+   "place": {
+    "nf": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "abs_teal"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "nf",
+     "do": "hold",
+     "at": 0,
+     "item": "box_bitten",
+     "face": "grin",
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "nod",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nf",
+     "size": "medium",
+     "height": "chest",
+     "az": 14,
+     "world_az": true,
+     "amount": 0.5,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "FIBER",
+     "show": "w2",
+     "color": "#7ddc5a",
+     "sfx": "ding",
+     "z": 6.7,
+     "size": 0.6,
+     "over": "nf"
+    }
+   ]
+  },
+  {
+   "text": "Ten minutes left.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     3.8,
+     -0.2,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "gone",
+     "at": 0,
+     "parts": [
+      "Left Arm"
+     ],
+     "keep": 0.55,
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0.1,
+     "turn": -30
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "rarm.swing": 160,
+      "rarm.raise": 14
+     },
+     "keep": true,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "prop:timer"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "timer_10",
+     "name": "timer",
+     "pos": [
+      -1.6,
+      0.6,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     0,
+     0.7
+    ],
+    [
+     "wood_knock",
+     0.4,
+     0.7
+    ],
+    [
+     "wood_knock",
+     0.8,
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "My legs were gone.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "gone",
+     "at": 0,
+     "parts": [
+      "Left Arm"
+     ],
+     "keep": 0.55,
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "gone",
+     "at": "w1-0.1",
+     "parts": [
+      "Left Leg",
+      "Right Leg"
+     ]
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w1",
+     "nod": 24
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w3",
+     "face": "scream"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w3",
+     "nod": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w1",
+     "amount": 0.15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "pixels",
+     "name": "pixels",
+     "pos": [
+      0,
+      1.6,
+      0.8
+     ],
+     "yaw": 0,
+     "show": "w1-0.1",
+     "path": [
+      [
+       "w1-0.1",
+       0,
+       1.8,
+       0,
+       0.4,
+       0,
+       0.6
+      ],
+      [
+       "w3+0.5",
+       0,
+       1.8,
+       90,
+       4.5,
+       0,
+       1.5
+      ]
+     ]
+    }
+   ],
+   "not_shown": {
+    "legs": "they are gone"
+   }
+  },
+  {
+   "text": "\"Goodbye, old me,\" he said.",
+   "set": "bedroom",
+   "place": {
+    "nf": [
+     -2.7,
+     0.4,
+     -30
+    ],
+    "me": [
+     2.9,
+     0.6,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "abs_teal"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "me",
+     "do": "gone",
+     "at": 0,
+     "parts": [
+      "Left Arm"
+     ],
+     "keep": 0.55,
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "gone",
+     "at": 0,
+     "parts": [
+      "Left Leg",
+      "Right Leg"
+     ],
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "wave",
+     "at": 0.02,
+     "face": "smug"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": 20
+     },
+     "keep": true,
+     "face": "sob"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nf",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    },
+    {
+     "at": "w2",
+     "on": [
+      "nf",
+      "me"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then he yawned.",
+   "set": "bedroom",
+   "place": {
+    "nf": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "abs_teal"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": "w2-0.1",
+     "face": "yawn"
+    },
+    {
+     "who": "nf",
+     "do": "pose",
+     "at": "w2-0.1",
+     "pose": {
+      "rarm.swing": 128,
+      "rarm.raise": -26,
+      "head.nod": -16,
+      "torso.pitch": -8
+     },
+     "keep": true,
+     "face": "yawn"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nf",
+     "size": "close",
+     "height": "chest",
+     "az": 8,
+     "world_az": true,
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w2",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Wait.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "gone",
+     "at": 0,
+     "parts": [
+      "Left Arm"
+     ],
+     "keep": 0.55,
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "gone",
+     "at": 0,
+     "parts": [
+      "Left Leg",
+      "Right Leg"
+     ],
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "close",
+     "height": "chest",
+     "az": -6,
+     "world_az": true,
+     "punch": 0.06
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "!",
+     "show": 0.05,
+     "color": "#facc15",
+     "sfx": "ding",
+     "z": 6.3,
+     "size": 0.8,
+     "over": "me"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_scratch",
+     0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "He'd been up since five.",
+   "set": "driveway",
+   "place": {
+    "nf": [
+     7.5,
+     0.8,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "abs_teal"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "nf",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -9,
+      0.8
+     ],
+     "stop": false
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nf",
+     "size": "medium",
+     "height": "chest",
+     "az": 62,
+     "world_az": true,
+     "follow": true,
+     "amount": 0.06
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "signs": [
+    {
+     "text": "5:00 AM",
+     "show": 0.05,
+     "color": "#5cff8a",
+     "sfx": "ding",
+     "z": 6.8,
+     "size": 0.5,
+     "follow": true,
+     "over": "nf"
+    }
+   ]
+  },
+  {
+   "text": "Every day.",
+   "set": "bedroom",
+   "place": {
+    "nf": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "abs_teal"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": 0,
+     "face": "yawn"
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": "w1",
+     "face": "sus"
+    },
+    {
+     "who": "nf",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "torso.pitch": 16,
+      "arms.swing": [
+       12,
+       12
+      ],
+      "head.nod": 14,
+      "head.tilt": 10
+     },
+     "keep": true,
+     "face": "yawn",
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "torso.pitch": 20,
+      "head.nod": 20,
+      "head.tilt": -12
+     },
+     "keep": true,
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nf",
+     "size": "close",
+     "height": "chest",
+     "az": 6,
+     "world_az": true,
+     "amount": 0.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So I got the blanket.",
+   "set": "garage",
+   "place": {
+    "me": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "gone",
+     "at": 0,
+     "parts": [
+      "Left Arm"
+     ],
+     "keep": 0.55,
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "gone",
+     "at": 0,
+     "parts": [
+      "Left Leg",
+      "Right Leg"
+     ],
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "at": "w2-0.1",
+     "item": "blanket_fold",
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "high",
+     "az": -8,
+     "world_az": true,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w4",
+     0.9
+    ]
+   ],
+   "not_shown": {
+    "blanket": "in his hand"
+   }
+  },
+  {
+   "text": "Straight from the dryer.",
+   "set": "garage",
+   "place": {
+    "me": [
+     3.2,
+     0.4,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "gone",
+     "at": 0,
+     "parts": [
+      "Left Arm"
+     ],
+     "keep": 0.55,
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "gone",
+     "at": 0,
+     "parts": [
+      "Left Leg",
+      "Right Leg"
+     ],
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "at": 0,
+     "item": "blanket_fold",
+     "face": "love",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "prop:dryer"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "dryer",
+     "name": "dryer",
+     "pos": [
+      -2.2,
+      -1.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w3",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "\"Just sit down. Five minutes.\"",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     3.2,
+     1.2,
+     40
+    ],
+    "nf": [
+     -2.8,
+     0.8,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "gone",
+     "at": 0,
+     "parts": [
+      "Left Arm"
+     ],
+     "keep": 0.55,
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "gone",
+     "at": 0,
+     "parts": [
+      "Left Leg",
+      "Right Leg"
+     ],
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "abs_teal"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "at": 0,
+     "item": "blanket_fold",
+     "face": "happy",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w3",
+     "face": "evil"
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": "w3",
+     "face": "worried"
+    },
+    {
+     "who": "nf",
+     "do": "look",
+     "at": "w1",
+     "turn": 30
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "nf"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3-0.05",
+     "on": "nf",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "sofa",
+     "name": "sofa",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "not_shown": {
+    "sit": "he is being asked to"
+   }
+  },
+  {
+   "text": "\"Five minutes,\" he said.",
+   "set": "bedroom",
+   "place": {
+    "nf": [
+     0,
+     -3.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "blanket_wrap"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "nf",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -3.2,
+      "yaw": 0,
+      "h": 1.7
+     },
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "nf",
+     "do": "look",
+     "at": 0.1,
+     "turn": 20
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nf",
+     "size": "medium",
+     "height": "high",
+     "az": 6,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "sofa",
+     "name": "sofa",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ]
+  },
+  {
+   "text": "\"Then push-ups.\"",
+   "set": "bedroom",
+   "place": {
+    "nf": [
+     0,
+     -3.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "blanket_wrap"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "nf",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -3.2,
+      "yaw": 0,
+      "h": 1.7
+     },
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": "w1+0.25",
+     "face": "yawn"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nf",
+     "size": "close",
+     "height": "chest",
+     "az": -8,
+     "world_az": true,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "sofa",
+     "name": "sofa",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "zZ",
+     "show": "w1+0.3",
+     "color": "#3b9dff",
+     "sfx": "ui_drop",
+     "z": 6.7,
+     "dx": -1.3,
+     "size": 0.6,
+     "over": "nf"
+    }
+   ],
+   "not_shown": {
+    "push-ups": "he never does them"
+   }
+  },
+  {
+   "text": "I pressed play.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "gone",
+     "at": 0,
+     "parts": [
+      "Left Arm"
+     ],
+     "keep": 0.55,
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "gone",
+     "at": 0,
+     "parts": [
+      "Left Leg",
+      "Right Leg"
+     ],
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "at": 0,
+     "item": "remote",
+     "face": "evil",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "high",
+     "az": -12,
+     "world_az": true
+    },
+    {
+     "at": "w2-0.08",
+     "on": "prop:tv",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "tv_play",
+     "name": "tv",
+     "pos": [
+      0,
+      -5.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_toggle",
+     "w2",
+     1.0
+    ]
+   ],
+   "look": "room_night"
+  },
+  {
+   "text": "One episode.",
+   "set": "bedroom",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:tv",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.05
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "tv_ep1",
+     "name": "tv",
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "room_night"
+  },
+  {
+   "text": "Two episodes.",
+   "set": "bedroom",
+   "place": {
+    "nf": [
+     2.3,
+     -3.2,
+     0
+    ],
+    "me": [
+     -2.3,
+     -3.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "gone",
+     "at": 0,
+     "parts": [
+      "Left Leg",
+      "Right Leg"
+     ],
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "gone",
+     "at": 0,
+     "parts": [
+      "Left Arm"
+     ],
+     "keep": 0.55,
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "blanket_wrap"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "blanket_wrap"
+    },
+    {
+     "who": "nf",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 2.3,
+      "y": -3.2,
+      "yaw": 0,
+      "h": 1.7
+     },
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": -2.3,
+      "y": -3.2,
+      "yaw": 0,
+      "h": 1.7
+     },
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       48,
+       48
+      ],
+      "arms.raise": [
+       -6,
+       -6
+      ]
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       48,
+       48
+      ],
+      "arms.raise": [
+       -6,
+       -6
+      ]
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": "w1",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nf",
+      "me"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "sofa",
+     "name": "sofa",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "EPISODE 2",
+     "show": 0.05,
+     "color": "#facc15",
+     "sfx": "ding",
+     "size": 0.5,
+     "pos": [
+      0,
+      -3.4,
+      7.6
+     ]
+    }
+   ],
+   "look": "room_night"
+  },
+  {
+   "text": "Six.",
+   "set": "bedroom",
+   "place": {
+    "nf": [
+     2.3,
+     -3.2,
+     0
+    ],
+    "me": [
+     -2.3,
+     -3.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "gone",
+     "at": 0,
+     "parts": [
+      "Left Leg",
+      "Right Leg"
+     ],
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "gone",
+     "at": 0,
+     "parts": [
+      "Left Arm"
+     ],
+     "keep": 0.55,
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "blanket_wrap"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "blanket_wrap"
+    },
+    {
+     "who": "nf",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 2.3,
+      "y": -3.2,
+      "yaw": 0,
+      "h": 1.7
+     },
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": -2.3,
+      "y": -3.2,
+      "yaw": 0,
+      "h": 1.7
+     },
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       48,
+       48
+      ],
+      "arms.raise": [
+       -6,
+       -6
+      ]
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       48,
+       48
+      ],
+      "arms.raise": [
+       -6,
+       -6
+      ]
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "nf",
+     "do": "look",
+     "at": 0,
+     "nod": -6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nf",
+     "size": "close",
+     "height": "chest",
+     "az": -6,
+     "world_az": true,
+     "kick": 0.05
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "sofa",
+     "name": "sofa",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "EPISODE 6",
+     "show": 0,
+     "color": "#facc15",
+     "sfx": "ding",
+     "z": 6.4,
+     "size": 0.3,
+     "over": "nf"
+    }
+   ],
+   "look": "room_night"
+  },
+  {
+   "text": "The TV asked, \"Are you still watching?\"",
+   "set": "bedroom",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:tv",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2
+    },
+    {
+     "at": "w3-0.05",
+     "on": "prop:tv",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "tv_ask",
+     "name": "tv",
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w3",
+     1.0
+    ]
+   ],
+   "look": "room_night"
+  },
+  {
+   "text": "He looked at the door.",
+   "set": "bedroom",
+   "place": {
+    "nf": [
+     2.3,
+     -3.2,
+     0
+    ],
+    "me": [
+     -2.3,
+     -3.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "gone",
+     "at": 0,
+     "parts": [
+      "Left Leg",
+      "Right Leg"
+     ],
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "gone",
+     "at": 0,
+     "parts": [
+      "Left Arm"
+     ],
+     "keep": 0.55,
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "blanket_wrap"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "blanket_wrap"
+    },
+    {
+     "who": "nf",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 2.3,
+      "y": -3.2,
+      "yaw": 0,
+      "h": 1.7
+     },
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": -2.3,
+      "y": -3.2,
+      "yaw": 0,
+      "h": 1.7
+     },
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       48,
+       48
+      ],
+      "arms.raise": [
+       -6,
+       -6
+      ]
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       48,
+       48
+      ],
+      "arms.raise": [
+       -6,
+       -6
+      ]
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "nf",
+     "do": "look",
+     "at": "w1",
+     "turn": 38
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": "w4",
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "prop:door",
+      "nf",
+      "me"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.12
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "sofa",
+     "name": "sofa",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "doorway",
+     "name": "door",
+     "pos": [
+      7.4,
+      -5.8,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "room_night"
+  },
+  {
+   "text": "He looked at the blanket.",
+   "set": "bedroom",
+   "place": {
+    "nf": [
+     2.3,
+     -3.2,
+     0
+    ],
+    "me": [
+     -2.3,
+     -3.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "gone",
+     "at": 0,
+     "parts": [
+      "Left Leg",
+      "Right Leg"
+     ],
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "gone",
+     "at": 0,
+     "parts": [
+      "Left Arm"
+     ],
+     "keep": 0.55,
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "blanket_wrap"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "blanket_wrap"
+    },
+    {
+     "who": "nf",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 2.3,
+      "y": -3.2,
+      "yaw": 0,
+      "h": 1.7
+     },
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": -2.3,
+      "y": -3.2,
+      "yaw": 0,
+      "h": 1.7
+     },
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       48,
+       48
+      ],
+      "arms.raise": [
+       -6,
+       -6
+      ]
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       48,
+       48
+      ],
+      "arms.raise": [
+       -6,
+       -6
+      ]
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "nf",
+     "do": "look",
+     "at": "w1",
+     "turn": 0,
+     "nod": 22
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": "w4",
+     "face": "love"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nf",
+     "size": "medium",
+     "height": "high",
+     "az": -6,
+     "world_az": true,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "sofa",
+     "name": "sofa",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "not_shown": {
+    "blanket": "wrapped round him"
+   },
+   "look": "room_night"
+  },
+  {
+   "text": "\"...Yes.\"",
+   "set": "bedroom",
+   "place": {
+    "nf": [
+     2.3,
+     -3.2,
+     0
+    ],
+    "me": [
+     -2.3,
+     -3.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "gone",
+     "at": 0,
+     "parts": [
+      "Left Leg",
+      "Right Leg"
+     ],
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "gone",
+     "at": 0,
+     "parts": [
+      "Left Arm"
+     ],
+     "keep": 0.55,
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "blanket_wrap"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "blanket_wrap"
+    },
+    {
+     "who": "nf",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 2.3,
+      "y": -3.2,
+      "yaw": 0,
+      "h": 1.7
+     },
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": -2.3,
+      "y": -3.2,
+      "yaw": 0,
+      "h": 1.7
+     },
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       48,
+       48
+      ],
+      "arms.raise": [
+       -6,
+       -6
+      ]
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       48,
+       48
+      ],
+      "arms.raise": [
+       -6,
+       -6
+      ]
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nf",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "sofa",
+     "name": "sofa",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "room_night"
+  },
+  {
+   "text": "Poof.",
+   "set": "bedroom",
+   "place": {
+    "nf": [
+     2.3,
+     -3.2,
+     0
+    ],
+    "me": [
+     -2.3,
+     -3.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "gone",
+     "at": 0,
+     "parts": [
+      "Left Leg",
+      "Right Leg"
+     ],
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "gone",
+     "at": 0,
+     "parts": [
+      "Left Arm"
+     ],
+     "keep": 0.55,
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "blanket_wrap"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "blanket_wrap"
+    },
+    {
+     "who": "nf",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 2.3,
+      "y": -3.2,
+      "yaw": 0,
+      "h": 1.7
+     },
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": -2.3,
+      "y": -3.2,
+      "yaw": 0,
+      "h": 1.7
+     },
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       48,
+       48
+      ],
+      "arms.raise": [
+       -6,
+       -6
+      ]
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       48,
+       48
+      ],
+      "arms.raise": [
+       -6,
+       -6
+      ]
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "nf",
+     "do": "vanish",
+     "at": 0.06
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:both",
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.1
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "both",
+     "pos": [
+      0,
+      -3.0,
+      1.2
+     ],
+     "size": [
+      8.6,
+      2.0,
+      5.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "sofa",
+     "name": "sofa",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "poof_cloud",
+     "name": "poof",
+     "pos": [
+      2.3,
+      -3.0,
+      0.2
+     ],
+     "yaw": 0,
+     "show": 0.03,
+     "hide": 0.44999999999999996,
+     "path": [
+      [
+       0.03,
+       2.3,
+       -3.0,
+       0,
+       0.2,
+       0,
+       0.8800000000000001
+      ],
+      [
+       0.1,
+       2.3,
+       -3.0,
+       20,
+       0.3,
+       0,
+       1.54
+      ],
+      [
+       0.23,
+       2.3,
+       -3.0,
+       40,
+       1.0,
+       0,
+       1.265
+      ],
+      [
+       0.44999999999999996,
+       2.3,
+       -3.0,
+       70,
+       2.4,
+       0,
+       0.05
+      ]
+     ]
+    },
+    {
+     "prop": "water_jug",
+     "name": "jug",
+     "pos": [
+      2.3,
+      -3.0,
+      1.7
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0.05,
+     0.9
+    ],
+    [
+     "sparkle",
+     0.05,
+     0.5
+    ]
+   ],
+   "look": "room_night"
+  },
+  {
+   "text": "I got my room back.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "hop",
+     "at": "w2"
+    },
+    {
+     "who": "me",
+     "do": "hop",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "wide",
+     "height": "chest",
+     "az": 8,
+     "world_az": true,
+     "punch": "w4",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "Mom cried again.",
+   "set": "bedroom",
+   "place": {
+    "mom": [
+     2.9,
+     0.6,
+     30
+    ],
+    "me": [
+     -2.6,
+     0.8,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hands_on_face",
+     "keep": true,
+     "face": "sob"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "keep": true,
+     "face": "happy",
+     "pre": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "me"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Different crying.",
+   "set": "bedroom",
+   "place": {
+    "mom": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "arms.swing": [
+       100,
+       100
+      ],
+      "arms.raise": [
+       34,
+       34
+      ],
+      "head.nod": -14
+     },
+     "keep": true,
+     "face": "sob"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Don't worry, Mom,\" I said.",
+   "set": "bedroom",
+   "place": {
+    "mom": [
+     2.9,
+     0.6,
+     30
+    ],
+    "me": [
+     -2.6,
+     0.8,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice",
+     "face": "happy",
+     "pre": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "me"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"I'll change.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice",
+     "face": "grin",
+     "pre": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": -8,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "New week, new...\"",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice",
+     "face": "joy",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w2+0.2",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "close",
+     "height": "chest",
+     "az": 6,
+     "world_az": true,
+     "amount": 0.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "NEW WEEK",
+     "show": 0,
+     "color": "#facc15",
+     "sfx": "ding",
+     "z": 6.3,
+     "size": 0.36,
+     "over": "me"
+    }
+   ]
+  },
+  {
+   "text": "Ding dong.",
+   "set": "kitchen",
+   "place": {
+    "nf": [
+     6.1,
+     -12.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "abs_teal"
+    },
+    {
+     "who": "nf",
+     "do": "wear",
+     "at": 0,
+     "item": "headband"
+    },
+    {
+     "who": "nf",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       0,
+       0
+      ],
+      "arms.raise": [
+       118,
+       118
+      ],
+      "torso.pitch": -6
+     },
+     "keep": true,
+     "face": "grin",
+     "pre": true
+    },
+    {
+     "who": "nf",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:doorway",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.4,
+     "amount": 0.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.05,
+      -9.8,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.18,
+     "path": [
+      [
+       0,
+       4.05,
+       -9.8,
+       0,
+       0,
+       0,
+       1.18
+      ],
+      [
+       0.36,
+       4.05,
+       -9.8,
+       0,
+       0,
+       0,
+       1.18
+      ],
+      [
+       0.5,
+       4.05,
+       -9.8,
+       122,
+       0,
+       0,
+       1.18
+      ],
+      [
+       0.62,
+       4.05,
+       -9.8,
+       110,
+       0,
+       0,
+       1.18
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "doorway",
+     "pos": [
+      6.1,
+      -9.8,
+      0
+     ],
+     "size": [
+      5.0,
+      1,
+      7.2
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0,
+     1.0
+    ],
+    [
+     "ding",
+     "w1",
+     1.0
+    ],
+    [
+     "punch",
+     0.4,
+     0.8
+    ]
+   ],
+   "look": "room_eve"
+  }
+ ]
+}

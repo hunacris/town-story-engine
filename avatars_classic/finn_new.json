@@ -1,0 +1,43 @@
+{
+  "name": "finn_new",
+  "role": "new year, new Finn",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#C68A5E",
+    "torso": "#C68A5E",
+    "left_arm": "#C68A5E",
+    "right_arm": "#C68A5E",
+    "left_leg": "#C68A5E",
+    "right_leg": "#C68A5E"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    139952763739095
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#17B8B0",
+      "sleeves": "short",
+      "neck": "crew",
+      "trim": "#FFFFFF",
+      "sleeve_color": "#0E8F8A"
+    },
+    "bottom": {
+      "color": "#20242E",
+      "length": "shorts",
+      "stripe": "#17B8B0",
+      "socks": "#FFFFFF",
+      "sock_top": -0.3,
+      "sock_band": "#17B8B0",
+      "shoes": "#FFFFFF",
+      "sole": "#17B8B0"
+    }
+  },
+  "recolor": {
+    "139952763739095": {
+      "tint": "#3A2A22"
+    }
+  }
+}

@@ -56,13 +56,13 @@ def build(rng, lk):
         for z in (3.8, 6.2):
             B.box((-X + 3.7, -6.3, z), (.25, .25, 1.5), steel)
         B.box((-X + .1, 1.5, 6.2), (.2, 6.0, 4.6), trim)
-        B.box((-X + .2, 1.5, 6.2), (.2, 5.4, 4.0), emit_mat("ki_sky", "#bfe6ff", 1.5))
+        B.box((-X + .2, 1.5, 6.2), (.2, 5.4, 4.0), emit_mat("ki_sky", "#1b2a6b" if lk.get("eve") else "#bfe6ff", 1.0 if lk.get("eve") else 1.5))
         return []
     _walls("ki", X, Y, H, "#ffe3a8", "#ffd07a", back, left, hole=(4.0, 8.2, -.1, 7.0))
     B = Batch("ki_out")                                                  # outside the door: a path and a hedge
     B.box((6.1, -20, .02), (4.4, 19, .1), mat("ki_path", "#cfc7b8", .9))
     B.box((0, -34, 2.5), (90, 3, 5.0), mat("ki_hedge", "#4c9a45", .95))
-    B.box((0, -60, 14), (160, 1, 34), emit_mat("ki_skyout", "#a9d9ff", 1.0))
+    B.box((0, -60, 14), (160, 1, 34), emit_mat("ki_skyout", "#1a2460" if lk.get("eve") else "#a9d9ff", 1.0))
     B.build()
     S.point((6.1, -12.5, 6.6), "#fff1d0", 500.0, .8)
     K.area_light((0, 1.0, H - .4), (9.0, 8.0), 720.0, "#fff0d8", shadow=True, square=True)

@@ -50,13 +50,13 @@ def main():
             for t in (c0 + min(0.15, (c1 - c0) / 3), c1 - 0.1):
                 frames.add(max(1, min(last, int(t * FPS) + 1)))
         rows.append((i, sorted(frames)))
-        jobs += [(d, f) for f in sorted(frames)]
+        jobs.append((d, sorted(frames)))
 
     def draw(job):
         d, f = job
         r = subprocess.run([blender, "-b", "--python", os.path.join(B, "render", "blender_render.py"), "--",
                             os.path.join(d, "bake.json"), os.path.join(d, "f"), "--res", "%dx%d" % (W, H),
-                            "--samples", "4", "--blur", "0.0", "--dof", "0", "--frames", "%d-%d" % (f, f)],
+                            "--samples", "4", "--blur", "0.0", "--dof", "0", "--frames", ",".join(map(str, f))],
                            capture_output=True, text=True)
         if "RENDERED" not in r.stdout:
             print(r.stdout[-1500:], r.stderr[-1500:])
@@ -75,7 +75,7 @@ def main():
             pen.text((c * W + 4, r * H + 1), "beat %d  %.2fs" % (i, (f - 1) / FPS), fill="white")
     path = os.path.join(out, "sheet.jpg")
     sheet.save(path, quality=85)
-    print("%d pictures -> %s" % (len(jobs), path))
+    print("%d pictures -> %s" % (sum(len(fs) for _, fs in rows), path))
 
 
 if __name__ == "__main__":

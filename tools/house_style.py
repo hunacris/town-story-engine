@@ -228,6 +228,10 @@ OUTFITS = {
         top=dict(color="#A9C6E8", trim="#4A6C9B", inner="#FFFFFF", pocket="#8FB0D8", pattern=pat("flowers", "#FFFFFF", size=.34)),
         bottom=dict(color="#4A6C9B", length="longskirt", socks="#F3DFC0", shoes="#D9607A"),
         hair={112754742554681: ("elena", dict(tint="#E9E6EC")), 82104552249669: ("mr_pickett", None)}),
+    "finn_new": dict(                                          # "New Year, New Me": the gym version (abs are worn: abs_teal)
+        top=dict(color="#17B8B0", sleeves="short", neck="crew", trim="#FFFFFF", sleeve_color="#0E8F8A"),
+        bottom=dict(color="#20242E", length="shorts", stripe="#17B8B0", socks="#FFFFFF", sock_top=-.3, sock_band="#17B8B0",
+                    shoes="#FFFFFF", sole="#17B8B0")),
     # Christmas
     "st_nick": dict(
         top=dict(color="#B9202B", fur="#FFFDF7", neck="fur", belt="#23472F", buttons="#23472F", gloves="#23472F"),

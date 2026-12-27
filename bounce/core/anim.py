@@ -684,6 +684,12 @@ class Scene:
                             else:
                                 break
                         fr["actors"][a.name][key_] = round(g, 4)
+                if getattr(a, "gone_keys", None):                     # missing limbs (plan_story gone): part -> how much is left
+                    g_ = {}
+                    for (t0, part_, keep_, t1_) in a.gone_keys:
+                        if t0 <= t < t1_:
+                            g_[part_] = min(keep_, g_.get(part_, 1.0))
+                    fr["actors"][a.name]["gone"] = g_
                 if getattr(a, "bug_keys", None):                      # cooties stage 0..3 (plan_story bug/cure)
                     g = 0.0
                     for (t0, val, dur) in sorted(a.bug_keys):

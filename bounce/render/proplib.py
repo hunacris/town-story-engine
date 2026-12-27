@@ -2072,6 +2072,244 @@ def car(k):
         k.box((.15, .5, .4), (3.0, y, 1.45), "#fff3b0", emit=1.5)
 
 
+# ------------------------------------------------------------------ "New Year, New Me" kit (2026-12-27)
+
+def _abs(c, hi):
+    def fn(k):
+        """Worn on the torso (origin = its centre): chest and a six-pack pushing through the shirt."""
+        for x in (-.46, .46):
+            k.box((.86, .3, .62), (x, .52, .56), hi, rough=.35, bevel=.14)
+            for i in range(3):
+                k.box((.56, .26, .34), (x * .68, .52, .03 - i * .39), hi, rough=.35, bevel=.12)
+        k.box((.05, .04, 1.2), (0, .505, -.35), c, bevel=0)
+    return fn
+
+
+abs_teal, abs_purple = _abs("#0b7d78", "#3fe0d6"), _abs("#2b1540", "#8d4fc4")
+abs_cream, abs_blue = _abs("#b99b62", "#ffffff"), _abs("#123a80", "#5a97ff")
+
+
+def headband(k):
+    k.cyl(.68, .3, (0, 0, .3), "#ffffff", rough=.9, sides=28)
+    k.cyl(.7, .1, (0, 0, .3), "#ff3d6e", rough=.9, sides=28)
+
+
+def _pizza(k):
+    """Worn on an arm: a whole pizza flat on the hand when the arm points forward (arm +y = up)."""
+    k.cyl(1.3, .16, (0, .62, -1.9), "#d97706", rot=(90, 0, 0), sides=30, bevel=.06)
+    k.cyl(1.12, .06, (0, .72, -1.9), "#ffc04a", rot=(90, 0, 0), sides=30)
+    for i in range(9):
+        a = 2 * math.pi * i / 6
+        r = .75 if i < 6 else .3
+        k.cyl(.17, .05, (r * math.cos(a), .77, -1.9 + r * math.sin(a)), "#c0261c", rot=(90, 0, 0), sides=14, bevel=0)
+
+
+def pizza_r(k):
+    _pizza(k)
+
+
+def pizza_l(k):
+    _pizza(k)
+
+
+def blanket_wrap(k):
+    """Worn on the torso of someone sitting: a fluffy blanket up to the chin and over the lap."""
+    c, e = "#ff9a3c", "#fff0d6"
+    k.box((3.5, 1.7, 2.1), (0, .1, -.05), c, rough=.98, bevel=.3)
+    k.box((3.5, 3.0, .9), (0, 1.25, -1.0), c, rough=.98, bevel=.3)
+    k.box((3.5, .5, 2.2), (0, 2.65, -1.75), c, rough=.98, bevel=.2)
+    k.box((3.6, 1.8, .32), (0, .1, .98), e, rough=.98, bevel=.14)
+    for x in (-1.1, 0, 1.1):
+        k.box((.22, 1.74, 2.0), (x, .12, -.05), e, rough=.98, bevel=.05)
+        k.box((.22, 3.02, .94), (x, 1.26, -1.0), e, rough=.98, bevel=.05)
+        k.box((.22, .54, 2.1), (x, 2.66, -1.75), e, rough=.98, bevel=.05)
+
+
+def _both(k, t, y, z, size, color, emit=.2):
+    import sets_school
+    for yy, rz in ((y, 180), (-y, 0)):
+        o = sets_school.text(t, (0, yy, z), size, color, rot=(math.radians(90), 0, math.radians(rz)), extrude=.02, emit=emit)
+        o.parent = k.root
+
+
+def water_jug(k):
+    """A gym bottle nearly as big as his torso."""
+    k.cyl(.52, 1.8, (0, 0, .9), "#8fdcff", rough=.08, emit=.25)
+    k.cyl(.54, .7, (0, 0, .85), "#ffffff", rough=.4)
+    k.cyl(.3, .3, (0, 0, 1.95), "#17b8b0", rough=.3)
+    k.cyl(.12, .4, (.05, 0, 2.2), "#17b8b0", rough=.3)
+    _both(k, "H2O", .56, .85, .42, "#1670c9")
+
+
+def blanket_fold(k):
+    """Held flat: a warm folded blanket, steam coming off it."""
+    for i in range(3):
+        k.box((2.6 - i * .06, 2.0, .36), (0, 0, .2 + i * .36), "#ff9a3c" if i % 2 == 0 else "#ffb469", rough=.98, bevel=.15)
+    k.box((.3, 2.04, 1.12), (0, 0, .56), "#fff0d6", rough=.98, bevel=.05)
+    for x in (-.8, 0, .8):
+        for j in range(3):
+            k.sphere(.17 - j * .035, (x + .14 * (-1) ** j, 0, 1.5 + j * .42), "#ffffff", emit=.7)
+
+
+def box_bitten(k):
+    """A pizza box held like a sandwich, a big bite out of the top corner."""
+    c, d = "#e0ad74", "#b98550"
+    k.box((2.5, .36, 1.5), (0, 0, .75), c, rough=.85, bevel=.03)
+    k.box((1.3, .36, 1.0), (.6, 0, 1.98), c, rough=.85, bevel=.03)
+    for x, z in ((-.1, 1.62), (-.1, 2.0), (-.45, 1.5), (-.8, 1.5), (-1.15, 1.5)):
+        k.cyl(.2, .37, (x, 0, z), d, rot=(90, 0, 0), sides=14, bevel=0)
+    _both(k, "PIZZA", .19, .8, .62, "#d62828")
+
+
+def _leaves(k, z, R, n, seed):
+    r = random.Random(seed)
+    for i in range(n):
+        a, q = r.uniform(0, 6.28), R * math.sqrt(r.random())
+        k.sphere(r.uniform(.28, .5) * R, (q * math.cos(a), q * math.sin(a), z + r.uniform(0, .3) * R), r.choice(("#5cc24a", "#3f9b3a", "#8ada5c")),
+                 scale=(1, .8, .45), rough=.7)
+    for i in range(4):
+        a = i * 1.57 + .4
+        k.sphere(.2 * R, (.6 * R * math.cos(a), .6 * R * math.sin(a), z + .42 * R), "#ff4b3a", rough=.15)
+
+
+def salad_box(k):
+    """A pizza box, lid up. Inside: salad."""
+    k.box((2.6, 2.6, .3), (0, 0, .15), "#d4a373", rough=.8)
+    k.box((2.6, .08, 2.4), (0, -1.3, 1.3), "#d4a373", rot=(-15, 0, 0), rough=.8)
+    _leaves(k, .5, 1.05, 16, 3)
+
+
+def salad_big(k):
+    k.cyl(1.5, 1.9, (0, 0, .95), "#fff8ec", r2=2.3, sides=30, rough=.25)
+    _leaves(k, 1.9, 1.9, 26, 5)
+
+
+def homework_tower(k):
+    """Every page until March, done."""
+    r = random.Random(4)
+    for i in range(14):
+        k.box((2.3, 2.9, .34), (r.uniform(-.2, .2), r.uniform(-.2, .2), .2 + i * .36), ("#ffffff", "#dbe9ff", "#fff3c4")[i % 3], rot=(0, 0, r.uniform(-9, 9)), rough=.8, bevel=.02)
+    k.box((2.5, .16, 1.9), (0, 1.6, 2.7), "#ffffff", bevel=.03)
+    _txt(k, "MARCH", (0, 1.72, 3.05), .66, "#e01b24")
+    _txt(k, "DONE", (0, 1.72, 2.35), .66, "#1f9d55")
+
+
+def _calendar(day, c):
+    def fn(k):
+        """A giant tear-off calendar page (front +y)."""
+        k.box((5.2, .35, 6.0), (0, 0, 3.0), "#ffffff", bevel=.08)
+        k.box((5.3, .4, 1.5), (0, 0, 5.4), c, bevel=.08)
+        _txt(k, "JANUARY", (0, .24, 5.35), .95, "#ffffff", emit=.4)
+        _txt(k, day, (0, .22, 2.4), 4.0, "#1d1d2b")
+        for x in (-1.6, 1.6):
+            k.torus(.3, .08, (x, 0, 6.15), "#8b93a3", rot=(0, 90, 0))
+    return fn
+
+
+calendar_3, calendar_4 = _calendar("3", "#ff8a1f"), _calendar("4", "#e01b24")
+
+
+def missing_board(k):
+    """MISSING: the old mayor."""
+    for x in (-2.0, 2.0):
+        k.box((.3, .3, 8.0), (x, -.2, 4.0), "#8a5a33")
+    k.box((5.4, .3, 6.6), (0, 0, 5.0), "#fff6dd", bevel=.05)
+    _txt(k, "MISSING", (0, .2, 7.55), 1.12, "#e01b24")
+    k.pic(3.7, 3.7, (0, .18, 4.95), "pfp_mayor.png", glow=.9)
+    _txt(k, "NO ABS", (0, .2, 2.4), .95, "#1d1d2b")
+
+
+def room_board(k):
+    _board(k, [("NEW FINN'S", 1.2, "#8ff5ee"), ("ROOM", 1.3, "#ffffff"), ("(old Finn: no)", .85, "#ff9d9d")])
+
+
+clock_5am, timer_60, timer_10 = _clock("5:00", "#5cff8a"), _timer("60:00", "#ffb43a"), _timer("10:00", "#ff4040")
+
+
+def home_box(k):
+    """An open cardboard box to live in (stand or sit behind its front wall)."""
+    c = "#c99a62"
+    for y in (-1.5, 1.5):
+        k.box((5.0, .16, 2.3), (0, y, 1.15), c, rough=.9, bevel=.02)
+    for x in (-2.45, 2.45):
+        k.box((.16, 3.1, 2.3), (x, 0, 1.15), c, rough=.9, bevel=.02)
+    k.box((4.8, .1, 1.0), (0, 1.95, 2.15), "#b98550", rot=(28, 0, 0), rough=.9, bevel=.02)
+    _txt(k, "FINN'S ROOM", (0, 1.62, 1.0), .72, "#3b2412")
+
+
+def dryer(k):
+    """A tumble dryer, warm light in the window."""
+    k.box((4.4, 3.4, 5.0), (0, -.1, 2.5), "#f4f7fb", rough=.25, bevel=.15)
+    k.box((4.1, .1, .8), (0, 1.62, 4.45), "#ccd5e0", rough=.3)
+    for x, c in ((-1.5, "#17b8b0"), (-.9, "#ffc23d")):
+        k.cyl(.2, .16, (x, 1.72, 4.45), c, rot=(90, 0, 0))
+    k.torus(1.35, .2, (0, 1.65, 2.2), "#8b97a8", rot=(90, 0, 0))
+    k.cyl(1.25, .1, (0, 1.63, 2.2), "#ff9a3c", rot=(90, 0, 0), emit=1.6)
+    for i in range(5):
+        a = i * 1.26
+        k.sphere(.42, (.6 * math.cos(a), 1.66, 2.2 + .6 * math.sin(a)), "#ffd9a0", scale=(1, .3, 1), emit=.9)
+
+
+def sofa(k):
+    """A three-seat sofa, front +y: seat top 1.7, seats at y .1."""
+    c, d = "#5b6ee8", "#7f90ff"
+    k.box((10.4, 3.4, 1.2), (0, 0, .7), c, rough=.95, bevel=.2)
+    k.box((10.4, .9, 3.6), (0, -1.5, 2.2), c, rough=.95, bevel=.3)
+    for x in (-4.75, 4.75):
+        k.box((.95, 3.6, 2.5), (x, 0, 1.4), c, rough=.95, bevel=.3)
+    for x in (-2.15, 2.15):
+        k.box((4.1, 2.6, .5), (x, .3, 1.45), d, rough=.95, bevel=.18)
+
+
+def _tv(kind):
+    def fn(k):
+        """A huge TV on a low stand (screen faces +y, middle z 5)."""
+        k.box((7.0, 1.6, 1.0), (0, -.2, .5), "#8b5a2b", rough=.7)
+        k.box((1.6, .6, 1.2), (0, -.2, 1.4), "#1b1e26")
+        k.box((11.0, .5, 6.4), (0, 0, 5.0), "#0f1117", rough=.3, bevel=.12)
+        bg = {"play": "#101a3a", "ask": "#0d0f18"}.get(kind, "#3a1a5c")
+        k.box((10.5, .1, 5.9), (0, .24, 5.0), bg, emit=.8, bevel=0)
+        if kind == "play":
+            k.cyl(1.9, .12, (0, .32, 5.0), "#ff3355", rot=(90, 0, 0), emit=1.4)
+            k.cyl(1.05, .14, (-.1, .42, 5.0), "#ffffff", rot=(90, -90, 0), sides=3, emit=1.6, bevel=0)
+        elif kind == "ask":
+            _txt(k, "Are you still", (0, .34, 6.75), 1.3, "#ffffff", emit=1.4)
+            _txt(k, "watching?", (0, .34, 5.4), 1.5, "#ffffff", emit=1.4)
+            for x, t, c in ((2.4, "YES", "#ff3355"), (-2.4, "NO", "#4a5063")):
+                k.box((3.6, .14, 1.35), (x, .3, 3.35), c, emit=1.0, bevel=.05)
+                _txt(k, t, (x, .42, 3.33), .95, "#ffffff", emit=1.2)
+        else:
+            n = kind[2:]
+            for x, c in ((-3.3, "#ffb02e"), (3.3, "#38e0e6")):          # two cartoon rivals
+                k.box((1.7, .1, 1.7), (x, .32, 4.7), c, emit=1.0, bevel=.1)
+                for dx in (-.35, .35):
+                    k.cyl(.2, .1, (x + dx, .4, 4.85), "#101014", rot=(90, 0, 0), bevel=0)
+            _txt(k, "EPISODE", (0, .34, 7.0), 1.15, "#ffffff", emit=1.4)
+            _txt(k, n, (0, .34, 4.7), 3.6, "#ffe14d", emit=1.6)
+            k.box((9.4, .1, .18), (0, .32, 2.5), "#6b5a86", emit=.6, bevel=0)
+            f = {"1": .3, "2": .6, "6": .97}[n]
+            k.box((9.4 * f, .14, .26), (4.7 - 4.7 * f, .33, 2.5), "#ff3355", emit=1.6, bevel=0)
+    return fn
+
+
+tv_play, tv_ep1, tv_ep2, tv_ep6, tv_ask = (_tv(n) for n in ("play", "ep1", "ep2", "ep6", "ask"))
+
+
+def doorbell(k):
+    """A giant doorbell button (front +y)."""
+    k.box((3.0, .4, 4.4), (0, 0, 2.2), "#d9a441", rough=.25, bevel=.2)
+    k.cyl(1.0, .3, (0, .25, 1.9), "#ffffff", rot=(90, 0, 0), rough=.2, emit=.5, bevel=.08)
+    _txt(k, "FINN", (0, .24, 3.6), .75, "#4a2f17")
+
+
+def pixels(k):
+    """Someone dissolving: glowing little cubes."""
+    r = random.Random(7)
+    for i in range(16):
+        q = r.uniform(.1, .24)
+        k.box((q, q, q), (r.uniform(-.8, .8), r.uniform(-.5, .5), r.uniform(-.8, .8)), r.choice(("#8ff5ff", "#ffffff", "#54d7ff")), emit=2.0, bevel=0)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
@@ -2090,7 +2328,9 @@ BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name 
     "dodgeball dot_forehead dot_nose dot_tie red_dot floor_dot shades mouth_sandwich rule_book rule_page report_card school_desk pizza_hat podium doorway warm_mug small_cake "
     "volcano volcano_hot lava_jet lava_blob lava_puddle lava_ceiling hamster hamster_lava lava_hat lava_specs lava_vest paper_shoe_l paper_shoe_r "
     "poster_dino poster_maybe poster_vince font_screen tape_roll rock paint_brush mini_tree vinegar pour_stream timer_5 timer_1 school_bell a_plus "
-    "pluto planet_red planet_blue planet_ring solar_system bridge car").split()}
+    "pluto planet_red planet_blue planet_ring solar_system bridge car "
+    "abs_teal abs_purple abs_cream abs_blue headband pizza_r pizza_l blanket_wrap water_jug blanket_fold box_bitten salad_box salad_big homework_tower "
+    "calendar_3 calendar_4 missing_board room_board clock_5am timer_60 timer_10 home_box dryer sofa tv_play tv_ep1 tv_ep2 tv_ep6 tv_ask doorbell pixels").split()}
 
 
 def build(name, parent=None):
