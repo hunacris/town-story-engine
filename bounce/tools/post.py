@@ -44,6 +44,7 @@ STYLES = {
 WORD_FONTS = [(os.path.join(ROOT, "assets", "fonts", "Fredoka-var.ttf"), (700, 100))] + TITLE_FONTS
 STYLES["word"] = dict(fonts=WORD_FONTS, cap=34.0 / 540, base=0.61, pitch=56 / 960, stroke=5.0 / 540, track=0.0,
                       wrap=0.9, color=(255, 255, 255), pop=True)
+STYLES["word_low"] = dict(STYLES["word"], base=0.815)      # under a big phone / clock, so its text stays readable
 _font_cache = {}
 
 
@@ -185,8 +186,20 @@ def captions(fdir, data):
     flashes = [e for e in (data.get("effects") or []) if e.get("kind") == "flash"]
     if not caps and not flashes:
         return
-    fps = data["fps"]
-    for f in sorted(glob.glob(os.path.join(fdir, "*.png"))):
+    from concurrent.futures import ProcessPoolExecutor
+    files = sorted(glob.glob(os.path.join(fdir, "*.png")))
+    n = min(4, os.cpu_count() or 1) if len(files) > 200 else 1
+    jobs = [(files[k::n], caps, flashes, data["fps"]) for k in range(n)]
+    if n == 1:
+        _caption_files(jobs[0])
+    else:
+        with ProcessPoolExecutor(n) as ex:
+            list(ex.map(_caption_files, jobs))
+
+
+def _caption_files(job):
+    files, caps, flashes, fps = job
+    for f in files:
         t = (int(os.path.basename(f)[:-4]) - 1) / fps
         live = [c for c in caps if c[0] <= t + 1e-6 < c[1]]
         fa, fcol = _flash_alpha(flashes, t)
