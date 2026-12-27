@@ -174,7 +174,7 @@ for aname, items in (data.get("held") or {}).items():
     for kind, t0, t1 in items:
         import propinfo as _pi
         on = rigs[aname]["parts"].get(_pi.WEAR.get(kind, "Right Arm"), arm)
-        HELD.setdefault(aname, []).append((_hand_item(kind, on), t0, t1))
+        HELD.setdefault(aname, []).append((_hand_item(kind, on), t0 if t0 > 0.02 else -1.0, t1))   # on from the very first frame
 
 for aname, rig in rigs.items():
     if any("girth" in fr["actors"].get(aname, {}) for fr in frames[:: max(1, len(frames) // 40)] + frames[-1:]):
