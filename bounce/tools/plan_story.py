@@ -320,7 +320,9 @@ def add_followers(S, b, at, actors, cast, seed):
             yaw = math.degrees(math.atan2(-fx, fy))
             a = S.actor(crowd._name(S), avatar=rng.choice(pool), x=sx, y=sy, yaw=yaw)
             a.extra = True
-            a.face(0.0, rng.choice(("happy", "neutral", "joy", "smug")))
+            a.face(0.0, rng.choice(tuple(fd.get("faces", ("happy", "neutral", "joy", "smug")))))
+            if fd.get("wear"):                          # the whole crowd wears it ("headset")
+                hold_item(a, fd["wear"], 0.0, dur)
             if "appear" in fd:                          # pops in on a cue (one by one, front rows first)
                 ta = at(fd["appear"]) + i * fd.get("appear_step", 0.03)
                 a.visible = [(0.0, False), (ta, True)]
@@ -833,8 +835,10 @@ def build_beat(plan, i):
             _contact(S, a, tg, t - 0.2, dur)
             yaw = math.radians(a.value("root.yaw", t))
             fx, fy = -math.sin(yaw), math.cos(yaw)
-            U.lie(tg, t + 0.1, a.value("root.x", t) + fx * 1.5, a.value("root.y", t) + fy * 1.5, 3.0,
+            U.lie(tg, t + 0.1, a.value("root.x", t) + fx * 1.5, a.value("root.y", t) + fy * 1.5, d.get("z", 3.0),
                   a.value("root.yaw", t) + 90.0, face=d.get("face"))
+            if "z" in d:                             # "z": how high (3.0 hides the carrier's face, 1.75 shows it)
+                A.pose(a, t + 0.05, {"arms.swing": (62, 62)}, dip=False)
             S.effect(t, "sfx", name="whoosh", gain=0.4)
             reactions.append((t, a))
         elif verb == "fly":                          # {"h": 5 (studs), "dur"}: hover with a buzz bob
@@ -956,7 +960,7 @@ def build_beat(plan, i):
         show = at(sg.get("show", 0.0))               #   "show": "w0", "hide": "w5", "color": "#facc15", "size": 1.0}
         if sg.get("over") in actors:
             o = actors[sg["over"]]
-            pos = (o.value("root.x", show), o.value("root.y", show), sg.get("z", 6.4))
+            pos = (o.value("root.x", show) + sg.get("dx", 0.0), o.value("root.y", show), sg.get("z", 6.4))   # "dx": nudge sideways
         else:
             pos = tuple((list(sg.get("pos", [0, 0, 6])) + [6.0])[:3])
         vis = [[0.0, show <= 0.0]] + ([[show, True]] if show > 0 else [])

@@ -125,11 +125,33 @@ PROPS = {
     "foam": dict(size=(1.8, 1.8, 2.0)), "cake_hat": dict(size=(1.8, 1.8, 2.0)), "nightcap": dict(size=(1.8, 1.6, 1.6)),
     "party_hat": dict(size=(1.1, 1.1, 1.4)), "sock_hat": dict(size=(1.2, 0.5, 1.2)),
     "blanket": dict(size=(3.3, 2.0, 4.3)),
+    # "Love You, Bye" (2026-12-27)
+    "heart":        dict(size=(2.6, 0.6, 2.4)),
+    "certificate":  dict(size=(6.6, 0.4, 8.0)),
+    "lasagna":      dict(size=(3.4, 2.4, 1.7)),
+    "grade_flag":   dict(size=(2.3, 0.3, 4.0)),
+    "ice_block":    dict(size=(4.9, 3.0, 6.5)),
+    "suitcase":     dict(size=(2.6, 1.2, 2.7)),
+    "moving_box":   dict(size=(3.4, 2.6, 2.6)),
+    "detention_board": dict(size=(9.1, 0.8, 8.2)),
+    "homeschool_board": dict(size=(9.1, 0.8, 8.2)),
+    "fraction_book": dict(size=(2.1, 0.4, 2.7), hand=True, grip=(-0.1, -2.1, -1.8), hold_rot=(-90.0, 0.0, 0.0)),
+    "clock_1150":   dict(size=(6.4, 1.6, 3.8)),
+    "clock_1159":   dict(size=(6.4, 1.6, 3.8)),
+    "snowman":      dict(size=(4.6, 3.4, 6.5)),
+    "headset":      dict(size=(2.0, 1.4, 1.6)),
+    "teddy":        dict(size=(1.4, 1.2, 2.1), hand=True),
+    "pea_plate":    dict(size=(2.7, 2.7, 3.0)),
+    "love_bus":     dict(size=(8.6, 36.0, 10.8)),
+    "side_bus":     dict(size=(38.0, 8.6, 10.5)),
+    "sleepy_bus":   dict(size=(8.6, 36.0, 14.5)),
+    "wall_rubble":  dict(size=(12.0, 5.0, 9.0)),
+    "blue_phone":   dict(size=(5.0, 0.6, 8.4)),
 }
 # items worn on a body part instead of held: {"who", "do": "wear", "item": "cape", "at", "until"}
 WEAR = {"cape": "Torso", "glasses3d": "Head",
         "foam": "Head", "cake_hat": "Head", "nightcap": "Head", "party_hat": "Head", "sock_hat": "Head",
-        "blanket": "Torso"}
+        "blanket": "Torso", "headset": "Head"}
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 
 # Furniture tops per set: name -> (x0, y0, x1, y1, z). A prop "on" one gets z = top and x/y clamped inside.
@@ -149,6 +171,10 @@ SEATS = {
     "bedroom": {"bed": (-5.9, -3.0, -90.0, 2.5)},
     "map_room": {"chair": (0.0, -6.4, 0.0, 1.6)},
 }
+SEATS["garage"] = {"desk": (0.0, -1.2, 0.0, 1.5)}
+SEATS["bus_inside"] = {"seat%d" % (i + 1): (x, -2.6, 0.0, 1.6) for i, x in enumerate((-9.0, -4.5, 0.0, 4.5))}
+SEATS["bus_inside"]["driver"] = (9.6, -1.4, -50.0, 1.6)
+SEATS["vince_room"] = {"bed": (-6.4, -2.0, -30.0, 2.5)}
 SEATS["classroom"] = {"chair1": (-6.0, -1.5, -40.0, 1.5), "chair2": (6.0, -1.5, 40.0, 1.5)}
 CINEMA_X = tuple(-15.6 + 3.9 * i for i in range(9))      # 9 seats a row, r0 = front row, s4 = the middle
 SEATS["cinema"] = {"r%ds%d" % (r, i): (x, -4.2 * r, 0.0, 1.5 + 1.3 * r) for r in range(4) for i, x in enumerate(CINEMA_X)}

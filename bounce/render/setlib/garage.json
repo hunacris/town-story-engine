@@ -1,0 +1,14 @@
+{
+ "use": "garage, dad's garage, tools, detention",
+ "look": "room",
+ "surface": "concrete",
+ "ambience": null,
+ "stage": [
+  -9,
+  -4,
+  9,
+  6
+ ],
+ "lanes": [],
+ "spots": []
+}

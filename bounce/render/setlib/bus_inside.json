@@ -1,0 +1,14 @@
+{
+ "use": "inside the school bus",
+ "look": "room",
+ "surface": "tile",
+ "ambience": null,
+ "stage": [
+  -12,
+  -1,
+  12,
+  4
+ ],
+ "lanes": [],
+ "spots": []
+}

@@ -249,7 +249,9 @@
    ],
    "need": [
     "bus",
-    "prop:bus"
+    "prop:bus",
+    "prop:love_bus",
+    "set:bus_inside"
    ]
   },
   {
@@ -392,7 +394,9 @@
     "room"
    ],
    "need": [
-    "set:bedroom"
+    "set:bedroom",
+    "set:vince_room",
+    "set:classroom"
    ]
   },
   {
@@ -1235,6 +1239,94 @@
    ],
    "need": [
     "held:sock_hat"
+   ]
+  },
+  {
+   "words": [
+    "lasagna"
+   ],
+   "need": [
+    "prop:lasagna"
+   ]
+  },
+  {
+   "words": [
+    "detention"
+   ],
+   "need": [
+    "prop:detention_board"
+   ]
+  },
+  {
+   "words": [
+    "garage"
+   ],
+   "need": [
+    "set:garage"
+   ]
+  },
+  {
+   "words": [
+    "snowman"
+   ],
+   "need": [
+    "prop:snowman"
+   ]
+  },
+  {
+   "words": [
+    "window"
+   ],
+   "need": [
+    "set:vince_room"
+   ]
+  },
+  {
+   "words": [
+    "fractions"
+   ],
+   "need": [
+    "held:fraction_book"
+   ]
+  },
+  {
+   "words": [
+    "christmas"
+   ],
+   "need": [
+    "set:xmas_room"
+   ]
+  },
+  {
+   "words": [
+    "peas"
+   ],
+   "need": [
+    "prop:peas"
+   ]
+  },
+  {
+   "words": [
+    "homeschool"
+   ],
+   "need": [
+    "prop:homeschool_board"
+   ]
+  },
+  {
+   "words": [
+    "froze"
+   ],
+   "need": [
+    "prop:ice"
+   ]
+  },
+  {
+   "words": [
+    "number"
+   ],
+   "need": [
+    "prop:phone screen"
    ]
   }
  ]
