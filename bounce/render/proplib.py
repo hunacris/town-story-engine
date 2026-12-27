@@ -2091,7 +2091,13 @@ abs_cream, abs_blue = _abs("#b99b62", "#ffffff"), _abs("#123a80", "#5a97ff")
 
 def headband(k):
     k.cyl(.68, .3, (0, 0, .3), "#ffffff", rough=.9, sides=28)
-    k.cyl(.7, .1, (0, 0, .3), "#ff3d6e", rough=.9, sides=28)
+    k.cyl(.7, .1, (0, 0, .3), "#17b8b0", rough=.9, sides=28)
+
+
+def headband_big(k):
+    """Over Finn's messy hair."""
+    k.cyl(.96, .3, (0, 0, .42), "#ffffff", rough=.9, sides=30)
+    k.cyl(.98, .1, (0, 0, .42), "#17b8b0", rough=.9, sides=30)
 
 
 def _pizza(k):
@@ -2113,16 +2119,16 @@ def pizza_l(k):
 
 
 def blanket_wrap(k):
-    """Worn on the torso of someone sitting: a fluffy blanket up to the chin and over the lap."""
+    """Worn on the torso of someone sitting: a fluffy blanket up to the chest and over the lap and feet."""
     c, e = "#ff9a3c", "#fff0d6"
-    k.box((3.5, 1.7, 2.1), (0, .1, -.05), c, rough=.98, bevel=.3)
-    k.box((3.5, 3.0, .9), (0, 1.25, -1.0), c, rough=.98, bevel=.3)
-    k.box((3.5, .5, 2.2), (0, 2.65, -1.75), c, rough=.98, bevel=.2)
-    k.box((3.6, 1.8, .32), (0, .1, .98), e, rough=.98, bevel=.14)
-    for x in (-1.1, 0, 1.1):
-        k.box((.22, 1.74, 2.0), (x, .12, -.05), e, rough=.98, bevel=.05)
-        k.box((.22, 3.02, .94), (x, 1.26, -1.0), e, rough=.98, bevel=.05)
-        k.box((.22, .54, 2.1), (x, 2.66, -1.75), e, rough=.98, bevel=.05)
+    k.box((3.6, 1.7, 1.5), (0, .1, -.2), c, rough=.98, bevel=.3)
+    k.box((4.0, 3.9, 1.3), (0, 1.75, -1.0), c, rough=.98, bevel=.35)
+    k.box((4.0, .6, 1.7), (0, 3.5, -1.75), c, rough=.98, bevel=.25)
+    k.box((3.7, 1.8, .3), (0, .1, .56), e, rough=.98, bevel=.14)
+    for x in (-1.2, 0, 1.2):
+        k.box((.22, 1.74, 1.4), (x, .12, -.2), e, rough=.98, bevel=.05)
+        k.box((.22, 3.92, 1.33), (x, 1.76, -1.0), e, rough=.98, bevel=.05)
+        k.box((.22, .64, 1.6), (x, 3.5, -1.75), e, rough=.98, bevel=.05)
 
 
 def _both(k, t, y, z, size, color, emit=.2):
@@ -2329,7 +2335,7 @@ BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name 
     "volcano volcano_hot lava_jet lava_blob lava_puddle lava_ceiling hamster hamster_lava lava_hat lava_specs lava_vest paper_shoe_l paper_shoe_r "
     "poster_dino poster_maybe poster_vince font_screen tape_roll rock paint_brush mini_tree vinegar pour_stream timer_5 timer_1 school_bell a_plus "
     "pluto planet_red planet_blue planet_ring solar_system bridge car "
-    "abs_teal abs_purple abs_cream abs_blue headband pizza_r pizza_l blanket_wrap water_jug blanket_fold box_bitten salad_box salad_big homework_tower "
+    "abs_teal abs_purple abs_cream abs_blue headband headband_big pizza_r pizza_l blanket_wrap water_jug blanket_fold box_bitten salad_box salad_big homework_tower "
     "calendar_3 calendar_4 missing_board room_board clock_5am timer_60 timer_10 home_box dryer sofa tv_play tv_ep1 tv_ep2 tv_ep6 tv_ask doorbell pixels").split()}
 
 

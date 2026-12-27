@@ -44,7 +44,7 @@ def build(rng, lk):
         bunting(B, True, X0, X1, Y0, 11.4, 1)
         B.box((0, Y0 + 0.25, 8.2), (17.0, 0.2, 2.6), trim)
         out = []
-        for i, ch in enumerate("HAPPY BIRTHDAY"):
+        for i, ch in enumerate("HAPPY NEW YEAR" if lk.get("eve") else "HAPPY BIRTHDAY"):
             if ch != " ":
                 out.append(K.text(ch, (7.4 - i * 1.14, Y0 + 0.42, 8.2), 1.7, COL[i % 6]))
         return out

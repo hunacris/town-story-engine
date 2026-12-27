@@ -203,7 +203,7 @@ PROPS = {
     "car":          dict(size=(6.0, 3.0, 3.2)),
     # "New Year, New Me" (2026-12-27)
     **{"abs_" + n: dict(size=(1.8, 0.5, 1.8)) for n in "teal purple cream blue".split()},
-    "headband":     dict(size=(1.3, 1.3, 0.4)),
+    "headband":     dict(size=(1.3, 1.3, 0.4)), "headband_big": dict(size=(1.9, 1.9, 0.4)),
     "pizza_r":      dict(size=(2.6, 0.3, 2.6)), "pizza_l": dict(size=(2.6, 0.3, 2.6)),
     "blanket_wrap": dict(size=(3.4, 3.0, 3.4)),
     "water_jug":    dict(size=(1.1, 1.1, 2.4), hand=True, grip=(0.0, 0.0, -1.6)),
@@ -224,7 +224,7 @@ PROPS = {
     "pixels":       dict(size=(1.6, 1.0, 1.6)),
 }
 # items worn on a body part instead of held: {"who", "do": "wear", "item": "cape", "at", "until"}
-WEAR = {"abs_teal": "Torso", "abs_purple": "Torso", "abs_cream": "Torso", "abs_blue": "Torso", "headband": "Head",
+WEAR = {"abs_teal": "Torso", "abs_purple": "Torso", "abs_cream": "Torso", "abs_blue": "Torso", "headband": "Head", "headband_big": "Head",
         "pizza_r": "Right Arm", "pizza_l": "Left Arm", "blanket_wrap": "Torso",
         "cape": "Torso", "glasses3d": "Head",
         "foam": "Head", "cake_hat": "Head", "nightcap": "Head", "party_hat": "Head", "sock_hat": "Head",
