@@ -67,7 +67,7 @@ beat("I only did it once.", "park", {"me": [0, 0, 0]}, [D("me", "hold", 0, item=
 random.seed(2)
 beat("A turkey chased me, and I took forty pictures while screaming.", "park", {"me": [-15, 0, -90]},
      [D("me", "scurry", 0, to=[34, 0], stop=False), F("me", "scream"), D("me", "hold", 0, item="phone", arm="down")],
-     [S(0, "me", "wide", 40, follow=True), S("w4", "me", "medium", 52, follow=True), S("w8", "me", "medium", 30, "ground", follow=True)],
+     [S(0, "me", "medium", 40, follow=True), S("w4", "me", "medium", 52, follow=True), S("w8", "me", "medium", 30, "ground", follow=True)],
      turkeys=[dict(id="t", at=[-19.5, -.6, -90], walk=[[0, 34, -.6]], speed=14.7, scale=1.15)], life=(0, 1), sfx=[["ui_toggle", w, .8] for w in ("w6", "w7", "w8", "w9", "w9+0.2")], flash_at="w7")
 beat("Delete.", "park", {"me": [2.4, 0, 0]}, [D("me", "point", .02, xy=[-2, 3], face="angry")], [S(0, "prop:picture", "medium", 0, punch=.1, punch_amount=.2)], props=[pr("del_turkey", -2.6, -1, .2, "picture")], sfx=[["ui_toggle", .1, 1.0]])
 beat("No more turkey.", "park", {"me": [-2.2, 0, -10]}, [F("me", "worried"), PO("me", "hips", "w2", "smug")], [S(0, ["me", "prop:tk"], "medium", 0)], frames=[dict(name="tk", pos=[2.6, -.5, 0], size=[3.4, 2, 4])],
@@ -99,11 +99,11 @@ beat("The sign said, \"Recently Deleted.", BA, {"me": [3.0, -1.5, 20]}, [F("me",
 beat("Thirty days left.\"", BA, {"me": [0, 0, 0]}, [F("me", "worried"), D("me", "look", .1, turn=0, nod=-8), F("me", "terror", "w2")], [S(0, "me", "medium", 0)], props=[pr("deleted_sign", 0, -8.3, 5.6, "sign")])
 beat("Sunny was there.", BA, {"sunny": [0, 0, 0]}, [D("sunny", "wave", .05, face="worried")], [S(0, "sunny", "medium", 10)], props=[pr("deleted_sign", 0, -8.3, 5.6, "sign")])
 beat("Mom was there.", BA, {"mom": [0, 0, 0]}, [D("mom", "wave", .05, face="joy")], [S(0, "mom", "medium", -10)], props=[pr("deleted_sign", 0, -8.3, 5.6, "sign")])
-beat("And behind us, in the dark, something went...", BA, {"me": [0, 1.4, 0], "sunny": [3.0, .4, 5], "mom": [-3.0, .4, -5]},
+beat("And behind us, in the dark, something went...", BA, {"me": [0, 1.4, 0], "sunny": [3.4, .4, 5], "mom": [-3.4, .4, -5]},
      [F(p, "worried") for p in ("me", "sunny", "mom")] + [D("me", "look", "w1", turn=30), D("sunny", "look", "w2", turn=-30), D("mom", "look", "w2", turn=30)] + [F(p, "terror", "w5") for p in ("me", "sunny", "mom")],
-     [S(0, ["me", "sunny", "mom"], "medium", 0), S("w5-0.05", "prop:eyes", "medium", 0, amount=.3)], props=[pr("dark_eyes", 0, -5.5, name="eyes")], sfx=[["rise", "w5", .5]])
+     [S(0, ["me", "sunny", "mom"], "medium", 0), S("w5-0.05", ["me", "sunny", "mom", "prop:eyes"], "medium", 0, "high", amount=.3)], props=[pr("dark_eyes", 0, -5.5, 4.6, name="eyes")], sfx=[["rise", "w5", .5]])
 beat("gobble.", BA, {}, [], [S(0, "prop:tk", "medium", 0, move="hold")], turkeys=[dict(id="t", at=[0, 2.6, 8], pecks=[.12])], frames=[dict(name="tk", pos=[0, 2.6, .2], size=[3.4, 2, 4.2])], props=[pr("dark_eyes", 0, -4, name="eyes")])
-beat("That's when I realized.", BA, {"me": [0, 0, 0]}, [PO("me", "think", 0, "sus"), D("me", "look", "w3", turn=0, nod=-8), F("me", "shock", "w3")], [S(0, "me", "medium", 12), S("w3-0.1", "me", "close", 0, punch="w3")], signs=[sign("!", "w3", over="me", z=6.4)])
+beat("That's when I realized.", BA, {"me": [0, 0, 0]}, [F("me", "sus"), D("me", "look", 0, turn=22), D("me", "look", "w3", turn=0, nod=-8), F("me", "shock", "w3")], [S(0, "me", "medium", 12), S("w3-0.1", "me", "close", 0, punch="w3")], signs=[sign("!", "w3", over="me", z=6.4)])
 beat("Forty pictures.", M, {}, [], [S(0, "prop:turkey wall", "medium", 0, amount=.4)], props=[wall("turkey", "turkey wall")], sfx=[["ui_toggle", 0, .9], ["ui_toggle", .15, .8], ["ui_toggle", .3, .8]])
 def flock(n, x0, y0, cols, gx, gy, yaw=0, **k):
     r = random.Random(7); out = []

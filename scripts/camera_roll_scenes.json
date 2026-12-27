@@ -1383,7 +1383,7 @@
     {
      "at": 0,
      "on": "me",
-     "size": "wide",
+     "size": "medium",
      "height": "chest",
      "az": 40,
      "follow": true
@@ -2634,12 +2634,12 @@
      0
     ],
     "sunny": [
-     3.0,
+     3.4,
      0.4,
      5
     ],
     "mom": [
-     -3.0,
+     -3.4,
      0.4,
      -5
     ]
@@ -2715,9 +2715,14 @@
     },
     {
      "at": "w5-0.05",
-     "on": "prop:eyes",
+     "on": [
+      "me",
+      "sunny",
+      "mom",
+      "prop:eyes"
+     ],
      "size": "medium",
-     "height": "chest",
+     "height": "high",
      "az": 0,
      "amount": 0.3,
      "world_az": true
@@ -2734,7 +2739,7 @@
      "pos": [
       0,
       -5.5,
-      0
+      4.6
      ],
      "yaw": 0
     }
@@ -2821,11 +2826,15 @@
    "do": [
     {
      "who": "me",
-     "do": "pose",
+     "do": "face",
      "at": 0,
-     "pose": "think",
-     "keep": true,
      "face": "sus"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0,
+     "turn": 22
     },
     {
      "who": "me",
