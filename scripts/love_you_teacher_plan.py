@@ -135,10 +135,10 @@ beat("So I snuck into his room,", VR, {"me": [9.0, 3.4, 95]}, [D("me", "scurry",
 beat("and switched her number with Mr. Peterson's.", VR, {"me": [3.6, 1.0, -20]}, [D("me", "hold", 0, item="phone"), D("me", "pose", 0, pose=PH, keep=True, pre=True), F("me", "sus"), F("me", "evil", "w5")],
      [S(0, "me", "medium", 14), S("w3-0.05", ["me", "prop:phone screen"], "medium", 0, punch="w5")],
      props=[pr("blue_phone", -1.6, -1.2, .2, "phone screen", yaw=6, path=[[0, -1.6, -1.2, 40, .2, 0, .1], ["w3-0.1", -1.6, -1.2, 40, .2, 0, .1], ["w3+0.05", -1.6, -1.2, 0, .2, 0, 1.12], ["w3+0.15", -1.6, -1.2, 6, .2, 0, 1.0]], show="w3-0.1")], sfx=[["ui_toggle", "w1", .9], ["ding", "w5", .7]])
-beat("Eleven fifty-nine.", BR, {"me": [-3.4, -1.4, 20]}, [F("me", "terror")], [S(0, "prop:clock", "medium", 0, "chest", amount=.2, punch="w1")], props=[CLK("1159")], sfx=[["wood_knock", 0, .8], ["wood_knock", .5, .8], ["wood_knock", 1.0, .8]], **N)
+beat("Eleven fifty-nine.", BR, {"me": [-3.4, -1.4, 20]}, [F("me", "terror")], [S(0, "prop:clock", "medium", 0, "chest", amount=.12)], props=[CLK("1159")], sfx=[["wood_knock", 0, .8], ["wood_knock", .5, .8], ["wood_knock", 1.0, .8]], **N)
 beat("Ring.", VR, {"vince": [0, .8, 0]}, phone("vince", EAR, "happy"), [S(0, "vince", "medium", -12)], signs=[sign("RING", .02, over="vince", z=6.5, size=.6, color="#3b9dff", sfx="ui_confirm")])
 beat("Ring.", BR, {"tpj": [0, .8, 0]}, [D("tpj", "wear", 0, item="nightcap")] + phone("tpj", PH, "sus"), [S(0, "tpj", "medium", 12)], signs=[sign("RING", .02, over="tpj", z=7.8, size=.6, color="#3b9dff", sfx="ui_confirm")], **N)
-beat("\"Hi, Nana. I ate all my peas.\"", VR, {"vince": [1.6, .8, -8]}, phone("vince", EAR, "joy") + [D("vince", "hop", "w3"), F("vince", "blushing", "w5")], [S(0, "vince", "close", 8), S("w2", ["vince", "prop:peas"], "medium", 0, punch="w6")],
+beat("\"Hi, Nana. I ate all my peas.\"", VR, {"vince": [1.6, .8, -8]}, phone("vince", EAR, "joy") + [D("vince", "nod", "w3"), F("vince", "blushing", "w5")], [S(0, "vince", "close", 8), S("w2", ["vince", "prop:peas"], "medium", 0, punch="w6")],
      props=[pr("pea_plate", -2.0, 0, 0, "peas")], not_shown={"ate": "already eaten: the plate is empty but for a few peas"})
 beat("I stopped breathing.", VR, {"me": [6.2, 2.6, 10]}, [F("me", "terror"), PO("me", "hands_on_head", "w1", "pain"), D("me", "look", 0, turn=20)], [S(0, "me", "medium", 0, "chest", amount=.45)])
 VB = [sit("vince", {"x": -6.8, "y": 0.2, "yaw": -14, "h": 2.6})]
@@ -148,7 +148,7 @@ beat("Love you.\"", VR, {"vince": [-6.4, -2, -30]}, VB + phone("vince", EAR, "lo
 beat("Silence.", VR, {"vince": [-6.4, -2, -30]}, VB + phone("vince", EAR, "love") + [F("vince", "sus", .25), F("vince", "worried", .6)], [S(0, "vince", "medium", 0, "shoulder", amount=.5)], props=TED)
 beat("\"Love you too, son.\"", BR, {"tpj": [0, .8, 0]}, [D("tpj", "wear", 0, item="nightcap")] + phone("tpj", EAR, "teary") + [F("tpj", "love", "w2")], [S(0, "tpj", "close", 0, amount=.5, punch="w3")], props=[heart(-2.4, -.6, 4.4), heart(2.4, -.6, 4.8, n=2)], sfx=[["sparkle", 0, .9]], **N)
 beat("He was at the window before Vince could scream.", VR, {"tpj": [5.2, -12.4, 0], "vince": [1.6, -3.0, 0]},
-     [D("tpj", "wear", 0, item="nightcap"), D("tpj", "zmove", .1, **{"from": -4.5, "to": 2.4, "dur": .35}), F("tpj", "love"), PO("tpj", "both_arms_up", .3, "joy"), D("vince", "turn", .5, yaw=-150) if False else F("vince", "worried"), D("vince", "look", "w4", turn=-40), F("vince", "scream", "w7-0.1"), PO("vince", "hands_on_head", "w7-0.1", "scream"), D("vince", "hop", "w7")],
+     [D("tpj", "wear", 0, item="nightcap"), D("tpj", "zmove", .1, **{"from": -4.5, "to": 2.4, "dur": .35}), F("tpj", "love"), PO("tpj", "both_arms_up", .3, "joy"), D("vince", "turn", .5, yaw=-150) if False else F("vince", "worried"), D("vince", "look", "w4", turn=-40), F("vince", "scream", "w7-0.1"), PO("vince", "hands_on_head", "w7-0.1", "scream")],
      [S(0, "prop:window", "medium", 0, "chest", kick=.4), S("w5-0.05", "vince", "medium", -14, "chest", punch="w7")], frames=[dict(name="window", pos=[5.2, -10, 3.0], size=[6, 1, 5.6])], sfx=[["wood_knock", .4, 1.0], ["wood_knock", .6, 1.0]])
 # ---- the bus
 SB = pr("side_bus", -8, -9.8, 0, "bus")
