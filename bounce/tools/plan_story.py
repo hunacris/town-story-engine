@@ -31,6 +31,8 @@ Verbs: walk run scurry carry (to [x,y], "stop": false keeps walking), fall (face
 drop (height: falls out of the sky, impact at "at"), sink (to/by, slam), pop (out of the floor), slide (dist, after a fall), backwards (dist, dur), get_up,
 help_up (target), jump (dx, dy, height), hop, pose (pose, face), look (turn, nod), nod, shock, wave (side),
 point (xy), face (face), turn (yaw), alive (until), hide, show, sfx (name, gain), hold (item), sit (on), stand,
+wear (item: cape/glasses3d), clap (until), worm (to, dur, z: the dance move, face down along the floor);
+"pre": true = already done when the beat starts; beat "audience": {"n": 14, "faces": [...], "wear": item} fills cinema seats,
 lie, sleep (on: bed), eat (item, until), ride (to, until), give (to, item). See STORY_PIPELINE "Using the set".
 Actors with no actions in a beat stay alive (breathing). Shots: omitted -> automatic coverage (a cut every
 <= 2.2 s, size/angle variety, follow on walkers, a low kick shot on every fall, a punch on reactions).
@@ -472,6 +474,68 @@ def float_layer(a, seed, amp=1.0):
                 "lleg.swing": 20 * s2, "rleg.swing": -18 * s1}
 
 
+WORM_T = 0.62
+SEAT_ARMS = {"arms.raise": (3, 3), "arms.swing": (48, 48)}
+
+
+def worm(a, t0, to, dur, zkeys, until, pre=False):
+    """The worm: face down, a wave runs from the head to the feet, travelling to `to` (head first)."""
+    x0, y0 = a.value("root.x", t0), a.value("root.y", t0)
+    base = {"torso.pitch": 90, "torso.roll": 0, "head.nod": -82, "head.turn": 0, "arms.swing": (95, 95), "arms.raise": (26, 26),
+            "arms.twist": (0, 0), "legs.swing": 0, "legs.raise": 4}
+    if to:
+        base["root.yaw"] = math.degrees(math.atan2(-(to[0] - x0), to[1] - y0))
+    a.move(t0, 0.01 if pre else 0.22, base, ease="smooth")
+    if to:
+        a.move(max(0.0, t0), dur, {"root.x": to[0], "root.y": to[1]}, ease="linear")
+
+    @a.layer
+    def fn(actor, t):
+        if t < t0 + (0 if pre else 0.15) or t > until:
+            return {}
+        k = 2 * math.pi * (t - t0) / WORM_T
+        z = 0.0
+        if zkeys:
+            z = zkeys[0][1]
+            for (ta, za), (tb, zb) in zip(zkeys, zkeys[1:]):
+                if t >= tb:
+                    z = zb
+                elif t >= ta:
+                    z = za + (zb - za) * (t - ta) / max(1e-6, tb - ta)
+        w = 24 * math.sin(k)
+        leg = 30 * math.sin(k + 2.3)
+        return {"torso.pitch": -w, "head.nod": w * 0.7, "larm.swing": 26 * math.sin(k + 0.6), "rarm.swing": 26 * math.sin(k + 0.6),
+                "lleg.swing": -leg, "rleg.swing": -leg, "root.z": z + 0.28 * max(0.0, math.sin(k + 1.0))}
+
+
+def add_audience(S, b, actors, cast, i, dur):
+    """Seated extras in the free cinema seats near the story people ("skip": seats to leave empty)."""
+    import random
+    au = b["audience"]
+    rng = random.Random(500 + i)
+    taken = [(a.value("root.x", 0.3), a.value("root.y", 0.3)) for a in actors.values()]
+    free = [n for n, (x, y, _w, _h) in propinfo.SEATS["cinema"].items()
+            if n not in au.get("skip", []) and not any(abs(x - tx) < 1.8 and abs(y - ty) < 2.4 for tx, ty in taken)]
+    cx = au.get("x", 0.0)
+    free.sort(key=lambda n: abs(propinfo.SEATS["cinema"][n][0] - cx) + 0.4 * abs(propinfo.SEATS["cinema"][n][1]) + rng.uniform(0, 3))
+    pool = [p for p in crowd.EXTRAS + ["hazel", "coral", "rocco", "sunny"] if p not in set(cast[k] for k in actors if k in cast) | {"jade", "vince", "mayor_plum", "mr_pickett"}]
+    rng.shuffle(pool)
+    for k, n in enumerate(free[:au.get("n", 12)]):
+        a = S.actor(crowd._name(S), avatar=pool[k % len(pool)], x=propinfo.SEATS["cinema"][n][0], y=propinfo.SEATS["cinema"][n][1])
+        a.extra = True
+        SI.sit(a, -1.5, seat=dict(propinfo.seat("cinema", n), box=False), scene=None)
+        a.face(0.0, rng.choice(au.get("faces", ["neutral", "happy"])))
+        a.move(-0.4, 0.1, SEAT_ARMS)
+        SI.sit_idle(a, 0.0, dur)
+        if "to_face" in au:                          # "to_face": ["w3", "shock"]
+            w = au["to_face"]
+            a.face(max(0.0, _at(b, w[0], b["_t0"])) + rng.uniform(0, 0.15), w[1])
+        if au.get("wear"):
+            hold_item(a, au["wear"], 0.0, dur)
+        if au.get("pose") and rng.random() < au.get("share", 1.0):
+            A.pose(a, max(0.0, _at(b, au.get("pose_at", 0.0), b["_t0"])) + rng.uniform(0, 0.2), au["pose"])
+
+
 # ------------------------------------------------------------------ build one beat
 
 def build_beat(plan, i):
@@ -509,7 +573,7 @@ def build_beat(plan, i):
     busy, falls, walkers, reactions = set(), [], [], []
     for d in b.get("do", []):
         verb = d["do"]
-        t = at(d.get("at", 0.0))
+        t = (-1.5 if verb in ("sit", "lie", "sleep") else -0.5) if d.get("pre") else at(d.get("at", 0.0))
         if verb == "sfx":
             S.effect(t, "sfx", name=d["name"], gain=d.get("gain", 0.8), dur=d.get("dur"))
             continue
@@ -645,7 +709,9 @@ def build_beat(plan, i):
             A.loop(a, t, at(d["until"]) if "until" in d else dur, kind=d.get("kind", "scrub"))
         elif verb == "sit":                          # {"on": "chair2" | "bench1" | "bed" | "swing1" | "floor", "h"}
             on = d.get("on", "floor")
-            if on == "floor":
+            if isinstance(on, dict):                 # any spot: {"x", "y", "yaw", "h"}
+                st_, on = dict(on), "spot"
+            elif on == "floor":
                 st_ = dict(h=0.0)
             else:
                 st_ = propinfo.seat(b.get("set", "baseplate"), on, S.props)
@@ -653,6 +719,8 @@ def build_beat(plan, i):
             done = SI.sit(a, t, seat=st_, scene=S, face=d.get("face"))
             if on.startswith("swing"):
                 done = U.hold_ropes(a, done)
+            if b.get("set") == "cinema":             # elbows in: neighbours sit close together
+                a.move(done, 0.1, SEAT_ARMS)
             SI.sit_idle(a, done, at(d["until"]) if "until" in d else dur)
             reactions.append((t, a))
         elif verb == "stand":
@@ -805,6 +873,23 @@ def build_beat(plan, i):
             S.effect(t, "sfx", name="whoosh", gain=0.7)
         elif verb == "float":                        # weightless in space: slow bob, tumble, loose limbs
             float_layer(a, d.get("seed", len(a.name)), d.get("amp", 1.0))
+        elif verb == "wear":                         # {"item": propinfo.WEAR name, "until"}
+            hold_item(a, d["item"], max(0.0, t), at(d["until"]) if "until" in d else dur)
+        elif verb == "worm":                         # {"to": [x, y], "dur": s, "z": [[t, z], ...]}
+            worm(a, t, d.get("to"), min(d.get("dur", dur - max(0.0, t)), dur - max(0.0, t)) if d.get("to") else 0,
+                 [(at(q[0]), q[1]) for q in d.get("z", [])], until=at(d["until"]) if "until" in d else dur + 1, pre=d.get("pre"))
+            u = max(0.0, t) + 0.3
+            while u < (at(d["until"]) if "until" in d else dur):
+                S.effect(u, "sfx", name="hit_soft_light", gain=0.45)
+                u += WORM_T
+        elif verb == "clap":                         # hands together in front of the chest, on and off
+            t_end = at(d["until"]) if "until" in d else dur
+            u = t
+            while u < t_end:
+                A.pose(a, u, {"arms.swing": (82, 82), "arms.raise": (12, 12)}, dur=0.09, face=d.get("face", "happy"), dip=False)
+                A.pose(a, u + 0.14, {"arms.swing": (82, 82), "arms.raise": (-24, -24)}, dur=0.09, dip=False)
+                S.effect(u + 0.2, "sfx", name="cloth", gain=0.7)
+                u += 0.3
         elif verb == "hide":
             a.show(t, False)
         elif verb == "vanish":                       # gone forever: poof of sparkles and the person disappears
@@ -832,7 +917,7 @@ def build_beat(plan, i):
             U.alive_layer(a, 0.0, dur)               # busy characters never freeze between actions
     # held reaction poses relax back to rest after ~1.6 s unless something else moves the arms first
     UPPER = ("pose", "point", "wave", "shock", "selfie", "photo", "hold", "eat", "give", "sit", "lie", "sleep",
-             "ride", "loop", "fall", "drop", "fall_back")
+             "ride", "clap", "worm", "loop", "fall", "drop", "fall_back")
     evs = [(at(d.get("at", 0.0)), d) for d in b.get("do", []) if d.get("do") in UPPER and "who" in d]
     for t_, d in evs:
         if d["do"] != "pose" or d.get("keep"):
@@ -889,6 +974,8 @@ def build_beat(plan, i):
         said = bool(nm) and any(re.search(r"\b%s" % re.escape(w), b["text"].lower()) for w in nm.lower().split())
         S.props.append(dict(kind="box", pos=tuple(pr["pos"]), size=tuple(pr["size"]), color=pr.get("color", "#a3a2a5"),
                             yaw=pr.get("yaw", 0), name=nm, said=said))
+    if b.get("audience"):                            # people in the empty cinema seats
+        add_audience(S, b, actors, cast, i, dur)
     # extras
     info = setinfo.get(S.set)
     life = b.get("life", [4, 2] if info.get("lanes") else [0, 0])

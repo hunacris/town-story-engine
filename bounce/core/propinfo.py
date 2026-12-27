@@ -101,7 +101,18 @@ PROPS = {
     "curtain":      dict(size=(11.4, 1.4, 13.1)),
     "balloons":     dict(size=(3.0, 3.0, 8.0)),
     "party_banner": dict(size=(15.0, 0.6, 9.5)),
+    # the cringe cinema (2026-12-27): movie_<x> = assets/textures/movie_<x>.png, or the frames in textures/movie_<x>/
+    **{"movie_" + n: dict(size=(11.6, 0.4, 8.9)) for n in "mayor teacher worm vince mop next credits title black".split()},
+    "poster_dance": dict(size=(6.4, 0.4, 9.0)),
+    "pull_door":    dict(size=(5.2, 1.0, 8.2)),
+    "mop":          dict(size=(1.6, 1.6, 6.0)),
+    "refund_desk":  dict(size=(6.0, 1.6, 8.6)),
+    # worn items (see WEAR): origin = the centre of the body part
+    "cape":         dict(size=(2.6, 1.4, 4.0)),
+    "glasses3d":    dict(size=(1.5, 1.4, 0.6)),
 }
+# items worn on a body part instead of held: {"who", "do": "wear", "item": "cape", "at", "until"}
+WEAR = {"cape": "Torso", "glasses3d": "Head"}
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 
 # Furniture tops per set: name -> (x0, y0, x1, y1, z). A prop "on" one gets z = top and x/y clamped inside.
@@ -121,6 +132,9 @@ SEATS = {
     "bedroom": {"bed": (-5.9, -3.0, -90.0, 2.5)},
     "map_room": {"chair": (0.0, -6.4, 0.0, 1.6)},
 }
+SEATS["classroom"] = {"chair1": (-6.0, -1.5, -40.0, 1.5), "chair2": (6.0, -1.5, 40.0, 1.5)}
+CINEMA_X = tuple(-15.6 + 3.9 * i for i in range(9))      # 9 seats a row, r0 = front row, s4 = the middle
+SEATS["cinema"] = {"r%ds%d" % (r, i): (x, -4.2 * r, 0.0, 1.5 + 1.3 * r) for r in range(4) for i, x in enumerate(CINEMA_X)}
 SWING_SEATS = ((-2.2, 0.0), (2.2, 0.0))       # seat offsets inside a swing_set prop; seat top 1.66
 
 

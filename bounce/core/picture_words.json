@@ -203,7 +203,8 @@
     "set:bedroom",
     "set:maze_deadend",
     "set:maze_exit",
-    "prop:door_leaf"
+    "prop:door_leaf",
+    "prop:pull_door"
    ]
   },
   {
@@ -312,7 +313,8 @@
     "staircase"
    ],
    "need": [
-    "prop:stairs"
+    "prop:stairs",
+    "set:cinema_stage"
    ]
   },
   {
@@ -454,7 +456,8 @@
     "seated"
    ],
    "need": [
-    "verb:sit"
+    "verb:sit",
+    "set:cinema"
    ]
   },
   {
@@ -637,12 +640,14 @@
    "words": [
     "laugh",
     "laughed",
-    "laughing"
+    "laughing",
+    "laughs"
    ],
    "need": [
     "face:joy",
     "face:grin",
-    "face:happy"
+    "face:happy",
+    "face:joy"
    ]
   },
   {
@@ -1050,6 +1055,94 @@
    ],
    "need": [
     "set:space"
+   ]
+  },
+  {
+   "words": [
+    "movie",
+    "movies"
+   ],
+   "need": [
+    "set:cinema",
+    "set:cinema_stage",
+    "set:cinema_lobby"
+   ]
+  },
+  {
+   "words": [
+    "poster"
+   ],
+   "need": [
+    "prop:poster_dance",
+    "prop:poster",
+    "held:wink_poster"
+   ]
+  },
+  {
+   "words": [
+    "stage"
+   ],
+   "need": [
+    "set:cinema_stage"
+   ]
+  },
+  {
+   "words": [
+    "screen"
+   ],
+   "need": [
+    "set:cinema_stage"
+   ]
+  },
+  {
+   "words": [
+    "cape"
+   ],
+   "need": [
+    "held:cape"
+   ]
+  },
+  {
+   "words": [
+    "worm",
+    "wormed"
+   ],
+   "need": [
+    "verb:worm"
+   ]
+  },
+  {
+   "words": [
+    "mop"
+   ],
+   "need": [
+    "prop:mop"
+   ]
+  },
+  {
+   "words": [
+    "usher"
+   ],
+   "need": [
+    "set:cinema",
+    "set:cinema_stage",
+    "set:cinema_lobby"
+   ]
+  },
+  {
+   "words": [
+    "row"
+   ],
+   "need": [
+    "set:cinema"
+   ]
+  },
+  {
+   "words": [
+    "refund"
+   ],
+   "need": [
+    "prop:refund_desk"
    ]
   }
  ]

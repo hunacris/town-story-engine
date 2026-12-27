@@ -907,6 +907,98 @@ def dark_eyes(k):
             k.sphere(0.12 * s, (x + sx * 0.42 * s, 0.38, z), "#000000", scale=(1, 0.5, 1.4))
 
 
+# ------------------------------------------------------------------ the cringe cinema (2026-12-27)
+
+def _movie(name):
+    """The picture on the big cinema screen: a still, or a folder of frames that plays (looping) at 24 fps."""
+    def fn(k):
+        import os
+        k.box((11.6, 0.25, 8.9), (0, 0, 4.45), "#0b0d12", bevel=0.08)
+        d = os.path.join(S.ROOT, "assets", "textures", "movie_" + name)
+        if not os.path.isdir(d):
+            k.pic(11.2, 8.4, (0, 0.16, 4.45), "movie_%s.png" % name, glow=1.0)
+            return
+        fr = sorted(os.listdir(d))
+        ob = k.pic(11.2, 8.4, (0, 0.16, 4.45), os.path.join("movie_" + name, fr[0]), glow=1.0)
+        tx = next(n for n in ob.data.materials[0].node_tree.nodes if n.type == "TEX_IMAGE")
+        ims = [bpy.data.images.load(os.path.join(d, f), check_existing=True) for f in fr]
+
+        def play(scn, *_):
+            tx.image = ims[scn.frame_current % len(ims)]
+        bpy.app.handlers.frame_change_pre.append(play)
+    return fn
+
+
+for _n in "mayor teacher worm vince mop next credits title black".split():
+    globals()["movie_" + _n] = _movie(_n)
+
+
+def poster_dance(k):
+    """The movie poster in a gold light-bulb frame."""
+    k.box((6.4, 0.3, 9.0), (0, 0, 4.5), "#d9a531", rough=0.3, bevel=0.1)
+    k.pic(5.6, 8.2, (0, 0.17, 4.5), "movie_poster.png", glow=0.95)
+    for i in range(8):
+        for x in (-3.0, 3.0):
+            k.sphere(0.17, (x, 0.2, 0.45 + i * 1.157), "#fff3c4", emit=3.0)
+    for i in range(1, 6):
+        for z in (0.2, 8.8):
+            k.sphere(0.17, (-3.0 + i, 0.2, z), "#fff3c4", emit=3.0)
+
+
+def pull_door(k):
+    """A glass shop door that says PULL."""
+    k.box((5.2, 0.8, 0.5), (0, 0, 7.95), "#7f1d1d")
+    for x in (-2.4, 2.4):
+        k.box((0.4, 0.8, 7.8), (x, 0, 3.9), "#7f1d1d")
+    k.box((4.3, 0.22, 7.6), (0, 0, 3.85), "#8fd3ee", rough=0.15)
+    k.box((4.3, 0.3, 0.6), (0, 0, 0.35), "#5b3a26")
+    k.cyl(0.13, 2.0, (1.6, 0.35, 3.4), "#facc15", rough=0.2)
+    k.box((3.7, 0.12, 1.7), (0, 0.2, 6.3), "#ffffff", bevel=0.04)
+    _txt(k, "PULL", (0, 0.3, 6.3), 1.35, "#dc2626", emit=0.6)
+
+
+def mop(k):
+    """A mop standing on its handle, strings up top like hair."""
+    r = random.Random(4)
+    k.cyl(0.14, 4.6, (0, 0, 2.3), "#c98b4a")
+    k.cyl(0.42, 0.5, (0, 0, 4.7), "#2563eb", r2=0.5)
+    for i in range(26):
+        a = math.pi * 2 * i / 26
+        k.cyl(0.13, 1.5 + r.uniform(-0.2, 0.2), (0.62 * math.cos(a), 0.62 * math.sin(a), 4.7), "#f1ead9" if i % 2 else "#ded3b8",
+              rot=(18 * math.sin(a), -18 * math.cos(a), 0), sides=8, rough=0.95)
+    k.sphere(0.72, (0, 0, 5.15), "#f1ead9", scale=(1, 1, 0.7), rough=0.95)
+    k.box((0.5, 0.2, 0.28), (-0.3, 0.72, 5.45), "#f472b6", rot=(0, 25, 0))                     # a little bow
+    k.box((0.5, 0.2, 0.28), (0.3, 0.72, 5.45), "#f472b6", rot=(0, -25, 0))
+    k.sphere(0.14, (0, 0.84, 5.45), "#db2777")
+
+
+def refund_desk(k):
+    k.box((6.0, 1.6, 3.0), (0, 0, 1.5), "#7f1d1d")
+    k.box((6.3, 1.9, 0.25), (0, 0, 3.1), "#d9a531", rough=0.3)
+    for x in (-2.8, 2.8):
+        k.cyl(0.12, 4.0, (x, 0, 5.2), "#d9a531")
+    k.box((6.2, 0.4, 1.7), (0, 0, 7.7), "#111827", bevel=0.1)
+    _txt(k, "REFUNDS", (0, 0.28, 7.7), 1.25, "#facc15", emit=1.8)
+
+
+def cape(k):
+    """Superhero cape on the back of the torso (origin = torso centre, +y = chest)."""
+    k.box((2.25, 0.22, 0.35), (0, -0.55, 0.95), "#b91c1c", bevel=0.08)
+    for i, (w, y, z, rx) in enumerate(((2.2, -0.64, 0.35, -5), (2.4, -0.78, -0.7, -9), (2.6, -0.98, -1.75, -13), (2.8, -1.22, -2.7, -15))):
+        k.box((w, 0.13, 1.15), (0, y, z), "#dc2626" if i % 2 == 0 else "#d42222", rot=(rx, 0, 0), rough=0.8, bevel=0.03)
+    for x in (-0.6, 0.6):
+        k.sphere(0.16, (x, 0.55, 0.85), "#facc15")
+
+
+def glasses3d(k):
+    """Red and blue paper 3D glasses (origin = head centre, +y = face)."""
+    k.box((1.35, 0.08, 0.5), (0, 0.66, 0.1), "#ffffff", bevel=0.03)
+    k.box((0.5, 0.1, 0.34), (0.33, 0.68, 0.1), "#ef4444", emit=0.5, bevel=0.02)
+    k.box((0.5, 0.1, 0.34), (-0.33, 0.68, 0.1), "#2563eb", emit=0.5, bevel=0.02)
+    for x in (-0.66, 0.66):
+        k.box((0.06, 1.1, 0.16), (x, 0.12, 0.1), "#ffffff", bevel=0)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
@@ -915,7 +1007,9 @@ BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name 
     "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon coffin coffin_awake coffin_lid ceiling_photo "
     "ceiling_wall last_photo funeral_flowers balloons party_banner pfp_pigeon pfp_group pfp_none pfp_sunny pfp_vince pfp_teacher "
     "pfp_mayor pfp_principal pfp_final pfp_turkey pfp_blaze clipboard bouquet "
-    "wall_finn wall_mayor wall_sandwich wall_turkey wall_screens del_turkey del_sunny del_mom del_finn del_sandwich wink_poster wink_poster_flat museum_front gym_front big_button floor_hole popcorn sandwich curtain red_cover deleted_sign dark_eyes").split()}
+    "wall_finn wall_mayor wall_sandwich wall_turkey wall_screens del_turkey del_sunny del_mom del_finn del_sandwich wink_poster wink_poster_flat museum_front gym_front big_button floor_hole popcorn sandwich curtain red_cover deleted_sign dark_eyes "
+    "movie_mayor movie_teacher movie_worm movie_vince movie_mop movie_next movie_credits movie_black movie_title poster_dance pull_door mop "
+    "refund_desk cape glasses3d").split()}
 
 
 def build(name, parent=None):
