@@ -16,7 +16,8 @@ def _walls(pre, X, Y, H, wallc, lowc, back=None, left=None, right=None, hole=Non
             B.box(((x0 + x1) / 2, -Y - .25, (z0 + z1) / 2), (x1 - x0, .5, z1 - z0), wall)
     else:
         B.box((0, -Y - .25, H / 2), (2 * X, .5, H), wall)
-    B.box((0, -Y + .05, 1.4 if not hole else 1.0), (2 * X, .15, 2.8 if not hole else 2.0), low)
+    for x0, x1 in (((-X, hole[0]), (hole[1], X)) if hole and hole[2] < 1 else ((-X, X),)):      # a hole down to the floor = a doorway
+        B.box(((x0 + x1) / 2, -Y + .05, 1.4 if not hole else 1.0), (x1 - x0, .15, 2.8 if not hole else 2.0), low)
     ex = (back(B) if back else None) or []
     cutaway(B.build() + ex, (0, -Y, 0), (0, 1, 0))
     for nm, c, s, p, n, f in (("front", (0, Y + .25), (2 * X, .5), (0, Y, 0), (0, -1, 0), None),

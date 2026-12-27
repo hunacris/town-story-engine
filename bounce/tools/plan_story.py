@@ -556,6 +556,8 @@ def build_beat(plan, i):
     for k, name in enumerate(sorted(who)):
         x, y, yaw = (b.get("place", {}).get(name) or [-3.5 * (len(who) - 1) / 2 + 3.5 * k, 0.0, 0.0])[:3]
         actors[name] = S.actor(name, avatar=cast.get(name, name), x=x, y=y, yaw=yaw)
+        if name in plan.p.get("scales", {}):            # "scales": {"baby": [0.55, 1.4]} = body size, extra head size
+            actors[name].scale, actors[name].head_scale = plan.p["scales"][name]
         pl = b.get("place", {}).get(name) or []
         if len(pl) > 3 and pl[3]:                      # 4th value: already sunk this deep (studs)
             actors[name].sink_start = pl[3]

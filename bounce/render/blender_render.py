@@ -337,6 +337,10 @@ def _bug_update(name, st, vis, t_now):
             o.hide_render = (not vis) or w <= 0.02
 
 
+for aname, (sc_, hd_) in (data.get("scales") or {}).items():        # babies, kids: body size + extra head size
+    rigs[aname]["root"].scale = (sc_,) * 3
+    rigs[aname]["joints"]["Head"].scale = (hd_,) * 3
+
 # holes: anyone below the floor stands in a visible pit (dark hole + cracked rim chunks) that follows them
 HOLES = {}
 

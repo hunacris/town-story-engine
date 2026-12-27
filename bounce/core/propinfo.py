@@ -147,11 +147,27 @@ PROPS = {
     "sleepy_bus":   dict(size=(8.6, 36.0, 14.5)),
     "wall_rubble":  dict(size=(12.0, 5.0, 9.0)),
     "blue_phone":   dict(size=(5.0, 0.6, 8.4)),
+    # "Full Name" (2026-12-27)
+    "vase":         dict(size=(2.6, 2.6, 5.4)),
+    "vase_stand":   dict(size=(2.2, 2.2, 2.9)),
+    "vase_broken":  dict(size=(5.0, 5.0, 1.1)),
+    "vase_glued":   dict(size=(2.7, 2.7, 2.8)),
+    "poem_paper":   dict(size=(2.2, 0.1, 2.7), hand=True, grip=(-0.1, -2.1, -1.8), hold_rot=(-90.0, 0.0, 0.0)),
+    "spatula":      dict(size=(0.75, 0.2, 2.7), hand=True, grip=(0.0, -0.4, -1.0)),
+    "cane":         dict(size=(0.3, 1.0, 3.5)),
+    "pan_fire":     dict(size=(3.4, 3.0, 4.0)),
+    "poof_cloud":   dict(size=(4.4, 2.0, 4.4)),
+    "smoke_puff":   dict(size=(3.4, 2.4, 2.8)),
+    "grounded_board": dict(size=(9.1, 0.8, 8.2)), "grounded_mom_board": dict(size=(9.1, 0.8, 8.2)),
+    "vote_box":     dict(size=(3.8, 2.6, 3.6)),
+    "pacifier": dict(size=(0.6, 0.3, 0.6)), "chef_hat": dict(size=(1.7, 1.7, 2.0)), "ankle_monitor": dict(size=(1.2, 1.4, 0.6)),
+    "glue_hand_r": dict(size=(1.2, 1.2, 1.6)), "glue_hand_l": dict(size=(1.2, 1.2, 1.6)),
 }
 # items worn on a body part instead of held: {"who", "do": "wear", "item": "cape", "at", "until"}
 WEAR = {"cape": "Torso", "glasses3d": "Head",
         "foam": "Head", "cake_hat": "Head", "nightcap": "Head", "party_hat": "Head", "sock_hat": "Head",
-        "blanket": "Torso", "headset": "Head"}
+        "blanket": "Torso", "headset": "Head", "pacifier": "Head", "chef_hat": "Head", "ankle_monitor": "Right Leg",
+        "glue_hand_r": "Right Arm", "glue_hand_l": "Left Arm"}
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 
 # Furniture tops per set: name -> (x0, y0, x1, y1, z). A prop "on" one gets z = top and x/y clamped inside.

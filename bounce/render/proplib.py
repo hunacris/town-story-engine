@@ -1426,6 +1426,165 @@ def blue_phone(k):
     k.cyl(.6, .1, (0, .34, 1.35), "#22c55e", rot=(90, 0, 0), emit=.6)
 
 
+def _shards(k, seed, n, R, zmax=0.0):
+    r = random.Random(seed)
+    for i in range(n):
+        a, d, s = r.uniform(0, 6.28), R * math.sqrt(r.random()), r.uniform(.28, .62)
+        k.box((s, s * .7, .12), (d * math.cos(a), d * math.sin(a), .1 + r.uniform(0, zmax)), r.choice(("#2f7de1", "#2f7de1", "#ffffff", "#ffd23f")),
+              rot=(r.uniform(-28, 28), r.uniform(-28, 28), r.uniform(0, 180)), rough=.15, bevel=.02)
+
+
+def vase(k):
+    """Mom's favorite vase: blue and gold, with flowers."""
+    for z, h, a, b in ((.2, .4, .75, .85), (.9, 1.0, .85, 1.25), (1.8, .8, 1.25, .9), (2.45, .5, .9, .5), (2.85, .3, .5, .8)):
+        k.cyl(a, h, (0, 0, z), "#2f7de1", r2=b, sides=28, rough=.12, bevel=0)
+    k.torus(1.24, .09, (0, 0, 1.4), "#ffd23f", rough=.2)
+    k.torus(.78, .09, (0, 0, 3.0), "#ffd23f", rough=.2)
+    for x, y, z, c in ((-.55, 0, 4.3, "#ff5f8f"), (.55, .1, 4.5, "#ffd23f"), (0, .2, 5.0, "#ff8a3c")):
+        k.cyl(.07, z - 2.8, (x * .7, y, (z + 2.8) / 2), "#3a9d4e", rot=(0, x * 18, 0), bevel=0)
+        for i in range(6):
+            a = math.pi * i / 3
+            k.sphere(.26, (x + .34 * math.cos(a), y, z + .34 * math.sin(a)), c, rough=.7)
+        k.sphere(.22, (x, y + .15, z), "#fff3c4")
+
+
+def vase_stand(k):
+    k.cyl(1.1, .3, (0, 0, 2.75), "#8a5a33", sides=28)
+    k.cyl(.25, 2.6, (0, 0, 1.3), "#6e4526")
+    k.cyl(.95, .2, (0, 0, .1), "#6e4526", sides=28)
+
+
+def vase_broken(k):
+    """A thousand pieces, with the bottom of the vase and its flowers in the middle."""
+    _shards(k, 5, 85, 2.5)
+    k.cyl(.75, .4, (0, 0, .2), "#2f7de1", r2=.9, sides=28, rough=.12, bevel=0)
+    for i in range(7):
+        a = 2 * math.pi * i / 7
+        k.box((.5, .12, .5 + .3 * (i % 3)), (.8 * math.cos(a), .8 * math.sin(a), .6), "#2f7de1", rot=(0, 45, math.degrees(a) + 90), rough=.12, bevel=.01)
+    for x, y, c, rz in ((-1.2, .9, "#ff5f8f", 40), (1.3, .7, "#ffd23f", -30), (.2, 1.5, "#ff8a3c", 80)):
+        k.cyl(.07, 1.5, (x, y, .2), "#3a9d4e", rot=(0, 90, rz), bevel=0)
+        for i in range(6):
+            b = math.pi * i / 3
+            k.sphere(.2, (x + .8 * math.cos(math.radians(rz)) + .24 * math.cos(b), y + .8 * math.sin(math.radians(rz)) + .24 * math.sin(b), .3), c)
+
+
+def vase_glued(k):
+    """The same vase, glued back together badly."""
+    r = random.Random(3)
+    for z, h, a, b, dx in ((.2, .4, .75, .85, 0), (.9, 1.0, .85, 1.25, .12), (1.8, .8, 1.25, .9, -.16), (2.45, .5, .9, .5, .14)):
+        k.cyl(a, h, (dx, 0, z), "#2f7de1", r2=b, sides=28, rough=.12, bevel=0, rot=(0, dx * 30, 0))
+    for i in range(26):
+        a, z = r.uniform(0, 6.28), r.uniform(.4, 2.3)
+        k.sphere(.16, (1.08 * math.cos(a), 1.08 * math.sin(a), z), "#fdfdf6", scale=(1.6, 1, .7), rough=.15)
+
+
+def pacifier(k):
+    """Worn on the head (origin = head centre)."""
+    k.cyl(.27, .1, (0, .66, -.2), "#4cc3ff", rot=(90, 0, 0), rough=.3)
+    k.torus(.16, .045, (0, .78, -.26), "#ffffff", rot=(90, 0, 0))
+
+
+def chef_hat(k):
+    k.cyl(.66, .7, (0, 0, .85), "#ffffff", rough=.9)
+    for i in range(7):
+        a = 2 * math.pi * i / 7
+        k.sphere(.42, (.45 * math.cos(a), .45 * math.sin(a), 1.4), "#ffffff", rough=.95)
+    k.sphere(.55, (0, 0, 1.6), "#ffffff", rough=.95)
+
+
+def ankle_monitor(k):
+    """Worn on the right leg: GROUNDED since 2026 (origin = leg centre)."""
+    k.box((1.14, 1.14, .34), (0, 0, -.45), "#23262e", rough=.4, bevel=.04)
+    k.box((.66, .2, .56), (0, .62, -.45), "#3a3f4a", rough=.4, bevel=.05)
+    k.sphere(.13, (0, .75, -.4), "#ff2030", emit=8.0)
+
+
+def _goo(k):
+    r = random.Random(9)
+    k.box((1.12, 1.12, .55), (0, 0, -.78), "#fdfdf4", rough=.12, bevel=.16)
+    for i in range(9):
+        a = 2 * math.pi * i / 9
+        L = r.uniform(.3, .9)
+        k.cyl(.13, L, (.52 * math.cos(a), .52 * math.sin(a), -1.0 - L / 2), "#fdfdf4", r2=.05, rot=(180, 0, 0), rough=.12)
+
+
+def glue_hand_r(k):
+    """Worn on the right arm: a fist covered in dripping glue (origin = arm centre)."""
+    _goo(k)
+    k.box((.5, .1, .4), (.15, .58, -.75), "#2f7de1", rot=(10, 20, 30), rough=.15)          # a piece of the vase, stuck
+
+
+def glue_hand_l(k):
+    _goo(k)
+    k.box((.4, .1, .5), (-.1, .58, -.7), "#ffd23f", rot=(-10, 10, -30), rough=.15)
+
+
+def cane(k):
+    k.cyl(.12, 3.4, (0, 0, 1.7), "#7a4a26")
+    k.box((.24, 1.0, .24), (0, .2, 3.4), "#7a4a26", bevel=.1)
+
+
+def poem_paper(k):
+    """A sad poem, held up (readable from both sides)."""
+    import sets_school
+    k.box((2.2, .06, 2.7), (0, 0, 1.35), "#fff9ea", rough=.8, bevel=0)
+    for i, t in enumerate(("DARK", "SO DARK", "WHERE IS", "MY VASE")):
+        for y, rz in ((.05, 180), (-.05, 0)):
+            o = sets_school.text(t, (0, y, 2.25 - i * .56), .42, "#c4122f" if i == 3 else "#1c1a26", rot=(math.radians(90), 0, math.radians(rz)), extrude=.01)
+            o.parent = k.root
+
+
+def spatula(k):
+    k.cyl(.09, 1.6, (0, 0, 1.0), "#d9432f")
+    k.box((.75, .08, .95), (0, 0, 2.2), "#cfd5dc", rough=.3, bevel=.04)
+
+
+def _flame(k, x, y, z, s):
+    for r, h, c, e in ((.8, 2.4, "#ff4a12", 2.6), (.55, 1.8, "#ff9d1c", 3.4), (.3, 1.1, "#ffe873", 5.0)):
+        k.cyl(r * s, h * s, (x, y + (.8 - r) * .6, z + h * s / 2), c, r2=.02, sides=14, emit=e, bevel=0)
+
+
+def pan_fire(k):
+    """A frying pan on fire."""
+    k.cyl(1.3, .4, (0, 0, .2), "#22252c", r2=1.5, sides=28, rough=.35)
+    k.box((.4, 2.0, .2), (1.4, 1.4, .3), "#22252c", rot=(0, 0, -45))
+    for x, y, s in ((0, 0, 1.5), (-.8, .2, 1.0), (.8, .25, 1.1), (-.35, .6, .75), (.4, .65, .7)):
+        _flame(k, x, y, .3, s)
+
+
+def smoke_puff(k):
+    r = random.Random(4)
+    for i in range(9):
+        k.sphere(r.uniform(.5, .95), (r.uniform(-1.2, 1.2), r.uniform(-.5, .5), r.uniform(0, 1.9)), r.choice(("#6d7079", "#85888f", "#575a63")), rough=1.0)
+
+
+def poof_cloud(k):
+    """The white puff someone appears in."""
+    r = random.Random(6)
+    for i in range(14):
+        a = 2 * math.pi * i / 14
+        k.sphere(r.uniform(.6, 1.0), (1.7 * math.cos(a), .4 * math.sin(a), 1.8 + 1.5 * math.sin(a * 2 + 1)), "#ffffff", rough=1.0, emit=.25)
+    k.sphere(1.5, (0, 0, 2.0), "#ffffff", rough=1.0, emit=.25)
+
+
+def grounded_board(k):
+    _board(k, [("GROUNDED", 1.3, "#ff8d8d"), ("FOREVER", 1.3, "#ffffff"), ("love, Mom", .8, "#ffe98a")])
+
+
+def grounded_mom_board(k):
+    _board(k, [("GROUNDED", 1.3, "#ff8d8d"), ("MOM  x 4", 1.3, "#ffffff"), ("love, Nana", .8, "#ffe98a")])
+
+
+def vote_box(k):
+    """An empty ballot box: 0 VOTES."""
+    k.box((3.6, 2.4, 3.2), (0, 0, 1.6), "#f4f1e8", rough=.7, bevel=.08)
+    k.box((3.8, 2.6, .4), (0, 0, 3.3), "#5b2a86", bevel=.06)
+    k.box((1.8, .3, .1), (0, 0, 3.52), "#15161a", bevel=0)
+    _txt(k, "VOTES", (0, 1.25, 2.3), .85, "#5b2a86")
+    _txt(k, "0", (0, 1.25, 1.1), 1.4, "#e0243c")
+
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
@@ -1439,7 +1598,8 @@ BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name 
     "refund_desk cape glasses3d "
     "beam toilet toilet_paper rubber_duck birthday_cake cake_smashed cake_chunk foam_blob shower_water bed_cover "
     "foam cake_hat nightcap blanket party_hat sock_hat "
-    "heart certificate lasagna grade_flag ice_block suitcase moving_box detention_board homeschool_board fraction_book clock_1150 clock_1159 snowman headset teddy pea_plate love_bus side_bus sleepy_bus wall_rubble blue_phone").split()}
+    "heart certificate lasagna grade_flag ice_block suitcase moving_box detention_board homeschool_board fraction_book clock_1150 clock_1159 snowman headset teddy pea_plate love_bus side_bus sleepy_bus wall_rubble blue_phone "
+    "vase vase_stand vase_broken vase_glued pacifier chef_hat ankle_monitor glue_hand_r glue_hand_l cane poem_paper poof_cloud spatula pan_fire smoke_puff grounded_board grounded_mom_board vote_box").split()}
 
 
 def build(name, parent=None):
