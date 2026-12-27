@@ -206,7 +206,10 @@
     "set:maze_exit",
     "prop:door_leaf",
     "prop:pull_door",
-    "prop:doorway"
+    "prop:doorway",
+    "prop:vault door",
+    "prop:vault_door",
+    "prop:vault_door_green"
    ]
   },
   {
@@ -971,7 +974,9 @@
     "set:maze_exit",
     "set:maze_aerial",
     "prop:maze_slab",
-    "set:museum_basement"
+    "set:museum_basement",
+    "set:vault",
+    "prop:steel_wall"
    ]
   },
   {
@@ -1046,7 +1051,8 @@
     "prop:ceiling_photo",
     "held:ceiling_photo",
     "prop:ceiling_wall",
-    "prop:lava ceiling"
+    "prop:lava ceiling",
+    "prop:ceiling"
    ]
   },
   {
@@ -1488,7 +1494,9 @@
     "book"
    ],
    "need": [
-    "held:rule_book"
+    "held:rule_book",
+    "prop:book",
+    "held:book_hand"
    ]
   },
   {
@@ -1505,6 +1513,68 @@
    ],
    "need": [
     "prop:school_desk"
+   ]
+  },
+  {
+   "words": [
+    "taxes"
+   ],
+   "need": [
+    "prop:taxes"
+   ]
+  },
+  {
+   "words": [
+    "vault"
+   ],
+   "need": [
+    "prop:vault door",
+    "prop:vault_door",
+    "prop:vault_door_green"
+   ]
+  },
+  {
+   "words": [
+    "pencil",
+    "pencils"
+   ],
+   "need": [
+    "prop:pencil_army"
+   ]
+  },
+  {
+   "words": [
+    "beard"
+   ],
+   "need": [
+    "held:giant_beard",
+    "held:white_beard"
+   ]
+  },
+  {
+   "words": [
+    "plan"
+   ],
+   "need": [
+    "prop:study_plan"
+   ]
+  },
+  {
+   "words": [
+    "guard"
+   ],
+   "need": [
+    "held:guard_cap"
+   ]
+  },
+  {
+   "words": [
+    "sandwich",
+    "sandwiches"
+   ],
+   "need": [
+    "prop:sandwich",
+    "held:sandwich"
    ]
   }
  ]

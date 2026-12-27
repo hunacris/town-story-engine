@@ -2099,3 +2099,288 @@ def build(name, parent=None):
     if parent is not None:
         k.root.parent = parent
     return k.root
+
+
+# ------------------------------------------------------------------ "Don't Say Lock In" (2026-12-28)
+STEEL, STEEL2, STEEL3, BRASS = "#8fa3bf", "#6f83a3", "#b9c8dc", "#f2b632"
+VR = 3.9                                          # radius of the round vault opening (centre z = VR)
+
+
+def vault_frame(k):
+    """A steel wall with a round hole for the vault door and a sandwich slot at the bottom right (front +y)."""
+    W, H, D, n = 6.6, 10.5, .5, 64
+    bm = bmesh.new()
+
+    def ring(y):
+        inn, out = [], []
+        for i in range(n):
+            a = 2 * math.pi * i / n
+            c, s = math.cos(a), math.sin(a)
+            inn.append(bm.verts.new((VR * c, y, VR + VR * s)))
+            m = min([W / abs(c)] if abs(c) > 1e-6 else [1e9])
+            m = min(m, ((H - VR) / s) if s > 1e-6 else (VR / -s) if s < -1e-6 else 1e9)
+            out.append(bm.verts.new((m * c, y, VR + m * s)))
+        return inn, out
+    fi, fo = ring(D)
+    bi, bo = ring(-D)
+    for i in range(n):
+        j = (i + 1) % n
+        for q in ((fi[i], fi[j], fo[j], fo[i]), (bi[j], bi[i], bo[i], bo[j]), (fi[j], fi[i], bi[i], bi[j]), (fo[i], fo[j], bo[j], bo[i])):
+            try:
+                bm.faces.new(q)
+            except ValueError:
+                pass
+    bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=1e-4)
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    k._ob(bm, STEEL2, (0, 0, 0), (0, 0, 0), .45, 0.0, 0, False)
+    for sx in (-1, 1):                            # corner fillers (the ring is cut straight across the corners)
+        k.box((1.0, .96, 1.6), (sx * 6.1, 0, 9.7), STEEL2, rough=.45, bevel=0)
+        k.box((1.0, .96, 1.6), (sx * 6.1, 0, .8), STEEL2, rough=.45, bevel=0)
+    k.torus(VR + .3, .34, (0, .5, VR), STEEL3, rot=(90, 0, 0), seg=56, rough=.3)
+    for i in range(18):
+        a = 2 * math.pi * i / 18
+        z = VR + (VR + .95) * math.sin(a)
+        if z > .3:
+            k.sphere(.17, ((VR + .95) * math.cos(a), .52, z), BRASS, rough=.25)
+    k.box((13.0, .3, .7), (0, .5, 10.1), BRASS, rough=.35, bevel=.05)
+    for i in range(13):
+        k.box((.5, .06, .95), (-6.0 + i, .66, 10.1), "#22252f", rot=(0, 35, 0), bevel=0)
+    k.box((1.9, .3, 1.35), (5.5, .5, .85), "#22252f", rough=.6, bevel=.06)       # the slot
+    k.box((2.1, .4, .25), (5.5, .55, 1.6), BRASS, rough=.3, bevel=.04)
+
+
+def _vault_door(lamp):
+    def fn(k):
+        """The round door. Origin = its hinge on the left (x 0); path yaw 0 = shut, 105 = wide open toward +y."""
+        cx, y = 4.4, .35
+        k.cyl(VR - .06, 1.0, (cx, y, VR), STEEL, rot=(90, 0, 0), sides=64, rough=.35, bevel=.12)
+        k.cyl(VR - .7, .35, (cx, y + .55, VR), STEEL3, rot=(90, 0, 0), sides=64, rough=.3, bevel=.08)
+        k.cyl(VR - .7, .3, (cx, y - .55, VR), STEEL3, rot=(90, 0, 0), sides=64, rough=.3, bevel=.08)
+        for i in range(12):
+            a = 2 * math.pi * i / 12
+            for yy in (y + .75, y - .72):
+                k.sphere(.2, (cx + 2.75 * math.cos(a), yy, VR + 2.75 * math.sin(a)), BRASS, scale=(1, .6, 1), rough=.25)
+        k.torus(1.35, .17, (cx, y + 1.25, VR), BRASS, rot=(90, 0, 0), rough=.2)       # the wheel
+        for a in (0, 60, 120):
+            k.box((2.7, .18, .2), (cx, y + 1.25, VR), BRASS, rot=(0, a, 0), rough=.25)
+        k.cyl(.36, .9, (cx, y + .95, VR), BRASS, rot=(90, 0, 0), rough=.2)
+        k.cyl(.62, .3, (cx, y + .8, VR + 2.35), "#22252f", rot=(90, 0, 0), rough=.4)
+        k.sphere(.45, (cx, y + .95, VR + 2.35), lamp, scale=(1, .6, 1), emit=3.0)
+        for z in (2.0, 5.8):
+            k.box((1.3, .8, .8), (.35, y + .35, z), STEEL2, rough=.35, bevel=.1)
+    return fn
+
+
+vault_door, vault_door_green = _vault_door("#ff3030"), _vault_door("#35f06a")
+
+
+def steel_wall(k):
+    """A slab of riveted steel wall, front +y."""
+    k.box((10.0, .8, 10.4), (0, 0, 5.2), STEEL2, rough=.5, bevel=.1)
+    for x in (-2.5, 2.5):
+        for z in (1.8, 5.2, 8.6):
+            k.box((4.7, .16, 3.1), (x, .44, z), STEEL if (x > 0) == (z == 5.2) else "#8296b5", rough=.45, bevel=.08)
+            for sx in (-2.0, 2.0):
+                for sz in (-1.2, 1.2):
+                    k.sphere(.13, (x + sx, .54, z + sz), STEEL3, rough=.3)
+    for i in range(10):
+        k.box((.62, .1, .9), (-4.5 + i, .5, .45), BRASS if i % 2 else "#22252f", bevel=0)
+
+
+def cell_wall(k):
+    """A steel wall with a barred window: whoever stands right behind it looks out."""
+    for sx in (-1, 1):
+        k.box((8.0, .7, 10.4), (sx * 6.2, 0, 5.2), STEEL2, rough=.5, bevel=.05)
+        for z in (2.2, 5.2, 8.2):
+            for x in (3.2, 5.8, 8.4):
+                k.box((2.4, .16, 2.8), (sx * (x + .4), .38, z), STEEL if (int(x) + int(z)) % 2 else "#8296b5", rough=.45, bevel=.08)
+    k.box((4.6, .7, 1.7), (0, 0, .85), STEEL2, rough=.5, bevel=.03)
+    k.box((4.6, .7, 4.0), (0, 0, 8.4), STEEL2, rough=.5, bevel=.03)
+    for x in (-2.25, 2.25):
+        k.box((.35, .95, 5.2), (x, .05, 4.05), BRASS, rough=.35)
+    for z in (1.6, 6.5):
+        k.box((4.8, .95, .35), (0, .05, z), BRASS, rough=.35)
+    for x in (-1.45, 1.45):
+        k.cyl(.12, 4.8, (x, .15, 4.05), "#d8e2f0", rough=.2)
+
+
+def study_desk(k):
+    """A small desk, open at the front so the person behind it still shows."""
+    k.box((5.4, 2.3, .28), (0, 0, 2.9), "#e0a868", bevel=.07)
+    k.box((5.5, 2.4, .1), (0, 0, 2.72), "#c98b4a", bevel=.03)
+    for x in (-2.45, 2.45):
+        for y in (-.9, .9):
+            k.box((.26, .26, 2.7), (x, y, 1.35), "#8a5a33", bevel=.03)
+    k.box((1.6, 1.6, .22), (0, -2.35, 1.6), "#3a86ff", bevel=.05)
+    for x in (-.65, .65):
+        for y in (-3.0, -1.7):
+            k.box((.16, .16, 1.5), (x, y, .75), "#55627a", bevel=0)
+
+
+def desk_mess(k):
+    """Rubbish for a desk top."""
+    r = random.Random(5)
+    for x, y, c in ((-2.1, .3, "#ff4d6d"), (-1.6, -.4, "#06d6a0"), (2.1, .1, "#3a86ff")):
+        k.cyl(.24, .8, (x, y, .4), c, rough=.25)
+    for i in range(9):
+        k.box((1.0, 1.3, .05), (r.uniform(-1.4, 1.6), r.uniform(-.5, .5), .05 + i * .06), "#fffdf4" if i % 3 else "#ffe27a", rot=(0, 0, r.uniform(-60, 60)), bevel=0)
+    for i in range(6):
+        k.sphere(.26, (r.uniform(-1.8, 1.9), r.uniform(-.7, .8), .7), "#f1ead6", rough=1)
+    k.box((1.4, 1.1, .3), (1.2, .3, .75), "#e0242c", rot=(0, 0, 25), bevel=.05)
+
+
+def pencil_army(k):
+    """Every pencil he owns, sharpened, standing in rows."""
+    cols = ("#ffd23f", "#ff4d6d", "#3a86ff", "#06d6a0", "#ff8c42", "#7b2cbf")
+    for i in range(12):
+        for j in range(3):
+            x, y = -2.3 + i * .42, -.6 + j * .55
+            if abs(x) < 1.1 and j < 2 or abs(x) < .9:                # a gap, so the face behind still shows
+                continue
+            h = 1.35 + .15 * ((i * 7 + j * 3) % 4)
+            k.cyl(.13, h, (x, y, h / 2), cols[(i + j * 2) % 6], sides=6, bevel=0)
+            k.cyl(.13, .32, (x, y, h + .16), "#f3d3a2", r2=.035, sides=6, bevel=0)
+            k.sphere(.045, (x, y, h + .33), "#23263a")
+
+
+def shavings(k):
+    r = random.Random(8)
+    for i in range(46):
+        a, q = r.uniform(0, 6.28), r.uniform(.2, 2.2)
+        k.torus(.2, .06, (q * math.cos(a), .75 * q * math.sin(a), max(.08, .9 - q * .4) * r.uniform(.3, 1)), "#f3d3a2" if i % 3 else "#ff8c42", rot=(r.uniform(0, 90), r.uniform(0, 90), 0), seg=10, ring=4)
+
+
+def _book_cover(k, w, h):
+    k.box((w, .5, h), (0, 0, h / 2), "#c1272d", rough=.45, bevel=.06)
+    k.box((w - .15, .42, h - .15), (.12, 0, h / 2), "#fffbe8", bevel=0)
+    for z in (h * .12, h * .88):
+        k.box((w - .4, .53, .1), (0, 0, z), BRASS, bevel=0)
+
+
+def history_book(k):
+    """The big history book, standing with its cover to the camera."""
+    _book_cover(k, 3.0, 3.8)
+    _txt(k, "HISTORY", (0, .29, 2.6), .62, "#ffe14d", emit=.8)
+    _txt(k, "SO MUCH", (0, .29, 1.6), .42, "#ffffff", emit=.5)
+    _txt(k, "OF IT", (0, .29, 1.1), .42, "#ffffff", emit=.5)
+
+
+def book_hand(k):
+    """The history book held open, cover toward the camera."""
+    k.box((2.7, .12, 1.4), (0, 0, .7), "#c1272d", rough=.45, bevel=.04)
+    k.box((2.55, .14, 1.32), (0, -.08, .72), "#fffbe8", bevel=.02)
+    k.box((.2, .2, 1.4), (0, .03, .7), "#8e1b20", bevel=.03)
+    _txt(k, "HISTORY", (0, .15, .7), .46, "#ffe14d", emit=.8)
+
+
+def _book_page(n):
+    def fn(k):
+        """A giant open book, page number n."""
+        k.box((9.4, .5, 6.6), (0, -.2, 3.3), "#c1272d", rough=.5, bevel=.1)
+        for sx in (-1, 1):
+            k.box((4.5, .45, 6.2), (sx * 2.28, .1, 3.3), "#fffbe8", rot=(0, 0, -sx * 4), bevel=.05)
+            for i in range(6):
+                if sx < 0 or i < 2:
+                    k.box((3.5, .05, .16), (sx * 2.3, .42, 5.6 - i * .75), "#8d93a8", rot=(0, 0, -sx * 4), bevel=0)
+        _txt(k, "PAGE", (2.3, .46, 3.7), .8, "#23263a")
+        _txt(k, str(n), (2.3, .46, 2.0), 2.3, "#e01b24")
+    return fn
+
+
+book_page_1, book_page_6, book_page_12 = _book_page(1), _book_page(6), _book_page(12)
+
+
+def study_plan(k):
+    """The study plan: eleven colours, all snacks."""
+    k.box((8.6, .3, 9.6), (0, 0, 5.2), "#ffffff", bevel=.1)
+    k.box((8.9, .2, 9.9), (0, -.12, 5.2), "#23263a", bevel=.1)
+    _txt(k, "STUDY PLAN", (0, .2, 9.2), .85, "#23263a")
+    rows = (("SNACK", "#ff4d6d"), ("NAP", "#ff8c42"), ("SNACK", "#ffb400"), ("BIG SNACK", "#a6c307"), ("SNACK", "#2fbf4a"), ("WATER", "#06b6a0"),
+            ("SNACK", "#22a7f0"), ("NAP 2", "#3a5bff"), ("SNACK", "#7b2cbf"), ("SNACK?", "#c837ab"), ("SNACK", "#8a5a33"))
+    for i, (t, c) in enumerate(rows):
+        z = 8.35 - i * .74
+        k.box((7.9, .1, .66), (0, .18, z), c, rough=.5, bevel=.04)
+        _txt(k, t, (0, .26, z), .5, "#23263a" if i in (1, 2, 3) else "#ffffff", emit=0 if i in (1, 2, 3) else .6)
+
+
+def exam_calendar(k):
+    """Wall calendar: today, two empty days, and the exam."""
+    k.box((7.6, .3, 5.6), (0, 0, 4.6), "#ffffff", bevel=.08)
+    k.box((7.6, .36, 1.2), (0, 0, 7.1), "#e0242c", bevel=.06)
+    _txt(k, "HISTORY EXAM", (0, .22, 7.1), .72, "#ffffff", emit=.5)
+    for i, (t, c) in enumerate((("1", "#dfe7f3"), ("2", "#dfe7f3"), ("3", "#ffd23f"))):
+        k.box((2.15, .1, 3.2), (-(i - 1) * 2.4, .18, 4.5), c, bevel=.05)
+        _txt(k, t, (-(i - 1) * 2.4, .26, 4.5), 1.9, "#23263a" if i < 2 else "#e01b24")
+    k.torus(1.3, .13, (-2.4, .3, 4.5), "#e01b24", rot=(90, 0, 0))
+    for x in (-3.0, 3.0):
+        k.box((.25, .25, 5.0), (x, -.25, 2.5), "#8a5a33")
+
+
+def tax_pile(k):
+    """Seventeen years of tax forms."""
+    r = random.Random(3)
+    for x, n in ((-1.6, 20), (0, 30), (1.6, 15)):
+        for i in range(n):
+            k.box((1.45, 1.9, .16), (x + r.uniform(-.1, .1), r.uniform(-.1, .1), .08 + i * .17), "#fffdf4" if i % 4 else "#e8eefb", rot=(0, 0, r.uniform(-9, 9)), bevel=0)
+    k.box((3.4, .2, 1.5), (0, 1.15, 1.5), "#e0242c", bevel=.05)
+    _txt(k, "TAXES", (0, 1.27, 1.5), .85, "#ffffff", emit=.6)
+
+
+def gym_kit(k):
+    """An exercise mat and a pair of dumbbells nobody has used."""
+    k.box((7.0, 3.4, .14), (0, 0, .07), "#7b2cbf", rough=.8, bevel=.04)
+    for x, y in ((-4.6, .4), (4.7, .1)):
+        k.cyl(.13, 1.7, (x, y, .55), "#cfd6e2", rot=(0, 90, 0))
+        for s in (-.75, .75):
+            k.cyl(.55, .45, (x + s, y, .55), "#23263a", rot=(0, 90, 0))
+
+
+def home_sign(k):
+    k.box((7.4, .3, 3.0), (0, 0, 1.5), "#8a5a33", bevel=.1)
+    k.box((6.9, .34, 2.5), (0, .02, 1.5), "#fff3d6", bevel=.05)
+    _txt(k, "HOME", (0, .24, 2.05), .85, "#e0242c", emit=.3)
+    _txt(k, "SWEET HOME", (0, .24, 1.0), .75, "#e0242c", emit=.3)
+
+
+def ceiling_shine(k):
+    """The clean patch on the ceiling (hangs at the ceiling, seen from below), with sparkles."""
+    k.cyl(3.4, .12, (0, 0, 0), "#e9fbff", sides=40, rough=.1, emit=.9)
+    for x, y in ((1.9, 1.2), (-2.1, .8), (.4, -1.8)):
+        for a in (0, 90):
+            k.box((1.1, .16, .1), (x, y, -.12), "#ffffff", rot=(0, 0, a), emit=3.0, bevel=0)
+
+
+def sponge(k):
+    k.box((1.5, .8, .7), (0, 0, .5), "#ffd23f", rough=1, bevel=.08)
+    k.box((1.5, .8, .22), (0, 0, .96), "#2fbf4a", rough=1, bevel=.04)
+    for x in (-.5, 0, .5):
+        k.sphere(.26, (x, .2, 1.15), "#ffffff", rough=.3)
+
+
+def giant_beard(k):
+    """Worn on the head: decades of beard, down to the knees (origin = head centre)."""
+    c = ("#efece4", "#ddd8cc", "#ffffff")
+    for i in range(46):                           # long wavy locks, widest at the chest, one point at the bottom
+        u = i / 45
+        z = -.62 - 3.4 * u
+        w = (.55 + .75 * math.sin(math.pi * min(1, u * 1.25 + .1))) * (1 - max(0, u - .55) * 1.7)
+        for j in range(5):
+            q = (j - 2) / 2
+            k.sphere(.27, (q * w + .07 * math.sin(i * .5 + j), .66 + .2 * (1 - q * q), z - .16 * (1 - q * q)), c[(j + i // 9) % 3], scale=(1, .8, 1.3), rough=1.0)
+    for sx in (-1, 1):
+        k.sphere(.2, (sx * .3, .66, -.44), "#ffffff", scale=(1.7, .6, .7), rough=1.0)
+        k.sphere(.26, (sx * .58, .4, -.42), c[0], rough=1.0)
+
+
+def guard_cap(k):
+    k.cyl(.78, .4, (0, 0, .72), "#1d2a4d", rough=.6)
+    k.cyl(.8, .4, (0, .05, 1.08), "#1d2a4d", r2=1.05, rough=.6)
+    k.box((1.35, .65, .12), (0, .82, .58), "#0c0f1a", rot=(-14, 0, 0), rough=.2, bevel=.04)
+    k.cyl(.27, .12, (0, .9, 1.02), BRASS, rot=(90, 0, 0), sides=6, emit=.3)
+
+
+timer_4, timer_10 = _timer("4:00", "#35f06a"), _timer("10:00", "#ff4040")
+
+BUILDERS.update({n: globals()[n] for n in (
+    "vault_frame vault_door vault_door_green steel_wall cell_wall study_desk desk_mess pencil_army shavings history_book book_hand book_page_1 book_page_6 "
+    "book_page_12 study_plan exam_calendar tax_pile gym_kit home_sign ceiling_shine sponge giant_beard guard_cap timer_4 timer_10").split()})

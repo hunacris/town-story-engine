@@ -1,0 +1,6177 @@
+{
+ "title": "Don't Say LOCK IN",
+ "cast": {
+  "me": "finn",
+  "maya": "sunny",
+  "crump": "mrs_crump",
+  "kid": "blaze",
+  "os": "oscar",
+  "mayor": "mayor_plum",
+  "cz": "toby",
+  "guard": "principal_stone",
+  "walt": "old_walt"
+ },
+ "beats": [
+  {
+   "text": "In this town, if you say \"lock in,\" they lock you in.",
+   "set": "classroom",
+   "place": {
+    "kid": [
+     0,
+     -2.4,
+     0
+    ],
+    "os": [
+     4.7,
+     3.4,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "pose",
+     "at": 0,
+     "pose": "flex_r",
+     "keep": true,
+     "face": "smug",
+     "pre": true
+    },
+    {
+     "who": "kid",
+     "do": "face",
+     "at": 0.3,
+     "face": "shock"
+    },
+    {
+     "who": "kid",
+     "do": "shock",
+     "at": 0.32
+    },
+    {
+     "who": "kid",
+     "do": "face",
+     "at": 1.0,
+     "face": "worried"
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "at": "w5",
+     "pose": "flex_r",
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "kid",
+     "do": "face",
+     "at": "w8",
+     "face": "terror"
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "at": "w8",
+     "pose": {
+      "arms.swing": [
+       92,
+       92
+      ],
+      "arms.raise": [
+       12,
+       12
+      ]
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "os",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "os",
+     "do": "shock",
+     "at": 0.32
+    },
+    {
+     "who": "os",
+     "do": "pose",
+     "at": "w8",
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:front",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.3,
+     "amount": 0.2
+    },
+    {
+     "at": "w4",
+     "on": "prop:hole",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w6",
+     "amount": 0.3
+    },
+    {
+     "at": "w8-0.05",
+     "on": "prop:front",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w11"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "vault_frame",
+     "name": "steel",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       0,
+       -1,
+       0,
+       13,
+       0
+      ],
+      [
+       0.3,
+       0,
+       -1,
+       0,
+       0,
+       0
+      ],
+      [
+       0.37,
+       0,
+       -1,
+       0,
+       0.45,
+       0
+      ],
+      [
+       0.44999999999999996,
+       0,
+       -1,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -0.9,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       -4.4,
+       -0.9,
+       105,
+       13,
+       0
+      ],
+      [
+       0.3,
+       -4.4,
+       -0.9,
+       105,
+       0,
+       0
+      ],
+      [
+       0.37,
+       -4.4,
+       -0.9,
+       105,
+       0.45,
+       0
+      ],
+      [
+       0.44999999999999996,
+       -4.4,
+       -0.9,
+       105,
+       0,
+       0
+      ],
+      [
+       "w9",
+       -4.4,
+       -0.9,
+       105,
+       0,
+       0
+      ],
+      [
+       "w11",
+       -4.4,
+       -0.9,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "front",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "size": [
+      11.5,
+      1,
+      10.5
+     ]
+    },
+    {
+     "name": "hole",
+     "pos": [
+      0,
+      -1.6,
+      0.2
+     ],
+     "size": [
+      6,
+      1,
+      6.8
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     1.0
+    ],
+    [
+     "metal_heavy",
+     0.3,
+     1.0
+    ],
+    [
+     "thud",
+     0.3,
+     1.0
+    ],
+    [
+     "whoosh",
+     "w9",
+     0.9
+    ],
+    [
+     "metal_heavy",
+     "w11",
+     1.0
+    ],
+    [
+     "punch",
+     "w11",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "Forever.",
+   "set": "classroom",
+   "place": {
+    "os": [
+     4.7,
+     3.4,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "os",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "os",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "terror",
+     "pre": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:front",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.35
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "vault_frame",
+     "name": "vault",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -0.9,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "frames": [
+    {
+     "name": "front",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "size": [
+      11.5,
+      1,
+      10.5
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "FOREVER",
+     "show": 0.02,
+     "color": "#ef4444",
+     "sfx": "thud",
+     "pos": [
+      0,
+      0.9,
+      1.6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "metal",
+     0.1,
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "The mayor said it about his taxes. In 2009.",
+   "set": "vault",
+   "place": {
+    "mayor": [
+     -2.2,
+     0.8,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "mayor",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      3.2,
+      0.8
+     ],
+     "face": "smug"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w6",
+     "face": "worried"
+    },
+    {
+     "who": "mayor",
+     "do": "wear",
+     "at": "w7",
+     "item": "white_beard"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": "w7+0.1",
+     "pose": "shrug",
+     "keep": true,
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mayor",
+      "prop:taxes"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w7-0.05",
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true,
+     "punch": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "tax_pile",
+     "name": "taxes",
+     "pos": [
+      3.2,
+      -1.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "SINCE 2009",
+     "show": "w7",
+     "color": "#facc15",
+     "sfx": "ding",
+     "z": 7.7,
+     "size": 0.55,
+     "over": "mayor"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w7",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "We slide him sandwiches.",
+   "set": "vault",
+   "place": {
+    "mayor": [
+     0,
+     -2.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "sit",
+     "at": 0,
+     "on": "floor",
+     "pre": true
+    },
+    {
+     "who": "mayor",
+     "do": "wear",
+     "at": 0,
+     "item": "white_beard"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "mayor",
+     "do": "look",
+     "at": "w1",
+     "turn": 30,
+     "nod": 10
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "arms.swing": [
+       165,
+       165
+      ],
+      "arms.raise": [
+       -30,
+       -30
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mayor",
+      "prop:sandwich"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "tax_pile",
+     "name": "taxes",
+     "pos": [
+      -4.8,
+      -5.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "sandwich",
+     "name": "sandwich",
+     "pos": [
+      3.4,
+      -1.0,
+      0.05
+     ],
+     "yaw": 0,
+     "scale": 1.5,
+     "path": [
+      [
+       0,
+       5.5,
+       -8.2,
+       0,
+       0.05,
+       0
+      ],
+      [
+       0.1,
+       5.5,
+       -8.2,
+       0,
+       0.05,
+       0
+      ],
+      [
+       "w2+0.1",
+       3.4,
+       -1.0,
+       200,
+       0.05,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.1,
+     0.8
+    ],
+    [
+     "plate",
+     "w2+0.1",
+     0.7
+    ]
+   ],
+   "not_shown": {
+    "slide": "the sandwich slides across the floor"
+   }
+  },
+  {
+   "text": "My cousin said it about his abs.",
+   "set": "vault",
+   "place": {
+    "cz": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "cz",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "flex_r",
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "cz",
+     "do": "pose",
+     "at": "w3",
+     "pose": "flex_l",
+     "keep": true,
+     "face": "grin"
+    },
+    {
+     "who": "cz",
+     "do": "pose",
+     "at": "w6",
+     "pose": {
+      "arms.swing": [
+       8,
+       8
+      ],
+      "arms.raise": [
+       14,
+       14
+      ],
+      "arms.twist": [
+       0,
+       0
+      ],
+      "head.nod": 22,
+      "head.turn": 0,
+      "head.tilt": 0,
+      "torso.twist": 0
+     },
+     "keep": true,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "cz",
+     "size": "medium",
+     "height": "ground",
+     "az": 8,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "cz",
+     "size": "medium",
+     "height": "chest",
+     "az": -8,
+     "world_az": true,
+     "punch": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "gym_kit",
+     "name": "gym_kit",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "ABS: 0",
+     "show": "w6",
+     "color": "#ef4444",
+     "sfx": "ui_error",
+     "size": 0.75,
+     "over": "cz"
+    }
+   ],
+   "not_shown": {
+    "cousin": "he is the one on the mat"
+   }
+  },
+  {
+   "text": "He's still stretching.",
+   "set": "vault",
+   "place": {
+    "cz": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "cz",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       172,
+       172
+      ],
+      "arms.raise": [
+       -6,
+       -6
+      ],
+      "torso.roll": 24
+     },
+     "keep": true,
+     "face": "pain",
+     "pre": true
+    },
+    {
+     "who": "cz",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "arms.swing": [
+       172,
+       172
+      ],
+      "arms.raise": [
+       -6,
+       -6
+      ],
+      "torso.roll": -24
+     },
+     "keep": true,
+     "face": "pain"
+    },
+    {
+     "who": "cz",
+     "do": "pose",
+     "at": "w2+0.1",
+     "pose": {
+      "arms.swing": [
+       172,
+       172
+      ],
+      "arms.raise": [
+       -6,
+       -6
+      ],
+      "torso.roll": 24
+     },
+     "keep": true,
+     "face": "dizzy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "cz",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "gym_kit",
+     "name": "gym_kit",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "2 YEARS LATER",
+     "show": 0.02,
+     "color": "#facc15",
+     "sfx": "ding",
+     "size": 0.45,
+     "pos": [
+      0,
+      -0.6,
+      7.9
+     ]
+    }
+   ]
+  },
+  {
+   "text": "But the door opens if you actually do the work.",
+   "set": "vault",
+   "place": {
+    "os": [
+     0,
+     -2.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "os",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -2.2,
+      "yaw": 0,
+      "h": 1.7
+     },
+     "pre": true
+    },
+    {
+     "who": "os",
+     "do": "draw",
+     "at": 0.05,
+     "item": "marker",
+     "until": 2.85
+    },
+    {
+     "who": "os",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "os",
+     "do": "face",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "os",
+     "do": "face",
+     "at": "w7",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:way out",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2,
+     "punch": "w3"
+    },
+    {
+     "at": "w5",
+     "on": "os",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true,
+     "punch": "w9"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "way out",
+     "pos": [
+      0,
+      -8.5,
+      0
+     ],
+     "size": [
+      9.6,
+      1,
+      8.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "study_desk",
+     "name": "desk",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "vault_door_green",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       -4.4,
+       -8.9,
+       0,
+       0,
+       0
+      ],
+      [
+       "w2+0.2",
+       -4.4,
+       -8.9,
+       0,
+       0,
+       0
+      ],
+      [
+       "w4",
+       -4.4,
+       -8.9,
+       105,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "RULE 2",
+     "show": 0.03,
+     "color": "#facc15",
+     "sfx": "ding",
+     "hide": "w5-0.05",
+     "size": 0.6,
+     "pos": [
+      0,
+      -7.8,
+      9.0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     "w2",
+     0.7
+    ],
+    [
+     "metal",
+     "w2+0.2",
+     0.9
+    ],
+    [
+     "sparkle",
+     "w4",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "Nobody ever has.",
+   "set": "museum_basement",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:doors",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.08
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "doors",
+     "pos": [
+      0,
+      -4,
+      0
+     ],
+     "size": [
+      11.4,
+      1,
+      6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "vault_frame",
+     "name": "vault",
+     "pos": [
+      -1.8,
+      -4,
+      0
+     ],
+     "yaw": 0,
+     "scale": 0.26
+    },
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -2.944,
+      -3.95,
+      0
+     ],
+     "yaw": 0,
+     "scale": 0.26
+    },
+    {
+     "prop": "vault_frame",
+     "name": "vault",
+     "pos": [
+      1.8,
+      -4,
+      0
+     ],
+     "yaw": 0,
+     "scale": 0.26
+    },
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      0.6559999999999999,
+      -3.95,
+      0
+     ],
+     "yaw": 0,
+     "scale": 0.26
+    }
+   ],
+   "signs": [
+    {
+     "text": "1987",
+     "show": 0.05,
+     "color": "#facc15",
+     "sfx": "ding",
+     "size": 0.34,
+     "pos": [
+      -1.8,
+      -3.2,
+      3.5
+     ]
+    },
+    {
+     "text": "2009",
+     "show": "w1",
+     "color": "#facc15",
+     "sfx": "ding",
+     "size": 0.34,
+     "pos": [
+      1.8,
+      -3.2,
+      3.5
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "metal",
+     0,
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "I'm Finn.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wave",
+     "at": 0.02,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "My history exam was in three days.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     -4.4,
+     0.6,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "point",
+     "at": 0.1,
+     "xy": [
+      2,
+      1
+     ],
+     "face": "happy"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w5",
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "prop:exam"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "prop:exam",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "exam_calendar",
+     "name": "exam",
+     "pos": [
+      1.4,
+      -1.6,
+      0
+     ],
+     "yaw": 0
+    }
+   ]
+  },
+  {
+   "text": "My best friend Maya came over.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     -2.3,
+     1.0,
+     -15
+    ],
+    "maya": [
+     1.6,
+     -5.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "maya",
+     "do": "run",
+     "at": 0,
+     "to": [
+      2.0,
+      1.2
+     ],
+     "stop": true
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "maya",
+     "do": "wave",
+     "at": "w4+0.15",
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "me",
+     "do": "hop",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "maya",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true,
+     "follow": true
+    },
+    {
+     "at": "w3",
+     "on": [
+      "me",
+      "maya"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Okay. Time to lock in.\"",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "keep": true,
+     "face": "smug",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w1",
+     "pose": "flex_r",
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "arms.swing": [
+       80,
+       80
+      ],
+      "arms.raise": [
+       -22,
+       -22
+      ]
+     },
+     "keep": true,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": -8,
+     "world_az": true
+    },
+    {
+     "at": "w1+0.1",
+     "on": "me",
+     "size": "medium",
+     "height": "ground",
+     "az": 12,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Finn, no!\"",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     -2.6,
+     0.8,
+     -15
+    ],
+    "maya": [
+     2.4,
+     0.8,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "maya",
+     "do": "shock",
+     "at": 0.05
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "arms.swing": [
+       92,
+       92
+      ],
+      "arms.raise": [
+       6,
+       6
+      ]
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w1",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "maya"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w1-0.05",
+     "on": "maya",
+     "size": "close",
+     "height": "chest",
+     "az": 8,
+     "world_az": true,
+     "amount": 0.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Slam.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     -1.95,
+     -1.2,
+     0
+    ],
+    "maya": [
+     1.95,
+     -1.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream",
+     "pre": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:front",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.36,
+     "amount": 0.15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "vault_frame",
+     "name": "steel",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       0,
+       0.4,
+       0,
+       9,
+       0
+      ],
+      [
+       0.12,
+       0,
+       0.4,
+       0,
+       0,
+       0
+      ],
+      [
+       0.19,
+       0,
+       0.4,
+       0,
+       0.45,
+       0
+      ],
+      [
+       0.27,
+       0,
+       0.4,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      0.5,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       -4.4,
+       0.5,
+       105,
+       9,
+       0
+      ],
+      [
+       0.12,
+       -4.4,
+       0.5,
+       105,
+       0,
+       0
+      ],
+      [
+       0.19,
+       -4.4,
+       0.5,
+       105,
+       0.45,
+       0
+      ],
+      [
+       0.2,
+       -4.4,
+       0.5,
+       105,
+       0,
+       0
+      ],
+      [
+       0.38,
+       -4.4,
+       0.5,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "front",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "size": [
+      11.5,
+      1,
+      10.5
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "metal_heavy",
+     0.1,
+     1.0
+    ],
+    [
+     "whoosh",
+     0.15,
+     0.9
+    ],
+    [
+     "metal_heavy",
+     0.36,
+     1.0
+    ],
+    [
+     "punch",
+     0.36,
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "A giant vault door.",
+   "set": "vault",
+   "place": {
+    "me": [
+     -3.7,
+     -5.0,
+     -35
+    ],
+    "maya": [
+     3.7,
+     -5.0,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0.1,
+     "turn": -25,
+     "nod": -14
+    },
+    {
+     "who": "maya",
+     "do": "look",
+     "at": 0.1,
+     "turn": 25,
+     "nod": -14
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:big door",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.12,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "frames": [
+    {
+     "name": "big door",
+     "pos": [
+      0,
+      -7,
+      0
+     ],
+     "size": [
+      13,
+      3,
+      8.6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "metal",
+     "w1",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "One desk. One book. And Maya.",
+   "set": "vault",
+   "place": {
+    "me": [
+     -4.6,
+     -0.4,
+     -20
+    ],
+    "maya": [
+     4.6,
+     -0.6,
+     22
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "keep": true,
+     "face": "furious",
+     "pre": true
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:deskbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w2-0.05",
+     "on": "prop:book",
+     "size": "medium",
+     "height": "chest",
+     "az": -8,
+     "world_az": true
+    },
+    {
+     "at": "w4-0.05",
+     "on": "maya",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "study_desk",
+     "name": "desk",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "history_book",
+     "name": "book",
+     "pos": [
+      0,
+      0.2,
+      3.05
+     ],
+     "yaw": 0,
+     "show": "w2-0.05"
+    }
+   ],
+   "frames": [
+    {
+     "name": "deskbox",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      8.4,
+      3,
+      6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     0.7
+    ],
+    [
+     "thud",
+     "w2",
+     0.7
+    ],
+    [
+     "ui_error",
+     "w5",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "\"Twelve pages,\" said the guard.",
+   "set": "vault",
+   "place": {
+    "guard": [
+     0,
+     0.8,
+     5
+    ]
+   },
+   "do": [
+    {
+     "who": "guard",
+     "do": "wear",
+     "at": 0,
+     "item": "guard_cap"
+    },
+    {
+     "who": "guard",
+     "do": "hold",
+     "at": 0,
+     "item": "clipboard",
+     "pre": true
+    },
+    {
+     "who": "guard",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "guard",
+     "do": "nod",
+     "at": "w2"
+    },
+    {
+     "who": "guard",
+     "do": "face",
+     "at": "w3",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "guard",
+     "size": "medium",
+     "height": "ground",
+     "az": 10,
+     "world_az": true,
+     "punch": "w1"
+    },
+    {
+     "at": "w3-0.05",
+     "on": "guard",
+     "size": "close",
+     "height": "chest",
+     "az": 18,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "12 PAGES",
+     "show": "w0",
+     "color": "#facc15",
+     "sfx": "ding",
+     "size": 0.7,
+     "hide": "w3-0.05",
+     "pos": [
+      0,
+      0.4,
+      8.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "\"Or you live here.\"",
+   "set": "vault",
+   "place": {
+    "guard": [
+     3.4,
+     0.4,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "guard",
+     "do": "wear",
+     "at": 0,
+     "item": "guard_cap"
+    },
+    {
+     "who": "guard",
+     "do": "point",
+     "at": 0.05,
+     "xy": [
+      -2,
+      1.6
+     ],
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "guard",
+      "prop:home"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "home_sign",
+     "name": "home",
+     "pos": [
+      -2.6,
+      -0.4,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       -2.6,
+       -0.4,
+       0,
+       10,
+       0
+      ],
+      [
+       "w1",
+       -2.6,
+       -0.4,
+       0,
+       10,
+       0
+      ],
+      [
+       "w2",
+       -2.6,
+       -0.4,
+       0,
+       0,
+       0
+      ],
+      [
+       "w2+0.08",
+       -2.6,
+       -0.4,
+       0,
+       0.4,
+       4
+      ],
+      [
+       "w2+0.18",
+       -2.6,
+       -0.4,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w2",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Easy. But first, I had to clean my desk.",
+   "set": "vault",
+   "place": {
+    "me": [
+     -4.0,
+     0.4,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0.02,
+     "pose": "hips",
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "at": "w1",
+     "item": "sponge",
+     "face": "happy"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -20
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": 22
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w6",
+     "pose": {
+      "rarm.swing": 74,
+      "rarm.raise": -26
+     },
+     "keep": true,
+     "face": "grin"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w7",
+     "pose": {
+      "rarm.swing": 60,
+      "rarm.raise": 14
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w1",
+     "on": [
+      "me",
+      "prop:desk"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6-0.1",
+     "on": [
+      "me",
+      "prop:desk"
+     ],
+     "size": "medium",
+     "height": "shoulder",
+     "az": 8,
+     "world_az": true,
+     "punch": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "study_desk",
+     "name": "desk",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "desk_mess",
+     "name": "mess",
+     "pos": [
+      0,
+      0.1,
+      3.05
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       0,
+       0.1,
+       0,
+       3.05,
+       0
+      ],
+      [
+       "w6",
+       0,
+       0.1,
+       0,
+       3.05,
+       0
+      ],
+      [
+       "w6+0.15",
+       2.6,
+       0.3,
+       40,
+       4.2,
+       0
+      ],
+      [
+       "w6+0.35",
+       7.5,
+       0.8,
+       120,
+       3.0,
+       0
+      ],
+      [
+       "w6+0.5",
+       11,
+       1.0,
+       160,
+       0.2,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w6",
+     1.0
+    ],
+    [
+     "plate",
+     "w6+0.4",
+     0.8
+    ],
+    [
+     "sparkle",
+     "w8",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "Then I sharpened every pencil I own.",
+   "set": "vault",
+   "place": {
+    "me": [
+     0,
+     -2.2,
+     0
+    ],
+    "maya": [
+     -4.8,
+     -1.6,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -2.2,
+      "yaw": 0,
+      "h": 1.7
+     },
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "loop",
+     "at": 0,
+     "kind": "scrub",
+     "until": "w3-0.1"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w3-0.05",
+     "pose": {
+      "arms.swing": [
+       60,
+       60
+      ],
+      "arms.raise": [
+       34,
+       34
+      ],
+      "arms.twist": [
+       0,
+       0
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "keep": true,
+     "face": "sus",
+     "pre": true
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": "w3",
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "maya"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3-0.05",
+     "on": "prop:army",
+     "size": "medium",
+     "height": "shoulder",
+     "az": -6,
+     "world_az": true,
+     "punch": "w4",
+     "amount": 0.1
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "army",
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "size": [
+      6.6,
+      2,
+      5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "study_desk",
+     "name": "desk",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pencil_army",
+     "name": "pencil_army",
+     "pos": [
+      0,
+      0.1,
+      3.05
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "shavings",
+     "name": "shavings",
+     "pos": [
+      3.6,
+      1.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_scratch",
+     0,
+     0.8
+    ],
+    [
+     "ui_scratch",
+     0.5,
+     0.8
+    ],
+    [
+     "ui_scratch",
+     1.0,
+     0.8
+    ],
+    [
+     "ding",
+     "w4",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Day one. Zero pages.",
+   "set": "vault",
+   "place": {
+    "me": [
+     0,
+     -2.2,
+     0
+    ],
+    "maya": [
+     4.8,
+     -1.4,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -2.2,
+      "yaw": 0,
+      "h": 1.7
+     },
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "shrug",
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "at": "w3",
+     "pose": "facepalm",
+     "keep": true,
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 8,
+     "world_az": true
+    },
+    {
+     "at": "w2-0.05",
+     "on": [
+      "me",
+      "maya"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "study_desk",
+     "name": "desk",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pencil_army",
+     "name": "pencil_army",
+     "pos": [
+      0,
+      0.1,
+      3.05
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "DAY 1",
+     "show": 0.02,
+     "color": "#facc15",
+     "sfx": "ding",
+     "size": 0.55,
+     "hide": "w2-0.05",
+     "pos": [
+      0,
+      -2.6,
+      7.2
+     ]
+    },
+    {
+     "text": "0 / 12 PAGES",
+     "show": "w2",
+     "color": "#ef4444",
+     "sfx": "ui_error",
+     "size": 0.5,
+     "pos": [
+      1.8,
+      -2.4,
+      7.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Day two. I made a study plan.",
+   "set": "vault",
+   "place": {
+    "me": [
+     -4.4,
+     0.4,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "at": 0,
+     "item": "marker",
+     "face": "grin",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "me",
+     "do": "hop",
+     "at": "w3"
+    },
+    {
+     "who": "me",
+     "do": "point",
+     "at": "w5",
+     "xy": [
+      1.6,
+      0.8
+     ],
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 6,
+     "world_az": true
+    },
+    {
+     "at": "w2-0.05",
+     "on": [
+      "me",
+      "prop:study_plan"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "study_plan",
+     "name": "study_plan",
+     "pos": [
+      1.6,
+      -2.2,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "DAY 2",
+     "show": 0.02,
+     "color": "#facc15",
+     "sfx": "ding",
+     "z": 7.5,
+     "size": 0.65,
+     "hide": "w2-0.05",
+     "over": "me"
+    }
+   ]
+  },
+  {
+   "text": "It had eleven colors. It took nine hours.",
+   "set": "vault",
+   "place": {
+    "me": [
+     -4.4,
+     0.6,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w4",
+     "face": "dizzy"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "torso.roll": 8,
+      "head.tilt": 16,
+      "arms.raise": [
+       6,
+       6
+      ]
+     },
+     "keep": true,
+     "face": "dizzy"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w7",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:study_plan",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.35
+    },
+    {
+     "at": "w4-0.05",
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true,
+     "punch": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "study_plan",
+     "name": "study_plan",
+     "pos": [
+      1.6,
+      -2.2,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "9 HOURS",
+     "show": "w6",
+     "color": "#facc15",
+     "sfx": "ding",
+     "z": 7.4,
+     "size": 0.55,
+     "over": "me"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w2",
+     0.6
+    ],
+    [
+     "sparkle",
+     "w3",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Maya read it. \"This is just snacks.\"",
+   "set": "vault",
+   "place": {
+    "maya": [
+     -4.4,
+     0.6,
+     -20
+    ],
+    "me": [
+     5.8,
+     1.4,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "maya",
+     "do": "look",
+     "at": 0.1,
+     "turn": 25,
+     "nod": -6
+    },
+    {
+     "who": "maya",
+     "do": "look",
+     "at": "w3",
+     "turn": 0
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": "w3",
+     "face": "blank"
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "at": "w5",
+     "pose": "shrug",
+     "keep": true,
+     "face": "blank"
+    },
+    {
+     "who": "me",
+     "do": "eat",
+     "at": "w4",
+     "item": "cookie"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "maya",
+      "prop:study_plan"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3-0.05",
+     "on": "maya",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true,
+     "amount": 0.3
+    },
+    {
+     "at": "w6-0.02",
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": -8,
+     "world_az": true,
+     "punch": "w6+0.2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "study_plan",
+     "name": "study_plan",
+     "pos": [
+      1.6,
+      -2.2,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     "w6+0.1",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Then somebody knocked on the wall.",
+   "set": "vault",
+   "place": {
+    "me": [
+     -4.7,
+     1.0,
+     -8
+    ],
+    "maya": [
+     4.7,
+     1.0,
+     8
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "me",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "maya",
+     "do": "shock",
+     "at": "w2+0.05"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w3",
+     "turn": 30
+    },
+    {
+     "who": "maya",
+     "do": "look",
+     "at": "w3",
+     "turn": -30
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w4",
+     "face": "terror"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": "w4",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "maya"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2"
+    },
+    {
+     "at": "w4-0.05",
+     "on": "prop:window",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "cell_wall",
+     "name": "cell",
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "frames": [
+    {
+     "name": "window",
+     "pos": [
+      0,
+      -2,
+      1.2
+     ],
+     "size": [
+      5.6,
+      1,
+      6.0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "KNOCK",
+     "show": "w2",
+     "color": "#facc15",
+     "sfx": "ui_pop",
+     "size": 0.6,
+     "pos": [
+      0,
+      -1.2,
+      8.2
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "metal",
+     "w2",
+     1.0
+    ],
+    [
+     "metal",
+     "w2+0.18",
+     1.0
+    ],
+    [
+     "metal",
+     "w2+0.36",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "An old man with a giant beard.",
+   "set": "vault",
+   "place": {
+    "walt": [
+     0,
+     -3.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "walt",
+     "do": "wear",
+     "at": 0,
+     "item": "giant_beard"
+    },
+    {
+     "who": "walt",
+     "do": "zmove",
+     "at": 0.05,
+     "from": -5.5,
+     "to": 0,
+     "dur": 0.3
+    },
+    {
+     "who": "walt",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "walt",
+     "do": "look",
+     "at": "w2",
+     "turn": 14
+    },
+    {
+     "who": "walt",
+     "do": "look",
+     "at": "w4",
+     "turn": -10
+    },
+    {
+     "who": "walt",
+     "do": "face",
+     "at": "w4",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:window",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": 0.3
+    },
+    {
+     "at": "w4-0.05",
+     "on": "prop:window",
+     "size": "medium",
+     "height": "chest",
+     "az": 14,
+     "world_az": true,
+     "amount": 0.4,
+     "punch": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "cell_wall",
+     "name": "cell",
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "frames": [
+    {
+     "name": "window",
+     "pos": [
+      0,
+      -2,
+      1.2
+     ],
+     "size": [
+      5.6,
+      1,
+      6.0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     0.2,
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "\"I came in for a spelling test. I was nine.\"",
+   "set": "vault",
+   "place": {
+    "walt": [
+     0,
+     -3.4,
+     0
+    ],
+    "me": [
+     -8.6,
+     1.4,
+     -5
+    ],
+    "maya": [
+     -5.0,
+     1.4,
+     5
+    ]
+   },
+   "do": [
+    {
+     "who": "walt",
+     "do": "wear",
+     "at": 0,
+     "item": "giant_beard"
+    },
+    {
+     "who": "walt",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "walt",
+     "do": "nod",
+     "at": "w5"
+    },
+    {
+     "who": "walt",
+     "do": "face",
+     "at": "w7",
+     "face": "sad"
+    },
+    {
+     "who": "walt",
+     "do": "look",
+     "at": "w8",
+     "nod": 12
+    },
+    {
+     "who": "walt",
+     "do": "face",
+     "at": "w9",
+     "face": "teary"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "terror",
+     "pre": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:window",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "prop:window",
+     "size": "medium",
+     "height": "chest",
+     "az": 6,
+     "world_az": true,
+     "amount": 0.45
+    },
+    {
+     "at": "w9+0.22",
+     "on": [
+      "me",
+      "maya"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w9+0.25"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "cell_wall",
+     "name": "cell",
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "frames": [
+    {
+     "name": "window",
+     "pos": [
+      0,
+      -2,
+      1.2
+     ],
+     "size": [
+      5.6,
+      1,
+      6.0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     "w9+0.2",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Day three. Ten minutes left.",
+   "set": "vault",
+   "place": {
+    "me": [
+     0,
+     -2.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -2.2,
+      "yaw": 0,
+      "h": 1.7
+     },
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "shoulder",
+     "az": -8,
+     "world_az": true
+    },
+    {
+     "at": "w2-0.05",
+     "on": "prop:clk",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2+0.1",
+     "amount": 0.15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "clk",
+     "pos": [
+      7,
+      0,
+      0
+     ],
+     "size": [
+      8.4,
+      2,
+      6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "study_desk",
+     "name": "desk",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pencil_army",
+     "name": "pencil_army",
+     "pos": [
+      0,
+      0.1,
+      3.05
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "timer_10",
+     "name": "clock",
+     "pos": [
+      7.0,
+      0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "DAY 3",
+     "show": 0.02,
+     "color": "#ef4444",
+     "sfx": "ding",
+     "size": 0.55,
+     "hide": "w2-0.05",
+     "pos": [
+      0,
+      -2.6,
+      7.2
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     "w2",
+     0.9
+    ],
+    [
+     "wood_knock",
+     "w2+0.33",
+     0.9
+    ],
+    [
+     "wood_knock",
+     "w2+0.66",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "The walls started closing in.",
+   "set": "vault",
+   "place": {
+    "me": [
+     -1.9,
+     0.6,
+     -5
+    ],
+    "maya": [
+     1.9,
+     0.6,
+     5
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w1",
+     "turn": -35
+    },
+    {
+     "who": "maya",
+     "do": "look",
+     "at": "w1",
+     "turn": 35
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "larm.raise": 86
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "rarm.raise": 86
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:room",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w4+0.3",
+     "amount": 0.15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "steel_wall",
+     "name": "slab a",
+     "pos": [
+      -9.5,
+      0,
+      0
+     ],
+     "yaw": -90,
+     "path": [
+      [
+       0,
+       -9.5,
+       0,
+       -90,
+       0,
+       0
+      ],
+      [
+       "w2",
+       -9.5,
+       0,
+       -90,
+       0,
+       0
+      ],
+      [
+       "w4+0.3",
+       -4.9,
+       0,
+       -90,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "steel_wall",
+     "name": "slab b",
+     "pos": [
+      9.5,
+      0,
+      0
+     ],
+     "yaw": 90,
+     "path": [
+      [
+       0,
+       9.5,
+       0,
+       90,
+       0,
+       0
+      ],
+      [
+       "w2",
+       9.5,
+       0,
+       90,
+       0,
+       0
+      ],
+      [
+       "w4+0.3",
+       4.9,
+       0,
+       90,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "room",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      11.5,
+      3,
+      9
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "metal_heavy",
+     "w2",
+     1.0
+    ],
+    [
+     "metal",
+     "w3",
+     0.8
+    ],
+    [
+     "thud",
+     "w4+0.3",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "So I panicked.",
+   "set": "vault",
+   "place": {
+    "me": [
+     0,
+     1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0.05,
+     "turn": 20
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w1",
+     "turn": -20
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.5,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "steel_wall",
+     "name": "slab a",
+     "pos": [
+      -4.9,
+      0,
+      0
+     ],
+     "yaw": -90,
+     "path": [
+      [
+       0,
+       -4.9,
+       0,
+       -90,
+       0,
+       0
+      ],
+      [
+       "w2",
+       -4.9,
+       0,
+       -90,
+       0,
+       0
+      ],
+      [
+       "w4+0.3",
+       -4.9,
+       0,
+       -90,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "steel_wall",
+     "name": "slab b",
+     "pos": [
+      4.9,
+      0,
+      0
+     ],
+     "yaw": 90,
+     "path": [
+      [
+       0,
+       4.9,
+       0,
+       90,
+       0,
+       0
+      ],
+      [
+       "w2",
+       4.9,
+       0,
+       90,
+       0,
+       0
+      ],
+      [
+       "w4+0.3",
+       4.9,
+       0,
+       90,
+       0,
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "text": "I cleaned the ceiling.",
+   "set": "vault",
+   "place": {
+    "me": [
+     0,
+     0,
+     0
+    ],
+    "maya": [
+     -3.0,
+     1.8,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "zmove",
+     "at": 0,
+     "from": 3.05,
+     "to": 3.05,
+     "dur": 0.01
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "at": 0,
+     "item": "sponge",
+     "arm": "down",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       172,
+       172
+      ],
+      "rarm.raise": -14,
+      "larm.raise": 14,
+      "head.nod": -16
+     },
+     "keep": true,
+     "face": "grin",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "arms.swing": [
+       172,
+       172
+      ],
+      "rarm.raise": 18,
+      "larm.raise": -18,
+      "head.nod": -16
+     },
+     "keep": true,
+     "face": "grin"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w1+0.25",
+     "pose": {
+      "arms.swing": [
+       172,
+       172
+      ],
+      "rarm.raise": -16,
+      "larm.raise": 16,
+      "head.nod": -16
+     },
+     "keep": true,
+     "face": "grin"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "arms.swing": [
+       172,
+       172
+      ],
+      "rarm.raise": 16,
+      "larm.raise": -16,
+      "head.nod": -16
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "maya",
+     "do": "look",
+     "at": 0.1,
+     "turn": 15,
+     "nod": -18
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "at": "w3+0.2",
+     "pose": "facepalm",
+     "keep": true,
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:tall",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.15,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "steel_wall",
+     "name": "slab a",
+     "pos": [
+      -4.9,
+      0,
+      0
+     ],
+     "yaw": -90,
+     "path": [
+      [
+       0,
+       -4.9,
+       0,
+       -90,
+       0,
+       0
+      ],
+      [
+       "w2",
+       -4.9,
+       0,
+       -90,
+       0,
+       0
+      ],
+      [
+       "w4+0.3",
+       -4.9,
+       0,
+       -90,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "steel_wall",
+     "name": "slab b",
+     "pos": [
+      4.9,
+      0,
+      0
+     ],
+     "yaw": 90,
+     "path": [
+      [
+       0,
+       4.9,
+       0,
+       90,
+       0,
+       0
+      ],
+      [
+       "w2",
+       4.9,
+       0,
+       90,
+       0,
+       0
+      ],
+      [
+       "w4+0.3",
+       4.9,
+       0,
+       90,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "study_desk",
+     "name": "desk",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "ceiling_shine",
+     "name": "ceiling",
+     "pos": [
+      0,
+      0.8,
+      10.3
+     ],
+     "yaw": 0
+    }
+   ],
+   "frames": [
+    {
+     "name": "tall",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      7,
+      3,
+      10.6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_scratch",
+     0.1,
+     0.7
+    ],
+    [
+     "ui_scratch",
+     0.5,
+     0.7
+    ],
+    [
+     "sparkle",
+     "w3",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "\"Finn!\" yelled Maya. \"Just open the book!\"",
+   "set": "vault",
+   "place": {
+    "maya": [
+     2.9,
+     0.6,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "maya",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "arms.raise": [
+       26,
+       26
+      ],
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": "w1",
+     "face": "furious"
+    },
+    {
+     "who": "maya",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      -1.4,
+      1.6
+     ],
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "maya",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true,
+     "kick": 0.06
+    },
+    {
+     "at": "w3-0.05",
+     "on": [
+      "maya",
+      "prop:book"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "steel_wall",
+     "name": "slab a",
+     "pos": [
+      -4.9,
+      0,
+      0
+     ],
+     "yaw": -90,
+     "path": [
+      [
+       0,
+       -4.9,
+       0,
+       -90,
+       0,
+       0
+      ],
+      [
+       "w2",
+       -4.9,
+       0,
+       -90,
+       0,
+       0
+      ],
+      [
+       "w4+0.3",
+       -4.9,
+       0,
+       -90,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "steel_wall",
+     "name": "slab b",
+     "pos": [
+      4.9,
+      0,
+      0
+     ],
+     "yaw": 90,
+     "path": [
+      [
+       0,
+       4.9,
+       0,
+       90,
+       0,
+       0
+      ],
+      [
+       "w2",
+       4.9,
+       0,
+       90,
+       0,
+       0
+      ],
+      [
+       "w4+0.3",
+       4.9,
+       0,
+       90,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "study_desk",
+     "name": "desk",
+     "pos": [
+      -1.7,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "history_book",
+     "name": "book",
+     "pos": [
+      -1.7,
+      0.2,
+      3.05
+     ],
+     "yaw": 0
+    }
+   ]
+  },
+  {
+   "text": "So I opened it.",
+   "set": "vault",
+   "place": {
+    "me": [
+     0,
+     -2.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -2.2,
+      "yaw": 0,
+      "h": 1.7
+     },
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "at": "w2",
+     "item": "book_hand",
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w2+0.1",
+     "nod": 14
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "steel_wall",
+     "name": "slab a",
+     "pos": [
+      -4.9,
+      0,
+      0
+     ],
+     "yaw": -90,
+     "path": [
+      [
+       0,
+       -4.9,
+       0,
+       -90,
+       0,
+       0
+      ],
+      [
+       "w2",
+       -4.9,
+       0,
+       -90,
+       0,
+       0
+      ],
+      [
+       "w4+0.3",
+       -4.9,
+       0,
+       -90,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "steel_wall",
+     "name": "slab b",
+     "pos": [
+      4.9,
+      0,
+      0
+     ],
+     "yaw": 90,
+     "path": [
+      [
+       0,
+       4.9,
+       0,
+       90,
+       0,
+       0
+      ],
+      [
+       "w2",
+       4.9,
+       0,
+       90,
+       0,
+       0
+      ],
+      [
+       "w4+0.3",
+       4.9,
+       0,
+       90,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "study_desk",
+     "name": "desk",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "history_book",
+     "name": "book",
+     "pos": [
+      1.9,
+      0.2,
+      3.05
+     ],
+     "yaw": 0,
+     "hide": "w2",
+     "scale": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "cloth",
+     "w2",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Page one. Page six. Page twelve.",
+   "set": "vault",
+   "place": {
+    "me": [
+     0,
+     -1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "zmove",
+     "at": 0,
+     "from": 4.7,
+     "to": 4.7,
+     "dur": 0.01
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0,
+     "nod": 16
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w2",
+     "face": "sus"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w5",
+     "nod": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spread",
+     "size": "medium",
+     "height": "chest",
+     "az": -8,
+     "world_az": true
+    },
+    {
+     "at": "w2-0.03",
+     "on": "prop:spread",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    },
+    {
+     "at": "w4-0.03",
+     "on": "prop:spread",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "spread",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      9.8,
+      2,
+      10.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "book_page_1",
+     "name": "page 1",
+     "pos": [
+      0,
+      0.4,
+      0.3
+     ],
+     "yaw": 0,
+     "hide": "w2-0.03"
+    },
+    {
+     "prop": "book_page_6",
+     "name": "page 6",
+     "pos": [
+      0,
+      0.4,
+      0.3
+     ],
+     "yaw": 0,
+     "show": "w2-0.03",
+     "hide": "w4-0.03"
+    },
+    {
+     "prop": "book_page_12",
+     "name": "page 12",
+     "pos": [
+      0,
+      0.4,
+      0.3
+     ],
+     "yaw": 0,
+     "show": "w4-0.03"
+    }
+   ],
+   "sfx": [
+    [
+     "cloth",
+     0,
+     1.0
+    ],
+    [
+     "cloth",
+     "w2",
+     1.0
+    ],
+    [
+     "cloth",
+     "w4",
+     1.0
+    ],
+    [
+     "ding",
+     "w5",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "Click.",
+   "set": "vault",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:lamp",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "punch": 0.12,
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "lamp",
+     "pos": [
+      0,
+      -8.0,
+      3.2
+     ],
+     "size": [
+      5,
+      1,
+      5.0
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 0,
+     "hide": 0.1
+    },
+    {
+     "prop": "vault_door_green",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 0,
+     "show": 0.1
+    }
+   ],
+   "sfx": [
+    [
+     "ui_toggle",
+     0.08,
+     1.0
+    ],
+    [
+     "metal",
+     0.1,
+     1.0
+    ],
+    [
+     "ding",
+     0.2,
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "The door swung open.",
+   "set": "vault",
+   "place": {
+    "me": [
+     5.6,
+     1.6,
+     5
+    ],
+    "maya": [
+     10.2,
+     0.6,
+     5
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "at": "w3+0.05",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "hop",
+     "at": "w3+0.1"
+    },
+    {
+     "who": "maya",
+     "do": "hop",
+     "at": "w3+0.15"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:way out",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.25
+    },
+    {
+     "at": "w3-0.05",
+     "on": [
+      "me",
+      "maya"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -26,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "way out",
+     "pos": [
+      0,
+      -8.5,
+      0
+     ],
+     "size": [
+      9.6,
+      1,
+      8.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "vault_door_green",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       -4.4,
+       -8.9,
+       0,
+       0,
+       0
+      ],
+      [
+       0.1,
+       -4.4,
+       -8.9,
+       0,
+       0,
+       0
+      ],
+      [
+       "w2+0.3",
+       -4.4,
+       -8.9,
+       105,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "metal",
+     0.1,
+     1.0
+    ],
+    [
+     "whoosh",
+     0.2,
+     0.8
+    ],
+    [
+     "sparkle",
+     "w3",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Three days in there. And it took four minutes.",
+   "set": "vault",
+   "place": {
+    "me": [
+     -3.6,
+     0.6,
+     -12
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w1",
+     "pose": "shrug",
+     "keep": true,
+     "face": "blank"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w4",
+     "face": "sus"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w7+0.2",
+     "pose": "facepalm",
+     "keep": true,
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 6,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "me",
+      "prop:clock"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w7",
+     "amount": 0.08
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "vault_door_green",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -8.9,
+      0
+     ],
+     "yaw": 105
+    },
+    {
+     "prop": "timer_4",
+     "name": "clock",
+     "pos": [
+      2.2,
+      -0.8,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "3 DAYS",
+     "show": "w0",
+     "color": "#facc15",
+     "sfx": "ding",
+     "z": 8.0,
+     "size": 0.7,
+     "hide": "w4-0.02",
+     "over": "me"
+    },
+    {
+     "text": "12 PAGES",
+     "show": "w5",
+     "color": "#22c55e",
+     "sfx": "ding",
+     "size": 0.5,
+     "pos": [
+      1.7,
+      -0.6,
+      6.0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w7",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "We ran to school.",
+   "set": "school_front",
+   "place": {
+    "me": [
+     -7,
+     1.6,
+     -90
+    ],
+    "maya": [
+     -10.2,
+     4.6,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "run",
+     "at": 0,
+     "to": [
+      12,
+      1.6
+     ]
+    },
+    {
+     "who": "maya",
+     "do": "run",
+     "at": 0,
+     "to": [
+      8.8,
+      4.6
+     ]
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": -62,
+     "world_az": true,
+     "follow": true,
+     "amount": 0.05
+    }
+   ],
+   "life": [
+    3,
+    2
+   ]
+  },
+  {
+   "text": "I got an A plus.",
+   "set": "classroom",
+   "place": {
+    "me": [
+     3.6,
+     1.0,
+     10
+    ],
+    "maya": [
+     -3.6,
+     1.0,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "hop",
+     "at": "w3+0.1"
+    },
+    {
+     "who": "maya",
+     "do": "hop",
+     "at": "w3+0.15"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "prop:grade",
+      "maya"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "a_plus",
+     "name": "grade",
+     "pos": [
+      0,
+      -1.6,
+      0.6
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       0,
+       -1.6,
+       0,
+       12,
+       0
+      ],
+      [
+       0.1,
+       0,
+       -1.6,
+       0,
+       12,
+       0
+      ],
+      [
+       "w3",
+       0,
+       -1.6,
+       0,
+       0.3,
+       0
+      ],
+      [
+       "w3+0.1",
+       0,
+       -1.6,
+       0,
+       0.9,
+       5
+      ],
+      [
+       "w3+0.2",
+       0,
+       -1.6,
+       0,
+       0.6,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     1.0
+    ],
+    [
+     "thud",
+     "w3",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "\"Well done,\" said Mrs. Crump.",
+   "set": "classroom",
+   "place": {
+    "crump": [
+     2.3,
+     0.8,
+     12
+    ],
+    "me": [
+     -3.2,
+     1.0,
+     -12
+    ]
+   },
+   "do": [
+    {
+     "who": "crump",
+     "do": "clap",
+     "at": 0.05,
+     "until": "w3",
+     "face": "happy"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hips",
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "crump",
+     "do": "nod",
+     "at": "w3+0.2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "crump",
+      "me"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3-0.05",
+     "on": "crump",
+     "size": "medium",
+     "height": "chest",
+     "az": 6,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Math is tomorrow.\"",
+   "set": "classroom",
+   "place": {
+    "crump": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "crump",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "crump",
+     "do": "look",
+     "at": 0.1,
+     "nod": 6
+    },
+    {
+     "who": "crump",
+     "do": "face",
+     "at": "w2",
+     "face": "evil"
+    },
+    {
+     "who": "crump",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hips",
+     "keep": true,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "crump",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "MATH: TOMORROW",
+     "show": "w0",
+     "color": "#ef4444",
+     "sfx": "ui_error",
+     "size": 0.4,
+     "pos": [
+      0,
+      -2,
+      7.7
+     ]
+    }
+   ]
+  },
+  {
+   "text": "\"Don't worry,\" I said. \"This time, I'll really lock...\"",
+   "set": "classroom",
+   "place": {
+    "me": [
+     -1.8,
+     1.2,
+     -6
+    ],
+    "maya": [
+     3.1,
+     0.2,
+     14
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "rarm.raise": 60
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w4",
+     "pose": "hips",
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": "w4",
+     "face": "sus"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": "w7",
+     "face": "terror"
+    },
+    {
+     "who": "maya",
+     "do": "shock",
+     "at": "w7"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w7",
+     "face": "grin"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w7",
+     "pose": "flex_r",
+     "keep": true,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    },
+    {
+     "at": "w4-0.05",
+     "on": [
+      "me",
+      "maya"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w7-0.05",
+     "on": "me",
+     "size": "medium",
+     "height": "ground",
+     "az": -8,
+     "world_az": true,
+     "punch": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w7",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Maya covered my mouth.",
+   "set": "classroom",
+   "place": {
+    "me": [
+     0.6,
+     1.0,
+     0
+    ],
+    "maya": [
+     -2.15,
+     2.05,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "rarm.raise": 100,
+      "head.turn": 12
+     },
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w3",
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:pair",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "punch": "w1",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "pair",
+     "pos": [
+      -0.8,
+      1.4,
+      0.6
+     ],
+     "size": [
+      6.0,
+      2,
+      5.6
+     ]
+    }
+   ],
+   "contacts": [
+    [
+     "me",
+     "maya",
+     0,
+     "end"
+    ]
+   ],
+   "sfx": [
+    [
+     "punch_light",
+     0.2,
+     0.9
+    ]
+   ],
+   "not_shown": {
+    "mouth": "her hand is on it"
+   }
+  },
+  {
+   "text": "Mrs. Crump laughed. \"What? Lock in?\"",
+   "set": "classroom",
+   "place": {
+    "crump": [
+     0,
+     0.8,
+     0
+    ],
+    "me": [
+     -9.4,
+     2.4,
+     -5
+    ],
+    "maya": [
+     -5.9,
+     2.4,
+     5
+    ]
+   },
+   "do": [
+    {
+     "who": "crump",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "crump",
+     "do": "nod",
+     "at": 0.2
+    },
+    {
+     "who": "crump",
+     "do": "nod",
+     "at": "w2"
+    },
+    {
+     "who": "crump",
+     "do": "pose",
+     "at": "w3",
+     "pose": "shrug",
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "crump",
+     "do": "face",
+     "at": "w4",
+     "face": "talk"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "terror",
+     "pre": true
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face",
+     "keep": true,
+     "face": "terror",
+     "pre": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "crump",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    },
+    {
+     "at": "w3-0.05",
+     "on": "crump",
+     "size": "close",
+     "height": "chest",
+     "az": -6,
+     "world_az": true,
+     "amount": 0.4
+    },
+    {
+     "at": "w5+0.12",
+     "on": [
+      "me",
+      "maya"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w5+0.15"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Slam.",
+   "set": "classroom",
+   "place": {
+    "crump": [
+     0,
+     -2.4,
+     0
+    ],
+    "me": [
+     4.7,
+     3.4,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "crump",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "crump",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "shock",
+     "pre": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:front",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.4,
+     "amount": 0.15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "vault_frame",
+     "name": "steel",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       0,
+       -1,
+       0,
+       9,
+       0
+      ],
+      [
+       0.12,
+       0,
+       -1,
+       0,
+       0,
+       0
+      ],
+      [
+       0.19,
+       0,
+       -1,
+       0,
+       0.45,
+       0
+      ],
+      [
+       0.27,
+       0,
+       -1,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -0.9,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       -4.4,
+       -0.9,
+       105,
+       9,
+       0
+      ],
+      [
+       0.12,
+       -4.4,
+       -0.9,
+       105,
+       0,
+       0
+      ],
+      [
+       0.19,
+       -4.4,
+       -0.9,
+       105,
+       0.45,
+       0
+      ],
+      [
+       0.24,
+       -4.4,
+       -0.9,
+       105,
+       0,
+       0
+      ],
+      [
+       0.42,
+       -4.4,
+       -0.9,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "front",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "size": [
+      11.5,
+      1,
+      10.5
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "metal_heavy",
+     0.1,
+     1.0
+    ],
+    [
+     "whoosh",
+     0.2,
+     0.9
+    ],
+    [
+     "metal_heavy",
+     0.4,
+     1.0
+    ],
+    [
+     "punch",
+     0.4,
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "We slide her sandwiches.",
+   "set": "classroom",
+   "place": {
+    "me": [
+     2.4,
+     0.6,
+     -35
+    ],
+    "maya": [
+     -2.1,
+     1.2,
+     -5
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "torso.pitch": 26,
+      "rarm.swing": 60,
+      "head.nod": -8
+     },
+     "keep": true,
+     "face": "blank"
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "at": "w2",
+     "pose": "shrug",
+     "keep": true,
+     "face": "blank"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:end",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.05
+    },
+    {
+     "at": "w2-0.03",
+     "on": [
+      "me",
+      "prop:sandwich"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.1
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "vault_frame",
+     "name": "vault",
+     "pos": [
+      0,
+      -2.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "vault_door",
+     "name": "lock",
+     "pos": [
+      -4.4,
+      -2.1,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "sandwich",
+     "name": "sandwich",
+     "pos": [
+      4.4,
+      1.4,
+      0.05
+     ],
+     "yaw": 0,
+     "scale": 1.3,
+     "path": [
+      [
+       0,
+       4.0,
+       2.0,
+       0,
+       0.05,
+       0
+      ],
+      [
+       "w1",
+       4.0,
+       2.0,
+       0,
+       0.05,
+       0
+      ],
+      [
+       "w3",
+       5.5,
+       -1.9,
+       200,
+       0.05,
+       0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "end",
+     "pos": [
+      1.5,
+      0,
+      0
+     ],
+     "size": [
+      13,
+      2,
+      9.4
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "SINCE TODAY",
+     "show": 0.1,
+     "color": "#facc15",
+     "sfx": "ding",
+     "size": 0.5,
+     "pos": [
+      2.4,
+      -1.2,
+      8.2
+     ]
+    }
+   ],
+   "not_shown": {
+    "slide": "the sandwich slides into the slot"
+   },
+   "sfx": [
+    [
+     "whoosh",
+     "w1",
+     0.8
+    ],
+    [
+     "plate",
+     "w3",
+     0.8
+    ]
+   ]
+  }
+ ]
+}

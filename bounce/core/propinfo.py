@@ -201,9 +201,20 @@ PROPS = {
     "solar_system": dict(size=(13.0, 2.4, 6.0)),
     "bridge":       dict(size=(32.0, 6.0, 10.2)),
     "car":          dict(size=(6.0, 3.0, 3.2)),
+    # "Don't Say Lock In" (2026-12-28)
+    "vault_frame":  dict(size=(13.0, 1.0, 10.5)), "vault_door": dict(size=(8.4, 1.4, 7.8)), "vault_door_green": dict(size=(8.4, 1.4, 7.8)),
+    "steel_wall":   dict(size=(10.0, .8, 10.4)), "cell_wall": dict(size=(4.8, .1, .28)),
+    "study_desk":   dict(size=(5.5, 2.4, 3.05)), "desk_mess": dict(size=(4.6, 1.8, 1.0)), "pencil_army": dict(size=(5.0, 1.6, 1.9)),
+    "shavings":     dict(size=(4.4, 3.2, 1.0)), "history_book": dict(size=(3.0, .5, 3.8)),
+    "book_hand":    dict(size=(2.7, .3, 1.4), hand=True, grip=(-1.4, -.3, -1.9)),
+    **{"book_page_%d" % n: dict(size=(9.4, .7, 6.6)) for n in (1, 6, 12)},
+    "study_plan":   dict(size=(8.9, .5, 10.2)), "exam_calendar": dict(size=(7.6, .5, 7.8)), "tax_pile": dict(size=(4.8, 2.4, 5.2)),
+    "gym_kit":      dict(size=(11.0, 3.4, .25)), "home_sign": dict(size=(7.4, .4, 3.0)), "ceiling_shine": dict(size=(6.8, 6.8, .2)),
+    "sponge":       dict(size=(1.5, .8, 1.3), hand=True), "giant_beard": dict(size=(1.8, 1.0, 4.2)), "guard_cap": dict(size=(1.8, 2.2, 1.0)),
+    "timer_4":      dict(size=(6.0, 1.5, 4.2)), "timer_10": dict(size=(6.0, 1.5, 4.2)),
 }
 # items worn on a body part instead of held: {"who", "do": "wear", "item": "cape", "at", "until"}
-WEAR = {"cape": "Torso", "glasses3d": "Head",
+WEAR = {"giant_beard": "Head", "guard_cap": "Head", "cape": "Torso", "glasses3d": "Head",
         "foam": "Head", "cake_hat": "Head", "nightcap": "Head", "party_hat": "Head", "sock_hat": "Head",
         "blanket": "Torso", "headset": "Head", "pacifier": "Head", "white_beard": "Head", "chef_hat": "Head", "ankle_monitor": "Right Leg",
         "glue_hand_r": "Right Arm", "glue_hand_l": "Left Arm",
