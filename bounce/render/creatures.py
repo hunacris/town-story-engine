@@ -7,6 +7,8 @@ Styles (all face +y at yaw 0, base at z = 0, kid-sized so `scale` sets the size 
   cootie      the small cootie bug that spreads it (green, big eyes); scale 0.3-0.5 for swarms
   queen       the Cootie Queen: crowned, angry face, purple-spotted, big wings; use scale 3.5-4.5
   dog         a friendly brown dog with floppy ears and a red collar (scale 0.8)
+  goat        a chunky goat. Options: bow (bow tie), bride (veil), finn / vince (that kid as a goat), flowers (crown + basket),
+              sad, terror (faces)
   gatekeeper  the maze's stone giant ("gatekeeper[:reach|:wide][:red]"); use scale 3.5-4.5
 
 Wing pivots are empties named "bugwing_L/R"; sets.prop() keyframes their flap along the prop's path.
@@ -16,7 +18,7 @@ import math
 
 import proplib
 
-STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper")
+STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "goat", "gatekeeper")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -143,6 +145,70 @@ def dog(k, coat="#c58a50"):
     k.box((1.2, 0.2, 0.25), (0, 1.0, 2.0), "#ef4444", bevel=0.06)                          # collar
 
 
+def goat(k, opts=()):
+    """Big square Roblox head, horns, floppy ears, beard; about 4.4 tall."""
+    coat = "#C68A5E" if "finn" in opts else "#d8dcef" if "vince" in opts else "#fffdf8" if "bride" in opts else "#f3ead9"
+    ear, horn, hoof = coat, "#8b7355", "#4b3b30"
+    k.box((1.75, 2.9, 1.5), (0, -0.35, 1.95), coat, rough=0.9, bevel=0.3)                  # body
+    for sx in (-1, 1):
+        for y in (0.75, -1.4):
+            k.box((0.5, 0.5, 1.35), (sx * 0.55, y, 0.8), coat, rough=0.9, bevel=0.1)
+            k.box((0.56, 0.58, 0.32), (sx * 0.55, y + 0.03, 0.16), hoof, bevel=0.06)
+    k.box((0.4, 0.75, 0.4), (0, -1.95, 2.65), coat, rot=(-50, 0, 0), rough=0.9, bevel=0.12)     # tail
+    k.box((1.0, 0.9, 1.0), (0, 1.0, 2.7), coat, rot=(-25, 0, 0), rough=0.9, bevel=0.2)      # neck
+    k.box((1.7, 1.45, 1.6), (0, 1.45, 3.65), coat, rough=0.9, bevel=0.3)                   # head
+    k.box((1.2, 0.8, 0.8), (0, 2.35, 3.3), "#f7d9cf" if coat != "#C68A5E" else "#e0ac86", rough=0.8, bevel=0.22)   # muzzle
+    for sx in (-1, 1):
+        k.sphere(0.09, (sx * 0.24, 2.77, 3.45), "#5b3a33")                               # nostrils
+        k.sphere(0.33, (sx * 0.5, 2.16, 4.0), "#ffffff", scale=(1, 0.5, 1.15 if "terror" not in opts else 1.4), rough=0.3)
+        px = sx * 0.5 + (0.05 if "terror" not in opts else 0)
+        r = 0.17 if "terror" not in opts else 0.09
+        k.box((r * 2.2, 0.08, r * 1.3), (px, 2.34, 3.98), "#111111", bevel=0.03)          # sideways goat pupils
+        k.box((0.95, 0.3, 0.5), (sx * 1.15, 1.3, 3.7), ear, rot=(0, sx * 38, 0), rough=0.9, bevel=0.13)        # ears
+        k.box((0.6, 0.08, 0.28), (sx * 1.17, 1.47, 3.68), "#f4a6b5", rot=(0, sx * 38, 0), bevel=0.03)
+        k.cyl(0.22, 0.75, (sx * 0.42, 1.25, 4.7), horn, r2=0.13, rot=(20, sx * 10, 0), sides=10)
+        k.cyl(0.13, 0.5, (sx * 0.5, 0.95, 5.15), horn, r2=0.03, rot=(50, sx * 10, 0), sides=10)
+        if "sad" in opts or "terror" in opts:
+            k.box((0.55, 0.1, 0.13), (sx * 0.5, 2.3, 4.45), "#3a2a22", rot=(0, sx * 20, 0), bevel=0.03)
+        if "vince" in opts:
+            k.box((0.6, 0.1, 0.14), (sx * 0.5, 2.3, 4.42), "#2a3580", rot=(0, sx * -18, 0), bevel=0.03)
+    k.box((0.62, 0.08, 0.1), (0, 2.77, 3.08), "#7f1d1d", bevel=0.02)                      # mouth
+    beard = {"finn": "#3A2A22", "vince": "#4A5BD0"}.get(next((o for o in opts if o in ("finn", "vince")), ""), "#ffffff")
+    k.cyl(0.08, 0.75, (0, 2.2, 2.6), beard, r2=0.27, sides=8)                             # beard
+    if "finn" in opts:                                                                    # hoodie + his hair
+        k.box((1.95, 2.3, 1.72), (0, 0.32, 1.98), "#E8772E", rough=0.9, bevel=0.28)
+        k.box((1.6, 0.9, 0.5), (0, 1.15, 2.72), "#D0611D", rough=0.9, bevel=0.15)
+        k.box((1.75, 1.3, 0.4), (0, 1.35, 4.5), "#3A2A22", rough=0.95, bevel=0.15)
+        for i, x in enumerate((-0.55, -0.1, 0.4)):
+            k.box((0.5, 0.35, 0.45), (x, 2.02, 4.42), "#3A2A22", rot=(15, (i - 1) * 12, 0), rough=0.95, bevel=0.1)
+    if "vince" in opts:                                                                   # red vest + blue hair
+        k.box((1.95, 2.3, 1.72), (0, 0.32, 1.98), "#A62B3A", rough=0.8, bevel=0.28)
+        k.box((0.55, 0.1, 1.2), (0, 1.48, 1.95), "#F2F0EC", bevel=0.03)
+        for i, x in enumerate((-0.5, 0.0, 0.5)):
+            k.box((0.6, 1.3, 0.75), (x, 1.5, 4.65), "#4A5BD0", rot=(-15, (i - 1) * 18, 0), rough=0.9, bevel=0.15)
+    if "bow" in opts:
+        for sx in (-1, 1):
+            k.box((0.75, 0.3, 0.8), (sx * 0.62, 2.0, 2.4), "#dc2626", rot=(0, sx * 10, 0), rough=0.5, bevel=0.15)
+        k.box((0.44, 0.5, 0.5), (0, 2.08, 2.4), "#7f1d1d", rough=0.5, bevel=0.08)
+        k.box((1.15, 1.05, 0.25), (0, 1.12, 2.75), "#ffffff", rot=(-25, 0, 0), bevel=0.05)
+    if "bride" in opts:
+        k.box((1.95, 0.18, 2.2), (0, 0.62, 3.6), "#ffffff", rot=(-14, 0, 0), rough=0.95, bevel=0.05)
+        for i in range(7):
+            a = math.pi * i / 6
+            k.sphere(0.24, (-0.85 * math.cos(a), 1.75, 4.45 + 0.4 * math.sin(a)), ("#f9a8d4", "#ffffff", "#fde68a")[i % 3])
+        for sx in (-1, 1):                                                                # lashes + blush
+            k.box((0.5, 0.1, 0.08), (sx * 0.62, 2.32, 4.36), "#111111", rot=(0, sx * -20, 0), bevel=0.02)
+            k.sphere(0.2, (sx * 0.72, 2.18, 3.55), "#f9a8d4", scale=(1, 0.3, 0.7))
+    if "flowers" in opts:
+        for i in range(12):
+            a = 2 * math.pi * i / 12
+            k.sphere(0.27, (0.95 * math.cos(a), 1.45 + 0.85 * math.sin(a), 4.6), ("#f9a8d4", "#fde047", "#ffffff")[i % 3])
+        k.cyl(0.4, 0.55, (0, 3.0, 2.55), "#c98a4c", r2=0.58, sides=14)                       # basket in his mouth
+        k.torus(0.5, 0.06, (0, 3.0, 2.8), "#8b5a2b", rot=(90, 0, 0))
+        for i in range(6):
+            k.sphere(0.2, (0.3 * math.cos(i), 3.0 + 0.3 * math.sin(i), 2.88), "#f472b6")
+
+
 def gatekeeper(k, pose="down", red=False):
     """The maze's Gatekeeper (2026-11-20): a hunched stone giant, mossy, heavy brow, glowing eyes (cyan, or red when
     it hunts), a big nose (it sniffs) and arms so long the fists hang by its ankles. Kid-sized like the other
@@ -209,6 +275,8 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
         queen(k)
     elif style == "dog":
         dog(k)
+    elif style == "goat":
+        goat(k, tuple(arg.split(":")) if arg else ())
     elif style == "gatekeeper":                      # "gatekeeper", "gatekeeper:reach", "gatekeeper:wide:red"
         opts = arg.split(":") if arg else []
         gatekeeper(k, pose=next((o for o in opts if o in ("down", "reach", "wide")), "down"), red="red" in opts)

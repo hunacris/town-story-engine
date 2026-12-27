@@ -1068,6 +1068,101 @@ def sock_hat(k):
         k.box((0.58, 0.53, 0.09), (0.16, 0, z), "#ff3b3b", rot=(0, 12, 0), rough=0.95, bevel=0.0)
 
 
+# ------------------------------------------------------------------ "I AGREE" kit (2026-12-27): terms phone, clocks, goat parts
+
+TERMS = "agree agreed light font p47 p48 late add own p49 new wall last calc".split()
+CLOCKS = {"clock_550": "5:50", "clock_558": "5:58", "clock_559": "5:59", "clock_last": "5:59:59"}
+
+
+def _terms(k, which):
+    """A giant phone showing assets/textures/terms_<which>.png (tools/make_terms.py)."""
+    k.box((4.1, 0.4, 7.1), (0, 0, 3.55), "#15161a", rough=0.3, bevel=0.25)
+    k.pic(3.75, 6.67, (0, 0.22, 3.55), "terms_%s.png" % which, glow=0.95)
+
+
+for _n in TERMS:
+    globals()["terms_" + _n] = (lambda n: lambda k: _terms(k, n))(_n)
+
+
+def _clock(k, body):
+    """A giant red digital alarm clock."""
+    w = 7.6 if len(body) < 5 else 11.0
+    k.box((w, 1.6, 3.8), (0, 0, 2.3), "#dc2626", rough=0.35, bevel=0.35)
+    k.box((w - 0.9, 0.3, 2.8), (0, 0.75, 2.3), "#0b0d12", rough=0.3, bevel=0.15)
+    _txt(k, body, (0, 0.98, 2.25), 2.7 if len(body) < 5 else 2.3, "#ff3b3b", emit=3.0)
+    for sx in (-1, 1):
+        k.sphere(0.85, (sx * w * 0.3, 0, 4.6), "#facc15", scale=(1, 1, 0.7), rough=0.25)
+        k.box((0.6, 0.9, 0.5), (sx * w * 0.33, 0, 0.25), "#7f1d1d")
+
+
+for _n, _b in CLOCKS.items():
+    globals()[_n] = (lambda b: lambda k: _clock(k, b))(_b)
+
+
+def goat_ears(k):
+    """Worn on the head: long floppy ears and two little horns."""
+    for sx in (-1, 1):
+        k.box((0.95, 0.5, 0.3), (sx * 1.0, 0.1, 0.42), "#efe6d6", rot=(0, sx * 18, 0), rough=0.9, bevel=0.12)
+        k.box((0.6, 0.34, 1.5), (sx * 1.42, 0.12, -0.35), "#efe6d6", rot=(0, sx * -8, 0), rough=0.9, bevel=0.15)
+        k.box((0.36, 0.1, 1.1), (sx * 1.42, 0.3, -0.4), "#f4a6b5", rot=(0, sx * -8, 0), rough=0.9, bevel=0.04)
+        k.cyl(0.2, 0.8, (sx * 0.4, 0.15, 1.0), "#8b7355", r2=0.06, rot=(18, sx * 8, 0), sides=10)
+
+
+def goat_tail(k):
+    k.box((0.5, 0.8, 0.5), (0, -0.8, -0.65), "#efe6d6", rot=(-35, 0, 0), rough=0.95, bevel=0.15)
+    k.sphere(0.55, (0, -1.25, -0.2), "#fffaf0", scale=(0.9, 0.9, 1.25), rough=0.95)
+
+
+def long_beard(k):
+    k.box((1.35, 0.4, 0.7), (0, 0.6, -0.6), "#4a372b", rough=0.95, bevel=0.15)
+    k.box((1.0, 0.36, 1.1), (0, 0.72, -1.3), "#4a372b", rough=0.95, bevel=0.15)
+    k.box((0.55, 0.3, 0.8), (0, 0.76, -2.05), "#4a372b", rough=0.95, bevel=0.12)
+
+
+def _beam_mat():
+    m = bpy.data.materials.new("flash_beam")
+    m.use_nodes = True
+    nt = m.node_tree
+    nt.nodes.clear()
+    out, mix = nt.nodes.new("ShaderNodeOutputMaterial"), nt.nodes.new("ShaderNodeMixShader")
+    em, tr = nt.nodes.new("ShaderNodeEmission"), nt.nodes.new("ShaderNodeBsdfTransparent")
+    em.inputs["Color"].default_value, em.inputs["Strength"].default_value = (1.0, 0.86, 0.35, 1), 2.2
+    mix.inputs[0].default_value = 0.13
+    nt.links.new(tr.outputs[0], mix.inputs[1])
+    nt.links.new(em.outputs[0], mix.inputs[2])
+    nt.links.new(mix.outputs[0], out.inputs["Surface"])
+    try:
+        m.surface_render_method = "BLENDED"
+    except Exception:
+        pass
+    return m
+
+
+def flash_head(k):
+    """Worn on the head: he IS the flashlight. Reflector rim round the head and a beam shooting out in front."""
+    k.cyl(1.0, 0.9, (0, -0.55, 0), "#1f2937", r2=1.55, rot=(-90, 0, 0), sides=28, rough=0.35)
+    k.cyl(1.42, 0.08, (0, -0.06, 0), "#fff3a0", rot=(90, 0, 0), sides=28, emit=1.2, bevel=0)
+    k.torus(1.5, 0.16, (0, 0.0, 0), "#e5e7eb", rot=(90, 0, 0), rough=0.2)
+    b = k.cyl(1.5, 12.0, (0, 7.6, -0.9), "#fff3a0", r2=4.2, rot=(-98, 0, 0), sides=32, bevel=0)
+    b.data.materials.clear()
+    b.data.materials.append(_beam_mat())
+    b.visible_shadow = False
+
+
+def flash_body(k):
+    k.cyl(1.32, 2.0, (0, 0, -0.05), "#facc15", sides=28, rough=0.35)
+    for z in (0.75, -0.85):
+        k.torus(1.32, 0.12, (0, 0, z), "#1f2937", rough=0.4)
+    k.box((0.7, 0.3, 0.9), (0, 1.32, 0), "#dc2626", rough=0.3, bevel=0.1)
+
+
+def petals(k):
+    r = random.Random(5)
+    for i in range(70):
+        k.box((0.32, 0.22, 0.03), (r.uniform(-2.2, 2.2), r.uniform(-7, 7), 0.03 + 0.01 * (i % 4)), r.choice(("#f9a8d4", "#f472b6", "#fecdd3")),
+              rot=(r.uniform(-12, 12), r.uniform(-12, 12), r.uniform(0, 180)), rough=0.8, bevel=0)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
@@ -1078,7 +1173,8 @@ BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name 
     "pfp_mayor pfp_principal pfp_final pfp_turkey pfp_blaze clipboard bouquet "
     "wall_finn wall_mayor wall_sandwich wall_turkey wall_screens del_turkey del_sunny del_mom del_finn del_sandwich wink_poster wink_poster_flat museum_front gym_front big_button floor_hole popcorn sandwich curtain red_cover deleted_sign dark_eyes "
     "beam toilet toilet_paper rubber_duck birthday_cake cake_smashed cake_chunk foam_blob shower_water bed_cover "
-    "foam cake_hat nightcap blanket party_hat sock_hat").split()}
+    "foam cake_hat nightcap blanket party_hat sock_hat goat_ears goat_tail long_beard flash_head flash_body petals").split()
+    or name.startswith(("terms_", "clock_"))}
 
 
 def build(name, parent=None):

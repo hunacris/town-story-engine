@@ -1181,6 +1181,57 @@
    "need": [
     "held:sock_hat"
    ]
+  },
+  {
+   "words": [
+    "goat",
+    "gerald",
+    "baa"
+   ],
+   "need": [
+    "creature:goat",
+    "prop:goat page",
+    "held:goat_ears"
+   ]
+  },
+  {
+   "words": [
+    "page",
+    "terms",
+    "app",
+    "font"
+   ],
+   "need": [
+    "prop:page",
+    "prop:app",
+    "prop:terms",
+    "prop:font",
+    "prop:goat page"
+   ]
+  },
+  {
+   "words": [
+    "calculator"
+   ],
+   "need": [
+    "prop:calculator"
+   ]
+  },
+  {
+   "words": [
+    "ears"
+   ],
+   "need": [
+    "held:goat_ears"
+   ]
+  },
+  {
+   "words": [
+    "tail"
+   ],
+   "need": [
+    "held:goat_tail"
+   ]
   }
  ]
 }

@@ -116,10 +116,18 @@ PROPS = {
     "foam": dict(size=(1.8, 1.8, 2.0)), "cake_hat": dict(size=(1.8, 1.8, 2.0)), "nightcap": dict(size=(1.8, 1.6, 1.6)),
     "party_hat": dict(size=(1.1, 1.1, 1.4)), "sock_hat": dict(size=(1.2, 0.5, 1.2)),
     "blanket": dict(size=(3.3, 2.0, 4.3)),
+    # "I AGREE" (2026-12-27)
+    **{"terms_" + n: dict(size=(4.1, 0.5, 7.1)) for n in
+       "agree agreed light font p47 p48 late add own p49 new wall last calc".split()},
+    **{n: dict(size=(7.6, 1.6, 5.2)) for n in ("clock_550", "clock_558", "clock_559")}, "clock_last": dict(size=(11.0, 1.6, 5.2)),
+    "petals": dict(size=(4.4, 14.0, 0.1)),
+    "goat_ears": dict(size=(3.4, 1.0, 2.4)), "goat_tail": dict(size=(1.0, 1.4, 1.4)), "long_beard": dict(size=(1.4, 0.5, 2.4)),
+    "flash_head": dict(size=(3.2, 1.2, 3.2)), "flash_body": dict(size=(2.7, 2.7, 2.1)),
 }
 # items worn on a body part instead of held: {"who", "do": "wear", "item": "foam", "at", "until"}
 WEAR = {"foam": "Head", "cake_hat": "Head", "nightcap": "Head", "party_hat": "Head", "sock_hat": "Head",
-        "blanket": "Torso"}
+        "blanket": "Torso", "goat_ears": "Head", "goat_tail": "Torso", "long_beard": "Head", "flash_head": "Head",
+        "flash_body": "Torso"}
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 
 # Furniture tops per set: name -> (x0, y0, x1, y1, z). A prop "on" one gets z = top and x/y clamped inside.
