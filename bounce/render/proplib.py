@@ -2384,3 +2384,248 @@ timer_4, timer_10 = _timer("4:00", "#35f06a"), _timer("10:00", "#ff4040")
 BUILDERS.update({n: globals()[n] for n in (
     "vault_frame vault_door vault_door_green steel_wall cell_wall study_desk desk_mess pencil_army shavings history_book book_hand book_page_1 book_page_6 "
     "book_page_12 study_plan exam_calendar tax_pile gym_kit home_sign ceiling_shine sponge giant_beard guard_cap timer_4 timer_10").split()})
+
+
+# ------------------------------------------------------------------ "Never Sit Next To CHAD" (2026-12-28): the giant desk
+def _oval_pic(k, w, h, loc, image, glow=.9):
+    """An oval picture facing +y."""
+    import os
+    n, me = 40, bpy.data.meshes.new(k.name + "_oval")
+    ring = [(math.cos(2 * math.pi * i / n), math.sin(2 * math.pi * i / n)) for i in range(n)]
+    me.from_pydata([(-c * w / 2, 0, s * h / 2) for c, s in ring], [], [tuple(range(n))])
+    uv = me.uv_layers.new(name="uv")
+    for i, (c, s) in enumerate(ring):
+        uv.data[i].uv = (.5 + c / 2, .5 + s / 2)
+    m = S.emit_mat(k.name + "_oval", "#ffffff", glow)
+    tx = m.node_tree.nodes.new("ShaderNodeTexImage")
+    tx.image = bpy.data.images.load(os.path.join(S.ROOT, "assets", "textures", image), check_existing=True)
+    m.node_tree.links.new(tx.outputs["Color"], next(q for q in m.node_tree.nodes if q.type == "EMISSION").inputs["Color"])
+    me.materials.append(m)
+    ob = bpy.data.objects.new(k.name + "_oval", me)
+    bpy.context.scene.collection.objects.link(ob)
+    ob.parent, ob.location = k.root, loc
+    return ob
+
+
+def shoebox_house(k):
+    """A shoebox on its side, open to the front, furnished: the mayor's new home."""
+    c, c2 = "#c98b4a", "#a86f3c"
+    k.box((12, 6, .3), (0, 0, .15), c2)
+    k.box((12, .3, 8.6), (0, -3, 4.3), c)
+    for x in (-6, 6):
+        k.box((.3, 6, 8.6), (x, 0, 4.3), c)
+    k.box((12.8, 6.8, .4), (0, .1, 8.75), "#e0452f")
+    k.box((12.8, .3, 1.5), (0, 3.4, 8.1), "#e0452f")
+    _txt(k, "SHOES", (0, 3.6, 8.1), 1.25, "#ffffff", emit=.6)
+    k.box((3.0, .1, 2.6), (3.3, -2.8, 5.0), "#bfe6ff", emit=.9)
+    for a in (0, 90):
+        k.box((3.0, .16, .16), (3.3, -2.72, 5.0), "#ffffff", rot=(0, a, 0))
+    k.box((2.4, .16, 3.0), (-3.4, -2.8, 5.2), "#d9a531")
+    k.pic(1.9, 2.5, (-3.4, -2.7, 5.2), "mog_selfie.png", .5)
+    k.box((3.2, 1.4, 1.2), (-3.9, -1.6, .9), "#7b2cbf")                      # sofa
+    k.box((3.2, .5, 2.4), (-3.9, -2.4, 1.5), "#7b2cbf")
+    k.cyl(.12, 3.6, (4.8, -1.8, 1.9), "#facc15")
+    k.cyl(1.0, 1.0, (4.8, -1.8, 4.0), "#fff1b8", r2=.6, emit=1.0)
+    k.cyl(2.6, .06, (0, 1.0, .33), "#ff8fab")
+
+
+def big_mirror(k):
+    """A standing mirror, open at the front: the twin inside plays the reflection."""
+    g = "#f2b632"
+    k.box((5.6, .5, .5), (0, 0, .25), g), k.box((5.6, .5, .5), (0, 0, 7.75), g)
+    for x in (-2.55, 2.55):
+        k.box((.5, .5, 8), (x, 0, 4), g)
+        k.box((.16, 3.0, 7.4), (x * 1.0, -1.6, 4), "#a9dcf2", emit=.35, bevel=0)
+        k.sphere(.5, (x, 0, 8.05), g)
+    k.box((5.2, .16, 7.6), (0, -3.1, 4), "#bfe9fb", emit=.45, bevel=0)
+    k.box((5.2, 3.0, .1), (0, -1.6, .12), "#cfeefc", emit=.3, bevel=0)
+    for x, w in ((-1.3, .5), (-.4, .22)):
+        k.box((w, .05, 7.2), (x, -3.0, 4), "#ffffff", rot=(0, 24, 0), emit=1.0, bevel=0)
+
+
+def banned_mirror(k):
+    """The same mirror boarded up with tape and a big red ban sign."""
+    g = "#f2b632"
+    k.box((5.6, .5, 8), (0, 0, 4), g)
+    k.box((4.8, .2, 7.2), (0, .22, 4), "#9fd4ea", rough=.15)
+    for z, a in ((2.0, 14), (6.1, -12)):
+        k.box((7.2, .16, .8), (0, .42, z), "#ffd23f", rot=(0, a, 0))
+        for i in range(6):
+            k.box((.45, .18, .8), (-2.9 + i * 1.15, .43, z + math.tan(math.radians(-a)) * (-2.9 + i * 1.15)), "#23263a", rot=(0, a, 0), bevel=0)
+    k.torus(2.1, .3, (0, .75, 4.1), "#e01b24", rot=(90, 0, 0), emit=.4)
+    k.box((.55, .3, 4.1), (0, .75, 4.1), "#e01b24", rot=(0, 45, 0), emit=.4)
+
+
+def lost_poster(k):
+    """LOST: UNCLE."""
+    k.box((7.4, .2, 9.4), (0, 0, 5.0), "#fffdf4", bevel=.04)
+    _txt(k, "LOST", (0, .2, 8.4), 2.0, "#e01b24")
+    k.box((4.6, .1, 3.9), (0, .1, 5.2), "#bfe0ff", bevel=0)
+    k.sphere(.75, (0, .3, 6.1), "#33211c", scale=(1.5, .3, 1.0), rough=1)     # the hair, at least
+    _txt(k, "UNCLE", (0, .2, 2.45), 1.25, "#23263a")
+    _txt(k, "(VERY SMALL)", (0, .2, 1.1), .78, "#23263a")
+    for x in (-3.3, 3.3):
+        k.sphere(.2, (x, .2, 9.4), "#3a86ff")
+
+
+def giant_ruler(k):
+    """A ruler standing on end; the 4 lines up with the top of a 5.2-stud person."""
+    k.box((3.0, .35, 13.0), (0, 0, 6.5), "#ffcf4a", rough=.35, bevel=.08)
+    for i in range(1, 40):
+        big = i % 4 == 0
+        z = i * .325
+        k.box((1.1 if big else .5, .08, .07), (1.45 - (.55 if big else .25), .2, z), "#23263a", bevel=0)
+        if big and i // 4 < 10:
+            _txt(k, str(i // 4), (-.45, .22, z), 1.0 if i != 16 else 1.35, "#23263a" if i != 16 else "#e01b24")
+
+
+def giant_pencil(k):
+    """A pencil lying along x."""
+    r = (0, 90, 0)
+    k.cyl(.62, 9.0, (0, 0, .6), "#ffc52e", rot=r, sides=6, bevel=0)
+    k.cyl(.62, 1.5, (5.25, 0, .6), "#f3d3a2", rot=r, r2=.14, sides=6, bevel=0)
+    k.cyl(.16, .4, (6.1, 0, .6), "#23263a", rot=r, r2=.03, sides=8, bevel=0)
+    k.cyl(.66, .9, (-4.9, 0, .6), "#b9c8dc", rot=r)
+    k.cyl(.6, 1.0, (-5.8, 0, .6), "#ff8fab", rot=r)
+
+
+def giant_eraser(k):
+    k.box((4.2, 2.2, 1.5), (0, 0, .75), "#ffffff", rough=.8, bevel=.25)
+    k.box((2.6, 2.3, 1.6), (.85, 0, .75), "#3a86ff", bevel=.1)
+
+
+def _case(front):
+    def fn(k):
+        """Maya's pencil case: an open pouch (back and front halves, so people can stand inside)."""
+        c, c2 = "#ff5fa2", "#d93c80"
+        if not front:
+            k.box((11, .5, 5.4), (0, -2.4, 2.7), c, bevel=.2)
+            k.box((11, 5, .3), (0, 0, .2), c2)
+            for x in (-5.4, 5.4):
+                k.box((.5, 5, 4.4), (x, 0, 2.2), c, bevel=.2)
+            for x, h, col, a in ((-4.2, 9.5, "#06d6a0", -7), (-2.9, 8.2, "#ffc52e", 5), (3.0, 9.0, "#3a86ff", -5), (4.2, 8.0, "#7b2cbf", 8)):
+                k.cyl(.5, h, (x, -1.6, h / 2), col, rot=(0, a, 0), sides=6, bevel=0)
+                t = math.radians(a)
+                k.cyl(.5, 1.2, (x + math.sin(t) * (h / 2 + .6), -1.6, h / 2 + math.cos(t) * (h / 2 + .6)), "#f3d3a2", rot=(0, a, 0), r2=.1, sides=6, bevel=0)
+        else:
+            k.box((11, .5, 2.7), (0, 0, 1.35), c, bevel=.2)
+            k.box((11.1, .3, .4), (0, .16, 2.6), "#f2b632", rough=.25)
+            _txt(k, "MAYA", (0, .32, 1.25), 1.5, "#ffffff", emit=1.0)
+    return fn
+
+
+pencil_case, pencil_case_front = _case(False), _case(True)
+
+
+def _phone(on):
+    def fn(k):
+        """Maya's phone lying face up (long side along y); the round button at the +y end."""
+        k.box((6.4, 11.5, .7), (0, 0, .35), "#7b2cbf", bevel=.28)
+        k.box((5.8, 10.8, .1), (0, 0, .72), "#10131f", rough=.15, bevel=.04)
+        if on:
+            o = k.pic(5.4, 10.2, (0, 0, .8), "mog_selfie.png", .62)
+            o.rotation_euler = (math.radians(90), 0, 0) if False else (math.radians(90), 0, math.radians(0))
+        else:
+            k.box((5.4, 8.0, .06), (0, -1.1, .77), "#8fd3ee", emit=.8, bevel=0)
+            for i in range(5):
+                k.sphere(.7 + i % 2 * .3, (-1.8 + i * .9, -2.6 + i % 3, .66), "#ffffff", scale=(1, 1, .2), emit=.6)
+        if not on:
+            k.cyl(1.25, .16, (0, 4.1, .84), "#ffffff", emit=.9, sides=32)
+            k.cyl(1.0, .2, (0, 4.1, .88), "#ff3d4d", emit=.7, sides=32)
+    return fn
+
+
+phone_flat, phone_selfie = _phone(False), _phone(True)
+
+
+def phone_up(k):
+    """The phone standing up, front camera on: his own face."""
+    k.box((6.4, .7, 12.0), (0, 0, 6.0), "#7b2cbf", bevel=.28)
+    k.box((5.8, .1, 11.3), (0, .34, 6.0), "#10131f", rough=.15, bevel=.04)
+    k.pic(5.5, 11.0, (0, .42, 6.0), "mog_selfie.png", .62)
+    for sx in (-1, 1):
+        for z in (3.2, 9.0):
+            k.box((1.2, .08, .16), (sx * 1.9, .48, z), "#ffffff", emit=1, bevel=0)
+            k.box((.16, .08, 1.2), (sx * 2.45, .48, z + (.5 if z < 6 else -.5)), "#ffffff", emit=1, bevel=0)
+
+
+def ant_hunk(k):
+    """An ant. Kind of handsome."""
+    b, b2 = "#7a2f1c", "#5c2114"
+    k.sphere(1.7, (-3.4, -.4, 2.3), b, scale=(1.25, .95, .9), rough=.25)
+    k.sphere(1.1, (-1.0, -.1, 2.2), b2, scale=(1.1, .9, .9), rough=.25)
+    k.sphere(1.75, (1.5, .2, 3.5), b, scale=(1.0, .85, 1.05), rough=.25)
+    for i, x in enumerate((-1.9, -1.0, -.1)):
+        for sy in (-1, 1):
+            k.cyl(.15, 2.2, (x + (i - 1) * .35, sy * 1.35, 2.1), b2, rot=(-sy * 62, 0, 0))
+            k.cyl(.13, 2.2, (x + (i - 1) * .7, sy * 2.35, 1.05), b2, rot=(sy * 12, 0, 0))
+    _oval_pic(k, 2.9, 2.9, (1.5, 1.74, 3.45), "mog_ant.png", .95)
+    for x, a in ((.8, -24), (2.2, 24)):
+        k.cyl(.09, 1.9, (x + a * .012, .4, 5.9), b2, rot=(0, a, 0))
+        k.sphere(.22, (x + a * .031, .4, 6.8), b2)
+    for i in range(7):                                                          # the hair
+        x = -.1 + i * .5
+        k.sphere(.62, (.0 + x, .75 - abs(i - 3) * .1, 5.15 + .3 * math.sin(i * 1.1)), "#f0b93a", scale=(.8, 1.0, .75), rough=.45)
+
+
+def crumb(k):
+    r = random.Random(3)
+    for i in range(9):
+        k.sphere(r.uniform(.6, 1.1), (r.uniform(-1, 1), r.uniform(-.7, .7), r.uniform(.5, 1.5)), "#d99a4e" if i % 2 else "#c07f38", rough=1)
+
+
+def wind_lines(k):
+    """Cartoon wind: white streaks along x with a curl."""
+    r = random.Random(6)
+    for i in range(9):
+        y, z, l = r.uniform(-1.6, 1.6), r.uniform(2.0, 8.4), r.uniform(1.6, 3.6)
+        x = r.uniform(-6, 6)
+        k.box((l, .05, .09), (x, y, z), "#ffffff", emit=1.0, bevel=0)
+        if i % 3 == 0:
+            k.torus(.32, .045, (x + l / 2, y, z + .3), "#ffffff", rot=(90, 0, 0), emit=1.0)
+
+
+def paper_fly(k):
+    r = random.Random(9)
+    for i in range(7):
+        k.box((1.0, .04, 1.3), (r.uniform(-6, 6), r.uniform(-1.5, .5), r.uniform(4.5, 9)), "#fffdf4", rot=(r.uniform(-50, 50), r.uniform(-60, 60), r.uniform(-40, 40)), bevel=0)
+
+
+def light_rays(k):
+    """Heavenly light behind somebody who really does not need it."""
+    k.cyl(4.6, .1, (0, 0, 4.4), "#ffc93d", rot=(90, 0, 0), emit=.35, sides=40, bevel=0)
+    for i in range(12):
+        a = 30 * i
+        t = math.radians(a)
+        k.box((.9, .08, 4.2), (6.2 * math.sin(t), -.05, 4.4 + 6.2 * math.cos(t)), "#ffdf7a", rot=(0, a, 0), emit=.4, bevel=0)
+
+
+def scissors(k):
+    for a, x in ((16, .1), (-16, -.1)):
+        k.box((.18, .08, 1.5), (x * 3.2, 0, 1.75), "#dfe7f0", rot=(0, a, 0), rough=.15)
+        k.torus(.3, .09, (-x * 4.0, 0, .4), "#e01b24", rot=(90, 0, 0))
+
+
+def spoon(k):
+    """A spoon held up, bowl facing +y, with somebody handsome in it."""
+    k.cyl(.17, 2.6, (0, 0, 1.3), "#cdd7e2", rough=.12, r2=.13)
+    k.sphere(1.0, (0, 0, 3.6), "#cdd7e2", scale=(1.02, .3, 1.32), rough=.08)
+    _oval_pic(k, 1.72, 2.24, (0, .34, 3.6), "mog_spoon.png", .8)
+
+
+def salon_cape(k):
+    """The barber's cape (built round the torso)."""
+    k.cyl(1.75, 2.3, (0, 0, -.25), "#8fd3ee", r2=.75, rough=.7, sides=28)
+    k.torus(.72, .14, (0, 0, .95), "#ffffff")
+
+
+def hair_pile(k):
+    r = random.Random(2)
+    for i in range(30):
+        a, q = r.uniform(0, 6.28), r.uniform(1.2, 3.4)
+        k.sphere(.26, (q * math.cos(a), q * math.sin(a), .12), "#2c1f18", scale=(1.6, .8, .5), rough=1)
+
+
+BUILDERS.update({n: globals()[n] for n in (
+    "shoebox_house big_mirror banned_mirror lost_poster giant_ruler giant_pencil giant_eraser pencil_case pencil_case_front phone_flat phone_selfie "
+    "phone_up ant_hunk crumb wind_lines paper_fly light_rays scissors spoon salon_cape hair_pile").split()})

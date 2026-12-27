@@ -573,6 +573,9 @@ for i, fr in enumerate(frames):
                 if o_ is not None:
                     o_.scale = (1.0 + 0.12 * gl, 1.0 - 0.94 * gl, 1.0)
                     o_.keyframe_insert("scale", frame=f)
+        if "size" in st:                          # live growing / shrinking (plan verb "size")
+            r.scale = (st["size"],) * 3
+            r.keyframe_insert("scale", frame=f)
         r.hide_render = not st.get("vis", True)
         r.keyframe_insert("hide_render", frame=f)
         for part, e in st["joints"].items():
@@ -584,10 +587,36 @@ if dof_log:
     print("DOF (frame, framed h, px, f-stop):", dof_log[:: max(1, len(dof_log) // 8)])
 
 
+# hair in the wind (plan verb "wind"): the free ends lean and ripple, the roots stay on the head
+WINDY = []
+for _n in data.get("windy") or []:
+    import numpy as _np
+    for _o in rigs[_n]["collection"].objects:
+        if _o.type == "MESH" and "_acc_" in (_o.material_slots[0].material.name if _o.material_slots and _o.material_slots[0].material else ""):
+            _o.data = _o.data.copy()
+            _co = _np.empty(len(_o.data.vertices) * 3, dtype=_np.float32)
+            _o.data.vertices.foreach_get("co", _co)
+            WINDY.append((_o, _co.reshape(-1, 3).copy()))
+
+
+def _wind(t):
+    import numpy as np
+    for ob, co in WINDY:
+        z0, z1 = co[:, 2].min(), co[:, 2].max()
+        h = np.clip((co[:, 2] - (z0 + .35 * (z1 - z0))) / (.65 * (z1 - z0)), 0, 1) ** 1.3
+        c = co.copy()
+        c[:, 0] += h * (.42 + .16 * np.sin(9.0 * t - 3.0 * co[:, 0] + 2 * co[:, 1]) + .07 * np.sin(17 * t + 5 * co[:, 2]))
+        c[:, 2] += h * .10 * np.sin(11 * t - 5.0 * co[:, 0])
+        ob.data.vertices.foreach_set("co", c.astype(np.float32).ravel())
+        ob.data.update()
+
+
 # visibility of children follows root via a handler (hide_render does not inherit)
 def _apply_frame(scn, *_):
     i = max(0, min(len(frames) - 1, scn.frame_current - 1))
     fr = frames[i]
+    if WINDY:
+        _wind((scn.frame_current - 1) / data["fps"])
     for name, st in fr["actors"].items():
         vis = st.get("vis", True)
         for ob in rigs[name]["collection"].objects:

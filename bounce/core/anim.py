@@ -135,6 +135,22 @@ class Actor:
         self.visible = [(0.0, True)]
         self.scale = 1.0        # whole-body size about the feet (plan.json "scales"); head_scale = extra head size
         self.head_scale = 1.0
+        self.size_keys = []     # (t, size, dur): live growing / shrinking (plan verb "size"), x self.scale
+
+    def size_at(self, t):
+        """Whole-body size at t: self.scale x the live size keys, each with a small springy overshoot."""
+        g = 1.0
+        for k, (t0, val, dur) in enumerate(sorted(self.size_keys)):
+            if t <= t0 and not (k == 0 and dur <= 0):
+                break
+            if dur <= 0:
+                g = val
+                continue
+            u = (t - t0) / dur
+            g0 = g
+            g = val if u >= 2.2 else g0 + (val - g0) * (1.0 - math.exp(-4.5 * u) * math.cos(4.2 * u))
+            g = max(0.25 * min(g0, val), g)
+        return self.scale * g
 
     # -------------------------------------------------- authoring
     def value(self, c, t):
@@ -345,7 +361,7 @@ class Actor:
         z = p["root.z"]
         g = max(0.0, min(1.0, p["root.ground"]))
         if g > 0:
-            z = z - g * lowest_point(eul) * self.scale
+            z = z - g * lowest_point(eul) * self.size_at(t)
         return dict(loc=(x, y, z), yaw=math.radians(p["root.yaw"]), eul=eul, pose=p)
 
     def bounds(self, t, hair=0.6):
@@ -353,7 +369,7 @@ class Actor:
         top=z of the head top incl. a hair/hat allowance). For camera framing of sitting/lying/jumping bodies."""
         w = self.world(t)
         pts, head = body_points(w["eul"])
-        k = self.scale
+        k = self.size_at(t)
         if k != 1.0:
             pts, head = [(a * k, b * k, c_ * k) for a, b, c_ in pts], tuple(v * k for v in head)
         k *= self.head_scale
@@ -660,6 +676,8 @@ class Scene:
                     loc=(x, y, z), yaw=w["yaw"],
                     joints={k: [round(x, 5) for x in v] for k, v in eul.items()},
                     face=a.face_at(t), vis=a.visible_at(t))
+                if a.size_keys:
+                    fr["actors"][a.name]["size"] = round(a.size_at(t), 5)
                 if getattr(a, "girth_keys", None):                    # belly size 0..1 (plan_story sink/girth)
                     g = 0.0
                     for (t0, val, dur) in sorted(a.girth_keys):
@@ -701,6 +719,7 @@ class Scene:
         return dict(name=self.name, fps=fps, set=self.set, frames=frames, **extra, joint_order=JOINT_ORDER,
                     actors={a.name: a.avatar for a in self.actors},
                     captions=self.captions, effects=self.effects, props=self.props, events=self.events(),
+                    windy=[a.name for a in self.actors if getattr(a, "windy", False)],
                     held={a.name: a.held for a in self.actors if getattr(a, "held", None)},
                     scales={a.name: [a.scale, a.head_scale] for a in self.actors if a.scale != 1.0 or a.head_scale != 1.0},
                     sinkers=[a.name for a in self.actors if getattr(a, "_sink_on", False)])

@@ -228,6 +228,25 @@ OUTFITS = {
         top=dict(color="#A9C6E8", trim="#4A6C9B", inner="#FFFFFF", pocket="#8FB0D8", pattern=pat("flowers", "#FFFFFF", size=.34)),
         bottom=dict(color="#4A6C9B", length="longskirt", socks="#F3DFC0", shoes="#D9607A"),
         hair={112754742554681: ("elena", dict(tint="#E9E6EC")), 82104552249669: ("mr_pickett", None)}),
+    # "Never Sit Next To CHAD": first copied by tools/make_mogged_cast.py
+    "chad": dict(
+        top=dict(color="#16A3B8", trim="#0B5C69", inner="#FFFFFF", sleeve_color="#FFFFFF", zip="#0B5C69"),
+        bottom=dict(color="#F1E9DA", shoes="#FFFFFF", sole="#16A3B8"),
+        hair={14603381296: ("blaze", dict(tint="#E6B04A"))}),
+    "chad_bro": dict(
+        top=dict(color="#1B1D28", lapel="#0D0E15", trim="#F2C94C", shirt="#FFFFFF", emblem=logo("star", "#F2C94C", at=(.62, .3), size=.1)),
+        bottom=dict(color="#1B1D28", shoes="#F2C94C", sole="#FFFFFF"),
+        hair={14603381296: ("blaze", dict(tint="#F2C65A"))}),
+    "firefighter": dict(
+        top=dict(color="#D8342B", neck="collar", collar="#2B2B2F", trim="#2B2B2F",
+                 pattern=pat("band", "#F6E94C", at=-.25, width=.16, edge="#E9EDF2")),
+        bottom=dict(color="#2B2B2F", boots=True, shoes="#15151A", boot_trim="#F6E94C", sole="#0E0E12"),
+        hair={10934249985: ("hank_rain", dict(sethue=0))}),
+    "finn_cut": dict(
+        top=dict(color="#E8772E", neck="hood", sleeve_color="#F3DFC0", trim="#8A3B12", pocket="#D0611D",
+                 emblem=logo("mountain", "#FFF3DC", at=(0, 0), size=.3)),
+        bottom=dict(color="#3B3F4A", patch="#E8772E", shoes="#F3DFC0", sole="#E8772E"),
+        hair={10376960504: ("rocco", dict(tint="#3A2A22"))}),
     # Christmas
     "st_nick": dict(
         top=dict(color="#B9202B", fur="#FFFDF7", neck="fur", belt="#23472F", buttons="#23472F", gloves="#23472F"),

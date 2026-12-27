@@ -1,0 +1,46 @@
+{
+  "name": "chad_bro",
+  "role": "Chad's even more handsome older brother",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#F5CDB0",
+    "torso": "#F5CDB0",
+    "left_arm": "#F5CDB0",
+    "right_arm": "#F5CDB0",
+    "left_leg": "#F5CDB0",
+    "right_leg": "#F5CDB0"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    14603381296
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#1B1D28",
+      "lapel": "#0D0E15",
+      "trim": "#F2C94C",
+      "shirt": "#FFFFFF",
+      "emblem": {
+        "kind": "star",
+        "color": "#F2C94C",
+        "at": [
+          0.62,
+          0.3
+        ],
+        "size": 0.1
+      }
+    },
+    "bottom": {
+      "color": "#1B1D28",
+      "shoes": "#F2C94C",
+      "sole": "#FFFFFF"
+    }
+  },
+  "recolor": {
+    "14603381296": {
+      "tint": "#F2C65A"
+    }
+  }
+}

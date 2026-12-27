@@ -557,7 +557,9 @@ def build_beat(plan, i):
     for k, name in enumerate(sorted(who)):
         x, y, yaw = (b.get("place", {}).get(name) or [-3.5 * (len(who) - 1) / 2 + 3.5 * k, 0.0, 0.0])[:3]
         actors[name] = S.actor(name, avatar=cast.get(name, name), x=x, y=y, yaw=yaw)
-        if name in plan.p.get("scales", {}):            # "scales": {"baby": [0.55, 1.4]} = body size, extra head size
+        if name in b.get("scales", {}):                 # per-beat body size (a giant looming over a tiny hero)
+            actors[name].scale = float(b["scales"][name])
+        elif name in plan.p.get("scales", {}):            # "scales": {"baby": [0.55, 1.4]} = body size, extra head size
             actors[name].scale, actors[name].head_scale = plan.p["scales"][name]
         pl = b.get("place", {}).get(name) or []
         if len(pl) > 3 and pl[3]:                      # 4th value: already sunk this deep (studs)
@@ -876,9 +878,22 @@ def build_beat(plan, i):
                              n=5, spread=0.7, size=0.5)
             S.effect(t, "sfx", name="punch", gain=0.8)
             S.effect(t, "sfx", name="whoosh", gain=1.0)
+        elif verb == "size":                         # {"to": 0.15, "dur": 0.16}: shrinks / grows live; "pre" = already that size
+            a.size_keys.append((-1.0 if d.get("pre") else t, float(d["to"]), 0.0 if d.get("pre") else d.get("dur", 0.16)))
+            if not d.get("pre") and not d.get("silent"):
+                k0, k1 = a.size_at(t), float(d["to"])
+                px, py, pz = a.value("root.x", t), a.value("root.y", t), d.get("z", 0.0)
+                S.effect(t, "dust", pos=(px, py, pz), n=10, spread=2.4 * max(k0, k1, .3), size=0.7)
+                S.effect(t, "sparkle", pos=(px, py, pz + 2.5 * max(k0, k1)), n=5, area=1.4)
+                S.effect(t, "sfx", name="ui_pop", gain=1.0)
+                S.effect(t + 0.02, "sfx", name="boing" if k1 > k0 else "ui_minimize", gain=0.6)
+                reactions.append((t, a))
+        elif verb == "wind":                         # hair (hats, accessories) blows in the wind
+            a.windy = True
         elif verb == "zmove":                        # {"from": -14, "to": 0, "dur": 0.6}: slide in/out vertically
             zmove_layer(a, t, d.get("from", 0.0), d.get("to", 0.0), d.get("dur", 0.6))
-            S.effect(t, "sfx", name="whoosh", gain=0.7)
+            if not d.get("silent"):
+                S.effect(t, "sfx", name="whoosh", gain=0.7)
         elif verb == "float":                        # weightless in space: slow bob, tumble, loose limbs
             float_layer(a, d.get("seed", len(a.name)), d.get("amp", 1.0))
         elif verb == "wear":                         # {"item": propinfo.WEAR name, "until"}

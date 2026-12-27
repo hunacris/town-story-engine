@@ -1,0 +1,6828 @@
+{
+ "title": "Never Sit Next To CHAD",
+ "cast": {
+  "me": "finn",
+  "mini": "finn",
+  "cut": "finn_cut",
+  "maya": "sunny",
+  "mom": "elena",
+  "dad": "hank",
+  "teacher": "mr_pickett",
+  "mayor": "mayor_plum",
+  "ff": "firefighter",
+  "unc": "dash",
+  "twin": "dash",
+  "guard": "principal_stone",
+  "hunk": "chad",
+  "chad": "chad",
+  "bro": "chad_bro",
+  "a": "oscar",
+  "b": "toby",
+  "c": "cody",
+  "k1": "oscar",
+  "k2": "poppy",
+  "k3": "toby",
+  "k4": "daisy"
+ },
+ "beats": [
+  {
+   "text": "In this town, if you get mogged, you shrink.",
+   "set": "school_hall",
+   "place": {
+    "hunk": [
+     -9.5,
+     -1.6,
+     -90
+    ],
+    "a": [
+     -4.6,
+     1.2,
+     0
+    ],
+    "b": [
+     0,
+     1.2,
+     0
+    ],
+    "c": [
+     4.6,
+     1.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hunk",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1.0,
+      -1.6
+     ],
+     "stop": true
+    },
+    {
+     "who": "hunk",
+     "do": "wind",
+     "at": 0
+    },
+    {
+     "who": "hunk",
+     "do": "turn",
+     "at": 1.05,
+     "yaw": 0
+    },
+    {
+     "who": "hunk",
+     "do": "pose",
+     "at": 1.3,
+     "pose": "flex_r",
+     "keep": true,
+     "face": "hot"
+    },
+    {
+     "who": "hunk",
+     "do": "face",
+     "at": 0,
+     "face": "hot"
+    },
+    {
+     "who": "a",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "a",
+     "do": "face",
+     "at": 0.12,
+     "face": "shock"
+    },
+    {
+     "who": "a",
+     "do": "size",
+     "at": 0.22,
+     "to": 0.17
+    },
+    {
+     "who": "a",
+     "do": "face",
+     "at": 0.3,
+     "face": "scream"
+    },
+    {
+     "who": "a",
+     "do": "pose",
+     "at": 0.3,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "b",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "b",
+     "do": "face",
+     "at": 0.45,
+     "face": "shock"
+    },
+    {
+     "who": "b",
+     "do": "shock",
+     "at": 0.45
+    },
+    {
+     "who": "b",
+     "do": "size",
+     "at": 0.8,
+     "to": 0.17
+    },
+    {
+     "who": "b",
+     "do": "face",
+     "at": 0.85,
+     "face": "scream"
+    },
+    {
+     "who": "b",
+     "do": "pose",
+     "at": 0.9,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "c",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "c",
+     "do": "pose",
+     "at": 1.0,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "c",
+     "do": "size",
+     "at": "w8",
+     "to": 0.17
+    },
+    {
+     "who": "c",
+     "do": "pose",
+     "at": "w8+0.08",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:line",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.22,
+     "amount": 0.2
+    },
+    {
+     "at": "w4+0.35",
+     "on": "prop:line b",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w8",
+     "amount": 0.12
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "line",
+     "pos": [
+      -2.0,
+      0,
+      0
+     ],
+     "size": [
+      9,
+      3,
+      8.4
+     ]
+    },
+    {
+     "name": "line b",
+     "pos": [
+      1.9,
+      0,
+      0
+     ],
+     "size": [
+      9,
+      3,
+      8.4
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     1.0
+    ],
+    [
+     "punch_light",
+     0.22,
+     0.9
+    ],
+    [
+     "ui_pop",
+     0.22,
+     1.0
+    ],
+    [
+     "punch_light",
+     0.8,
+     0.9
+    ],
+    [
+     "ui_pop",
+     0.8,
+     1.0
+    ],
+    [
+     "punch_light",
+     "w8",
+     0.9
+    ],
+    [
+     "ui_pop",
+     "w8",
+     1.0
+    ],
+    [
+     "sparkle",
+     1.3,
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Forever.",
+   "set": "school_hall",
+   "place": {
+    "c": [
+     0,
+     1.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "c",
+     "do": "size",
+     "at": 0,
+     "to": 0.17,
+     "pre": true
+    },
+    {
+     "who": "c",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "c",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream",
+     "pre": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:tiny",
+     "size": 0.5,
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.12
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "tiny",
+     "pos": [
+      0,
+      1.4,
+      0
+     ],
+     "size": [
+      1.6,
+      1,
+      2.0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "FOREVER",
+     "show": 0.02,
+     "color": "#ef4444",
+     "sfx": "thud",
+     "size": 0.22,
+     "pos": [
+      0,
+      0.3,
+      1.85
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "school_desk",
+     "name": "dsk",
+     "pos": [
+      0,
+      -5,
+      0
+     ],
+     "yaw": 0,
+     "scale": 0.01
+    }
+   ]
+  },
+  {
+   "text": "Mogged means somebody better looking stood next to you.",
+   "set": "school_hall",
+   "place": {
+    "c": [
+     2.0,
+     0.8,
+     0
+    ],
+    "hunk": [
+     -9,
+     0.8,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "c",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "c",
+     "do": "wave",
+     "at": 0.1,
+     "face": "happy"
+    },
+    {
+     "who": "hunk",
+     "do": "run",
+     "at": "w2-0.3",
+     "to": [
+      -2.0,
+      0.8
+     ],
+     "stop": true
+    },
+    {
+     "who": "hunk",
+     "do": "wind",
+     "at": 0
+    },
+    {
+     "who": "hunk",
+     "do": "face",
+     "at": 0,
+     "face": "hot"
+    },
+    {
+     "who": "hunk",
+     "do": "turn",
+     "at": "w4",
+     "yaw": 0
+    },
+    {
+     "who": "hunk",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hips",
+     "keep": true,
+     "face": "hot"
+    },
+    {
+     "who": "c",
+     "do": "look",
+     "at": "w4",
+     "turn": -30
+    },
+    {
+     "who": "c",
+     "do": "face",
+     "at": "w4",
+     "face": "worried"
+    },
+    {
+     "who": "c",
+     "do": "face",
+     "at": "w6",
+     "face": "terror"
+    },
+    {
+     "who": "c",
+     "do": "size",
+     "at": "w8",
+     "to": 0.17
+    },
+    {
+     "who": "c",
+     "do": "face",
+     "at": "w8",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:pair",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.15
+    },
+    {
+     "at": "w5-0.05",
+     "on": "prop:pair",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w8",
+     "amount": 0.1
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "pair",
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "size": [
+      7,
+      2,
+      7.8
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "light_rays",
+     "name": "rays",
+     "pos": [
+      -2.0,
+      -1.6,
+      0
+     ],
+     "yaw": 0,
+     "show": "w4+0.1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "YOU",
+     "show": 0.05,
+     "color": "#facc15",
+     "sfx": "ding",
+     "z": 6.7,
+     "size": 0.5,
+     "over": "c"
+    },
+    {
+     "text": "HIM",
+     "show": "w3",
+     "color": "#38bdf8",
+     "sfx": "ding",
+     "size": 0.5,
+     "pos": [
+      -2.0,
+      0.8,
+      6.9
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.8
+    ],
+    [
+     "punch_light",
+     "w8",
+     0.9
+    ],
+    [
+     "ui_pop",
+     "w8",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "The mayor took a photo with a firefighter.",
+   "set": "school_front",
+   "place": {
+    "mayor": [
+     2.2,
+     1.0,
+     0
+    ],
+    "ff": [
+     -2.2,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "ff",
+     "do": "face",
+     "at": 0,
+     "face": "hot"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "rarm.raise": 70
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "ff",
+     "do": "photo",
+     "at": "w4+0.2",
+     "face": "hot"
+    },
+    {
+     "who": "ff",
+     "do": "pose",
+     "at": "w6",
+     "pose": "hips",
+     "keep": true,
+     "face": "hot"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w7-0.1",
+     "face": "shock"
+    },
+    {
+     "who": "mayor",
+     "do": "size",
+     "at": "w7+0.35",
+     "to": 0.17
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w7+0.35",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:pair",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2,
+     "punch": "w4"
+    },
+    {
+     "at": "w6-0.05",
+     "on": "prop:pair",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "kick": "w7+0.35",
+     "amount": 0.15
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "frames": [
+    {
+     "name": "pair",
+     "pos": [
+      0,
+      1,
+      0
+     ],
+     "size": [
+      7,
+      2,
+      8.4
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "punch_light",
+     "w7+0.35",
+     0.9
+    ],
+    [
+     "ui_pop",
+     "w7+0.35",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "He lives in a shoebox now.",
+   "set": "desk_top",
+   "place": {
+    "mayor": [
+     0.6,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": "w2",
+     "pose": "shrug",
+     "keep": true,
+     "face": "blank"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w4",
+     "face": "teary"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:shoebox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.25,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "shoebox_house",
+     "name": "shoebox",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "giant_eraser",
+     "name": "eraser",
+     "pos": [
+      9.2,
+      3,
+      0
+     ],
+     "yaw": -20
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w4",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "My uncle looked in a mirror on a really good hair day.",
+   "set": "bedroom",
+   "place": {
+    "unc": [
+     3.6,
+     0.9,
+     38
+    ],
+    "twin": [
+     -1.9,
+     -3.0,
+     -28
+    ]
+   },
+   "do": [
+    {
+     "who": "unc",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "unc",
+     "do": "look",
+     "at": 0,
+     "turn": 14
+    },
+    {
+     "who": "unc",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "rarm.swing": 150,
+      "rarm.raise": 20
+     },
+     "keep": true,
+     "face": "grin"
+    },
+    {
+     "who": "twin",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "larm.swing": 150,
+      "larm.raise": 20
+     },
+     "keep": true,
+     "face": "grin"
+    },
+    {
+     "who": "twin",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "unc",
+     "do": "face",
+     "at": "w8",
+     "face": "love"
+    },
+    {
+     "who": "twin",
+     "do": "face",
+     "at": "w8",
+     "face": "love"
+    },
+    {
+     "who": "unc",
+     "do": "pose",
+     "at": "w8",
+     "pose": "flex_r",
+     "keep": true,
+     "face": "love"
+    },
+    {
+     "who": "twin",
+     "do": "pose",
+     "at": "w8",
+     "pose": "flex_l",
+     "keep": true,
+     "face": "love"
+    },
+    {
+     "who": "unc",
+     "do": "face",
+     "at": "w11",
+     "face": "shock"
+    },
+    {
+     "who": "unc",
+     "do": "size",
+     "at": "w11+0.12",
+     "to": 0.05
+    },
+    {
+     "who": "twin",
+     "do": "size",
+     "at": "w11+0.12",
+     "to": 0.05,
+     "silent": true
+    },
+    {
+     "who": "unc",
+     "do": "hide",
+     "at": "w11+0.4"
+    },
+    {
+     "who": "twin",
+     "do": "hide",
+     "at": "w11+0.4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:both",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.15,
+     "punch": "w4"
+    },
+    {
+     "at": "w7-0.05",
+     "on": "prop:both",
+     "size": "medium",
+     "height": "chest",
+     "az": 6,
+     "world_az": true,
+     "kick": "w11+0.12",
+     "amount": 0.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "both",
+     "pos": [
+      0.6,
+      0,
+      0
+     ],
+     "size": [
+      8,
+      3,
+      9.8
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "big_mirror",
+     "name": "mirror",
+     "pos": [
+      -1.6,
+      -1.6,
+      0
+     ],
+     "yaw": -14
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w9",
+     0.9
+    ],
+    [
+     "punch_light",
+     "w11+0.12",
+     0.9
+    ],
+    [
+     "ui_pop",
+     "w11+0.12",
+     1.0
+    ]
+   ],
+   "not_shown": {
+    "uncle": "he is the one at the mirror"
+   }
+  },
+  {
+   "text": "We never found him.",
+   "set": "school_front",
+   "place": {
+    "me": [
+     -4.4,
+     1.4,
+     -14
+    ],
+    "maya": [
+     4.6,
+     1.4,
+     14
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0.1,
+     "turn": -20,
+     "nod": 26
+    },
+    {
+     "who": "maya",
+     "do": "look",
+     "at": 0.1,
+     "turn": 20,
+     "nod": 26
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w2",
+     "turn": 20,
+     "nod": 26
+    },
+    {
+     "who": "maya",
+     "do": "look",
+     "at": "w2",
+     "turn": -20,
+     "nod": 26
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:poster",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "lost_poster",
+     "name": "poster",
+     "pos": [
+      0,
+      -1.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     "w2",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "So mirrors are banned.",
+   "set": "bedroom",
+   "place": {
+    "guard": [
+     3.9,
+     0.9,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "guard",
+     "do": "wear",
+     "at": 0,
+     "item": "guard_cap"
+    },
+    {
+     "who": "guard",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "keep": true,
+     "face": "angry",
+     "pre": true
+    },
+    {
+     "who": "guard",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "guard",
+     "do": "nod",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:both",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w3",
+     "amount": 0.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "both",
+     "pos": [
+      0.8,
+      0,
+      0
+     ],
+     "size": [
+      8,
+      3,
+      10
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "banned_mirror",
+     "name": "mirror",
+     "pos": [
+      -1.5,
+      -1.2,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "BANNED",
+     "show": "w3",
+     "color": "#ef4444",
+     "sfx": "thud",
+     "size": 0.65,
+     "pos": [
+      -1.5,
+      1.0,
+      1.5
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And you only grow back if the guy who mogged you shrinks.",
+   "set": "school_hall",
+   "place": {
+    "c": [
+     2.0,
+     0.9,
+     0
+    ],
+    "hunk": [
+     -2.0,
+     0.9,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "c",
+     "do": "size",
+     "at": 0,
+     "to": 0.17,
+     "pre": true
+    },
+    {
+     "who": "c",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "c",
+     "do": "look",
+     "at": 0,
+     "turn": -30,
+     "nod": -20
+    },
+    {
+     "who": "hunk",
+     "do": "wind",
+     "at": 0
+    },
+    {
+     "who": "hunk",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "keep": true,
+     "face": "hot",
+     "pre": true
+    },
+    {
+     "who": "hunk",
+     "do": "face",
+     "at": 0,
+     "face": "hot"
+    },
+    {
+     "who": "hunk",
+     "do": "pose",
+     "at": "w3",
+     "pose": "flex_l",
+     "keep": true,
+     "face": "hot"
+    },
+    {
+     "who": "hunk",
+     "do": "face",
+     "at": "w9",
+     "face": "hot_shock"
+    },
+    {
+     "who": "hunk",
+     "do": "pose",
+     "at": "w9",
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "hot_shock"
+    },
+    {
+     "who": "hunk",
+     "do": "size",
+     "at": "w11",
+     "to": 0.17
+    },
+    {
+     "who": "c",
+     "do": "size",
+     "at": "w11+0.14",
+     "to": 1.0
+    },
+    {
+     "who": "c",
+     "do": "pose",
+     "at": "w11+0.2",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:pair",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.12
+    },
+    {
+     "at": "w3-0.05",
+     "on": "prop:wee",
+     "size": 0.5,
+     "height": 0.8,
+     "az": 0,
+     "world_az": true,
+     "amount": 0.1
+    },
+    {
+     "at": "w6-0.05",
+     "on": "prop:pair",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w11",
+     "amount": 0.15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "pair",
+     "pos": [
+      0,
+      0.9,
+      0
+     ],
+     "size": [
+      7,
+      2,
+      8.0
+     ]
+    },
+    {
+     "name": "wee",
+     "pos": [
+      2.0,
+      0.9,
+      -0.7
+     ],
+     "size": [
+      2,
+      1,
+      1.9
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "RULE 2",
+     "show": 0.03,
+     "color": "#facc15",
+     "sfx": "ding",
+     "hide": "w3-0.05",
+     "size": 0.55,
+     "pos": [
+      0,
+      0.2,
+      7.2
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "punch_light",
+     "w11",
+     0.9
+    ],
+    [
+     "ui_pop",
+     "w11",
+     1.0
+    ],
+    [
+     "sparkle",
+     "w11+0.2",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "I'm Finn.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wave",
+     "at": 0.02,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I look great in the dark.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "flex_r",
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w3",
+     "pose": "flex_l",
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w5",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": -6,
+     "world_az": true,
+     "amount": 0.35,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "sfx": [
+    [
+     "ui_toggle",
+     0.02,
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "On Monday, we got a new kid.",
+   "set": "classroom",
+   "place": {
+    "teacher": [
+     4.3,
+     0.4,
+     18
+    ],
+    "chad": [
+     -1.4,
+     -7.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "teacher",
+     "do": "point",
+     "at": 0.15,
+     "xy": [
+      -2,
+      2
+     ],
+     "face": "happy"
+    },
+    {
+     "who": "chad",
+     "do": "wind",
+     "at": 0
+    },
+    {
+     "who": "chad",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -1.2,
+      -0.6
+     ],
+     "stop": true
+    },
+    {
+     "who": "chad",
+     "do": "face",
+     "at": 0,
+     "face": "hot"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "teacher",
+      "chad"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "doorway",
+     "name": "door",
+     "pos": [
+      -1.4,
+      -9.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "MONDAY",
+     "show": 0.05,
+     "color": "#facc15",
+     "sfx": "ding",
+     "size": 0.5,
+     "pos": [
+      1.2,
+      -2,
+      7.9
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Chad.",
+   "set": "classroom",
+   "place": {
+    "chad": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chad",
+     "do": "wind",
+     "at": 0
+    },
+    {
+     "who": "chad",
+     "do": "face",
+     "at": 0,
+     "face": "hot"
+    },
+    {
+     "who": "chad",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "keep": true,
+     "face": "hot",
+     "pre": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "chad",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": 0.12,
+     "amount": 0.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "light_rays",
+     "name": "rays",
+     "pos": [
+      0,
+      -3.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     1.0
+    ],
+    [
+     "ding",
+     0.1,
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "The wind was blowing his hair.",
+   "set": "classroom",
+   "place": {
+    "chad": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chad",
+     "do": "wind",
+     "at": 0
+    },
+    {
+     "who": "chad",
+     "do": "face",
+     "at": 0,
+     "face": "hot"
+    },
+    {
+     "who": "chad",
+     "do": "look",
+     "at": 0.05,
+     "turn": -18,
+     "nod": -8
+    },
+    {
+     "who": "chad",
+     "do": "look",
+     "at": "w3",
+     "turn": 14,
+     "nod": -10
+    },
+    {
+     "who": "chad",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "rarm.swing": 158,
+      "rarm.raise": 26
+     },
+     "keep": true,
+     "face": "hot"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "chad",
+     "size": "medium",
+     "height": "chest",
+     "az": 6,
+     "world_az": true,
+     "amount": 0.3
+    },
+    {
+     "at": "w3",
+     "on": "chad",
+     "size": "close",
+     "height": "chest",
+     "az": -6,
+     "world_az": true,
+     "amount": 0.35
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "wind_lines",
+     "name": "wind",
+     "pos": [
+      0,
+      -1.9,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       9,
+       -1.9,
+       0,
+       0,
+       0
+      ],
+      [
+       1.0,
+       -3,
+       -1.9,
+       0,
+       0,
+       0
+      ],
+      [
+       1.9,
+       -14,
+       -1.9,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "wind_lines",
+     "name": "wind b",
+     "pos": [
+      0,
+      -2.2,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       0,
+       -2.2,
+       0,
+       0.4,
+       0
+      ],
+      [
+       1.9,
+       -20,
+       -2.2,
+       0,
+       0.4,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "paper_fly",
+     "name": "paper",
+     "pos": [
+      0,
+      -3.6,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       8,
+       -3.6,
+       0,
+       0,
+       0
+      ],
+      [
+       1.9,
+       -9,
+       -3.6,
+       0,
+       0.6,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     1.0
+    ],
+    [
+     "whoosh",
+     0.7,
+     0.9
+    ],
+    [
+     "whoosh",
+     1.3,
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "We were indoors.",
+   "set": "classroom",
+   "place": {
+    "me": [
+     3.0,
+     0,
+     0
+    ],
+    "maya": [
+     -3.0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 3.0,
+      "y": -2.2,
+      "yaw": 0,
+      "h": 1.7
+     },
+     "pre": true
+    },
+    {
+     "who": "maya",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": -3.0,
+      "y": -2.2,
+      "yaw": 0,
+      "h": 1.7
+     },
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0.1,
+     "turn": 26,
+     "nod": -10
+    },
+    {
+     "who": "maya",
+     "do": "look",
+     "at": 0.1,
+     "turn": 26,
+     "nod": -10
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w2",
+     "turn": 0,
+     "nod": 0
+    },
+    {
+     "who": "maya",
+     "do": "look",
+     "at": "w2",
+     "turn": 0,
+     "nod": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w2",
+     "face": "blank"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": "w2",
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "maya"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "study_desk",
+     "name": "desk",
+     "pos": [
+      3.0,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "study_desk",
+     "name": "desk b",
+     "pos": [
+      -3.0,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "paper_fly",
+     "name": "paper",
+     "pos": [
+      0,
+      -4.5,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       -7,
+       -4.5,
+       0,
+       0,
+       0
+      ],
+      [
+       1.1,
+       7,
+       -4.5,
+       0,
+       -1,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "The teacher pointed at the empty seat.",
+   "set": "classroom",
+   "place": {
+    "teacher": [
+     4.4,
+     0.6,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "teacher",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      -2,
+      2.2
+     ],
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4-0.05",
+     "on": "prop:seat",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "seat",
+     "pos": [
+      -3.0,
+      -1,
+      0
+     ],
+     "size": [
+      5.6,
+      3,
+      4.6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "study_desk",
+     "name": "desk",
+     "pos": [
+      -3.0,
+      0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "EMPTY",
+     "show": "w4",
+     "color": "#facc15",
+     "sfx": "ding",
+     "size": 0.55,
+     "pos": [
+      -3.0,
+      -2.6,
+      5.4
+     ]
+    }
+   ],
+   "not_shown": {
+    "seat": "the empty chair behind the desk"
+   }
+  },
+  {
+   "text": "Next to me.",
+   "set": "classroom",
+   "place": {
+    "me": [
+     3.0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 3.0,
+      "y": -2.2,
+      "yaw": 0,
+      "h": 1.7
+     },
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0.1,
+     "turn": -34
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w2",
+     "face": "terror"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w2",
+     "turn": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:two",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2",
+     "amount": 0.05
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "two",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "size": [
+      11,
+      3,
+      9.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "study_desk",
+     "name": "desk",
+     "pos": [
+      3.0,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "study_desk",
+     "name": "desk b",
+     "pos": [
+      -3.0,
+      0,
+      0
+     ],
+     "yaw": 0
+    }
+   ]
+  },
+  {
+   "text": "\"Please, no.\"",
+   "set": "classroom",
+   "place": {
+    "me": [
+     3.0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 3.0,
+      "y": -2.2,
+      "yaw": 0,
+      "h": 1.7
+     },
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "arms.swing": [
+       100,
+       100
+      ],
+      "arms.raise": [
+       -28,
+       -28
+      ]
+     },
+     "keep": true,
+     "face": "teary"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w1",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "punch": "w1",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "study_desk",
+     "name": "desk",
+     "pos": [
+      3.0,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "study_desk",
+     "name": "desk b",
+     "pos": [
+      -3.0,
+      0,
+      0
+     ],
+     "yaw": 0
+    }
+   ]
+  },
+  {
+   "text": "Chad sat down.",
+   "set": "classroom",
+   "place": {
+    "me": [
+     3.0,
+     0,
+     0
+    ],
+    "chad": [
+     -3.0,
+     -2.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 3.0,
+      "y": -2.2,
+      "yaw": 0,
+      "h": 1.7
+     },
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0.1,
+     "turn": -30
+    },
+    {
+     "who": "chad",
+     "do": "wind",
+     "at": 0
+    },
+    {
+     "who": "chad",
+     "do": "face",
+     "at": 0,
+     "face": "hot"
+    },
+    {
+     "who": "chad",
+     "do": "sit",
+     "at": 0.1,
+     "on": {
+      "x": -3.0,
+      "y": -2.2,
+      "yaw": 0,
+      "h": 1.7
+     }
+    },
+    {
+     "who": "chad",
+     "do": "face",
+     "at": 0.5,
+     "face": "hot"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:two",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.08
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "two",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "size": [
+      11,
+      3,
+      9.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "study_desk",
+     "name": "desk",
+     "pos": [
+      3.0,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "study_desk",
+     "name": "desk b",
+     "pos": [
+      -3.0,
+      0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w2",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Pop.",
+   "set": "classroom",
+   "place": {
+    "me": [
+     3.0,
+     0,
+     0
+    ],
+    "mini": [
+     3.0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 3.0,
+      "y": -2.2,
+      "yaw": 0,
+      "h": 1.7
+     },
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "size",
+     "at": 0.06,
+     "to": 0.1
+    },
+    {
+     "who": "me",
+     "do": "hide",
+     "at": 0.16
+    },
+    {
+     "who": "mini",
+     "do": "show",
+     "at": 0.14
+    },
+    {
+     "who": "mini",
+     "do": "zmove",
+     "at": 0,
+     "from": 3.05,
+     "to": 3.05,
+     "dur": 0.01,
+     "silent": true
+    },
+    {
+     "who": "mini",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "mini",
+     "do": "pose",
+     "at": 0.15,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:one",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.06,
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "one",
+     "pos": [
+      3.0,
+      0.3,
+      1.8
+     ],
+     "size": [
+      4,
+      2,
+      4.2
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "study_desk",
+     "name": "desk",
+     "pos": [
+      3.0,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "study_desk",
+     "name": "desk b",
+     "pos": [
+      -3.0,
+      0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "scales": {
+    "mini": 0.2
+   },
+   "sfx": [
+    [
+     "punch_light",
+     0.06,
+     0.9
+    ],
+    [
+     "ui_pop",
+     0.06,
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "I was four inches tall.",
+   "set": "desk_top",
+   "place": {
+    "me": [
+     1.7,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0.1,
+     "turn": -24,
+     "nod": -10
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w2",
+     "face": "terror"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:rul",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2",
+     "amount": 0.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "rul",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      7,
+      2,
+      8.6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "giant_ruler",
+     "name": "ruler",
+     "pos": [
+      -1.9,
+      0.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "giant_pencil",
+     "name": "pencil",
+     "pos": [
+      -10,
+      -5.5,
+      0
+     ],
+     "yaw": 24
+    },
+    {
+     "prop": "giant_eraser",
+     "name": "eraser",
+     "pos": [
+      10,
+      -4.5,
+      0
+     ],
+     "yaw": -20
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w2",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "\"Sup, little man,\" said Chad.",
+   "set": "desk_top",
+   "place": {
+    "me": [
+     0,
+     3.0,
+     0
+    ],
+    "chad": [
+     0,
+     -19.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chad",
+     "do": "zmove",
+     "at": 0,
+     "from": -15.5,
+     "to": -15.5,
+     "dur": 0.01,
+     "silent": true
+    },
+    {
+     "who": "chad",
+     "do": "wind",
+     "at": 0
+    },
+    {
+     "who": "chad",
+     "do": "face",
+     "at": 0,
+     "face": "hot_talk"
+    },
+    {
+     "who": "chad",
+     "do": "look",
+     "at": 0,
+     "nod": 16
+    },
+    {
+     "who": "chad",
+     "do": "face",
+     "at": "w3",
+     "face": "hot"
+    },
+    {
+     "who": "chad",
+     "do": "nod",
+     "at": "w4"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "me",
+     "do": "shock",
+     "at": 0.1
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:big",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.15,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "big",
+     "pos": [
+      0,
+      -4,
+      0
+     ],
+     "size": [
+      12,
+      3,
+      17
+     ]
+    }
+   ],
+   "scales": {
+    "chad": 6.0
+   },
+   "props": [
+    {
+     "prop": "giant_pencil",
+     "name": "pencil",
+     "pos": [
+      -10,
+      -5.5,
+      0
+     ],
+     "yaw": 24
+    },
+    {
+     "prop": "giant_eraser",
+     "name": "eraser",
+     "pos": [
+      10,
+      -4.5,
+      0
+     ],
+     "yaw": -20
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "My best friend Maya put me in her pencil case.",
+   "set": "desk_top",
+   "place": {
+    "me": [
+     2.4,
+     1.0,
+     0
+    ],
+    "maya": [
+     0,
+     -19.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "maya",
+     "do": "zmove",
+     "at": 0,
+     "from": -15.5,
+     "to": -15.5,
+     "dur": 0.01,
+     "silent": true
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "maya",
+     "do": "look",
+     "at": 0,
+     "nod": 14
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "zmove",
+     "at": 0,
+     "from": 6.6,
+     "to": 6.6,
+     "dur": 0.01,
+     "silent": true
+    },
+    {
+     "who": "me",
+     "do": "zmove",
+     "at": "w5+0.15",
+     "from": 0,
+     "to": -6.2,
+     "dur": 0.5,
+     "silent": true
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0,
+     "turn": -20,
+     "nod": -12
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "arms.raise": [
+       60,
+       60
+      ]
+     },
+     "keep": true,
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w5",
+     "face": "scream"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w7",
+     "pose": {
+      "arms.raise": [
+       30,
+       30
+      ]
+     },
+     "keep": true,
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:big",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.15
+    },
+    {
+     "at": "w5-0.05",
+     "on": "prop:drop",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w7",
+     "amount": 0.15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "drop",
+     "pos": [
+      1.4,
+      0,
+      0
+     ],
+     "size": [
+      9,
+      3,
+      9.6
+     ]
+    },
+    {
+     "name": "big",
+     "pos": [
+      0,
+      -4,
+      0
+     ],
+     "size": [
+      12,
+      3,
+      17
+     ]
+    }
+   ],
+   "scales": {
+    "maya": 6.0
+   },
+   "props": [
+    {
+     "prop": "pencil_case",
+     "name": "pencil case",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pencil_case_front",
+     "name": "case front",
+     "pos": [
+      0,
+      2.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "giant_eraser",
+     "name": "eraser",
+     "pos": [
+      10,
+      -4.5,
+      0
+     ],
+     "yaw": -20
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w3",
+     0.8
+    ],
+    [
+     "thud",
+     "w7",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "\"It's okay, Finn. It can't get worse.\"",
+   "set": "desk_top",
+   "place": {
+    "me": [
+     0,
+     1.0,
+     0
+    ],
+    "maya": [
+     0,
+     -19.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "maya",
+     "do": "zmove",
+     "at": 0,
+     "from": -15.5,
+     "to": -15.5,
+     "dur": 0.01,
+     "silent": true
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "maya",
+     "do": "look",
+     "at": 0,
+     "nod": 14
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": "w2",
+     "face": "happy"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": "w3",
+     "face": "talk"
+    },
+    {
+     "who": "me",
+     "do": "zmove",
+     "at": 0,
+     "from": 0.4,
+     "to": 0.4,
+     "dur": 0.01,
+     "silent": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w3",
+     "face": "sus"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w4",
+     "nod": -10
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:big",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.15
+    },
+    {
+     "at": "w3-0.05",
+     "on": "me",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "punch": "w6",
+     "amount": 0.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "big",
+     "pos": [
+      0,
+      -4,
+      0
+     ],
+     "size": [
+      12,
+      3,
+      17
+     ]
+    }
+   ],
+   "scales": {
+    "maya": 6.0
+   },
+   "props": [
+    {
+     "prop": "pencil_case",
+     "name": "pencil case",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pencil_case_front",
+     "name": "case front",
+     "pos": [
+      0,
+      2.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "giant_eraser",
+     "name": "eraser",
+     "pos": [
+      10,
+      -4.5,
+      0
+     ],
+     "yaw": -20
+    }
+   ]
+  },
+  {
+   "text": "Then the door opened.",
+   "set": "classroom",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:door",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "doorway",
+     "name": "door",
+     "pos": [
+      0,
+      -8.9,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "leaf",
+     "pos": [
+      0,
+      -8.4,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       -1.85,
+       -8.4,
+       0,
+       0,
+       0
+      ],
+      [
+       "w2",
+       -1.85,
+       -8.4,
+       0,
+       0,
+       0
+      ],
+      [
+       "w3+0.2",
+       -1.85,
+       -8.4,
+       105,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "door_open",
+     "w2",
+     1.0
+    ],
+    [
+     "whoosh",
+     "w3",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "It was Chad's older brother.",
+   "set": "classroom",
+   "place": {
+    "bro": [
+     0,
+     -7.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "wind",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      0,
+      0.4
+     ],
+     "stop": true
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "at": 0,
+     "face": "hot"
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "at": "w3",
+     "pose": "hips",
+     "keep": true,
+     "face": "hot"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "bro",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "follow": true
+    },
+    {
+     "at": "w3-0.05",
+     "on": "bro",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w4",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "doorway",
+     "name": "door",
+     "pos": [
+      0,
+      -8.9,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "light_rays",
+     "name": "rays",
+     "pos": [
+      0,
+      -4.2,
+      0
+     ],
+     "yaw": 0,
+     "show": "w3-0.05",
+     "scale": 1.1
+    },
+    {
+     "prop": "wind_lines",
+     "name": "wind",
+     "pos": [
+      0,
+      -1.9,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       9,
+       -1.9,
+       0,
+       0,
+       0
+      ],
+      [
+       1.0,
+       -3,
+       -1.9,
+       0,
+       0,
+       0
+      ],
+      [
+       1.9,
+       -14,
+       -1.9,
+       0,
+       0,
+       0
+      ]
+     ],
+     "show": "w3-0.05"
+    },
+    {
+     "prop": "wind_lines",
+     "name": "wind b",
+     "pos": [
+      0,
+      -2.2,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       0,
+       -2.2,
+       0,
+       0.4,
+       0
+      ],
+      [
+       1.9,
+       -20,
+       -2.2,
+       0,
+       0.4,
+       0
+      ]
+     ],
+     "show": "w3-0.05"
+    },
+    {
+     "prop": "paper_fly",
+     "name": "paper",
+     "pos": [
+      0,
+      -3.6,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       8,
+       -3.6,
+       0,
+       0,
+       0
+      ],
+      [
+       1.9,
+       -9,
+       -3.6,
+       0,
+       0.6,
+       0
+      ]
+     ],
+     "show": "w3-0.05"
+    }
+   ],
+   "scales": {
+    "bro": 1.22
+   },
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.8
+    ],
+    [
+     "sparkle",
+     "w3",
+     1.0
+    ],
+    [
+     "ding",
+     "w4",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "Pop. Chad shrank.",
+   "set": "classroom",
+   "place": {
+    "chad": [
+     -2.4,
+     0.8,
+     0
+    ],
+    "bro": [
+     2.7,
+     0.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "wind",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "keep": true,
+     "face": "hot",
+     "pre": true
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "at": 0,
+     "face": "hot"
+    },
+    {
+     "who": "chad",
+     "do": "face",
+     "at": 0,
+     "face": "hot_shock"
+    },
+    {
+     "who": "chad",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "hot_shock",
+     "pre": true
+    },
+    {
+     "who": "chad",
+     "do": "size",
+     "at": 0.1,
+     "to": 0.17
+    },
+    {
+     "who": "chad",
+     "do": "face",
+     "at": "w1",
+     "face": "hot_sad"
+    },
+    {
+     "who": "chad",
+     "do": "look",
+     "at": "w1",
+     "nod": -14
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:pair",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.1,
+     "amount": 0.15
+    },
+    {
+     "at": "w1-0.02",
+     "on": "prop:wee",
+     "size": 0.5,
+     "height": 0.8,
+     "az": 0,
+     "world_az": true,
+     "amount": 0.12
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "pair",
+     "pos": [
+      0,
+      0.6,
+      0
+     ],
+     "size": [
+      7,
+      2,
+      8.6
+     ]
+    },
+    {
+     "name": "wee",
+     "pos": [
+      -2.4,
+      0.8,
+      -0.7
+     ],
+     "size": [
+      2,
+      1,
+      1.9
+     ]
+    }
+   ],
+   "scales": {
+    "bro": 1.22
+   },
+   "sfx": [
+    [
+     "punch_light",
+     0.1,
+     0.9
+    ],
+    [
+     "ui_pop",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "So I grew back! For one second.",
+   "set": "classroom",
+   "place": {
+    "me": [
+     0,
+     1.0,
+     0
+    ],
+    "bro": [
+     -6.8,
+     -1.2,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "size",
+     "at": 0,
+     "to": 0.17,
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "me",
+     "do": "size",
+     "at": "w2",
+     "to": 1.0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w2+0.1",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "hop",
+     "at": "w3+0.1"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "at": 0,
+     "face": "hot"
+    },
+    {
+     "who": "bro",
+     "do": "wind",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "walk",
+     "at": "w4-0.4",
+     "to": [
+      -3.5,
+      -1.0
+     ],
+     "stop": true
+    },
+    {
+     "who": "bro",
+     "do": "turn",
+     "at": "w5+0.2",
+     "yaw": -15
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w5",
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w5",
+     "turn": -34
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w6",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:solo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2",
+     "amount": 0.2
+    },
+    {
+     "at": "w4-0.02",
+     "on": "prop:pair",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2,
+     "punch": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "solo",
+     "pos": [
+      0,
+      1,
+      0
+     ],
+     "size": [
+      5,
+      2,
+      6.4
+     ]
+    },
+    {
+     "name": "pair",
+     "pos": [
+      -1.7,
+      0.4,
+      0
+     ],
+     "size": [
+      7,
+      2,
+      8.6
+     ]
+    }
+   ],
+   "scales": {
+    "bro": 1.22
+   },
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "Pop.",
+   "set": "classroom",
+   "place": {
+    "me": [
+     0,
+     1.0,
+     0
+    ],
+    "bro": [
+     -3.5,
+     -1.0,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "face",
+     "at": 0,
+     "face": "hot"
+    },
+    {
+     "who": "bro",
+     "do": "wind",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "me",
+     "do": "size",
+     "at": 0.06,
+     "to": 0.06
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:pair",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.06,
+     "amount": 0.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "pair",
+     "pos": [
+      -1.7,
+      0.4,
+      0
+     ],
+     "size": [
+      7,
+      2,
+      8.6
+     ]
+    }
+   ],
+   "scales": {
+    "bro": 1.22
+   },
+   "sfx": [
+    [
+     "punch_light",
+     0.06,
+     0.9
+    ],
+    [
+     "ui_pop",
+     0.06,
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Now I was smaller than an ant.",
+   "set": "desk_top",
+   "place": {
+    "me": [
+     -3.7,
+     1.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0.1,
+     "turn": 22
+    },
+    {
+     "who": "me",
+     "do": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3-0.02",
+     "on": "prop:ants",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w6",
+     "amount": 0.06
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "ants",
+     "pos": [
+      0.4,
+      0,
+      0
+     ],
+     "size": [
+      12,
+      3,
+      12.2
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "ant_hunk",
+     "name": "ant",
+     "pos": [
+      2.6,
+      -0.2,
+      0
+     ],
+     "yaw": 0,
+     "scale": 0.85,
+     "path": [
+      [
+       0,
+       9,
+       -0.6,
+       0,
+       0,
+       0
+      ],
+      [
+       "w3",
+       9,
+       -0.6,
+       0,
+       0,
+       0
+      ],
+      [
+       "w6",
+       2.6,
+       -0.2,
+       -6,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "step_wood",
+     "w4",
+     0.6
+    ],
+    [
+     "step_wood",
+     "w5",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "And the ant was kind of handsome.",
+   "set": "desk_top",
+   "place": {
+    "me": [
+     -3.7,
+     1.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0,
+     "turn": 22
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w5",
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w6",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:face",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.5,
+     "punch": "w3"
+    },
+    {
+     "at": "w5-0.02",
+     "on": "prop:ants",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w6",
+     "amount": 0.06
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "ants",
+     "pos": [
+      0.4,
+      0,
+      0
+     ],
+     "size": [
+      12,
+      3,
+      12.2
+     ]
+    },
+    {
+     "name": "face",
+     "pos": [
+      3.7,
+      0,
+      0.8
+     ],
+     "size": [
+      5,
+      2,
+      5.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "ant_hunk",
+     "name": "ant",
+     "pos": [
+      2.6,
+      -0.2,
+      0
+     ],
+     "yaw": -6,
+     "scale": 0.85
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "Pop.",
+   "set": "desk_top",
+   "place": {
+    "me": [
+     -3.7,
+     1.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "me",
+     "do": "size",
+     "at": 0.06,
+     "to": 0.12
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:ants",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.06,
+     "amount": 0.15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "ants",
+     "pos": [
+      0.4,
+      0,
+      0
+     ],
+     "size": [
+      12,
+      3,
+      12.2
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "ant_hunk",
+     "name": "ant",
+     "pos": [
+      2.6,
+      -0.2,
+      0
+     ],
+     "yaw": -6,
+     "scale": 0.85
+    }
+   ],
+   "sfx": [
+    [
+     "punch_light",
+     0.06,
+     0.9
+    ],
+    [
+     "ui_pop",
+     0.06,
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Then Dad came to pick me up.",
+   "set": "classroom",
+   "place": {
+    "dad": [
+     1.8,
+     -7.8,
+     0
+    ],
+    "bro": [
+     -3.4,
+     0.4,
+     -12
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      2.2,
+      0.6
+     ],
+     "stop": true
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "bro",
+     "do": "wind",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "keep": true,
+     "face": "hot",
+     "pre": true
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "at": 0,
+     "face": "hot"
+    },
+    {
+     "who": "bro",
+     "do": "look",
+     "at": "w4",
+     "turn": 24
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:pair",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "pair",
+     "pos": [
+      -0.6,
+      0.4,
+      0
+     ],
+     "size": [
+      8,
+      2,
+      9.0
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "doorway",
+     "name": "door",
+     "pos": [
+      1.8,
+      -8.9,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "scales": {
+    "bro": 1.22
+   }
+  },
+  {
+   "text": "\"Hey, buddy, ready to...\"",
+   "set": "classroom",
+   "place": {
+    "dad": [
+     2.2,
+     0.6,
+     0
+    ],
+    "bro": [
+     -3.4,
+     0.4,
+     -12
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "wave",
+     "at": 0.02,
+     "face": "talk"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "bro",
+     "do": "wind",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "keep": true,
+     "face": "hot",
+     "pre": true
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "at": 0,
+     "face": "hot"
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "at": "w3",
+     "turn": -34
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3-0.15",
+     "on": "prop:pair",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "pair",
+     "pos": [
+      -0.6,
+      0.4,
+      0
+     ],
+     "size": [
+      8,
+      2,
+      9.0
+     ]
+    }
+   ],
+   "scales": {
+    "bro": 1.22
+   }
+  },
+  {
+   "text": "Pop.",
+   "set": "classroom",
+   "place": {
+    "dad": [
+     2.2,
+     0.6,
+     0
+    ],
+    "bro": [
+     -3.4,
+     0.4,
+     -12
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "dad",
+     "do": "size",
+     "at": 0.06,
+     "to": 0.17
+    },
+    {
+     "who": "bro",
+     "do": "wind",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "keep": true,
+     "face": "hot",
+     "pre": true
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "at": 0,
+     "face": "hot"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:pair",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.06,
+     "amount": 0.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "pair",
+     "pos": [
+      -0.6,
+      0.4,
+      0
+     ],
+     "size": [
+      8,
+      2,
+      9.0
+     ]
+    }
+   ],
+   "scales": {
+    "bro": 1.22
+   },
+   "sfx": [
+    [
+     "punch_light",
+     0.06,
+     0.9
+    ],
+    [
+     "ui_pop",
+     0.06,
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "\"Hey, buddy.\"",
+   "set": "desk_top",
+   "place": {
+    "dad": [
+     -1.9,
+     1.0,
+     0
+    ],
+    "me": [
+     1.9,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "zmove",
+     "at": 0,
+     "from": 0.4,
+     "to": 0.4,
+     "dur": 0.01,
+     "silent": true
+    },
+    {
+     "who": "me",
+     "do": "zmove",
+     "at": 0,
+     "from": 0.4,
+     "to": 0.4,
+     "dur": 0.01,
+     "silent": true
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0.08,
+     "pose": {
+      "rarm.raise": 125
+     },
+     "keep": true,
+     "face": "blank"
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "at": 0.05,
+     "turn": 16
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0.1,
+     "turn": -14
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dad",
+      "me"
+     ],
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "pencil_case",
+     "name": "pencil case",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pencil_case_front",
+     "name": "case front",
+     "pos": [
+      0,
+      2.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     0.5,
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "The whole class was gone.",
+   "set": "classroom",
+   "place": {
+    "k1": [
+     -5.4,
+     -1.2,
+     0
+    ],
+    "k2": [
+     -3.1,
+     1.6,
+     0
+    ],
+    "k3": [
+     3.1,
+     1.6,
+     0
+    ],
+    "k4": [
+     5.4,
+     -1.2,
+     0
+    ],
+    "bro": [
+     0,
+     -1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "k1",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "k1",
+     "do": "size",
+     "at": 0.12,
+     "to": 0.17
+    },
+    {
+     "who": "k1",
+     "do": "pose",
+     "at": 0.14,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "k2",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "k2",
+     "do": "size",
+     "at": 0.32,
+     "to": 0.17
+    },
+    {
+     "who": "k2",
+     "do": "pose",
+     "at": 0.34,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "k3",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "k3",
+     "do": "size",
+     "at": 0.52,
+     "to": 0.17
+    },
+    {
+     "who": "k3",
+     "do": "pose",
+     "at": 0.54,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "k4",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "k4",
+     "do": "size",
+     "at": 0.7200000000000001,
+     "to": 0.17
+    },
+    {
+     "who": "k4",
+     "do": "pose",
+     "at": 0.7400000000000001,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "bro",
+     "do": "wind",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "at": 0,
+     "face": "hot"
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "at": "w3",
+     "face": "hot_sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:all",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.12,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "all",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      13,
+      3,
+      11.4
+     ]
+    }
+   ],
+   "scales": {
+    "bro": 1.22
+   },
+   "sfx": [
+    [
+     "punch_light",
+     0.12,
+     0.9
+    ],
+    [
+     "ui_pop",
+     0.12,
+     1.0
+    ],
+    [
+     "punch_light",
+     0.32,
+     0.9
+    ],
+    [
+     "ui_pop",
+     0.32,
+     1.0
+    ],
+    [
+     "punch_light",
+     0.52,
+     0.9
+    ],
+    [
+     "ui_pop",
+     0.52,
+     1.0
+    ],
+    [
+     "punch_light",
+     0.7200000000000001,
+     0.9
+    ],
+    [
+     "ui_pop",
+     0.7200000000000001,
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "The brother looked around.",
+   "set": "classroom",
+   "place": {
+    "bro": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "wind",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "at": 0,
+     "face": "hot_sad"
+    },
+    {
+     "who": "bro",
+     "do": "look",
+     "at": 0.1,
+     "turn": -38
+    },
+    {
+     "who": "bro",
+     "do": "look",
+     "at": "w2+0.2",
+     "turn": 38
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "scales": {
+    "bro": 1.22
+   }
+  },
+  {
+   "text": "\"Why does everybody keep leaving?\"",
+   "set": "classroom",
+   "place": {
+    "bro": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "wind",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "at": 0,
+     "face": "hot_talk"
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "at": "w1",
+     "pose": "shrug",
+     "keep": true,
+     "face": "hot_talk"
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "at": "w4",
+     "face": "hot_sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": 6,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "bro",
+     "size": "close",
+     "height": "chest",
+     "az": -6,
+     "world_az": true,
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "scales": {
+    "bro": 1.22
+   },
+   "sfx": [
+    [
+     "ui_question",
+     "w4+0.3",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "That's when I realized.",
+   "set": "desk_top",
+   "place": {
+    "me": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "zmove",
+     "at": 0,
+     "from": 0.4,
+     "to": 0.4,
+     "dur": 0.01,
+     "silent": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "rarm.raise": 160
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "pencil_case",
+     "name": "pencil case",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pencil_case_front",
+     "name": "case front",
+     "pos": [
+      0,
+      2.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w3",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "No mirrors.",
+   "set": "bedroom",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:mirror",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w1",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "banned_mirror",
+     "name": "mirror",
+     "pos": [
+      0,
+      -1.2,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w1",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "He had never seen his own face.",
+   "set": "classroom",
+   "place": {
+    "bro": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "wind",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "at": 0,
+     "face": "hot_sad"
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "rarm.swing": 128,
+      "rarm.raise": -34
+     },
+     "keep": true,
+     "face": "hot_sad"
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "arms.swing": [
+       128,
+       128
+      ],
+      "arms.raise": [
+       -34,
+       -34
+      ]
+     },
+     "keep": true,
+     "face": "hot_shock"
+    },
+    {
+     "who": "bro",
+     "do": "look",
+     "at": "w4",
+     "turn": 12
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4-0.05",
+     "on": "bro",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.4,
+     "punch": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "show": "w2",
+     "color": "#facc15",
+     "sfx": "ding",
+     "size": 0.7,
+     "hide": "w4-0.06",
+     "pos": [
+      2.0,
+      0.2,
+      7.6
+     ]
+    }
+   ],
+   "scales": {
+    "bro": 1.22
+   }
+  },
+  {
+   "text": "So I ran across the desk.",
+   "set": "desk_top",
+   "place": {
+    "me": [
+     -8,
+     -9,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "run",
+     "at": 0,
+     "to": [
+      6,
+      11
+     ]
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 0.45,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "follow": true,
+     "amount": 0.05
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "giant_pencil",
+     "name": "pencil",
+     "pos": [
+      4.5,
+      -7,
+      0
+     ],
+     "yaw": 14
+    },
+    {
+     "prop": "giant_eraser",
+     "name": "eraser",
+     "pos": [
+      -7.5,
+      -2,
+      0
+     ],
+     "yaw": -18
+    },
+    {
+     "prop": "giant_pencil",
+     "name": "pencil b",
+     "pos": [
+      10,
+      2,
+      0
+     ],
+     "yaw": 50
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "I climbed Maya's phone.",
+   "set": "desk_top",
+   "place": {
+    "me": [
+     0,
+     -6.9,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "zmove",
+     "at": 0,
+     "from": -3.4,
+     "to": -3.4,
+     "dur": 0.01,
+     "silent": true
+    },
+    {
+     "who": "me",
+     "do": "zmove",
+     "at": "w1-0.05",
+     "from": 0,
+     "to": 4.2,
+     "dur": 0.55,
+     "silent": true
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       150,
+       150
+      ]
+     },
+     "keep": true,
+     "face": "pain",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "me",
+     "do": "walk",
+     "at": "w1+0.35",
+     "to": [
+      0,
+      -2.4
+     ],
+     "stop": true
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "grin"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w3",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:view",
+     "size": "medium",
+     "height": "high",
+     "az": 18,
+     "world_az": true,
+     "amount": 0.15,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "view",
+     "pos": [
+      0,
+      -4,
+      0
+     ],
+     "size": [
+      8,
+      4,
+      6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "phone_flat",
+     "name": "phone",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0
+    }
+   ]
+  },
+  {
+   "text": "I jumped on the camera button.",
+   "set": "desk_top",
+   "place": {
+    "me": [
+     0,
+     -2.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "zmove",
+     "at": 0,
+     "from": 0.8,
+     "to": 0.8,
+     "dur": 0.01,
+     "silent": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "me",
+     "do": "jump",
+     "at": "w1",
+     "dx": 0,
+     "dy": 6.2,
+     "height": 4.6
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w1",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:view",
+     "size": "medium",
+     "height": "high",
+     "az": 20,
+     "world_az": true,
+     "amount": 0.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "view",
+     "pos": [
+      0,
+      0.5,
+      0
+     ],
+     "size": [
+      8,
+      8,
+      7
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "phone_flat",
+     "name": "phone",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w1",
+     0.9
+    ]
+   ],
+   "not_shown": {
+    "camera": "the red camera button on the phone"
+   }
+  },
+  {
+   "text": "With both feet.",
+   "set": "desk_top",
+   "place": {
+    "me": [
+     0,
+     4.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "zmove",
+     "at": 0,
+     "from": 6.0,
+     "to": 0.9,
+     "dur": 0.5,
+     "silent": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       110,
+       110
+      ]
+     },
+     "keep": true,
+     "face": "scream",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:view",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.3,
+     "amount": 0.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "view",
+     "pos": [
+      0,
+      4,
+      0
+     ],
+     "size": [
+      6,
+      2,
+      7
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "phone_flat",
+     "name": "phone",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.28,
+     1.0
+    ],
+    [
+     "ui_toggle",
+     0.3,
+     1.0
+    ]
+   ],
+   "not_shown": {
+    "feet": "he lands on the button"
+   }
+  },
+  {
+   "text": "The screen flipped.",
+   "set": "desk_top",
+   "place": {
+    "me": [
+     5.0,
+     0.6,
+     24
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0.1,
+     "nod": 20
+    },
+    {
+     "who": "me",
+     "do": "hop",
+     "at": "w2"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w2",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:view",
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2",
+     "amount": 0.25
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "view",
+     "pos": [
+      1.6,
+      0.5,
+      0
+     ],
+     "size": [
+      11,
+      12,
+      6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "phone_flat",
+     "name": "phone",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0,
+     "hide": "w2"
+    },
+    {
+     "prop": "phone_selfie",
+     "name": "screen",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0,
+     "show": "w2"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_maximize",
+     "w2",
+     1.0
+    ],
+    [
+     "whoosh",
+     "w2-0.1",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "He leaned in.",
+   "set": "desk_top",
+   "place": {
+    "me": [
+     4.6,
+     3.0,
+     20
+    ],
+    "bro": [
+     0,
+     -20,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "zmove",
+     "at": 0,
+     "from": -15.5,
+     "to": -15.5,
+     "dur": 0.01,
+     "silent": true
+    },
+    {
+     "who": "bro",
+     "do": "wind",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "at": 0,
+     "face": "hot"
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "torso.pitch": 24,
+      "head.nod": 10
+     },
+     "keep": true,
+     "face": "hot"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0.1,
+     "turn": 30,
+     "nod": -20
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:big",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "big",
+     "pos": [
+      0,
+      -4,
+      0
+     ],
+     "size": [
+      12,
+      3,
+      17
+     ]
+    }
+   ],
+   "scales": {
+    "bro": 6.0
+   },
+   "props": [
+    {
+     "prop": "phone_selfie",
+     "name": "phone",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.1,
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "\"Whoa. Who is that?\"",
+   "set": "classroom",
+   "place": {
+    "bro": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "wind",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "at": 0,
+     "face": "hot_shock"
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "at": "w1",
+     "face": "hot_love"
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "arms.swing": [
+       128,
+       128
+      ],
+      "arms.raise": [
+       -34,
+       -34
+      ]
+     },
+     "keep": true,
+     "face": "hot_love"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "bro",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": 0.1,
+     "amount": 0.3
+    },
+    {
+     "at": "w1-0.02",
+     "on": "prop:face",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "face",
+     "pos": [
+      -1.6,
+      0,
+      0
+     ],
+     "size": [
+      8,
+      2,
+      9.0
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "phone_up",
+     "name": "phone",
+     "pos": [
+      -3.7,
+      0.4,
+      0.8
+     ],
+     "yaw": -10,
+     "scale": 0.5,
+     "show": "w1-0.02"
+    }
+   ],
+   "scales": {
+    "bro": 1.22
+   },
+   "sfx": [
+    [
+     "sparkle",
+     "w1",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Pop.",
+   "set": "classroom",
+   "place": {
+    "bro": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "wind",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "at": 0,
+     "face": "hot_love"
+    },
+    {
+     "who": "bro",
+     "do": "size",
+     "at": 0.08,
+     "to": 0.17
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:face",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.08,
+     "amount": 0.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "face",
+     "pos": [
+      -1.6,
+      0,
+      0
+     ],
+     "size": [
+      8,
+      2,
+      9.0
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "phone_up",
+     "name": "phone",
+     "pos": [
+      -3.7,
+      0.4,
+      0.8
+     ],
+     "yaw": -10,
+     "scale": 0.5
+    }
+   ],
+   "scales": {
+    "bro": 1.22
+   },
+   "sfx": [
+    [
+     "punch_light",
+     0.08,
+     0.9
+    ],
+    [
+     "ui_pop",
+     0.08,
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Everybody grew back!",
+   "set": "classroom",
+   "place": {
+    "k1": [
+     -4.8,
+     -1.8,
+     0
+    ],
+    "k2": [
+     -2.1,
+     1.0,
+     0
+    ],
+    "k3": [
+     2.1,
+     1.0,
+     0
+    ],
+    "k4": [
+     4.8,
+     -1.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "k1",
+     "do": "size",
+     "at": 0,
+     "to": 0.17,
+     "pre": true
+    },
+    {
+     "who": "k1",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "k1",
+     "do": "size",
+     "at": "w1-0.1",
+     "to": 1.0
+    },
+    {
+     "who": "k1",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "k1",
+     "do": "hop",
+     "at": "w2+0.00"
+    },
+    {
+     "who": "k2",
+     "do": "size",
+     "at": 0,
+     "to": 0.17,
+     "pre": true
+    },
+    {
+     "who": "k2",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "k2",
+     "do": "size",
+     "at": "w1+0.02",
+     "to": 1.0
+    },
+    {
+     "who": "k2",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "k2",
+     "do": "hop",
+     "at": "w2+0.05"
+    },
+    {
+     "who": "k3",
+     "do": "size",
+     "at": 0,
+     "to": 0.17,
+     "pre": true
+    },
+    {
+     "who": "k3",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "k3",
+     "do": "size",
+     "at": "w1+0.14",
+     "to": 1.0
+    },
+    {
+     "who": "k3",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "k3",
+     "do": "hop",
+     "at": "w2+0.10"
+    },
+    {
+     "who": "k4",
+     "do": "size",
+     "at": 0,
+     "to": 0.17,
+     "pre": true
+    },
+    {
+     "who": "k4",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "k4",
+     "do": "size",
+     "at": "w1+0.26",
+     "to": 1.0
+    },
+    {
+     "who": "k4",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "k4",
+     "do": "hop",
+     "at": "w2+0.15"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:all",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.15,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "all",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      12,
+      3,
+      10.6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w1-0.2",
+     0.7
+    ],
+    [
+     "sparkle",
+     "w2",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Dad was still in the pencil case.",
+   "set": "classroom",
+   "place": {
+    "dad": [
+     0,
+     0.5,
+     0
+    ],
+    "me": [
+     4.6,
+     0.8,
+     12
+    ],
+    "maya": [
+     -4.6,
+     0.8,
+     -12
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "zmove",
+     "at": 0,
+     "from": 0.3,
+     "to": 0.3,
+     "dur": 0.01,
+     "silent": true
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       40,
+       40
+      ]
+     },
+     "keep": true,
+     "face": "blank",
+     "pre": true
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": "w5",
+     "pose": "shrug",
+     "keep": true,
+     "face": "blank"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0.1,
+     "turn": 30
+    },
+    {
+     "who": "maya",
+     "do": "look",
+     "at": 0.1,
+     "turn": -30
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:trio",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "trio",
+     "pos": [
+      0,
+      0.6,
+      0
+     ],
+     "size": [
+      9.6,
+      2,
+      9.8
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "pencil_case",
+     "name": "pencil case",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 0.44
+    },
+    {
+     "prop": "pencil_case_front",
+     "name": "case front",
+     "pos": [
+      0,
+      1.75,
+      0
+     ],
+     "yaw": 0,
+     "scale": 0.44
+    }
+   ],
+   "contacts": [],
+   "sfx": [
+    [
+     "ui_error",
+     "w5",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "I was a hero.",
+   "set": "classroom",
+   "place": {
+    "me": [
+     0,
+     1.2,
+     0
+    ],
+    "maya": [
+     -4.0,
+     -0.6,
+     -20
+    ],
+    "k3": [
+     4.0,
+     -0.6,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hips",
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "k3",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "maya",
+     "do": "hop",
+     "at": 0.3
+    },
+    {
+     "who": "k3",
+     "do": "hop",
+     "at": 0.4
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:trio",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3",
+     "amount": 0.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "trio",
+     "pos": [
+      0,
+      0.6,
+      0
+     ],
+     "size": [
+      9,
+      2,
+      8.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "light_rays",
+     "name": "rays",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "That night, Mom gave me a haircut.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     0.8,
+     1.0,
+     0
+    ],
+    "mom": [
+     -3.4,
+     0.4,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 0.8,
+      "y": 1.0,
+      "yaw": 0,
+      "h": 1.6
+     },
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "salon_cape"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": 0,
+     "item": "scissors",
+     "face": "happy",
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "rarm.swing": 118,
+      "rarm.raise": -20
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "rarm.swing": 100,
+      "rarm.raise": -10
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "rarm.swing": 120,
+      "rarm.raise": -22
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:pair",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2,
+     "punch": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "contacts": [
+    [
+     "me",
+     "mom",
+     0,
+     "end"
+    ]
+   ],
+   "frames": [
+    {
+     "name": "pair",
+     "pos": [
+      -1.2,
+      0.8,
+      0
+     ],
+     "size": [
+      7,
+      2,
+      8.2
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "hair_pile",
+     "name": "hair",
+     "pos": [
+      0.8,
+      1.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "room_night",
+   "sfx": [
+    [
+     "ui_scratch",
+     "w2",
+     0.8
+    ],
+    [
+     "ui_scratch",
+     "w4",
+     0.8
+    ],
+    [
+     "ui_scratch",
+     "w5",
+     0.8
+    ]
+   ],
+   "not_shown": {
+    "gave": "she is cutting his hair"
+   }
+  },
+  {
+   "text": "The first good one of my life.",
+   "set": "bedroom",
+   "place": {
+    "cut": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "cut",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "cut",
+     "do": "wind",
+     "at": 0
+    },
+    {
+     "who": "cut",
+     "do": "look",
+     "at": 0.05,
+     "turn": -18
+    },
+    {
+     "who": "cut",
+     "do": "look",
+     "at": "w3",
+     "turn": 14
+    },
+    {
+     "who": "cut",
+     "do": "pose",
+     "at": "w2",
+     "pose": "flex_r",
+     "keep": true,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "cut",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2",
+     "amount": 0.3
+    },
+    {
+     "at": "w4",
+     "on": "cut",
+     "size": "close",
+     "height": "chest",
+     "az": 8,
+     "world_az": true,
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "light_rays",
+     "name": "rays",
+     "pos": [
+      0,
+      -2.8,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "room_night",
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     1.0
+    ],
+    [
+     "ding",
+     "w2",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "\"Look how handsome you are!\"",
+   "set": "bedroom",
+   "place": {
+    "mom": [
+     -2.3,
+     0.8,
+     -14
+    ],
+    "cut": [
+     2.3,
+     0.9,
+     14
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "clap",
+     "at": 0.05,
+     "until": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "cut",
+     "do": "face",
+     "at": 0,
+     "face": "blushing"
+    },
+    {
+     "who": "cut",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hips",
+     "keep": true,
+     "face": "blushing"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "cut"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "room_night"
+  },
+  {
+   "text": "And she held up a spoon.",
+   "set": "bedroom",
+   "place": {
+    "mom": [
+     -2.3,
+     0.8,
+     -14
+    ],
+    "cut": [
+     2.3,
+     0.9,
+     14
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": "w1",
+     "item": "spoon",
+     "face": "joy"
+    },
+    {
+     "who": "cut",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "cut",
+     "do": "face",
+     "at": "w5-0.15",
+     "face": "terror"
+    },
+    {
+     "who": "cut",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "cut",
+     "do": "size",
+     "at": "w5+0.3",
+     "to": 0.17
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "cut"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.1
+    },
+    {
+     "at": "w3",
+     "on": "prop:spoony",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2,
+     "kick": "w5+0.3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "spoony",
+     "pos": [
+      0,
+      1,
+      0
+     ],
+     "size": [
+      6.6,
+      2,
+      6.0
+     ]
+    }
+   ],
+   "props": [],
+   "look": "room_night",
+   "sfx": [
+    [
+     "ding",
+     "w3",
+     0.8
+    ],
+    [
+     "punch_light",
+     "w5+0.3",
+     0.9
+    ],
+    [
+     "ui_pop",
+     "w5+0.3",
+     1.0
+    ]
+   ]
+  }
+ ]
+}

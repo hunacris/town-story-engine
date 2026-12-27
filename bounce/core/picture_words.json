@@ -18,7 +18,8 @@
     "selfies"
    ],
    "need": [
-    "held:phone"
+    "held:phone",
+    "prop:phone"
    ]
   },
   {
@@ -266,7 +267,8 @@
    "need": [
     "set:bedroom",
     "prop:desk",
-    "prop:school_desk"
+    "prop:school_desk",
+    "set:desk_top"
    ]
   },
   {
@@ -591,7 +593,8 @@
    ],
    "need": [
     "bug:antennae",
-    "verb:pop"
+    "verb:pop",
+    "verb:size"
    ]
   },
   {
@@ -1109,7 +1112,8 @@
     "screen"
    ],
    "need": [
-    "set:cinema_stage"
+    "set:cinema_stage",
+    "prop:screen"
    ]
   },
   {
@@ -1539,7 +1543,8 @@
     "pencils"
    ],
    "need": [
-    "prop:pencil_army"
+    "prop:pencil_army",
+    "prop:pencil case"
    ]
   },
   {
