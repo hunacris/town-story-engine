@@ -1,0 +1,47 @@
+{
+  "name": "elena_teen",
+  "role": "elena, teen",
+  "height": 1.16,
+  "body_colors": {
+    "head": "#C68A5E",
+    "torso": "#C68A5E",
+    "left_arm": "#C68A5E",
+    "right_arm": "#C68A5E",
+    "left_leg": "#C68A5E",
+    "right_leg": "#C68A5E"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    10154313766
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#FF5FA8",
+      "neck": "v",
+      "trim": "#38E0E6",
+      "pattern": {
+        "type": "zigzag",
+        "color": "#FFE14D",
+        "at": 0.05,
+        "width": 0.1
+      },
+      "sleeve_color": "#38E0E6"
+    },
+    "bottom": {
+      "color": "#7A5BE0",
+      "length": "skirt",
+      "socks": "#FFFFFF",
+      "sock_top": -0.1,
+      "sock_band": "#FF5FA8",
+      "shoes": "#38E0E6",
+      "sole": "#FFFFFF"
+    }
+  },
+  "recolor": {
+    "10154313766": {
+      "tint": "#3B2723"
+    }
+  }
+}

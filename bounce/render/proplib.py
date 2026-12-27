@@ -87,6 +87,28 @@ class Kit:
         return self._ob(bm, color, loc, (0, 0, 0), rough, emit, 0.0, True)
 
 
+    def pic(self, w, h, loc, image, glow=0.9):
+        """A picture (assets/textures/<image>) on an upright rectangle facing +y, readable from the front."""
+        import os
+        me = bpy.data.meshes.new(self.name + "_pic")
+        me.from_pydata([(w / 2, 0, -h / 2), (-w / 2, 0, -h / 2), (-w / 2, 0, h / 2), (w / 2, 0, h / 2)], [], [(0, 1, 2, 3)])
+        uv = me.uv_layers.new(name="uv")
+        for i, c in enumerate(((0, 0), (1, 0), (1, 1), (0, 1))):
+            uv.data[i].uv = c
+        m = S.emit_mat(self.name + "_pic", "#ffffff", glow)
+        nt = m.node_tree
+        tx = nt.nodes.new("ShaderNodeTexImage")
+        tx.image = bpy.data.images.load(os.path.join(S.ROOT, "assets", "textures", image), check_existing=True)
+        em = next(n for n in nt.nodes if n.type == "EMISSION")
+        nt.links.new(tx.outputs["Color"], em.inputs["Color"])
+        me.materials.append(m)
+        ob = bpy.data.objects.new(self.name + "_pic", me)
+        bpy.context.scene.collection.objects.link(ob)
+        ob.parent = self.root
+        ob.location = loc
+        return ob
+
+
 # ------------------------------------------------------------------ hand props
 
 def controller(k):
@@ -170,6 +192,24 @@ def homework(k):
     for i in range(6):
         k.box((1.0, 0.025, 0.005), (0.05, 0.6 - i * 0.22, 0.112), "#93c5fd", bevel=0.0)
     k.box((0.08, 0.9, 0.08), (0.3, -0.1, 0.16), "#facc15", rot=(0, 0, 30), bevel=0.02)  # pencil
+
+
+def clipboard(k):
+    """The Rizz Inspector's clipboard: paper side (+y and -y both) with a big red X."""
+    k.box((1.4, 0.1, 1.9), (0, 0, 0.95), "#8b5a2b", bevel=0.05)
+    k.box((0.6, 0.2, 0.2), (0, 0, 1.86), "#9ca3af", bevel=0.04)
+    for s in (-1, 1):
+        k.box((1.18, 0.03, 1.55), (0, s * 0.06, 0.92), "#f8fafc", bevel=0.01)
+        for r in (45, -45):
+            k.box((1.15, 0.03, 0.17), (0, s * 0.085, 0.9), "#dc2626", rot=(0, r, 0), bevel=0.01)
+
+
+def bouquet(k):
+    k.cyl(0.12, 1.0, (0, 0, 0.5), "#16a34a", r2=0.42, bevel=0.02)
+    for i, (x, y, z, c) in enumerate(((0, 0, 1.45, "#ef4444"), (0.32, 0.1, 1.25, "#f472b6"), (-0.32, 0.1, 1.25, "#ef4444"),
+                                      (0.05, 0.34, 1.2, "#f472b6"), (0.0, -0.34, 1.2, "#ef4444"))):
+        k.sphere(0.27, (x, y, z), c, rough=0.8)
+        k.sphere(0.1, (x, y, z + 0.2), "#fde047")
 
 
 def homework_desk(k):
@@ -606,12 +646,1451 @@ def finish_ribbon(k):
         k.box((0.45, 0.22, 0.45), (x * 1.1, 0.02, 4.3), "#111827" if x % 2 else "#ffffff", rough=0.6, bevel=0.0)
 
 
+# ------------------------------------------------------------------ the streak funeral (2026-12-26)
+
+def coffin(k, awake=False):
+    """A tiny open coffin on a draped stand, a sleepy streak flame tucked in. The lid is its own prop (coffin_lid)."""
+    k.box((3.6, 1.7, 1.5), (0, 0, 0.75), "#6d28d9", rough=0.8, bevel=0.08)           # draped stand
+    k.box((3.7, 1.8, 0.14), (0, 0, 1.45), "#facc15", rough=0.5, bevel=0.03)
+    wood, W, D, H, z = "#7a4522", 4.4, 2.2, 1.15, 1.55
+    k.box((W, D, 0.14), (0, 0, z + 0.07), wood)
+    for y in (-D / 2 + 0.08, D / 2 - 0.08):
+        k.box((W, 0.16, H), (0, y, z + H / 2), wood)
+    for x in (-W / 2 + 0.08, W / 2 - 0.08):
+        k.box((0.16, D, H), (x, 0, z + H / 2), wood)
+    k.box((W - 0.3, D - 0.3, 0.5), (0, 0, z + 0.4), "#fdf2f8", rough=0.9, bevel=0.15)  # pillow
+    for x in (-1.3, 1.3):                                                              # gold handles
+        k.box((0.7, 0.12, 0.16), (x, D / 2 + 0.1, z + 0.6), "#facc15", rough=0.3)
+    fz = z + 1.05
+    k.sphere(0.62, (0, 0.1, fz), "#f97316", scale=(1, 0.8, 1), emit=0.5)               # the flame
+    k.cyl(0.5, 0.8, (0.05, 0.1, fz + 0.62), "#f97316", r2=0.02, emit=0.5)
+    k.sphere(0.36, (0, 0.42, fz - 0.12), "#fde047", scale=(1, 0.6, 1), emit=0.6)
+    for x in (-0.22, 0.22):                                                            # x x eyes (awake: big round ones)
+        if awake:
+            k.sphere(0.17, (x, 0.62, fz + 0.12), "#1f2937", scale=(0.8, 0.5, 1.2))
+            k.sphere(0.06, (x - 0.04, 0.72, fz + 0.2), "#ffffff", emit=1.0)
+            continue
+        for a in (45, -45):
+            k.box((0.26, 0.05, 0.07), (x, 0.7, fz + 0.12), "#1f2937", rot=(0, a, 0), bevel=0.0)
+
+
+def coffin_awake(k):
+    """The coffin after the streak is saved: the flame is alive again."""
+    coffin(k, awake=True)
+
+
+def coffin_lid(k):
+    """The lid: origin on the hinge (the coffin's back top edge). pitch 0 = shut, about 105 = wide open."""
+    wood, W, D, H = "#8a5028", 4.6, 2.4, 0.95
+    k.box((W, D, 0.16), (0, D / 2 - 0.1, H), wood)
+    for y in (0.0, D - 0.2):
+        k.box((W, 0.16, H), (0, y, H / 2), wood)
+    for x in (-W / 2 + 0.08, W / 2 - 0.08):
+        k.box((0.16, D, H), (x, D / 2 - 0.1, H / 2), wood)
+    k.box((W - 0.4, D - 0.4, 0.06), (0, D / 2 - 0.1, H - 0.12), "#fbcfe8", rough=0.9, bevel=0.0)
+    k.box((0.5, 0.08, 0.5), (0, D - 0.06, H / 2), "#facc15", rough=0.3, rot=(0, 45, 0))
+
+
+def ceiling_photo(k):
+    k.box((2.6, 0.1, 2.15), (0, 0, 1.075), "#ffffff", rough=0.6, bevel=0.03)
+    k.pic(2.36, 1.88, (0, 0.06, 1.1), "streak_ceiling.png")
+
+
+def ceiling_wall(k):
+    """A big corkboard with rows and rows of blurry ceiling pictures."""
+    k.box((12.4, 0.3, 8.4), (0, 0, 4.6), "#5b3a1e", rough=0.7, bevel=0.08)
+    k.pic(12.0, 8.0, (0, 0.17, 4.6), "streak_wall.png")
+    for x in (-5.0, 5.0):
+        k.box((0.4, 0.4, 1.0), (x, -0.1, 0.5), "#5b3a1e", rough=0.7)
+
+
+def last_photo(k):
+    """A giant phone showing the last picture: blurry, crooked, half a thumb."""
+    k.box((4.3, 0.4, 7.1), (0, 0, 3.55), "#15161a", rough=0.3, bevel=0.2)
+    k.pic(3.9, 6.5, (0, 0.22, 3.55), "streak_final.png")
+
+
+def funeral_flowers(k):
+    """A round flower wreath on a stand."""
+    for x in (-0.5, 0.5):
+        k.box((0.12, 0.12, 3.4), (x, -0.25, 1.7), "#8a5a33", rot=(8, 0, 0), rough=0.7)
+    k.torus(0.95, 0.3, (0, 0, 3.2), "#2f8f46", rot=(90, 0, 0), rough=0.8)
+    for i in range(12):
+        a = 2 * math.pi * i / 12
+        k.sphere(0.27, (0.95 * math.cos(a), 0.22, 3.2 + 0.95 * math.sin(a)), ("#f9a8d4", "#ffffff", "#c4b5fd")[i % 3],
+                 rough=0.7)
+
+
+def _pfp(k, which):
+    """A big profile-picture card: photo, name bar, blue tick."""
+    k.box((4.4, 0.3, 5.4), (0, 0, 2.7), "#ffffff", rough=0.5, bevel=0.15)
+    k.pic(4.0, 4.0, (0, 0.17, 3.2), "pfp_%s.png" % which, glow=0.85)
+    k.box((2.3, 0.1, 0.3), (0.65, 0.14, 0.78), "#334155", bevel=0.05)
+    k.box((1.5, 0.1, 0.2), (1.05, 0.14, 0.38), "#cbd5e1", bevel=0.05)
+    k.cyl(0.26, 0.1, (-1.65, 0.16, 0.65), "#3b82f6", rot=(90, 0, 0), emit=0.3)
+
+
+def balloons(k):
+    for i, (x, y, z, c) in enumerate(((-0.9, 0, 6.0, "#ef4444"), (0.1, 0.3, 7.0, "#facc15"), (1.0, 0, 5.9, "#3b82f6"),
+                                      (0.2, -0.5, 5.4, "#22c55e"))):
+        k.sphere(0.72, (x, y, z), c, scale=(1, 1, 1.2), rough=0.25)
+        k.cyl(0.03, z - 0.8, (x * 0.5, y * 0.5, (z - 0.8) / 2 + 0.1), "#f8fafc", rot=(0, math.degrees(math.atan2(x, z)), 0), sides=6, bevel=0)
+    k.box((0.7, 0.7, 0.5), (0, 0, 0.25), "#a855f7")
+
+
+def party_banner(k):
+    """Two poles, a string of coloured flags."""
+    for x in (-7.2, 7.2):
+        k.box((0.35, 0.35, 9.4), (x, 0, 4.7), "#f8fafc", rough=0.5)
+    cols = ("#ef4444", "#facc15", "#22c55e", "#3b82f6", "#ec4899")
+    for i in range(13):
+        x = -6.6 + i * 1.1
+        z = 8.7 - 0.9 * (1 - (x / 7.2) ** 2)
+        k.box((1.15, 0.06, 0.08), (x, 0, z), "#ffffff", bevel=0.0)
+        k.cyl(0.55, 0.08, (x, 0.05, z - 0.5), cols[i % 5], rot=(90, 180, 0), sides=3, bevel=0)
+
+
+for _n in "pigeon group none sunny vince teacher mayor principal blaze final turkey".split():
+    globals()["pfp_" + _n] = (lambda w: lambda k: _pfp(k, w))(_n)
+
+# ------------------------------------------------------------------ the camera roll museum (2026-12-26)
+
+def _txt(k, body, loc, size, color, emit=0.8):
+    import sets_school
+    t = sets_school.text(body, loc, size, color, emit=emit)
+    t.parent = k.root
+    return t
+
+
+def _gallery(k, which, w=9.0, h=11.57):
+    """A giant gold frame holding a whole camera roll, hung on the wall."""
+    z = 1.0 + h / 2
+    for sx in (-1, 1):
+        k.box((0.5, 0.45, h + 1.0), (sx * (w / 2 + 0.25), 0, z), "#d9a531", rough=0.3)
+    for sz in (-1, 1):
+        k.box((w + 1.0, 0.45, 0.5), (0, 0, z + sz * (h / 2 + 0.25)), "#d9a531", rough=0.3)
+    k.box((w, 0.2, h), (0, -0.1, z), "#f7f2e6", bevel=0)
+    k.pic(w, h, (0, 0.06, z), "museum_%s.png" % which, glow=0.85)
+
+
+for _n, _wh in dict(finn=(9.0, 11.57), mayor=(9.0, 11.57), sandwich=(9.0, 11.57), turkey=(7.4, 11.8), screens=(8.4, 11.55)).items():
+    globals()["wall_" + _n] = (lambda n, wh: lambda k: _gallery(k, n, *wh))(_n, _wh)
+
+
+def _delphone(k, which):
+    """A giant phone asking "Delete photo?"."""
+    k.box((4.1, 0.4, 7.1), (0, 0, 3.55), "#15161a", rough=0.3, bevel=0.25)
+    k.pic(3.75, 6.67, (0, 0.22, 3.55), "museum_%s.png" % which, glow=0.95)
+
+
+for _n in "turkey sunny mom finn sandwich".split():
+    globals()["del_" + _n] = (lambda n: lambda k: _delphone(k, "del_" + n))(_n)
+
+
+def wink_poster(k):
+    k.box((1.75, 0.05, 2.4), (0, 0, 1.2), "#111827", bevel=0)
+    k.pic(1.7, 2.32, (0, 0.04, 1.2), "museum_poster.png")
+
+
+def wink_poster_flat(k):
+    k.box((2.6, 3.55, 0.06), (0, 0, 0.03), "#111827", bevel=0)
+    p = k.pic(2.5, 3.42, (0, 0, 0.075), "museum_poster.png")
+    p.rotation_euler = (math.radians(-90), 0, 0)
+    p.rotation_euler = (math.radians(90), 0, 0)
+
+
+def museum_front(k):
+    """The museum's front: columns, a gold roof line and a giant phone (the camera roll) for a door."""
+    st, wh, gold = "#e9e2d0", "#fbf7ec", "#d9a531"
+    k.box((17.0, 4.0, 0.7), (0, 0.6, 0.35), st, rough=0.8)
+    k.box((15.6, 2.8, 0.7), (0, 0.2, 1.0), st, rough=0.8)
+    k.box((14.6, 1.4, 11.0), (0, -0.6, 6.4), "#c9bfa6", rough=0.85)
+    for x in (-6.4, -4.0, 4.0, 6.4):
+        k.cyl(0.62, 9.2, (x, 0.8, 5.95), wh, sides=20, rough=0.6)
+        k.box((1.7, 1.7, 0.5), (x, 0.8, 1.55), wh)
+        k.box((1.7, 1.7, 0.5), (x, 0.8, 10.6), wh)
+    k.box((16.0, 3.4, 2.3), (0, 0.4, 12.0), wh, rough=0.6)
+    k.box((16.6, 3.8, 0.4), (0, 0.4, 13.3), gold, rough=0.3)
+    k.cyl(8.6, 3.4, (0, 0.4, 13.4), wh, rot=(90, 0, 0), sides=3, rough=0.6).scale = (1, 0.36, 1)
+    _txt(k, "MUSEUM", (0, 2.2, 12.0), 2.1, "#b45309", emit=0.5)
+    k.box((5.6, 0.5, 9.4), (0, 0.7, 6.0), "#15161a", rough=0.3, bevel=0.3)
+    k.pic(5.1, 9.0, (0, 0.98, 6.0), "museum_roll.png", glow=0.95)
+
+
+def gym_front(k):
+    """A gym: brick front, glass door, a big sign, cobwebs on the handle (nobody has been in)."""
+    k.box((13.0, 1.5, 10.0), (0, -0.6, 5.0), "#475569", rough=0.8)
+    k.box((13.6, 1.9, 0.6), (0, -0.6, 10.2), "#1e293b")
+    k.box((9.0, 0.4, 2.8), (0, 0.35, 8.2), "#dc2626", rough=0.4, bevel=0.15)
+    _txt(k, "GYM", (0, 0.6, 8.2), 2.4, "#ffffff", emit=1.0)
+    k.box((4.6, 0.3, 5.8), (0, 0.25, 2.9), "#1e293b")
+    for sx in (-1, 1):
+        k.box((1.9, 0.12, 5.2), (sx * 1.05, 0.42, 2.9), "#a5d8f3", rough=0.1, emit=0.25)
+        k.box((0.12, 0.2, 1.4), (sx * 0.25, 0.55, 2.8), "#cbd5e1", rough=0.2)
+        k.box((2.6, 0.12, 3.4), (sx * 4.6, 0.25, 4.0), "#a5d8f3", rough=0.1, emit=0.25)
+        k.cyl(0.55, 0.4, (sx * 4.6 - 0.8, 0.6, 2.9), "#111827", rot=(0, 90, 0))
+        k.cyl(0.55, 0.4, (sx * 4.6 + 0.8, 0.6, 2.9), "#111827", rot=(0, 90, 0))
+        k.cyl(0.12, 1.8, (sx * 4.6, 0.6, 2.9), "#cbd5e1", rot=(0, 90, 0))
+
+
+def big_button(k):
+    """The giant RECOVER ALL button on its wall plate."""
+    k.box((7.4, 0.5, 9.4), (0, 0, 4.9), "#334155", rough=0.4, bevel=0.3)
+    for sx in (-1, 1):
+        for z in (0.8, 9.0):
+            k.cyl(0.2, 0.2, (sx * 3.2, 0.3, z), "#cbd5e1", rot=(90, 0, 0), rough=0.2)
+    k.box((6.6, 0.2, 2.4), (0, 0.3, 7.8), "#0b0d12", bevel=0.15)
+    _txt(k, "RECOVER", (0, 0.45, 8.3), 1.1, "#4ade80", emit=2.0)
+    _txt(k, "ALL", (0, 0.45, 7.2), 1.1, "#4ade80", emit=2.0)
+    k.cyl(2.7, 0.5, (0, 0.4, 3.5), "#facc15", rot=(90, 0, 0), sides=40, rough=0.35)
+    k.cyl(2.2, 1.0, (0, 0.9, 3.5), "#22c55e", rot=(90, 0, 0), sides=40, rough=0.25, emit=0.5, bevel=0.15)
+
+
+def floor_hole(k):
+    """A burst hole in the floor: dark inside, broken tiles around the rim."""
+    r = random.Random(3)
+    k.cyl(2.0, 0.05, (0, 0, 0.045), "#0a0a0f", rough=1.0, bevel=0, sides=11)
+    for i in range(12):
+        a = 2 * math.pi * i / 12 + r.uniform(-0.1, 0.1)
+        k.box((r.uniform(0.7, 1.1), r.uniform(0.5, 0.8), 0.25), (2.1 * math.cos(a), 2.1 * math.sin(a), 0.25), r.choice(("#f3ead6", "#8f3b46")),
+              rot=(r.uniform(-25, 25), r.uniform(-25, 25), math.degrees(a) + 90), rough=0.6)
+
+
+def popcorn(k):
+    r = random.Random(1)
+    k.cyl(0.42, 1.1, (0, 0, 0.55), "#ffffff", r2=0.62, sides=12, bevel=0.02)
+    for i in range(6):
+        a = math.pi * 2 * i / 6
+        k.box((0.24, 0.05, 1.08), (0.53 * math.cos(a), 0.53 * math.sin(a), 0.55), "#dc2626", rot=(0, 0, math.degrees(a) + 90), bevel=0)
+    for i in range(16):
+        k.sphere(0.2, (r.uniform(-0.4, 0.4), r.uniform(-0.4, 0.4), 1.15 + r.uniform(0, 0.3)), r.choice(("#fff7d6", "#fde68a", "#ffffff")), rough=0.9)
+
+
+def sandwich(k):
+    for z, h, w, c in ((0.0, 0.25, 1.3, "#d9984f"), (0.25, 0.12, 1.4, "#e8788a"), (0.37, 0.08, 1.45, "#ffd23c"), (0.45, 0.14, 1.5, "#58b947"),
+                       (0.59, 0.12, 1.35, "#e23a32"), (0.71, 0.4, 1.3, "#d9984f")):
+        k.box((w, w * 0.8, h), (0, 0, z + h / 2), c, bevel=0.06)
+
+
+def curtain(k):
+    """A red velvet curtain over the forbidden wing, SCREENSHOTS in gold on top."""
+    for i in range(16):
+        k.cyl(0.42, 10.6, (-4.9 + i * 0.653, 0, 5.4), "#b91c1c" if i % 2 else "#991b1b", sides=10, rough=0.8, bevel=0)
+    k.box((11.4, 1.4, 0.5), (0, 0, 10.8), "#d9a531", rough=0.3)
+    k.box((10.6, 0.5, 1.9), (0, 0.6, 12.1), "#111827", bevel=0.1)
+    _txt(k, "SCREENSHOTS", (0, 0.95, 12.1), 1.2, "#facc15", emit=1.6)
+
+
+def red_cover(k):
+    """A red velvet cover that is whipped off a giant frame."""
+    for i in range(16):
+        k.cyl(0.42, 12.6, (-4.9 + i * 0.653, 0, 6.6), "#b91c1c" if i % 2 else "#991b1b", sides=10, rough=0.8, bevel=0)
+
+
+def deleted_sign(k):
+    """Glowing sign: RECENTLY DELETED / 30 DAYS LEFT."""
+    k.box((9.0, 0.4, 7.2), (0, 0, 3.6), "#ef4444", rough=0.4, emit=0.6, bevel=0.2)
+    k.box((8.5, 0.5, 6.7), (0, 0.04, 3.6), "#0b0d12", rough=0.4, bevel=0.2)
+    _txt(k, "RECENTLY", (0, 0.34, 5.8), 1.45, "#ffffff", emit=2.0)
+    _txt(k, "DELETED", (0, 0.34, 4.2), 1.6, "#ff5a5a", emit=2.5)
+    _txt(k, "30 DAYS LEFT", (0, 0.34, 1.8), 1.05, "#facc15", emit=2.0)
+
+
+def dark_eyes(k):
+    """Pitch black, and pairs of glowing eyes staring out of it."""
+    r = random.Random(12)
+    k.box((18.0, 0.3, 13.0), (0, 0, 6.5), "#05060a", rough=1.0, bevel=0)
+    for i in range(17):
+        x, z, s = -6.4 + (i % 6) * 2.5 + r.uniform(-0.5, 0.5), 1.6 + (i // 6) * 2.6 + r.uniform(-0.5, 0.5), r.uniform(0.8, 1.25)
+        for sx in (-1, 1):
+            k.sphere(0.3 * s, (x + sx * 0.42 * s, 0.25, z), "#fde047", scale=(1, 0.4, 1), emit=2.5)
+            k.sphere(0.12 * s, (x + sx * 0.42 * s, 0.38, z), "#000000", scale=(1, 0.5, 1.4))
+
+
+# ------------------------------------------------------------------ the cringe cinema (2026-12-27)
+
+def _movie(name):
+    """The picture on the big cinema screen: a still, or a folder of frames that plays (looping) at 24 fps."""
+    def fn(k):
+        import os
+        k.box((11.6, 0.25, 8.9), (0, 0, 4.45), "#0b0d12", bevel=0.08)
+        d = os.path.join(S.ROOT, "assets", "textures", "movie_" + name)
+        if not os.path.isdir(d):
+            k.pic(11.2, 8.4, (0, 0.16, 4.45), "movie_%s.png" % name, glow=1.0)
+            return
+        fr = sorted(os.listdir(d))
+        ob = k.pic(11.2, 8.4, (0, 0.16, 4.45), os.path.join("movie_" + name, fr[0]), glow=1.0)
+        tx = next(n for n in ob.data.materials[0].node_tree.nodes if n.type == "TEX_IMAGE")
+        ims = [bpy.data.images.load(os.path.join(d, f), check_existing=True) for f in fr]
+
+        def play(scn, *_):
+            tx.image = ims[scn.frame_current % len(ims)]
+        bpy.app.handlers.frame_change_pre.append(play)
+    return fn
+
+
+for _n in "mayor teacher worm vince mop next credits title black".split():
+    globals()["movie_" + _n] = _movie(_n)
+
+
+def poster_dance(k):
+    """The movie poster in a gold light-bulb frame."""
+    k.box((6.4, 0.3, 9.0), (0, 0, 4.5), "#d9a531", rough=0.3, bevel=0.1)
+    k.pic(5.6, 8.2, (0, 0.17, 4.5), "movie_poster.png", glow=0.95)
+    for i in range(8):
+        for x in (-3.0, 3.0):
+            k.sphere(0.17, (x, 0.2, 0.45 + i * 1.157), "#fff3c4", emit=3.0)
+    for i in range(1, 6):
+        for z in (0.2, 8.8):
+            k.sphere(0.17, (-3.0 + i, 0.2, z), "#fff3c4", emit=3.0)
+
+
+def pull_door(k):
+    """A glass shop door that says PULL."""
+    k.box((5.2, 0.8, 0.5), (0, 0, 7.95), "#7f1d1d")
+    for x in (-2.4, 2.4):
+        k.box((0.4, 0.8, 7.8), (x, 0, 3.9), "#7f1d1d")
+    k.box((4.3, 0.22, 7.6), (0, 0, 3.85), "#8fd3ee", rough=0.15)
+    k.box((4.3, 0.3, 0.6), (0, 0, 0.35), "#5b3a26")
+    k.cyl(0.13, 2.0, (1.6, 0.35, 3.4), "#facc15", rough=0.2)
+    k.box((3.7, 0.12, 1.7), (0, 0.2, 6.3), "#ffffff", bevel=0.04)
+    _txt(k, "PULL", (0, 0.3, 6.3), 1.35, "#dc2626", emit=0.6)
+
+
+def mop(k):
+    """A mop standing on its handle, strings up top like hair."""
+    r = random.Random(4)
+    k.cyl(0.14, 4.6, (0, 0, 2.3), "#c98b4a")
+    k.cyl(0.42, 0.5, (0, 0, 4.7), "#2563eb", r2=0.5)
+    for i in range(26):
+        a = math.pi * 2 * i / 26
+        k.cyl(0.13, 1.5 + r.uniform(-0.2, 0.2), (0.62 * math.cos(a), 0.62 * math.sin(a), 4.7), "#f1ead9" if i % 2 else "#ded3b8",
+              rot=(18 * math.sin(a), -18 * math.cos(a), 0), sides=8, rough=0.95)
+    k.sphere(0.72, (0, 0, 5.15), "#f1ead9", scale=(1, 1, 0.7), rough=0.95)
+    k.box((0.5, 0.2, 0.28), (-0.3, 0.72, 5.45), "#f472b6", rot=(0, 25, 0))                     # a little bow
+    k.box((0.5, 0.2, 0.28), (0.3, 0.72, 5.45), "#f472b6", rot=(0, -25, 0))
+    k.sphere(0.14, (0, 0.84, 5.45), "#db2777")
+
+
+def refund_desk(k):
+    k.box((6.0, 1.6, 3.0), (0, 0, 1.5), "#7f1d1d")
+    k.box((6.3, 1.9, 0.25), (0, 0, 3.1), "#d9a531", rough=0.3)
+    for x in (-2.8, 2.8):
+        k.cyl(0.12, 4.0, (x, 0, 5.2), "#d9a531")
+    k.box((6.2, 0.4, 1.7), (0, 0, 7.7), "#111827", bevel=0.1)
+    _txt(k, "REFUNDS", (0, 0.28, 7.7), 1.25, "#facc15", emit=1.8)
+
+
+def cape(k):
+    """Superhero cape on the back of the torso (origin = torso centre, +y = chest)."""
+    k.box((2.25, 0.22, 0.35), (0, -0.55, 0.95), "#b91c1c", bevel=0.08)
+    for i, (w, y, z, rx) in enumerate(((2.2, -0.64, 0.35, -5), (2.4, -0.78, -0.7, -9), (2.6, -0.98, -1.75, -13), (2.8, -1.22, -2.7, -15))):
+        k.box((w, 0.13, 1.15), (0, y, z), "#dc2626" if i % 2 == 0 else "#d42222", rot=(rx, 0, 0), rough=0.8, bevel=0.03)
+    for x in (-0.6, 0.6):
+        k.sphere(0.16, (x, 0.55, 0.85), "#facc15")
+
+
+def glasses3d(k):
+    """Red and blue paper 3D glasses (origin = head centre, +y = face)."""
+    k.box((1.35, 0.08, 0.5), (0, 0.66, 0.1), "#ffffff", bevel=0.03)
+    k.box((0.5, 0.1, 0.34), (0.33, 0.68, 0.1), "#ef4444", emit=0.5, bevel=0.02)
+    k.box((0.5, 0.1, 0.34), (-0.33, 0.68, 0.1), "#2563eb", emit=0.5, bevel=0.02)
+    for x in (-0.66, 0.66):
+        k.box((0.06, 1.1, 0.16), (x, 0.12, 0.1), "#ffffff", bevel=0)
+
+
+# ------------------------------------------------------------------ "On My Way" kit (teleports, bathroom, birthday)
+
+def beam(k):
+    """The teleport beam: a bright cyan column with two rings (scaled up and down by its path)."""
+    k.cyl(1.55, 11.0, (0, 0, 5.5), "#8ff3ff", emit=2.6, bevel=0.0, sides=20)
+    for z in (0.3, 3.4, 6.6):
+        k.torus(2.1, 0.13, (0, 0, z), "#ffffff", emit=4.0)
+
+
+def toilet(k):
+    """Bowl + seat + tank, front +y. Seat top 1.5."""
+    w, g = "#fbfdff", "#dbe4ec"
+    k.box((1.3, 1.7, 0.35), (0, 0.1, 0.18), g, bevel=0.1)
+    k.cyl(0.62, 0.8, (0, 0.15, 0.65), w, r2=0.85, rough=0.15)
+    k.cyl(1.02, 0.35, (0, 0.2, 1.15), w, rough=0.12, bevel=0.08)
+    k.torus(0.82, 0.2, (0, 0.2, 1.38), "#ffffff", rough=0.12)
+    k.cyl(0.62, 0.04, (0, 0.2, 1.3), "#7fd4ff", rough=0.05, bevel=0.0)
+    k.box((2.3, 0.85, 2.0), (0, -1.3, 2.5), w, rough=0.15, bevel=0.12)
+    k.box((2.5, 1.05, 0.25), (0, -1.3, 3.6), "#ffffff", rough=0.15, bevel=0.08)
+    k.box((0.6, 0.14, 0.18), (-0.65, -0.82, 3.0), "#c4ccd6", rough=0.2)
+
+
+def toilet_paper(k):
+    k.cyl(0.48, 0.9, (0, 0, 0.5), "#ffffff", rough=0.9)
+    k.cyl(0.17, 0.94, (0, 0, 0.5), "#b98a5a", rough=0.9, bevel=0.0)
+    k.box((0.04, 0.8, 1.5), (0.47, 0.0, -0.3), "#ffffff", rough=0.9, bevel=0.0)
+
+
+def rubber_duck(k):
+    y = "#ffd92e"
+    b = k.sphere(0.62, (0, -0.1, 0.55), y, rough=0.25)
+    b.scale = (1.0, 1.25, 0.85)
+    k.sphere(0.42, (0, 0.38, 1.25), y, rough=0.25)
+    k.box((0.42, 0.42, 0.16), (0, 0.85, 1.18), "#ff8a1f", rough=0.3, bevel=0.05)
+    for x in (-0.2, 0.2):
+        k.sphere(0.085, (x, 0.71, 1.4), "#15161a", rough=0.1)
+    k.box((0.4, 0.35, 0.3), (0, -0.9, 0.85), y, rot=(35, 0, 0), rough=0.25, bevel=0.08)
+
+
+CAKE = ("#ff9ccf", "#fff4e0", "#8fdcff")
+
+
+def birthday_cake(k):
+    """A giant three-tier birthday cake on a silver board (about 7 studs with the candles)."""
+    k.cyl(3.3, 0.25, (0, 0, 0.13), "#dfe5ee", rough=0.2, sides=36)
+    z = 0.25
+    for r, h, c in ((2.8, 2.0, CAKE[0]), (2.05, 1.7, CAKE[1]), (1.3, 1.4, CAKE[2])):
+        k.cyl(r, h, (0, 0, z + h / 2), c, rough=0.6, sides=36, bevel=0.12)
+        k.torus(r - 0.03, 0.17, (0, 0, z + 0.12), "#ffffff", rough=0.6, seg=36)
+        n = int(r * 6)
+        for i in range(n):
+            a = 2 * math.pi * i / n
+            k.sphere(0.2, (r * math.cos(a) * 0.97, r * math.sin(a) * 0.97, z + h), "#ffffff", rough=0.6)
+            k.box((0.1, 0.1, 0.3), ((r + 0.02) * math.cos(a + .2), (r + 0.02) * math.sin(a + .2), z + h * 0.5),
+                  ("#ff4d6d", "#ffd23f", "#3a86ff", "#2ec27e")[i % 4], rot=(i * 40, 0, i * 25), bevel=0.0)
+        z += h
+    for i in range(5):
+        a = 2 * math.pi * i / 5
+        x, y = 0.75 * math.cos(a), 0.75 * math.sin(a)
+        k.cyl(0.1, 0.9, (x, y, z + 0.45), ("#ff4d6d", "#ffd23f", "#3a86ff", "#2ec27e", "#b45cff")[i], bevel=0.0, sides=12)
+        k.sphere(0.13, (x, y, z + 1.05), "#ffb52e", emit=5.0)
+
+
+def cake_smashed(k):
+    """What is left after two people land in it: a broken ring of cake with room to stand in the middle."""
+    r = random.Random(5)
+    k.cyl(3.5, 0.25, (0, 0, 0.13), "#dfe5ee", rough=0.2, sides=36)
+    k.cyl(3.1, 0.35, (0, 0, 0.35), CAKE[1], rough=0.7, sides=30)
+    for i in range(22):
+        a = 2 * math.pi * i / 22
+        h = r.uniform(0.7, 1.7)
+        k.box((0.95, 0.8, h), (2.65 * math.cos(a), 2.65 * math.sin(a), 0.3 + h / 2), CAKE[i % 3],
+              rot=(r.uniform(-14, 14), r.uniform(-14, 14), math.degrees(a)), rough=0.7, bevel=0.14)
+        k.sphere(r.uniform(0.2, 0.42), (2.5 * math.cos(a + .1), 2.5 * math.sin(a + .1), 0.4 + h), "#ffffff", rough=0.6)
+    for i in range(16):
+        a, d = r.uniform(0, 6.28), r.uniform(3.7, 5.4)
+        o = k.sphere(r.uniform(0.25, 0.6), (d * math.cos(a), d * math.sin(a), 0.1), r.choice(CAKE + ("#ffffff",)), rough=0.6)
+        o.scale = (1.0, 1.0, 0.4)
+
+
+def cake_chunk(k):
+    k.box((0.8, 0.8, 0.7), (0, 0, 0.4), CAKE[0], rot=(15, 10, 20), rough=0.7, bevel=0.12)
+    k.sphere(0.36, (0.05, 0, 0.85), "#ffffff", rough=0.6)
+
+
+def _suds(k, spots):
+    for (x, y, z, r) in spots:
+        k.sphere(r, (x, y, z), "#ffffff", rough=0.25, emit=0.12)
+
+
+def foam_blob(k):
+    _suds(k, ((0, 0, .3, .42), (.35, .1, .25, .3), (-.3, .15, .25, .28), (.05, -.3, .3, .3), (.1, .1, .62, .25)))
+
+
+def foam(k):
+    """Worn on the head: a tall swirl of shampoo foam (origin = head centre)."""
+    r = random.Random(8)
+    sp = []
+    for ring, (R, z, n, rad) in enumerate(((0.72, 0.5, 9, 0.36), (0.6, 0.88, 8, 0.36), (0.38, 1.2, 5, 0.34), (0.1, 1.5, 2, 0.3))):
+        for i in range(n):
+            a = 2 * math.pi * i / n + ring * 0.4
+            sp.append((R * math.cos(a), R * math.sin(a) - 0.05, z + r.uniform(-.06, .06), rad * r.uniform(.85, 1.15)))
+    sp += [(0.1, 0.02, 1.85, 0.2), (0.78, 0.1, 0.05, 0.24), (-0.78, 0.0, 0.0, 0.22), (0.0, 0.0, 0.8, 0.6)]
+    _suds(k, sp)
+
+
+def shower_water(k):
+    r = random.Random(2)
+    for i in range(34):
+        x, y = r.uniform(-1.0, 1.0), r.uniform(-0.8, 0.8)
+        k.box((0.05, 0.05, r.uniform(0.5, 1.1)), (x, y, r.uniform(0.6, 7.4)), "#a9e4ff", rough=0.1, emit=0.5, bevel=0.0)
+
+
+def bed_cover(k):
+    """The puffy blanket pulled over someone lying in the bedroom set's bed."""
+    k.box((5.9, 6.4, 1.2), (0, 0, 0.6), "#7c5cff", rough=0.9, bevel=0.3)
+    k.box((5.9, 1.2, 0.35), (0, -2.9, 1.15), "#efe9ff", rough=0.9, bevel=0.12)
+
+
+def cake_hat(k):
+    """Worn on the head after the landing: a lump of cake with one candle."""
+    k.cyl(0.85, 0.55, (0, 0, 0.85), CAKE[0], rough=0.7, sides=20, bevel=0.1)
+    for i in range(9):
+        a = 2 * math.pi * i / 9
+        k.sphere(0.2, (0.82 * math.cos(a), 0.82 * math.sin(a), 0.62 - 0.1 * (i % 3)), "#ffffff", rough=0.6)
+    k.sphere(0.45, (0.1, 0, 1.15), "#ffffff", rough=0.6)
+    k.cyl(0.09, 0.7, (0.1, 0, 1.75), "#3a86ff", sides=10, bevel=0.0)
+    k.sphere(0.12, (0.1, 0, 2.18), "#ffb52e", emit=5.0)
+
+
+def nightcap(k):
+    k.cyl(0.8, 0.3, (0, 0, 0.62), "#ffffff", rough=0.95, sides=20)
+    k.cyl(0.74, 1.1, (0.12, 0, 1.2), "#4f6fd8", r2=0.3, rot=(0, 14, 0), rough=0.9, sides=20)
+    k.cyl(0.3, 0.9, (0.62, 0, 1.6), "#4f6fd8", r2=0.12, rot=(0, 110, 0), rough=0.9, sides=16)
+    k.sphere(0.26, (1.08, 0, 1.42), "#ffffff", rough=0.95)
+
+
+def blanket(k):
+    """Worn round the shoulders (origin = torso centre): a purple blanket, open at the front, dragging behind."""
+    c, e = "#7c5cff", "#efe9ff"
+    k.box((3.3, 0.35, 4.3), (0, -0.78, -0.95), c, rot=(-4, 0, 0), rough=0.9, bevel=0.12)
+    k.box((3.3, 0.37, 0.35), (0, -0.92, -2.95), e, rough=0.9, bevel=0.08)
+    k.box((2.5, 1.5, 0.35), (0, -0.1, 1.02), c, rough=0.9, bevel=0.12)
+    for x in (-0.82, 0.82):
+        k.box((0.75, 0.22, 3.4), (x, 0.66, -0.6), c, rot=(0, 5 if x > 0 else -5, 0), rough=0.9, bevel=0.08)
+        k.box((0.16, 0.25, 3.4), (x * 0.52, 0.67, -0.6), e, rot=(0, 5 if x > 0 else -5, 0), rough=0.9, bevel=0.04)
+
+
+def party_hat(k):
+    k.cyl(0.55, 1.2, (0, 0, 1.35), "#ff4d9d", r2=0.03, sides=20, bevel=0.0)
+    for z, r in ((1.0, 0.47), (1.4, 0.29)):
+        k.torus(r, 0.06, (0, 0, z), "#ffe14d")
+    k.sphere(0.2, (0, 0, 1.98), "#ffffff", rough=0.9)
+
+
+def sock_hat(k):
+    """The missing sock (it has been on his head the whole time)."""
+    k.box((0.55, 0.5, 1.0), (0.1, 0, 1.15), "#ffffff", rot=(0, 12, 0), rough=0.95, bevel=0.15)
+    k.box((1.15, 0.52, 0.5), (0.5, 0, 0.78), "#ffffff", rot=(0, 14, 0), rough=0.95, bevel=0.18)
+    for z in (1.35, 1.52):
+        k.box((0.58, 0.53, 0.09), (0.16, 0, z), "#ff3b3b", rot=(0, 12, 0), rough=0.95, bevel=0.0)
+
+
+# ------------------------------------------------------------------ "Love You, Bye" kit (2026-12-27)
+
+def _txt(k, body, loc, size, color, emit=0.0, tilt=0.0):
+    """Raised letters facing +y on a prop."""
+    import sets_school
+    o = sets_school.text(body, loc, size, color, rot=(math.radians(90), math.radians(tilt), math.radians(180)), extrude=0.03, emit=emit)
+    o.parent = k.root
+    return o
+
+
+def heart(k):
+    """A big glossy heart facing +y (origin = its middle)."""
+    c = "#ff3d7f"
+    k.box((1.5, 0.6, 1.5), (0, 0, 0), c, rot=(0, 45, 0), rough=0.2, emit=0.5, bevel=0.12)
+    for x in (-0.53, 0.53):
+        k.cyl(0.75, 0.6, (x, 0, 0.53), c, rot=(90, 0, 0), rough=0.2, emit=0.5, bevel=0.1)
+
+
+def certificate(k):
+    """A giant adoption certificate, facing +y."""
+    k.box((6.6, 0.3, 8.0), (0, 0, 4.0), "#d9a520", rough=0.3, bevel=0.1)
+    k.box((6.0, 0.34, 7.4), (0, 0.03, 4.0), "#fff7e0", rough=0.8, bevel=0.04)
+    _txt(k, "ADOPTED", (0, 0.24, 6.5), 1.15, "#1d3f91")
+    for z in (5.3, 4.7, 4.1):
+        k.box((4.6, 0.05, 0.13), (0, 0.22, z), "#9aa3b5", bevel=0)
+    for x in (-0.4, 0.4):
+        k.cyl(0.55, 0.12, (1.6 + x * .95, 0.26, 2.35), "#e0242c", rot=(90, 0, 0))
+    k.box((1.1, 0.12, 1.1), (1.6, 0.26, 1.95), "#e0242c", rot=(0, 45, 0))
+    _txt(k, "FOREVER", (-1.15, 0.24, 1.7), 0.72, "#e0242c", tilt=12)
+
+
+def lasagna(k):
+    """A baking dish of lasagna; a flag with its grade stands in it."""
+    k.box((3.4, 2.4, 0.75), (0, 0, 0.38), "#3a7bd5", rough=0.25, bevel=0.12)
+    for i, c in enumerate(("#f3c667", "#c8321f", "#f3c667", "#b52a1a")):
+        k.box((3.0, 2.0, 0.24), (0, 0, 0.62 + i * 0.22), c, rough=0.6, bevel=0.06)
+    r = random.Random(4)
+    for i in range(16):
+        k.sphere(r.uniform(.14, .3), (r.uniform(-1.3, 1.3), r.uniform(-.85, .85), 1.42), r.choice(("#ffe9a8", "#ffd873", "#fff6da")), scale=(1.4, 1.2, .45))
+    for x in (-.8, .3, 1.0):
+        k.box((.3, .2, .05), (x, .3, 1.58), "#3f9a3a", rot=(0, 10, x * 60), bevel=0.02)
+
+
+def grade_flag(k):
+    """The red C+ on a paper flag."""
+    k.cyl(0.07, 3.0, (0, 0, 1.5), "#f4f4f4", bevel=0)
+    k.box((2.3, 0.1, 1.8), (0, 0.05, 3.0), "#ffffff", bevel=0.05)
+    _txt(k, "C+", (0, 0.13, 3.0), 1.55, "#e01b24", tilt=-8)
+
+
+def ice_block(k):
+    """Someone frozen solid: a see-through block of ice round a standing person, with icicles and frost."""
+    import sets_school  # noqa: F401
+    m = S.emit_mat("ice", "#9fe4ff", 0.95, alpha=0.38)
+    me = bpy.data.meshes.new("ice")
+    bm = bmesh.new()
+    bmesh.ops.create_cube(bm, size=1.0)
+    bmesh.ops.scale(bm, vec=(4.9, 3.0, 6.3), verts=bm.verts)
+    bmesh.ops.translate(bm, vec=(0, 0, 3.15), verts=bm.verts)
+    bmesh.ops.bevel(bm, geom=list(bm.edges), offset=0.3, segments=1, affect="EDGES")
+    bm.to_mesh(me)
+    bm.free()
+    me.materials.append(m)
+    o = bpy.data.objects.new("ice", me)
+    bpy.context.scene.collection.objects.link(o)
+    o.parent = k.root
+    o.visible_shadow = False
+    for (x, z, w, h) in ((-1.9, 5.0, .16, 1.5), (-1.45, 5.35, .12, .8), (1.8, 2.2, .14, 1.7)):
+        k.box((w, .05, h), (x, 1.54, z), "#ffffff", rot=(0, 18, 0), emit=1.0, bevel=0)
+    k.box((5.0, 3.1, .25), (0, 0, 6.32), "#eefaff", rough=.6, emit=.2, bevel=.1)
+    for i in range(9):
+        x = -2.1 + i * .53
+        k.cyl(.02, .5 + .35 * (i * 7 % 4) / 2, (x, 1.5, 6.05 - .12 * (i * 7 % 4)), "#e6f8ff", r2=.17, sides=8, emit=.3, bevel=0)
+    for i in range(8):
+        a = i * .785
+        k.sphere(.5, (2.4 * math.cos(a), 1.6 * math.sin(a), .1), "#f2fbff", scale=(1.3, 1.1, .5))
+
+
+def suitcase(k):
+    k.box((2.6, 1.1, 2.0), (0, 0, 1.15), "#8a4b2a", rough=.6, bevel=.15)
+    for x in (-.75, .75):
+        k.box((.25, 1.16, 2.06), (x, 0, 1.15), "#d9a05a", bevel=.04)
+    k.torus(.42, .09, (0, 0, 2.3), "#3a2416", rot=(90, 0, 0))
+    k.box((.9, .05, .55), (0, .58, 1.4), "#ffd23f", rot=(0, 8, 0), bevel=.02)
+
+
+def moving_box(k):
+    k.box((3.4, 2.6, 2.6), (0, 0, 1.3), "#c99a62", rough=.9, bevel=.06)
+    k.box((.5, 2.64, 2.64), (0, 0, 1.3), "#e6c894", rough=.7, bevel=.02)
+    _txt(k, "CHALK", (0, 1.36, 1.5), .75, "#4a2f17")
+
+
+def _board(k, lines, w=8.6, h=5.4):
+    for x in (-w * .36, w * .36):
+        k.box((.25, .25, 8.2), (x, -.35, 4.0), "#8a5a33", rot=(5, 0, 0))
+    k.box((w + .5, .3, h + .5), (0, 0, 5.2), "#8a5a33", bevel=.08)
+    k.box((w, .32, h), (0, .03, 5.2), "#1f6b4a", rough=.85, bevel=.02)
+    n = len(lines)
+    for i, (t, sz, c) in enumerate(lines):
+        _txt(k, t, (0, .24, 5.2 + (n - 1) * .72 - i * 1.44), sz, c, emit=.5)
+
+
+def detention_board(k):
+    _board(k, [("DETENTION", 1.25, "#ff8d8d"), ("I will not laugh", .92, "#ffffff"), ("at the lasagna", .92, "#ffffff")])
+
+
+def homeschool_board(k):
+    _board(k, [("HOMESCHOOL", 1.12, "#ffe98a"), ("SATURDAY", 1.1, "#ffffff"), ("+ SUNDAY", 1.1, "#ffffff")])
+
+
+def fraction_book(k):
+    """Held up in one hand: a picture book, its cover toward the viewer."""
+    k.box((2.1, .35, 2.7), (0, 0, 1.35), "#7b2cbf", rough=.5, bevel=.05)
+    k.box((1.95, .3, 2.55), (.1, 0, 1.35), "#fffbe8", bevel=0)
+    for y, f in ((.2, 1), (-.2, -1)):
+        k.box((1.6, .04, .08), (0, y * 1.02, 1.35), "#ffe14d", emit=.6, bevel=0)
+    import sets_school
+    for t, z in (("3", 1.95), ("4", .78)):
+        for y, rz in ((.21, 180), (-.21, 0)):
+            o = sets_school.text(t, (0, y, z), 1.1, "#ffe14d", rot=(math.radians(90), 0, math.radians(rz)), extrude=.02, emit=.6)
+            o.parent = k.root
+
+
+def _clock(label, color):
+    def fn(k):
+        """A chunky bedside clock (digits face +y)."""
+        k.box((6.4, 1.6, 3.2), (0, 0, 1.7), "#23263a", rough=.4, bevel=.25)
+        k.box((5.8, .1, 2.5), (0, .8, 1.7), "#0a0c16", rough=.2, bevel=.05)
+        _txt(k, label, (0, .9, 1.7), 2.0, color, emit=3.0)
+        for x in (-2.2, 2.2):
+            k.cyl(.6, .5, (x, 0, 3.5), "#ffb02e", rough=.3)
+            k.box((.5, .8, .4), (x, 0, .1), "#ffb02e")
+    return fn
+
+
+clock_1150, clock_1159 = _clock("11:50", "#ffb43a"), _clock("11:59", "#ff4040")
+
+
+def snowman(k):
+    """A heartbroken snowman, facing +y."""
+    w = "#f7fbff"
+    k.sphere(1.7, (0, 0, 1.45), w, rough=.8)
+    k.sphere(1.25, (0, 0, 3.75), w, rough=.8)
+    k.sphere(.95, (0, 0, 5.5), w, rough=.8)
+    for x in (-.33, .33):
+        k.sphere(.14, (x, .86, 5.72), "#15161a", rough=.2)
+        k.box((.42, .1, .1), (x, .9, 6.0), "#15161a", rot=(0, 24 if x > 0 else -24, 0), bevel=0)
+        k.sphere(.15, (x * 1.15, .92, 5.3), "#4db8ff", scale=(.8, .6, 1.7), rough=.05, emit=.6)
+    for i in range(7):
+        a = math.pi * (i / 6)
+        k.sphere(.07, (.36 * math.cos(a), .87, 4.93 + .2 * math.sin(a)), "#15161a")
+    k.cyl(.17, 1.0, (0, 1.3, 5.48), "#ff8a1f", r2=.02, rot=(-90, 0, 0), sides=12)
+    for z in (3.3, 3.8, 4.3):
+        k.sphere(.13, (0, 1.24 - abs(z - 3.8) * .3, z), "#15161a")
+    k.torus(.85, .2, (0, 0, 4.75), "#e0242c")
+    for sx in (-1, 1):
+        k.cyl(.08, 2.1, (sx * 1.9, 0, 3.7), "#6b4426", rot=(0, sx * 125, 0), bevel=0)
+
+
+def headset(k):
+    """Worn on the head: a call-centre headset."""
+    for i in range(9):
+        a = math.pi * i / 8
+        k.box((.32, .3, .16), (.93 * math.cos(a), 0, .15 + .98 * math.sin(a)), "#20232e", rot=(0, 90 - math.degrees(a), 0), bevel=.03)
+    for sx in (-1, 1):
+        k.cyl(.42, .3, (sx * .88, 0, .05), "#2f80ff", rot=(0, 90, 0))
+    k.box((.09, .85, .09), (.92, .45, -.28), "#20232e", rot=(-14, 0, 0), bevel=0)
+    k.sphere(.15, (.72, .86, -.38), "#20232e")
+
+
+def teddy(k):
+    b, l = "#b9783f", "#f0cf9f"
+    k.sphere(.62, (0, 0, .6), b, rough=.95)
+    k.sphere(.4, (0, .3, .55), l, rough=.95)
+    k.sphere(.52, (0, .05, 1.5), b, rough=.95)
+    k.sphere(.22, (0, .48, 1.38), l, rough=.95)
+    k.sphere(.08, (0, .68, 1.45), "#15161a")
+    for x in (-.4, .4):
+        k.sphere(.2, (x, 0, 1.95), b, rough=.95)
+        k.sphere(.07, (x * .5, .5, 1.62), "#15161a", rough=.1)
+        k.sphere(.22, (x * 1.6, .1, .85), b, rough=.95)
+        k.sphere(.26, (x * .9, .35, .15), b, rough=.95)
+
+
+def pea_plate(k):
+    """A little table with a licked-clean plate and one last pea."""
+    k.cyl(1.35, .25, (0, 0, 2.5), "#e0a868", sides=28)
+    k.cyl(.22, 2.4, (0, 0, 1.2), "#a86f3c")
+    k.cyl(.9, .15, (0, 0, .08), "#a86f3c")
+    k.cyl(1.0, .1, (0, 0, 2.7), "#ffffff", rough=.2, sides=28)
+    k.torus(.85, .07, (0, 0, 2.77), "#3a86ff")
+    for x, y in ((.2, .15), (-.25, .3), (.05, -.3)):
+        k.sphere(.17, (x, y, 2.9), "#4fc02e", rough=.3)
+
+
+def _bus_face(k, front, sleepy):
+    """Cartoon eyes on the windshield and a grin over the bumper (bus front toward +y at y = front)."""
+    for x in (-1.75, 1.75):
+        k.sphere(1.5, (x, front - 4.95, 8.3), "#ffffff", scale=(1, .35, 1), rough=.15, emit=.25)
+        if sleepy:
+            k.box((3.1, .7, 1.9), (x, front - 4.75, 9.1), "#ffb81c", rot=(0, 6 if x > 0 else -6, 0), bevel=.25)
+            k.box((2.7, .2, .22), (x, front - 4.35, 8.2), "#1b1b1f", bevel=.05)
+        else:
+            k.sphere(.8, (x * .82, front - 4.55, 8.2), "#ff3d7f", scale=(1, .4, 1), rough=.1, emit=.5)
+            k.sphere(.28, (x * .82 - .28, front - 4.25, 8.55), "#ffffff", scale=(1, .4, 1), emit=1.0)
+    for i in range(11):
+        a = math.pi * (i / 10)
+        k.sphere(.26, (2.3 * math.cos(a), front + .1, 5.35 - 1.15 * math.sin(a)), "#1b1b1f", rough=.3)
+    for x in (-3.0, 3.0):
+        k.sphere(.6, (x, front, 5.3), "#ff7fa8", scale=(1, .3, .7), rough=.6)
+
+
+def love_bus(k, sleepy=False):
+    """The school bus, in love: front toward +y, its nose at y = 18."""
+    import sets_school
+    r = sets_school.school_bus((0, 0, 0), 90)
+    r.parent = k.root
+    for o in list(r.children_recursive):
+        if o.type == "FONT":                     # the eyes go where the letters were
+            bpy.data.objects.remove(o)
+    _bus_face(k, 18.0, sleepy)
+    if sleepy:                                   # nightcap on the roof corner
+        k.cyl(3.0, 1.0, (0, 10.6, 10.7), "#ffffff", rough=.95, sides=24)
+        k.cyl(2.8, 3.6, (.5, 10.6, 12.6), "#4f6fd8", r2=1.0, rot=(0, 16, 0), rough=.9, sides=24)
+        k.sphere(1.1, (2.0, 10.6, 14.2), "#ffffff", rough=.95)
+
+
+def side_bus(k):
+    """The school bus standing at the kerb, seen from the side (front toward +x, door at x = 12)."""
+    import sets_school
+    sets_school.school_bus((0, 0, 0), 0).parent = k.root
+
+
+def sleepy_bus(k):
+    love_bus(k, True)
+
+
+def wall_rubble(k):
+    """Broken wall round something that drove through it (opening 9 wide, facing +y)."""
+    r = random.Random(11)
+    for i in range(30):
+        a = math.pi * i / 29
+        x, z = 4.3 * math.cos(a), 1.0 + 7.0 * math.sin(a)
+        k.box((r.uniform(.9, 1.8), r.uniform(.5, .9), r.uniform(.9, 1.7)), (x, r.uniform(-.1, .3), z),
+              r.choice(("#bfe6dc", "#e9f5f1", "#c98f6b")), rot=(r.uniform(-25, 25), r.uniform(-40, 40), r.uniform(-20, 20)), bevel=.08)
+    for i in range(26):
+        s = r.uniform(.3, 1.0)
+        x = r.choice((-1, 1)) * r.uniform(3.3, 6.2)
+        k.box((s * 1.3, s, s * .8), (x, r.uniform(.3, 4.5), s * .4), r.choice(("#bfe6dc", "#e9f5f1", "#c98f6b", "#ffd166")),
+              rot=(r.uniform(-20, 20), r.uniform(-20, 20), r.uniform(0, 90)), bevel=.06)
+
+
+def blue_phone(k):
+    """A giant phone screen: a contact card, NANA now rings Mr. Peterson."""
+    k.box((5.0, .5, 8.4), (0, 0, 4.2), "#15161a", rough=.3, bevel=.3)
+    k.box((4.5, .1, 7.7), (0, .25, 4.2), "#e8f1ff", rough=.4, emit=.5, bevel=.05)
+    k.cyl(1.05, .1, (0, .34, 6.3), "#b99cff", rot=(90, 0, 0), emit=.4)
+    _txt(k, "NANA", (0, .42, 6.3), .62, "#ffffff", emit=1.0)
+    _txt(k, "calls", (0, .36, 4.6), .6, "#4a5570")
+    k.box((4.2, .1, 1.2), (0, .32, 3.2), "#e01b24", emit=.4, bevel=.1)
+    _txt(k, "PETERSON", (0, .42, 3.2), .72, "#ffffff", emit=1.0)
+    k.cyl(.6, .1, (0, .34, 1.35), "#22c55e", rot=(90, 0, 0), emit=.6)
+
+
+def _shards(k, seed, n, R, zmax=0.0):
+    r = random.Random(seed)
+    for i in range(n):
+        a, d, s = r.uniform(0, 6.28), R * math.sqrt(r.random()), r.uniform(.28, .62)
+        k.box((s, s * .7, .12), (d * math.cos(a), d * math.sin(a), .1 + r.uniform(0, zmax)), r.choice(("#2f7de1", "#2f7de1", "#ffffff", "#ffd23f")),
+              rot=(r.uniform(-28, 28), r.uniform(-28, 28), r.uniform(0, 180)), rough=.15, bevel=.02)
+
+
+def vase(k):
+    """Mom's favorite vase: blue and gold, with flowers."""
+    for z, h, a, b in ((.2, .4, .75, .85), (.9, 1.0, .85, 1.25), (1.8, .8, 1.25, .9), (2.45, .5, .9, .5), (2.85, .3, .5, .8)):
+        k.cyl(a, h, (0, 0, z), "#2f7de1", r2=b, sides=28, rough=.12, bevel=0)
+    k.torus(1.24, .09, (0, 0, 1.4), "#ffd23f", rough=.2)
+    k.torus(.78, .09, (0, 0, 3.0), "#ffd23f", rough=.2)
+    for x, y, z, c in ((-.55, 0, 4.3, "#ff5f8f"), (.55, .1, 4.5, "#ffd23f"), (0, .2, 5.0, "#ff8a3c")):
+        k.cyl(.07, z - 2.8, (x * .7, y, (z + 2.8) / 2), "#3a9d4e", rot=(0, x * 18, 0), bevel=0)
+        for i in range(6):
+            a = math.pi * i / 3
+            k.sphere(.26, (x + .34 * math.cos(a), y, z + .34 * math.sin(a)), c, rough=.7)
+        k.sphere(.22, (x, y + .15, z), "#fff3c4")
+
+
+def vase_stand(k):
+    k.cyl(1.1, .3, (0, 0, 2.75), "#8a5a33", sides=28)
+    k.cyl(.25, 2.6, (0, 0, 1.3), "#6e4526")
+    k.cyl(.95, .2, (0, 0, .1), "#6e4526", sides=28)
+
+
+def vase_broken(k):
+    """A thousand pieces, with the bottom of the vase and its flowers in the middle."""
+    _shards(k, 5, 85, 2.5)
+    k.cyl(.75, .4, (0, 0, .2), "#2f7de1", r2=.9, sides=28, rough=.12, bevel=0)
+    for i in range(7):
+        a = 2 * math.pi * i / 7
+        k.box((.5, .12, .5 + .3 * (i % 3)), (.8 * math.cos(a), .8 * math.sin(a), .6), "#2f7de1", rot=(0, 45, math.degrees(a) + 90), rough=.12, bevel=.01)
+    for x, y, c, rz in ((-1.2, .9, "#ff5f8f", 40), (1.3, .7, "#ffd23f", -30), (.2, 1.5, "#ff8a3c", 80)):
+        k.cyl(.07, 1.5, (x, y, .2), "#3a9d4e", rot=(0, 90, rz), bevel=0)
+        for i in range(6):
+            b = math.pi * i / 3
+            k.sphere(.2, (x + .8 * math.cos(math.radians(rz)) + .24 * math.cos(b), y + .8 * math.sin(math.radians(rz)) + .24 * math.sin(b), .3), c)
+
+
+def vase_glued(k):
+    """The same vase, glued back together badly."""
+    r = random.Random(3)
+    for z, h, a, b, dx in ((.2, .4, .75, .85, 0), (.9, 1.0, .85, 1.25, .12), (1.8, .8, 1.25, .9, -.16), (2.45, .5, .9, .5, .14)):
+        k.cyl(a, h, (dx, 0, z), "#2f7de1", r2=b, sides=28, rough=.12, bevel=0, rot=(0, dx * 30, 0))
+    for i in range(26):
+        a, z = r.uniform(0, 6.28), r.uniform(.4, 2.3)
+        k.sphere(.16, (1.08 * math.cos(a), 1.08 * math.sin(a), z), "#fdfdf6", scale=(1.6, 1, .7), rough=.15)
+
+
+def pacifier(k):
+    """Worn on the head (origin = head centre)."""
+    k.cyl(.27, .1, (0, .66, -.2), "#4cc3ff", rot=(90, 0, 0), rough=.3)
+    k.torus(.16, .045, (0, .78, -.26), "#ffffff", rot=(90, 0, 0))
+
+
+def chef_hat(k):
+    k.cyl(.66, .7, (0, 0, .85), "#ffffff", rough=.9)
+    for i in range(7):
+        a = 2 * math.pi * i / 7
+        k.sphere(.42, (.45 * math.cos(a), .45 * math.sin(a), 1.4), "#ffffff", rough=.95)
+    k.sphere(.55, (0, 0, 1.6), "#ffffff", rough=.95)
+
+
+def ankle_monitor(k):
+    """Worn on the right leg: GROUNDED since 2026 (origin = leg centre)."""
+    k.box((1.14, 1.14, .34), (0, 0, -.45), "#23262e", rough=.4, bevel=.04)
+    k.box((.66, .2, .56), (0, .62, -.45), "#3a3f4a", rough=.4, bevel=.05)
+    k.sphere(.13, (0, .75, -.4), "#ff2030", emit=8.0)
+
+
+def _goo(k):
+    r = random.Random(9)
+    k.box((1.12, 1.12, .55), (0, 0, -.78), "#fdfdf4", rough=.12, bevel=.16)
+    for i in range(9):
+        a = 2 * math.pi * i / 9
+        L = r.uniform(.3, .9)
+        k.cyl(.13, L, (.52 * math.cos(a), .52 * math.sin(a), -1.0 - L / 2), "#fdfdf4", r2=.05, rot=(180, 0, 0), rough=.12)
+
+
+def glue_hand_r(k):
+    """Worn on the right arm: a fist covered in dripping glue (origin = arm centre)."""
+    _goo(k)
+    k.box((.5, .1, .4), (.15, .58, -.75), "#2f7de1", rot=(10, 20, 30), rough=.15)          # a piece of the vase, stuck
+
+
+def glue_hand_l(k):
+    _goo(k)
+    k.box((.4, .1, .5), (-.1, .58, -.7), "#ffd23f", rot=(-10, 10, -30), rough=.15)
+
+
+def white_beard(k):
+    """Worn on the head: a fluffy white beard and moustache (origin = head centre)."""
+    for x, y, z, q in ((-.5, .32, -.42, .24), (.5, .32, -.42, .24), (-.32, .5, -.62, .27), (.32, .5, -.62, .27), (0, .56, -.7, .3), (-.16, .54, -.95, .25), (.16, .54, -.95, .25), (0, .54, -1.2, .19)):
+        k.sphere(q, (x, y, z), "#f1efea", rough=1.0)
+    for sx in (-1, 1):
+        k.sphere(.15, (sx * .13, .68, -.2), "#ffffff", scale=(1.5, .6, .7), rough=1.0)
+
+
+def cane(k):
+    k.cyl(.12, 3.4, (0, 0, 1.7), "#7a4a26")
+    k.box((.24, 1.0, .24), (0, .2, 3.4), "#7a4a26", bevel=.1)
+
+
+def poem_paper(k):
+    """A sad poem, held up (readable from both sides)."""
+    import sets_school
+    k.box((2.2, .06, 2.7), (0, 0, 1.35), "#fff9ea", rough=.8, bevel=0)
+    for i, t in enumerate(("DARK", "SO DARK", "WHERE IS", "MY VASE")):
+        for y, rz in ((.05, 180), (-.05, 0)):
+            o = sets_school.text(t, (0, y, 2.25 - i * .56), .42, "#c4122f" if i == 3 else "#1c1a26", rot=(math.radians(90), 0, math.radians(rz)), extrude=.01)
+            o.parent = k.root
+
+
+def spatula(k):
+    k.cyl(.09, 1.6, (0, 0, 1.0), "#d9432f")
+    k.box((.75, .08, .95), (0, 0, 2.2), "#cfd5dc", rough=.3, bevel=.04)
+
+
+def _flame(k, x, y, z, s):
+    for r, h, c, e in ((.8, 2.4, "#ff4a12", 2.6), (.55, 1.8, "#ff9d1c", 3.4), (.3, 1.1, "#ffe873", 5.0)):
+        k.cyl(r * s, h * s, (x, y + (.8 - r) * 2.0 * s, z + h * s / 2), c, r2=.02, sides=14, emit=e, bevel=0)
+
+
+def pan_fire(k):
+    """A frying pan on fire."""
+    k.cyl(1.3, .4, (0, 0, .2), "#22252c", r2=1.5, sides=28, rough=.35)
+    k.box((.4, 2.0, .2), (1.4, 1.4, .3), "#22252c", rot=(0, 0, -45))
+    for x, y, s in ((0, 0, 1.5), (-.8, .2, 1.0), (.8, .25, 1.1), (-.35, .6, .75), (.4, .65, .7)):
+        _flame(k, x, y, .3, s)
+
+
+def smoke_puff(k):
+    r = random.Random(4)
+    for i in range(9):
+        k.sphere(r.uniform(.5, .95), (r.uniform(-1.2, 1.2), r.uniform(-.5, .5), r.uniform(0, 1.9)), r.choice(("#6d7079", "#85888f", "#575a63")), rough=1.0)
+
+
+def poof_cloud(k):
+    """The white puff someone appears in."""
+    r = random.Random(6)
+    for i in range(14):
+        a = 2 * math.pi * i / 14
+        k.sphere(r.uniform(.6, 1.0), (1.7 * math.cos(a), .4 * math.sin(a), 1.8 + 1.5 * math.sin(a * 2 + 1)), "#ffffff", rough=1.0, emit=.25)
+
+
+def grounded_board(k):
+    _board(k, [("GROUNDED", 1.3, "#ff8d8d"), ("FOREVER", 1.3, "#ffffff"), ("love, Mom", .8, "#ffe98a")])
+
+
+def grounded_mom_board(k):
+    _board(k, [("GROUNDED", 1.3, "#ff8d8d"), ("MOM  x 4", 1.3, "#ffffff"), ("love, Nana", .8, "#ffe98a")])
+
+
+def vote_box(k):
+    """An empty ballot box: 0 VOTES."""
+    k.box((3.6, 2.4, 3.2), (0, 0, 1.6), "#f4f1e8", rough=.7, bevel=.08)
+    k.box((3.8, 2.6, .4), (0, 0, 3.3), "#5b2a86", bevel=.06)
+    k.box((1.8, .3, .1), (0, 0, 3.52), "#15161a", bevel=0)
+    _txt(k, "VOTES", (0, 1.25, 2.3), .85, "#5b2a86")
+    _txt(k, "0", (0, 1.25, 1.1), 1.4, "#e0243c")
+
+# ------------------------------------------------------------------ "Don't Say 6-7" kit (2026-12-27)
+
+DOT = "#ff1a1a"
+
+
+def dodgeball(k):
+    """The sniper's red rubber ball (base at z = 0)."""
+    k.sphere(.8, (0, 0, .8), "#e0242c", rough=.45)
+    k.torus(.79, .035, (0, 0, .8), "#8f1016", rot=(90, 0, 0))
+    k.torus(.79, .035, (0, 0, .8), "#8f1016", rot=(0, 90, 0))
+
+
+def _dot(y, z, r=.105):
+    def fn(k):
+        """A glowing laser dot worn on a head / torso (origin = that part's centre, +y = front)."""
+        k.cyl(r * 1.7, .03, (0, y, z), "#ff5a5a", rot=(90, 0, 0), emit=1.2, bevel=0)
+        k.cyl(r, .06, (0, y + .02, z), DOT, rot=(90, 0, 0), emit=7.0, bevel=0)
+    return fn
+
+
+dot_forehead, dot_nose, dot_tie = _dot(.98, .27), _dot(.9, -.02, .12), _dot(.6, .5, .13)
+
+
+def red_dot(k):
+    """The dot on its own: upright, facing +y (origin = its middle)."""
+    k.cyl(.22, .03, (0, 0, 0), "#ff5a5a", rot=(90, 0, 0), emit=1.2, bevel=0)
+    k.cyl(.13, .06, (0, .03, 0), DOT, rot=(90, 0, 0), emit=7.0, bevel=0)
+
+
+def floor_dot(k):
+    """The dot lying on the floor."""
+    k.cyl(.75, .03, (0, 0, .03), "#ff5a5a", emit=1.2, bevel=0, sides=32)
+    k.cyl(.45, .05, (0, 0, .05), DOT, emit=7.0, bevel=0, sides=32)
+
+
+def shades(k):
+    """Black sunglasses (origin = head centre)."""
+    for x in (-.31, .31):
+        k.box((.54, .1, .34), (x, .68, .12), "#0b0c10", rough=.1, bevel=.04)
+        k.box((.06, 1.1, .1), (x * 2.12, .12, .16), "#0b0c10", bevel=0)
+    k.box((1.3, .1, .09), (0, .68, .25), "#0b0c10", bevel=0)
+
+
+def mouth_sandwich(k):
+    """A whole sandwich sticking out of somebody's mouth (origin = head centre)."""
+    for z, h, c in ((-.46, .16, "#d9984f"), (-.33, .1, "#e8788a"), (-.25, .06, "#ffd23c"), (-.17, .1, "#58b947"), (-.05, .18, "#d9984f")):
+        k.box((1.0, .95, h), (0, 1.0, z), c, bevel=.04)
+
+
+def rule_book(k):
+    """Held up in one hand: THE RULES, cover toward the viewer."""
+    k.box((2.3, .4, 2.9), (0, 0, 1.45), "#b91c1c", rough=.5, bevel=.05)
+    k.box((2.15, .32, 2.75), (.12, 0, 1.45), "#fffbe8", bevel=0)
+    import sets_school
+    for t, z, sz in (("THE", 2.15, .55), ("RULES", 1.4, .66)):
+        for y, rz in ((.23, 180), (-.23, 0)):
+            o = sets_school.text(t, (0, y, z), sz, "#ffe14d", rot=(math.radians(90), 0, math.radians(rz)), extrude=.02, emit=.6)
+            o.parent = k.root
+
+
+def rule_page(k):
+    """The open rule book page, as big as a door."""
+    k.box((7.0, .4, 7.6), (0, 0, 3.8), "#b91c1c", bevel=.12)
+    k.box((6.5, .44, 7.1), (0, .03, 3.8), "#fff7e0", rough=.8, bevel=.04)
+    for t, z, c, sz in (("SIX SEVEN", 6.2, "#1f2937", .95), ("GONE", 5.0, "#e0242c", 1.15), ("MMMF", 3.0, "#1f2937", 1.15), ("LEGAL", 1.6, "#16a34a", 1.35)):
+        _txt(k, t, (0, .3, z), sz, c, emit=.15)
+    k.box((5.6, .05, .1), (0, .28, 4.05), "#9aa3b5", bevel=0)
+
+
+def report_card(k):
+    """COUNTING: F."""
+    k.box((5.4, .3, 6.8), (0, 0, 3.4), "#3a6fd8", bevel=.1)
+    k.box((4.9, .34, 6.3), (0, .03, 3.4), "#fffdf4", rough=.8, bevel=.04)
+    _txt(k, "COUNTING", (0, .24, 5.5), .82, "#1f2937")
+    _txt(k, "F", (0, .24, 2.7), 3.6, "#e0242c", tilt=-8)
+
+
+def school_desk(k):
+    """A pupil's desk, tall enough to hide under and stand on."""
+    k.box((3.6, 2.8, .3), (0, 0, 3.75), "#e0a868", bevel=.07)
+    k.box((3.7, 2.9, .12), (0, 0, 3.56), "#3a86ff", bevel=.03)
+    for x in (-1.6, 1.6):
+        for y in (-1.2, 1.2):
+            k.box((.2, .2, 3.5), (x, y, 1.75), "#55627a", bevel=.03)
+
+
+def pizza_hat(k):
+    """Big Sal's green cap, all that is left of him."""
+    k.sphere(1.0, (0, 0, .25), "#22c03c", scale=(1, 1, .9), rough=.8)
+    k.box((1.7, 1.3, .16), (0, 1.0, .3), "#1a9a30", rot=(-8, 0, 0), bevel=.06)
+    k.sphere(.13, (0, 0, 1.17), "#1a9a30")
+
+
+def podium(k):
+    k.box((3.0, 1.8, 3.4), (0, 0, 1.7), "#8a5a33", bevel=.1)
+    k.box((3.4, 2.2, .3), (0, 0, 3.5), "#6b4426", bevel=.08)
+    k.box((2.7, .1, 1.2), (0, .92, 2.2), "#5b21b6", bevel=.03)
+    _txt(k, "MAYOR", (0, 1.0, 2.2), .72, "#facc15", emit=.6)
+
+
+def doorway(k):
+    """A classroom door frame with the bright hallway behind it (the leaf is door_leaf)."""
+    k.box((4.6, .5, .5), (0, 0, 7.05), "#ffffff", bevel=.05)
+    for x in (-2.05, 2.05):
+        k.box((.5, .5, 7.0), (x, 0, 3.5), "#ffffff", bevel=.05)
+    k.box((3.7, .1, 6.9), (0, -.15, 3.45), "#fff3b8", emit=1.2, bevel=0)
+
+
+def warm_mug(k):
+    """The last thing he left: a big steaming mug."""
+    k.cyl(.64, 1.6, (0, 0, .8), "#f8fafc", sides=28)
+    k.cyl(.54, .05, (0, 0, 1.6), "#5b3a1e", bevel=0)
+    k.torus(.4, .12, (.74, 0, .84), "#f8fafc", rot=(90, 0, 0))
+    k.cyl(.65, .26, (0, 0, 1.0), "#ef4444", bevel=.01)
+    for x, ph in ((-.25, 0), (.2, 2)):
+        for i in range(9):
+            k.sphere(.13 - i * .009, (x + .13 * math.sin(i * .9 + ph), 0, 1.9 + i * .19), "#ffffff", rough=1, emit=.5)
+
+
+def small_cake(k):
+    """A birthday cake to carry on a plate."""
+    k.cyl(1.25, .1, (0, 0, .05), "#dfe5ee", rough=.2, sides=30)
+    k.cyl(1.0, .8, (0, 0, .5), CAKE[0], rough=.6, sides=30, bevel=.08)
+    for i in range(12):
+        a = 2 * math.pi * i / 12
+        k.sphere(.14, (.92 * math.cos(a), .92 * math.sin(a), .92), "#ffffff", rough=.6)
+    for i in range(6):
+        a = 2 * math.pi * i / 6
+        x, y = .5 * math.cos(a), .5 * math.sin(a)
+        k.cyl(.06, .5, (x, y, 1.15), ("#ffd23f", "#3a86ff", "#2ec27e")[i % 3], bevel=0, sides=10)
+        k.sphere(.09, (x, y, 1.48), "#ffb52e", emit=5.0)
+# ------------------------------------------------------------------ "The Group Project" kit (2026-12-27)
+LAVA, LAVA2 = "#ff4a12", "#ffb324"
+
+
+def _volcano(k, hot=False):
+    """The school volcano on a low table (crater at z 5.0)."""
+    k.box((5.4, 3.8, .3), (0, 0, 1.75), "#e0a868")
+    for x in (-2.3, 2.3):
+        for y in (-1.5, 1.5):
+            k.box((.3, .3, 1.6), (x, y, .8), "#a86f3c")
+    k.box((5.0, 3.5, .25), (0, 0, 2.0), "#58b947", rough=.95)
+    k.cyl(1.65, 2.9, (0, 0, 3.5), "#8a5a3c", r2=.62, sides=11, rough=.95, bevel=0)
+    k.torus(.6, .17, (0, 0, 4.93), "#6b4028", seg=14)
+    k.cyl(.55, .1, (0, 0, 4.93), LAVA2 if hot else "#3a1d12", emit=2.0 if hot else 0)
+    r = random.Random(5)
+    for i in range(9):                               # drips down the sides (painted, or real and glowing)
+        a = 2 * math.pi * i / 9 + .3
+        L = r.uniform(.9, 2.3)
+        t = math.degrees(math.atan2(1.03, 2.9))
+        e = k.box((.42, .2, L), (0, 0, 0), LAVA if i % 3 or not hot else LAVA2, emit=1.4 if hot else 0, bevel=.09)
+        rr = .66 + (L / 2) * .355
+        e.location = (rr * math.sin(a), rr * math.cos(a), 4.95 - L / 2)
+        e.rotation_euler = (math.radians(t), 0, -a)
+    for x, y, h in ((-2.0, 1.1, 1.0), (2.05, .9, 1.2), (1.6, -1.2, .9), (-1.75, -1.1, 1.1)):
+        k.cyl(.09, .4, (x, y, 2.3), "#7a4a26", bevel=0)
+        k.cyl(.38, h, (x, y, 2.45 + h / 2), "#2c9147", r2=.02, sides=9, bevel=0)
+    if hot:
+        for i in range(12):
+            k.sphere(r.uniform(.2, .45), (r.uniform(-2.3, 2.3), r.uniform(-1.6, 1.8), 2.1), LAVA, scale=(1.4, 1.2, .35), emit=1.2)
+
+
+def volcano(k):
+    _volcano(k)
+
+
+def volcano_hot(k):
+    _volcano(k, True)
+
+
+def lava_jet(k):
+    """The eruption: grows out of the crater (animate its scale)."""
+    k.cyl(.5, 5.4, (0, 0, 2.7), LAVA2, r2=1.0, sides=14, emit=1.8, bevel=0)
+    k.cyl(.75, 4.6, (0, 0, 2.3), LAVA, r2=1.5, sides=14, emit=1.1, bevel=0)
+    r = random.Random(8)
+    for i in range(34):
+        a, q = r.uniform(0, 6.28), r.uniform(.4, 3.0)
+        k.sphere(r.uniform(.45, 1.05), (q * math.cos(a), q * .7 * math.sin(a), 5.8 - q * .35 + r.uniform(-.5, .8)), LAVA if i % 3 else LAVA2, emit=1.3)
+
+
+def lava_blob(k):
+    k.sphere(.62, (0, 0, 0), LAVA, emit=1.2)
+    k.sphere(.36, (.28, .3, .3), LAVA2, emit=1.4)
+    k.sphere(.34, (-.45, .1, -.3), LAVA, emit=1.2)
+
+
+def lava_puddle(k):
+    r = random.Random(2)
+    for i in range(11):
+        k.sphere(r.uniform(.6, 1.3), (r.uniform(-1.9, 1.9), r.uniform(-1.3, 1.3), .02), LAVA if i % 4 else LAVA2, scale=(1.2, 1, .14), emit=.9)
+
+
+def lava_ceiling(k):
+    """Ceiling tiles with lava dripping off them. Built as a panel facing +y: tip it with a path pitch of -60."""
+    for i in range(6):
+        for j in range(4):
+            k.box((2.9, .3, 2.9), (-7.5 + i * 3, 0, -4.5 + j * 3), "#f4efe4", rough=.9, bevel=.06)
+    for x in (-4.5, 4.5):
+        k.box((2.6, .34, .9), (x, .04, 1.5), "#ffffff", emit=1.6)
+    r = random.Random(6)
+    for i in range(34):
+        a, q = r.uniform(0, 6.28), r.uniform(0, 1) ** .6 * 4.0
+        k.sphere(r.uniform(.5, 1.15), (q * 1.25 * math.cos(a), .2, q * .8 * math.sin(a)), LAVA if i % 4 else LAVA2, scale=(1, .35, 1), emit=1.1)
+    for i in range(15):                              # drips
+        x, z, L = r.uniform(-4.4, 4.4), r.uniform(-2.8, 2.6), r.uniform(.6, 1.9)
+        k.cyl(.2, L, (x, .2 + L / 2, z), LAVA, r2=.1, rot=(-90, 0, 0), sides=10, emit=1.1, bevel=0)
+        k.sphere(.27, (x, .2 + L, z), LAVA2 if i % 3 == 0 else LAVA, emit=1.2)
+
+
+def _hamster(k, lava):
+    """A big hamster in a cage on a stand, not impressed."""
+    k.box((4.4, 2.8, 2.0), (0, 0, 1.0), "#7bdff2", rough=.6, bevel=.1)
+    k.box((4.2, 2.6, .5), (0, 0, 2.2), "#ff70a6", rough=.4, bevel=.12)
+    k.box((3.9, 2.3, .2), (0, 0, 2.5), "#ffe1a8", rough=1)
+    for x in (-1.95, -1.2, 1.2, 1.95):
+        k.cyl(.05, 3.0, (x, 1.15, 3.9), "#f3f6fb", sides=8, bevel=0)
+    for i in range(8):
+        k.cyl(.05, 3.0, (-1.95 + i * .557, -1.15, 3.9), "#f3f6fb", sides=8, bevel=0)
+    k.box((4.2, 2.6, .22), (0, 0, 5.45), "#ff70a6", rough=.4, bevel=.1)
+    k.torus(.85, .09, (1.15, -.5, 3.55), "#3a86ff", rot=(90, 0, 0))
+    b, l = "#e8a75c", "#fff3e0"
+    k.sphere(1.05, (-.2, .1, 3.35), b, scale=(1.08, .9, .95), rough=.95)
+    k.sphere(.72, (-.2, .55, 3.1), l, scale=(1.05, .75, .9), rough=.95)
+    for sx in (-1, 1):
+        x = -.2 + sx * .62
+        k.sphere(.3, (x, 0, 4.25), b, scale=(1, .5, 1), rough=.95)
+        k.sphere(.17, (x, .12, 4.25), "#ff9fb2", scale=(1, .5, 1), rough=.9)
+        k.sphere(.36, (-.2 + sx * .5, .78, 3.3), l, scale=(1, .8, .8), rough=.95)
+        k.sphere(.16, (-.2 + sx * .42, .92, 3.72), "#15161a", rough=.05)
+        k.sphere(.05, (-.2 + sx * .42 + .05, 1.06, 3.79), "#ffffff", emit=1)
+        k.box((.44, .1, .1), (-.2 + sx * .42, 1.0, 3.92), b, rough=.95, bevel=.03)       # half-shut, tired of this
+        k.sphere(.17, (-.2 + sx * .4, .95, 2.75), "#ff9fb2", rough=.9)
+    k.sphere(.1, (-.2, 1.13, 3.45), "#ff6f91", rough=.4)
+    k.box((.22, .06, .22), (-.2, 1.1, 3.17), "#ffffff", bevel=.02)
+    if lava:
+        k.sphere(.72, (-.2, .1, 4.25), LAVA, scale=(1.15, 1.0, .5), emit=1.0)
+        for x, L in ((-.85, .8), (-.2, .3), (.35, .55)):
+            k.cyl(.16, L, (x, .72 if abs(x + .2) < .3 else .5, 4.2 - L / 2), LAVA, r2=.12, sides=10, emit=1.0)
+            k.sphere(.17, (x, .72 if abs(x + .2) < .3 else .5, 4.2 - L), LAVA, emit=1.0)
+        r = random.Random(3)
+        for i in range(13):
+            k.sphere(r.uniform(.35, .6), (r.uniform(-1.9, 1.9), r.uniform(-1, 1.1), 5.62), LAVA if i % 4 else LAVA2, scale=(1.2, 1, .4), emit=1.0)
+        for x, L in ((-2.0, 1.6), (-1.3, .7), (.9, .9), (1.7, 2.1)):
+            k.cyl(.15, L, (x, 1.32, 5.5 - L / 2), LAVA, r2=.11, sides=10, emit=1.0)
+            k.sphere(.18, (x, 1.32, 5.5 - L), LAVA2, emit=1.0)
+
+
+def hamster(k):
+    _hamster(k, False)
+
+
+def hamster_lava(k):
+    _hamster(k, True)
+
+
+def lava_hat(k):
+    """Worn on the head: lava on top, dripping round the face."""
+    k.sphere(.82, (0, -.05, .62), LAVA, scale=(1.08, 1.05, .55), emit=.9)
+    for x, y, L in ((-.62, .38, .75), (.62, .38, .55), (-.75, -.2, 1.0), (.75, -.2, .9), (.12, .62, .16)):
+        k.cyl(.16, L, (x, y, .5 - L / 2), LAVA, r2=.11, sides=10, emit=.9)
+        k.sphere(.16, (x, y, .5 - L), LAVA2 if L > .7 else LAVA, emit=.9)
+
+
+def lava_specs(k):
+    """Worn on the head: two splats right on the glasses."""
+    for x in (-.28, .28):
+        k.sphere(.27, (x, .66, .08), LAVA, scale=(1.05, .35, .95), emit=.9)
+        k.cyl(.08, .36, (x + .06, .7, -.2), LAVA, r2=.05, sides=8, emit=.9)
+
+
+def lava_vest(k):
+    """Worn on the torso: splats over the shoulders and the front."""
+    r = random.Random(9)
+    for x in (-.8, 0, .8):
+        k.sphere(.5, (x, .1, .95), LAVA, scale=(1.1, 1.15, .4), emit=.9)
+    for i in range(11):
+        k.sphere(r.uniform(.14, .34), (r.uniform(-.85, .85), .52, r.uniform(-.8, .8)), LAVA if i % 4 else LAVA2, scale=(1, .3, 1), emit=.9)
+    for x, L in ((-.6, 1.0), (.15, .6), (.65, 1.3)):
+        k.cyl(.13, L, (x, .54, .9 - L / 2), LAVA, r2=.09, sides=10, emit=.9)
+
+
+def _paper_shoe(k):
+    """Worn on a leg: a shoe folded out of lined paper."""
+    w = "#fffdf4"
+    k.box((.93, 1.4, .5), (0, .2, -.78), w, rough=1, bevel=.02)
+    k.box((.95, 1.06, .75), (0, 0, -.5), w, rough=1, bevel=.02)
+    k.box((.9, .75, .06), (0, .62, -.4), "#f1ead6", rot=(-32, 0, 0), rough=1, bevel=0)
+    for z in (-.92, -.7):
+        k.box((.95, 1.42, .04), (0, .2, z), "#6fa8ff", rough=1, bevel=0)
+    k.box((.97, 1.08, .04), (0, 0, -.32), "#6fa8ff", rough=1, bevel=0)
+    for z in (-.42, -.56):
+        k.box((.5, .05, .06), (0, .56, z), "#ff5c7a", rot=(0, 18, 0), bevel=0)
+
+
+def paper_shoe_l(k):
+    _paper_shoe(k)
+
+
+def paper_shoe_r(k):
+    _paper_shoe(k)
+
+
+def _poster(img):
+    def fn(k):
+        """A big project poster on an easel (board z 1.0-8.9), front at y .2."""
+        for x in (-3.4, 3.4):
+            k.box((.28, .28, 9.2), (x, -.45, 4.5), "#8a5a33", rot=(4, 0, 0))
+        k.box((9.3, .25, 8.2), (0, 0, 4.95), "#c58b4e", bevel=.05)
+        k.pic(9.0, 7.875, (0, .14, 4.95), img, glow=.92)
+        for x in (-4.3, 4.3):
+            for z in (1.2, 8.7):
+                k.sphere(.16, (x, .2, z), "#e01b24", rough=.2)
+    return fn
+
+
+poster_dino, poster_maybe, poster_vince = _poster("gp_dino.png"), _poster("gp_maybe.png"), _poster("gp_vince.png")
+
+
+def font_screen(k):
+    """A big computer screen with Finn's font on it, on a stand."""
+    k.box((7.0, .4, 5.2), (0, 0, 5.0), "#23263a", rough=.3, bevel=.15)
+    k.pic(6.6, 4.73, (0, .22, 5.0), "gp_font.png", glow=.95)
+    k.box((.8, .3, 1.6), (0, -.1, 1.7), "#55627a")
+    k.box((2.8, 1.8, 1.0), (0, 0, .5), "#e0a868")
+
+
+def tape_roll(k):
+    k.torus(.62, .2, (0, 0, .85), "#ffd23f", rot=(90, 0, 0), ring=6, rough=.3)
+    k.torus(.45, .07, (0, 0, .85), "#a86f3c", rot=(90, 0, 0))
+    k.box((.1, .36, 1.3), (.72, 0, .2), "#ffe27a", rough=.2, bevel=0)
+
+
+def rock(k):
+    """A plain rock on a stool, one lonely stripe of paint."""
+    k.cyl(1.0, .25, (0, 0, 2.2), "#e0a868")
+    for a in (0, 2.1, 4.2):
+        k.cyl(.1, 2.1, (.65 * math.cos(a), .65 * math.sin(a), 1.05), "#a86f3c", bevel=0)
+    k.sphere(.95, (0, 0, 2.95), "#8d96a5", scale=(1.15, .95, .78), rough=1)
+    k.sphere(.5, (.55, -.1, 3.3), "#7c8594", rough=1)
+    k.sphere(.42, (-.2, .62, 3.1), "#ff4d6d", scale=(1.2, .75, .7), rough=.3)
+
+
+def paint_brush(k):
+    k.cyl(.1, 1.7, (0, 0, .85), "#e0a868", bevel=0)
+    k.cyl(.14, .35, (0, 0, 1.8), "#cfd6e2", bevel=0)
+    k.sphere(.24, (0, 0, 2.15), "#ff4d6d", scale=(.9, .9, 1.4), rough=.3)
+
+
+def mini_tree(k):
+    k.cyl(.12, .5, (0, 0, .25), "#7a4a26", bevel=0)
+    for z, r_ in ((.75, .62), (1.2, .5), (1.6, .36)):
+        k.cyl(r_, .75, (0, 0, z), "#2c9147", r2=.05, sides=10, bevel=0)
+
+
+def vinegar(k):
+    """A giant bottle of vinegar, held upside down to pour (cap end down)."""
+    k.cyl(.62, 1.9, (0, 0, 1.9), "#d9f7ff", rough=.1)
+    k.cyl(.62, .8, (0, 0, .62), "#d9f7ff", r2=.62, rough=.1)
+    k.cyl(.24, .55, (0, 0, -.02), "#d9f7ff", r2=.55, rough=.1, bevel=0)
+    k.box((1.0, 1.3, .9), (0, 0, 1.75), "#ff70a6", bevel=.05)
+    import sets_school
+    for y, rz in ((.68, 180), (-.68, 0)):
+        o = sets_school.text("FIZZ", (0, y, 1.75), .44, "#ffffff", rot=(math.radians(90), 0, math.radians(rz)), extrude=.02, emit=.6)
+        o.parent = k.root
+
+
+def pour_stream(k):
+    k.cyl(.17, 3.0, (0, 0, 1.5), "#bfefff", r2=.24, sides=12, rough=.1, emit=.6, bevel=0)
+    for i in range(7):
+        a = i * .9
+        k.sphere(.22, (.5 * math.cos(a), .5 * math.sin(a), .1 + .1 * (i % 3)), "#ffffff", emit=.6)
+
+
+def _timer(label, color):
+    def fn(k):
+        """A chunky countdown clock (digits face +y)."""
+        k.box((6.0, 1.5, 3.2), (0, 0, 1.7), "#23263a", rough=.4, bevel=.25)
+        k.box((5.4, .1, 2.5), (0, .76, 1.7), "#0a0c16", rough=.2, bevel=.05)
+        _txt(k, label, (0, .86, 1.7), 2.2, color, emit=3.0)
+        for x in (-1.5, 1.5):
+            k.sphere(.75, (x, 0, 3.55), "#ffb02e", scale=(1, 1, .7), rough=.25)
+        k.box((.25, .25, .9), (0, 0, 3.7), "#cfd6e2")
+    return fn
+
+
+timer_5, timer_1 = _timer("5:00", "#ffb43a"), _timer("1:00", "#ff4040")
+
+
+def school_bell(k):
+    """The big red wall bell."""
+    k.box((3.4, .4, 3.4), (0, -.3, 2.2), "#f4efe4", bevel=.1)
+    k.sphere(1.6, (0, .1, 2.2), "#e01b24", scale=(1, .55, 1), rough=.15)
+    k.torus(1.55, .14, (0, -.05, 2.2), "#a80f18", rot=(90, 0, 0))
+    k.sphere(.28, (0, 1.0, 2.2), "#ffd23f", rough=.15)
+    k.box((.22, .22, 1.3), (1.35, .3, .7), "#3a3f4d", rot=(0, 28, 0))
+    k.sphere(.3, (1.0, .4, 1.25), "#ffd23f", rough=.15)
+
+
+def a_plus(k):
+    """A giant A+ paper."""
+    k.box((5.0, .2, 6.2), (0, 0, 3.1), "#ffffff", bevel=.06)
+    for i in range(6):
+        k.box((4.3, .05, .06), (0, .11, .8 + i * .8), "#9cc2ff", bevel=0)
+    k.torus(1.95, .13, (0, .16, 3.4), "#e01b24", rot=(90, 0, 0))
+    _txt(k, "A+", (0, .2, 3.4), 2.5, "#e01b24", tilt=-8)
+    k.cyl(.75, .15, (1.75, .2, 5.5), "#ffd23f", rot=(90, 0, 0), sides=5, emit=.4)
+
+
+def pluto(k):
+    """Worn on the torso: you are the planet now. Head, hands and feet stick out."""
+    k.sphere(1.85, (0, 0, -.35), "#d9c2a0", scale=(1.0, .95, .88), rough=.95, emit=.12)
+    r = random.Random(4)
+    for i in range(12):
+        a, z = r.uniform(-1.4, 1.4), r.uniform(-1.2, .5)
+        q = 1.85 * math.sqrt(max(.05, 1 - (z / 1.7) ** 2))
+        k.sphere(r.uniform(.16, .34), (q * math.sin(a), q * .95 * math.cos(a), -.35 + z), "#b3936b", scale=(1, .35, 1), rough=1)
+    _txt(k, "PLUTO", (0, 1.8, -.3), .62, "#ffffff", emit=1.0)
+
+
+def _planet(c, c2, ring=False):
+    def fn(k):
+        k.sphere(2.0, (0, 0, 2.0), c, rough=.8, emit=.2)
+        for z, r_ in ((1.2, 1.85), (2.1, 2.02), (2.9, 1.8)):
+            k.cyl(r_, .28, (0, 0, z), c2, rough=.8, emit=.2, sides=36, bevel=.05)
+        if ring:
+            k.torus(3.0, .3, (0, 0, 2.0), "#ffe5a3", rot=(68, 0, 0), ring=4, seg=40, emit=.3)
+    return fn
+
+
+planet_red, planet_blue, planet_ring = _planet("#ff7043", "#ffab73"), _planet("#3a86ff", "#8ecaff"), _planet("#f4b860", "#d98e32", True)
+
+
+def solar_system(k):
+    """A classroom solar system: planets on sticks, one empty stick at the end."""
+    k.box((13.0, 2.4, .5), (0, 0, .25), "#23263a", bevel=.1)
+    k.sphere(1.6, (5.2, 0, 4.0), "#ffc21a", emit=1.0)
+    k.cyl(.12, 3.0, (5.2, 0, 1.6), "#cfd6e2", bevel=0)
+    for x, r_, z, c in ((2.7, .5, 3.6, "#b8a99a"), (1.2, .7, 4.5, "#3a86ff"), (-.5, .6, 3.5, "#ff5a3c"), (-2.5, 1.05, 4.6, "#f4b860")):
+        k.sphere(r_, (x, 0, z), c, emit=.15)
+        k.cyl(.09, z - .4, (x, 0, z / 2), "#cfd6e2", bevel=0)
+    k.torus(1.6, .14, (-2.5, 0, 4.6), "#ffe5a3", rot=(70, 0, 0), ring=5)
+    k.cyl(.09, 3.0, (-5.2, 0, 1.7), "#cfd6e2", bevel=0)
+    k.box((1.9, .12, .9), (-5.2, .1, 3.5), "#ffffff", bevel=.03)
+    _txt(k, "PLUTO?", (-5.2, .2, 3.5), .42, "#e01b24")
+
+
+def bridge(k):
+    """A new road bridge along x with a man-sized gap in the middle (gap x -3..3, road top z 2.6)."""
+    k.box((46.0, 9.0, .1), (0, 0, .06), "#39a9f0", rough=.15, emit=.15, bevel=0)
+    for i in range(16):
+        k.box((1.6, .16, .04), (-20 + (i * 7.3) % 40, -3.4 + (i * 2.7) % 7, .13), "#c9efff", emit=.5, bevel=0)
+    for s in (-1, 1):
+        k.box((13.0, 4.6, .6), (s * 9.5, 0, 2.3), "#6b7280", rough=.9)
+        k.box((13.0, .25, .5), (s * 9.5, 2.3, 2.45), "#ffffff")
+        for i in range(5):
+            k.box((1.3, .22, .05), (s * (4.6 + i * 2.6), 0, 2.62), "#ffd23f", bevel=0)
+        for x in (4.0, 14.5):
+            k.box((1.1, 4.0, 2.2), (s * x, 0, 1.1), "#c0c7d3")
+        for i in range(6):
+            k.box((.3, .3, 1.6), (s * (3.4 + i * 2.4), -2.2, 3.4), "#e0242c")
+        k.box((13.0, .3, .3), (s * 9.5, -2.2, 4.2), "#e0242c")
+    for x in (-9.0, 9.0):
+        k.box((.4, .4, 9.0), (x, -2.7, 5.0), "#e0242c")
+    k.box((19.0, .4, 2.2), (0, -2.7, 9.0), "#1f6b4a", bevel=.1)
+    _txt(k, "NEW BRIDGE", (0, -2.45, 9.0), 1.6, "#ffffff", emit=.8)
+
+
+def car(k):
+    """A chunky red car, front toward +x."""
+    c = "#ff3b5c"
+    k.box((6.0, 3.0, 1.3), (0, 0, 1.25), c, rough=.2, bevel=.25)
+    k.box((3.3, 2.7, 1.3), (-.4, 0, 2.45), c, rough=.2, bevel=.25)
+    k.box((2.8, 2.76, .85), (-.4, 0, 2.5), "#bfe9ff", rough=.1, emit=.3, bevel=.05)
+    k.box((.3, 2.8, 1.0), (-.4, 0, 2.5), c, bevel=.03)
+    for x in (-1.9, 1.9):
+        for y in (-1.4, 1.4):
+            k.cyl(.72, .55, (x, y, .72), "#1b1b1f", rot=(90, 0, 0))
+            k.cyl(.34, .6, (x, y, .72), "#e6ebf5", rot=(90, 0, 0))
+    for y in (-1.0, 1.0):
+        k.box((.15, .5, .4), (3.0, y, 1.45), "#fff3b0", emit=1.5)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}
+    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon coffin coffin_awake coffin_lid ceiling_photo "
+    "ceiling_wall last_photo funeral_flowers balloons party_banner pfp_pigeon pfp_group pfp_none pfp_sunny pfp_vince pfp_teacher "
+    "pfp_mayor pfp_principal pfp_final pfp_turkey pfp_blaze clipboard bouquet "
+    "wall_finn wall_mayor wall_sandwich wall_turkey wall_screens del_turkey del_sunny del_mom del_finn del_sandwich wink_poster wink_poster_flat museum_front gym_front big_button floor_hole popcorn sandwich curtain red_cover deleted_sign dark_eyes "
+    "movie_mayor movie_teacher movie_worm movie_vince movie_mop movie_next movie_credits movie_black movie_title poster_dance pull_door mop "
+    "refund_desk cape glasses3d "
+    "beam toilet toilet_paper rubber_duck birthday_cake cake_smashed cake_chunk foam_blob shower_water bed_cover "
+    "foam cake_hat nightcap blanket party_hat sock_hat "
+    "heart certificate lasagna grade_flag ice_block suitcase moving_box detention_board homeschool_board fraction_book clock_1150 clock_1159 snowman headset teddy pea_plate love_bus side_bus sleepy_bus wall_rubble blue_phone "
+    "vase vase_stand vase_broken vase_glued pacifier chef_hat ankle_monitor glue_hand_r glue_hand_l cane poem_paper poof_cloud spatula white_beard pan_fire smoke_puff grounded_board grounded_mom_board vote_box "
+    "dodgeball dot_forehead dot_nose dot_tie red_dot floor_dot shades mouth_sandwich rule_book rule_page report_card school_desk pizza_hat podium doorway warm_mug small_cake "
+    "volcano volcano_hot lava_jet lava_blob lava_puddle lava_ceiling hamster hamster_lava lava_hat lava_specs lava_vest paper_shoe_l paper_shoe_r "
+    "poster_dino poster_maybe poster_vince font_screen tape_roll rock paint_brush mini_tree vinegar pour_stream timer_5 timer_1 school_bell a_plus "
+    "pluto planet_red planet_blue planet_ring solar_system bridge car").split()}
 
 
 def build(name, parent=None):

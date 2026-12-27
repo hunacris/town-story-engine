@@ -1,0 +1,61 @@
+{
+ "use": "the streak funeral: banner arch, wreaths, candles, coffin spot at (0, -3)",
+ "look": "day",
+ "surface": "grass",
+ "ambience": null,
+ "stage": [
+  -14,
+  -8,
+  14,
+  8
+ ],
+ "regions": [
+  [
+   [
+    -200,
+    -3,
+    200,
+    3
+   ],
+   "concrete"
+  ]
+ ],
+ "lanes": [],
+ "spots": [
+  [
+   -10,
+   -8.2,
+   -10
+  ],
+  [
+   -5,
+   -8.4,
+   0
+  ],
+  [
+   0,
+   -8.6,
+   0
+  ],
+  [
+   5,
+   -8.4,
+   0
+  ],
+  [
+   10,
+   -8.2,
+   10
+  ],
+  [
+   -13,
+   -5,
+   -25
+  ],
+  [
+   13,
+   -5,
+   25
+  ]
+ ]
+}

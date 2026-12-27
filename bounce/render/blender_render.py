@@ -151,6 +151,8 @@ def _hand_item(kind, arm):
         import propinfo
         loc, rot = propinfo.grip(kind)
         root = proplib.build(kind, parent=arm)
+        if kind in propinfo.WEAR:             # worn on the head / torso: built around that part's centre
+            return [root] + list(root.children_recursive)
         root.location = loc
         root.rotation_euler = tuple(math.radians(a) for a in rot)
         return [root] + list(root.children_recursive)
@@ -164,12 +166,15 @@ def _hand_item(kind, arm):
             bx("camera_flash", (0.3, 0.1, 0.18), (-0.55, 0.78, -0.8), "#f8fafc", 0.6)]
 
 
+sys.path.insert(0, os.path.join(os.path.dirname(HERE), "core"))
+import propinfo as _pi  # noqa: E402
 for aname, items in (data.get("held") or {}).items():
     arm = rigs[aname]["parts"].get("Right Arm")
     if arm is None:
         continue
     for kind, t0, t1 in items:
-        HELD.setdefault(aname, []).append((_hand_item(kind, arm), t0, t1))
+        on = rigs[aname]["parts"].get(_pi.WEAR.get(kind, "Right Arm"), arm)
+        HELD.setdefault(aname, []).append((_hand_item(kind, on), t0 if t0 > 0.02 else -1.0, t1))   # on from the very first frame
 
 for aname, rig in rigs.items():
     if any("girth" in fr["actors"].get(aname, {}) for fr in frames[:: max(1, len(frames) // 40)] + frames[-1:]):
@@ -332,6 +337,10 @@ def _bug_update(name, st, vis, t_now):
             o.hide_render = (not vis) or w <= 0.02
 
 
+for aname, (sc_, hd_) in (data.get("scales") or {}).items():        # babies, kids: body size + extra head size
+    rigs[aname]["root"].scale = (sc_,) * 3
+    rigs[aname]["joints"]["Head"].scale = (hd_,) * 3
+
 # holes: anyone below the floor stands in a visible pit (dark hole + cracked rim chunks) that follows them
 HOLES = {}
 
@@ -373,8 +382,8 @@ def _make_hole(aname):
     HOLES[aname] = (root, objs)
 
 
-for aname in rigs:
-    if any(fr["actors"].get(aname, {}).get("loc", (0, 0, 0))[2] < -0.08 for fr in frames):
+for aname in rigs:                               # a pit only for people who sink (a crouch or run dip is not sinking)
+    if SET_NAME != "space" and aname in data.get("sinkers", list(rigs)) and any(fr["actors"].get(aname, {}).get("loc", (0, 0, 0))[2] < -0.08 for fr in frames):
         _make_hole(aname)
 
 GROUND = {}      # (round x, round y) -> top of the floor there (sidewalks and paths sit above z = 0)
@@ -524,6 +533,7 @@ if DOF > 0:
 
 # ------------------------------------------------------------------ keyframes (one per frame for everything)
 dof_log = []
+FLAT = {n for fr in frames for n, st in fr["actors"].items() if st.get("flat") or st.get("flatlegs")}
 for i, fr in enumerate(frames):
     f = i + 1
     c = fr["cam"]
@@ -554,6 +564,15 @@ for i, fr in enumerate(frames):
         r.rotation_euler = (0, 0, st["yaw"])
         r.keyframe_insert("location", frame=f)
         r.keyframe_insert("rotation_euler", frame=f)
+        if name in FLAT:                          # paper people (plan verb "flatten"): thin front to back
+            g, gl = st.get("flat", 0.0), st.get("flatlegs", 0.0)
+            r.scale = (1.0 + 0.06 * g, 1.0 - 0.95 * g, 1.0)
+            r.keyframe_insert("scale", frame=f)
+            for p_ in ("Left Leg", "Right Leg"):
+                o_ = rig["parts"].get(p_)
+                if o_ is not None:
+                    o_.scale = (1.0 + 0.12 * gl, 1.0 - 0.94 * gl, 1.0)
+                    o_.keyframe_insert("scale", frame=f)
         r.hide_render = not st.get("vis", True)
         r.keyframe_insert("hide_render", frame=f)
         for part, e in st["joints"].items():
@@ -595,7 +614,7 @@ def _apply_frame(scn, *_):
             BELLY[name].hide_render = (not vis) or g < 0.03
             BELLY[name].scale = (1.0 + 0.22 * g, 1.0 + 1.25 * g, 0.92 - 0.05 * g)   # x wide, y = belly out
         fn = st.get("face")
-        if name in face_nodes:
+        if name in face_nodes and not data["actors"][name].startswith("grey"):   # grey people have no face
             node, orig = face_nodes[name]
             node.image = (face_image(fn) if fn else None) or orig   # None = the avatar's own face
     bsets.update_effects(scn.frame_current, data, fr)

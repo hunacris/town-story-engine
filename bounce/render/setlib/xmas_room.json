@@ -1,0 +1,14 @@
+{
+ "use": "living room at Christmas, tree, presents",
+ "look": "room",
+ "surface": "wood",
+ "ambience": null,
+ "stage": [
+  -10,
+  -4,
+  10,
+  6
+ ],
+ "lanes": [],
+ "spots": []
+}

@@ -1,0 +1,51 @@
+{
+  "name": "mrs_crump",
+  "role": "teacher, Mrs. Crump",
+  "height": 1.15,
+  "body_colors": {
+    "head": "#F2C6A8",
+    "torso": "#F2C6A8",
+    "left_arm": "#F2C6A8",
+    "right_arm": "#F2C6A8",
+    "left_leg": "#F2C6A8",
+    "right_leg": "#F2C6A8"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    101712749746998,
+    82104552249669
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#6D3B8E",
+      "neck": "collar",
+      "collar": "#FFF2D8",
+      "trim": "#4A2566",
+      "buttons": "#F2C94C",
+      "pattern": {
+        "type": "dots",
+        "color": "#A574C9",
+        "size": 0.24
+      }
+    },
+    "bottom": {
+      "color": "#2F5D62",
+      "length": "longskirt",
+      "pattern": {
+        "type": "pinstripe",
+        "color": "#5C8D92",
+        "size": 0.2
+      },
+      "socks": "#EBD9C6",
+      "shoes": "#2B2B2F",
+      "sole": "#15151A"
+    }
+  },
+  "recolor": {
+    "101712749746998": {
+      "tint": "#7A3B2E"
+    }
+  }
+}

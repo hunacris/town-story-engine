@@ -1,0 +1,51 @@
+{
+  "name": "elena_baby",
+  "role": "elena, baby",
+  "height": 1.16,
+  "body_colors": {
+    "head": "#C68A5E",
+    "torso": "#C68A5E",
+    "left_arm": "#C68A5E",
+    "right_arm": "#C68A5E",
+    "left_leg": "#C68A5E",
+    "right_leg": "#C68A5E"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    112754742554681
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#BFE0FF",
+      "neck": "crew",
+      "trim": "#D9607A",
+      "pattern": {
+        "type": "dots",
+        "color": "#FFFFFF",
+        "size": 0.34
+      },
+      "emblem": {
+        "kind": "heart",
+        "color": "#D9607A",
+        "at": [
+          0,
+          -0.1
+        ],
+        "size": 0.26
+      }
+    },
+    "bottom": {
+      "color": "#FFFFFF",
+      "length": "shorts",
+      "shoes": "#D9607A",
+      "sole": "#FFFFFF"
+    }
+  },
+  "recolor": {
+    "112754742554681": {
+      "tint": "#3B2723"
+    }
+  }
+}

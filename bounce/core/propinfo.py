@@ -24,6 +24,8 @@ PROPS = {
     "homework":     dict(size=(1.3, 1.7, 0.12), hand=True),
     "phone":        dict(size=(0.55, 0.12, 0.95), hand=True),          # built in blender_render._hand_item
     "camera":       dict(size=(1.0, 0.6, 0.65), hand=True),
+    "clipboard":    dict(size=(1.4, 0.16, 1.9), hand=True),
+    "bouquet":      dict(size=(1.1, 1.1, 1.8), hand=True),
     # table / floor props
     "lamp":         dict(size=(1.4, 1.4, 3.2)),
     "lamp_broken":  dict(size=(3.0, 2.4, 0.6)),
@@ -71,7 +73,145 @@ PROPS = {
     "map_pile":     dict(size=(3.0, 2.0, 0.4)),
     "pizza_box_open": dict(size=(2.4, 2.4, 2.6), hand=True),
     "finish_ribbon": dict(size=(8.4, 0.6, 4.8)),
+    # the streak funeral (2026-12-26)
+    "coffin":       dict(size=(4.4, 2.2, 3.6)),
+    "coffin_awake": dict(size=(4.4, 2.2, 3.6)),
+    "coffin_lid":   dict(size=(4.6, 2.4, 1.0)),                # hinge at its origin: path pitch 0 shut, 105 open
+    "ceiling_photo": dict(size=(2.6, 0.1, 2.15), hand=True),
+    "ceiling_wall": dict(size=(12.4, 0.4, 8.8)),
+    "last_photo":   dict(size=(4.3, 0.4, 7.1)),
+    "funeral_flowers": dict(size=(2.5, 0.6, 4.4)),
+    # profile pictures (2026-12-26): a big social-media card; pfp_<x> shows assets/textures/pfp_<x>.png
+    **{"pfp_" + n: dict(size=(4.4, 0.4, 5.4), hand=False) for n in
+       "pigeon group none sunny vince teacher mayor principal blaze final turkey".split()},
+    # the camera roll museum (2026-12-26)
+    **{"wall_" + n: dict(size=(10.0, 0.5, 13.1)) for n in "finn mayor sandwich turkey screens".split()},
+    **{"del_" + n: dict(size=(4.1, 0.5, 7.1)) for n in "turkey sunny mom finn sandwich".split()},
+    "wink_poster":  dict(size=(1.75, 0.06, 2.4), hand=True),
+    "wink_poster_flat": dict(size=(2.6, 3.55, 0.08)),
+    "museum_front": dict(size=(17.0, 4.0, 16.0)),
+    "gym_front":    dict(size=(13.6, 2.0, 10.6)),
+    "big_button":   dict(size=(7.4, 1.6, 9.6)),
+    "floor_hole":   dict(size=(4.4, 4.4, 0.3)),
+    "popcorn":      dict(size=(1.2, 1.2, 1.5), hand=True),
+    "sandwich":     dict(size=(1.5, 1.2, 1.1), hand=True),
+    "red_cover":    dict(size=(10.8, 0.9, 13.0)),
+    "deleted_sign": dict(size=(9.0, 0.5, 7.2)),
+    "dark_eyes":    dict(size=(12.0, 0.5, 9.0)),
+    "curtain":      dict(size=(11.4, 1.4, 13.1)),
+    "balloons":     dict(size=(3.0, 3.0, 8.0)),
+    "party_banner": dict(size=(15.0, 0.6, 9.5)),
+    # the cringe cinema (2026-12-27): movie_<x> = assets/textures/movie_<x>.png, or the frames in textures/movie_<x>/
+    **{"movie_" + n: dict(size=(11.6, 0.4, 8.9)) for n in "mayor teacher worm vince mop next credits title black".split()},
+    "poster_dance": dict(size=(6.4, 0.4, 9.0)),
+    "pull_door":    dict(size=(5.2, 1.0, 8.2)),
+    "mop":          dict(size=(1.6, 1.6, 6.0)),
+    "refund_desk":  dict(size=(6.0, 1.6, 8.6)),
+    # worn items (see WEAR): origin = the centre of the body part
+    "cape":         dict(size=(2.6, 1.4, 4.0)),
+    "glasses3d":    dict(size=(1.5, 1.4, 0.6)),
+    # "On My Way" (2026-12-26)
+    "beam":         dict(size=(3.0, 3.0, 11.0)),
+    "toilet":       dict(size=(2.5, 3.0, 3.7)),
+    "toilet_paper": dict(size=(1.0, 1.0, 1.0), hand=True),
+    "rubber_duck":  dict(size=(1.2, 1.7, 1.7), hand=True, grip=(0.0, 0.4, -1.5)),
+    "birthday_cake": dict(size=(6.6, 6.6, 6.5)),
+    "cake_smashed": dict(size=(7.0, 7.0, 2.0)),
+    "cake_chunk":   dict(size=(0.9, 0.9, 1.2)),
+    "foam_blob":    dict(size=(1.0, 0.9, 0.9)),
+    "shower_water": dict(size=(0.3, 0.3, 0.3)),
+    "bed_cover":    dict(size=(5.9, 6.4, 1.3)),
+    # worn items (see WEAR): origin = the centre of the body part
+    "foam": dict(size=(1.8, 1.8, 2.0)), "cake_hat": dict(size=(1.8, 1.8, 2.0)), "nightcap": dict(size=(1.8, 1.6, 1.6)),
+    "party_hat": dict(size=(1.1, 1.1, 1.4)), "sock_hat": dict(size=(1.2, 0.5, 1.2)),
+    "blanket": dict(size=(3.3, 2.0, 4.3)),
+    # "Love You, Bye" (2026-12-27)
+    "heart":        dict(size=(2.6, 0.6, 2.4)),
+    "certificate":  dict(size=(6.6, 0.4, 8.0)),
+    "lasagna":      dict(size=(3.4, 2.4, 1.7)),
+    "grade_flag":   dict(size=(2.3, 0.3, 4.0)),
+    "ice_block":    dict(size=(4.9, 3.0, 6.5)),
+    "suitcase":     dict(size=(2.6, 1.2, 2.7)),
+    "moving_box":   dict(size=(3.4, 2.6, 2.6)),
+    "detention_board": dict(size=(9.1, 0.8, 8.2)),
+    "homeschool_board": dict(size=(9.1, 0.8, 8.2)),
+    "fraction_book": dict(size=(2.1, 0.4, 2.7), hand=True, grip=(-0.1, -2.1, -1.8), hold_rot=(-90.0, 0.0, 0.0)),
+    "clock_1150":   dict(size=(6.4, 1.6, 3.8)),
+    "clock_1159":   dict(size=(6.4, 1.6, 3.8)),
+    "snowman":      dict(size=(4.6, 3.4, 6.5)),
+    "headset":      dict(size=(2.0, 1.4, 1.6)),
+    "teddy":        dict(size=(1.4, 1.2, 2.1), hand=True),
+    "pea_plate":    dict(size=(2.7, 2.7, 3.0)),
+    "love_bus":     dict(size=(8.6, 36.0, 10.8)),
+    "side_bus":     dict(size=(38.0, 8.6, 10.5)),
+    "sleepy_bus":   dict(size=(8.6, 36.0, 14.5)),
+    "wall_rubble":  dict(size=(12.0, 5.0, 9.0)),
+    "blue_phone":   dict(size=(5.0, 0.6, 8.4)),
+    # "Full Name" (2026-12-27)
+    "vase":         dict(size=(2.6, 2.6, 5.4)),
+    "vase_stand":   dict(size=(2.2, 2.2, 2.9)),
+    "vase_broken":  dict(size=(5.0, 5.0, 1.1)),
+    "vase_glued":   dict(size=(2.7, 2.7, 2.8)),
+    "poem_paper":   dict(size=(2.2, 0.1, 2.7), hand=True, grip=(-0.1, -2.1, -1.8), hold_rot=(-90.0, 0.0, 0.0)),
+    "spatula":      dict(size=(0.75, 0.2, 2.7), hand=True, grip=(0.0, -0.4, -1.0)),
+    "cane":         dict(size=(0.3, 1.0, 3.5)),
+    "pan_fire":     dict(size=(3.4, 3.0, 4.0)),
+    "poof_cloud":   dict(size=(4.4, 2.0, 4.4)),
+    "smoke_puff":   dict(size=(3.4, 2.4, 2.8)),
+    "grounded_board": dict(size=(9.1, 0.8, 8.2)), "grounded_mom_board": dict(size=(9.1, 0.8, 8.2)),
+    "vote_box":     dict(size=(3.8, 2.6, 3.6)),
+    "white_beard": dict(size=(1.3, 0.8, 1.2)), "pacifier": dict(size=(0.6, 0.3, 0.6)), "chef_hat": dict(size=(1.7, 1.7, 2.0)), "ankle_monitor": dict(size=(1.2, 1.4, 0.6)),
+    "glue_hand_r": dict(size=(1.2, 1.2, 1.6)), "glue_hand_l": dict(size=(1.2, 1.2, 1.6)),
+    # "Don't Say 6-7" (2026-12-27); dot_*, shades and mouth_sandwich are worn
+    "dodgeball":    dict(size=(1.6, 1.6, 1.6), hand=True),
+    "dot_forehead": dict(size=(0.6, 0.1, 0.6)), "dot_nose": dict(size=(0.6, 0.1, 0.6)), "dot_tie": dict(size=(0.6, 0.1, 0.6)),
+    "red_dot":      dict(size=(0.6, 0.1, 0.6)),
+    "floor_dot":    dict(size=(1.5, 1.5, 0.1)),
+    "shades":       dict(size=(1.4, 1.2, 0.5)),
+    "mouth_sandwich": dict(size=(1.0, 1.0, 0.7)),
+    "rule_book":    dict(size=(2.3, 0.4, 2.9), hand=True, grip=(-0.1, -2.2, -1.8), hold_rot=(-90.0, 0.0, 0.0)),
+    "rule_page":    dict(size=(7.0, 0.5, 7.6)),
+    "report_card":  dict(size=(5.4, 0.5, 6.8)),
+    "school_desk":  dict(size=(3.7, 2.9, 3.9)),
+    "pizza_hat":    dict(size=(2.0, 2.6, 1.3)),
+    "podium":       dict(size=(3.4, 2.2, 3.7)),
+    "doorway":      dict(size=(4.6, 0.6, 7.3)),
+    "warm_mug":     dict(size=(2.0, 1.4, 3.6)),
+    "small_cake":   dict(size=(2.5, 2.5, 1.6), hand=True, grip=(0.0, 0.1, -2.6)),
+    # "The Group Project" (2026-12-27)
+    "volcano":      dict(size=(5.4, 3.8, 5.1)), "volcano_hot": dict(size=(5.4, 3.8, 5.1)),
+    "lava_jet":     dict(size=(6.0, 4.0, 7.4)), "lava_blob": dict(size=(1.2, 1.2, 1.2)), "lava_puddle": dict(size=(5.0, 3.6, 0.2)),
+    "lava_ceiling": dict(size=(18.0, 2.0, 12.0)),
+    "hamster":      dict(size=(4.4, 2.8, 5.6)), "hamster_lava": dict(size=(4.4, 2.8, 5.9)),
+    "lava_hat":     dict(size=(1.8, 1.8, 1.2)), "lava_specs": dict(size=(1.2, 0.4, 0.6)), "lava_vest": dict(size=(2.2, 1.2, 2.0)),
+    "paper_shoe_l": dict(size=(1.1, 1.8, 1.0)), "paper_shoe_r": dict(size=(1.1, 1.8, 1.0)),
+    **{"poster_" + n: dict(size=(9.3, 0.5, 9.0)) for n in "dino maybe vince".split()},
+    "font_screen":  dict(size=(7.0, 1.0, 7.6)),
+    "tape_roll":    dict(size=(1.7, 0.5, 1.7), hand=True),
+    "rock":         dict(size=(2.4, 2.0, 3.8)),
+    "paint_brush":  dict(size=(0.5, 0.5, 2.4), hand=True),
+    "mini_tree":    dict(size=(1.2, 1.2, 2.0), hand=True),
+    "vinegar":      dict(size=(1.3, 1.3, 3.0), hand=True, grip=(0.0, 0.7, -2.5)),
+    "pour_stream":  dict(size=(1.0, 1.0, 3.0)),
+    "timer_5":      dict(size=(6.0, 1.5, 4.2)), "timer_1": dict(size=(6.0, 1.5, 4.2)),
+    "school_bell":  dict(size=(3.4, 1.6, 4.0)),
+    "a_plus":       dict(size=(5.0, 0.4, 6.3)),
+    "pluto":        dict(size=(3.7, 3.5, 3.3)),
+    **{"planet_" + n: dict(size=(5.0, 4.0, 4.0)) for n in "red blue ring".split()},
+    "solar_system": dict(size=(13.0, 2.4, 6.0)),
+    "bridge":       dict(size=(32.0, 6.0, 10.2)),
+    "car":          dict(size=(6.0, 3.0, 3.2)),
 }
+# items worn on a body part instead of held: {"who", "do": "wear", "item": "cape", "at", "until"}
+WEAR = {"cape": "Torso", "glasses3d": "Head",
+        "foam": "Head", "cake_hat": "Head", "nightcap": "Head", "party_hat": "Head", "sock_hat": "Head",
+        "blanket": "Torso", "headset": "Head", "pacifier": "Head", "white_beard": "Head", "chef_hat": "Head", "ankle_monitor": "Right Leg",
+        "glue_hand_r": "Right Arm", "glue_hand_l": "Left Arm",
+        "blanket": "Torso", "headset": "Head",
+        "dot_forehead": "Head", "dot_nose": "Head", "dot_tie": "Torso", "shades": "Head", "mouth_sandwich": "Head",
+        "blanket": "Torso", "headset": "Head",
+        "lava_hat": "Head", "lava_specs": "Head", "lava_vest": "Torso", "pluto": "Torso",
+        "paper_shoe_l": "Left Leg", "paper_shoe_r": "Right Leg"}
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 
 # Furniture tops per set: name -> (x0, y0, x1, y1, z). A prop "on" one gets z = top and x/y clamped inside.
@@ -91,6 +231,13 @@ SEATS = {
     "bedroom": {"bed": (-5.9, -3.0, -90.0, 2.5)},
     "map_room": {"chair": (0.0, -6.4, 0.0, 1.6)},
 }
+SEATS["garage"] = {"desk": (0.0, -1.2, 0.0, 1.5)}
+SEATS["bus_inside"] = {"seat%d" % (i + 1): (x, -2.6, 0.0, 1.6) for i, x in enumerate((-9.0, -4.5, 0.0, 4.5))}
+SEATS["bus_inside"]["driver"] = (9.6, -1.4, -50.0, 1.6)
+SEATS["vince_room"] = {"bed": (-6.4, -2.0, -30.0, 2.5)}
+SEATS["classroom"] = {"chair1": (-6.0, -1.5, -40.0, 1.5), "chair2": (6.0, -1.5, 40.0, 1.5)}
+CINEMA_X = tuple(-15.6 + 3.9 * i for i in range(9))      # 9 seats a row, r0 = front row, s4 = the middle
+SEATS["cinema"] = {"r%ds%d" % (r, i): (x, -4.2 * r, 0.0, 1.5 + 1.3 * r) for r in range(4) for i, x in enumerate(CINEMA_X)}
 SWING_SEATS = ((-2.2, 0.0), (2.2, 0.0))       # seat offsets inside a swing_set prop; seat top 1.66
 
 

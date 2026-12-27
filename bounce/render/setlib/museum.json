@@ -1,0 +1,3 @@
+{"use": "the camera roll museum: gallery hall, gold frames, ropes; put a wall_* prop at (0, -8.5)", "look": "hall", "surface": "tile", "ambience": null,
+ "stage": [-16, -6, 16, 9], "regions": [], "lanes": [],
+ "spots": [[-9, -4.2, -10], [9, -4.2, 10], [-13, -3, -20], [13, -3, 20], [-11, 1, -40], [11, 1, 40]]}

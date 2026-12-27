@@ -1,0 +1,53 @@
+{
+  "name": "finn_baby",
+  "role": "finn, baby",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#C68A5E",
+    "torso": "#C68A5E",
+    "left_arm": "#C68A5E",
+    "right_arm": "#C68A5E",
+    "left_leg": "#C68A5E",
+    "right_leg": "#C68A5E"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    139952763739095
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#FFD98A",
+      "neck": "crew",
+      "trim": "#F28C28",
+      "buttons": "#F28C28",
+      "pattern": {
+        "type": "dots",
+        "color": "#FFF4D6",
+        "size": 0.34
+      },
+      "emblem": {
+        "kind": "star",
+        "color": "#F28C28",
+        "at": [
+          0,
+          -0.15
+        ],
+        "size": 0.26
+      }
+    },
+    "bottom": {
+      "color": "#FFFFFF",
+      "length": "shorts",
+      "trim": "#F28C28",
+      "shoes": "#FFD98A",
+      "sole": "#F28C28"
+    }
+  },
+  "recolor": {
+    "139952763739095": {
+      "tint": "#3A2A22"
+    }
+  }
+}

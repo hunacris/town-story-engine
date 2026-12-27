@@ -1,0 +1,14 @@
+{
+ "use": "home kitchen: stove, fridge, sink, back door, family at home",
+ "look": "room",
+ "surface": "tile",
+ "ambience": null,
+ "stage": [
+  -9,
+  -5,
+  9,
+  6
+ ],
+ "lanes": [],
+ "spots": []
+}

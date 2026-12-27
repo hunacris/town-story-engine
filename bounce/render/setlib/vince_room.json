@@ -1,0 +1,14 @@
+{
+ "use": "Vince's bedroom at night, window, bed",
+ "look": "room_night",
+ "surface": "carpet",
+ "ambience": null,
+ "stage": [
+  -7,
+  -6,
+  9,
+  6
+ ],
+ "lanes": [],
+ "spots": []
+}

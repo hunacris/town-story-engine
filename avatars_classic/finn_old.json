@@ -1,0 +1,44 @@
+{
+  "name": "finn_old",
+  "role": "finn, old",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#C68A5E",
+    "torso": "#C68A5E",
+    "left_arm": "#C68A5E",
+    "right_arm": "#C68A5E",
+    "left_leg": "#C68A5E",
+    "right_leg": "#C68A5E"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    139952763739095,
+    82104552249669
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#C9752F",
+      "trim": "#7A4320",
+      "inner": "#F3E7D0",
+      "pocket": "#A85F24",
+      "elbow": "#7A4320",
+      "pattern": {
+        "type": "argyle",
+        "color": "#E2A05F",
+        "size": 0.26
+      }
+    },
+    "bottom": {
+      "color": "#8A7A66",
+      "shoes": "#6B4A34",
+      "sole": "#3E2C20"
+    }
+  },
+  "recolor": {
+    "139952763739095": {
+      "tint": "#E9E6E0"
+    }
+  }
+}

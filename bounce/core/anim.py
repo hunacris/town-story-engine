@@ -133,6 +133,8 @@ class Actor:
         self.face_keys = []     # (t, face name) for expression swaps
         self.events = []        # recorded key moments (see event())
         self.visible = [(0.0, True)]
+        self.scale = 1.0        # whole-body size about the feet (plan.json "scales"); head_scale = extra head size
+        self.head_scale = 1.0
 
     # -------------------------------------------------- authoring
     def value(self, c, t):
@@ -343,7 +345,7 @@ class Actor:
         z = p["root.z"]
         g = max(0.0, min(1.0, p["root.ground"]))
         if g > 0:
-            z = z - g * lowest_point(eul)
+            z = z - g * lowest_point(eul) * self.scale
         return dict(loc=(x, y, z), yaw=math.radians(p["root.yaw"]), eul=eul, pose=p)
 
     def bounds(self, t, hair=0.6):
@@ -351,6 +353,10 @@ class Actor:
         top=z of the head top incl. a hair/hat allowance). For camera framing of sitting/lying/jumping bodies."""
         w = self.world(t)
         pts, head = body_points(w["eul"])
+        k = self.scale
+        if k != 1.0:
+            pts, head = [(a * k, b * k, c_ * k) for a, b, c_ in pts], tuple(v * k for v in head)
+        k *= self.head_scale
         yw = w["yaw"]
         c, s_ = math.cos(yw), math.sin(yw)
         lx, ly, lz = w["loc"]
@@ -359,7 +365,7 @@ class Actor:
         hw = (lx + hx * c - hy * s_, ly + hx * s_ + hy * c, lz + hz)
         mn = tuple(min(q[i] for q in wp) for i in range(3))
         mx = tuple(max(q[i] for q in wp) for i in range(3))
-        return dict(min=mn, max=mx, head=hw, top=max(mx[2], hw[2] + 0.6 + hair))
+        return dict(min=mn, max=mx, head=hw, top=max(mx[2], hw[2] + (0.6 + hair) * k))
 
     def event(self, t, name, **data):
         """Record a key moment of a move (e.g. "land", "impact", "contact", "sit", "stop") so cameras and
@@ -665,6 +671,19 @@ class Scene:
                         else:
                             break
                     fr["actors"][a.name]["girth"] = round(g, 4)
+                for key_ in ("flat", "flatlegs"):                     # paper people (plan_story flatten)
+                    ks = getattr(a, key_ + "_keys", None)
+                    if ks:
+                        g = 0.0
+                        for (t0, val, dur) in sorted(ks):
+                            if t >= t0 + dur:
+                                g = val
+                            elif t > t0:
+                                g = g + (val - g) * (t - t0) / dur
+                                break
+                            else:
+                                break
+                        fr["actors"][a.name][key_] = round(g, 4)
                 if getattr(a, "bug_keys", None):                      # cooties stage 0..3 (plan_story bug/cure)
                     g = 0.0
                     for (t0, val, dur) in sorted(a.bug_keys):
@@ -682,7 +701,9 @@ class Scene:
         return dict(name=self.name, fps=fps, set=self.set, frames=frames, **extra, joint_order=JOINT_ORDER,
                     actors={a.name: a.avatar for a in self.actors},
                     captions=self.captions, effects=self.effects, props=self.props, events=self.events(),
-                    held={a.name: a.held for a in self.actors if getattr(a, "held", None)})
+                    held={a.name: a.held for a in self.actors if getattr(a, "held", None)},
+                    scales={a.name: [a.scale, a.head_scale] for a in self.actors if a.scale != 1.0 or a.head_scale != 1.0},
+                    sinkers=[a.name for a in self.actors if getattr(a, "_sink_on", False)])
 
     def collisions(self, fps=12, shrink=0.35, min_overlap=0.25, skip_extras=True):
         """Body-overlap check: pairs of visible actors whose posed boxes (shrunk by `shrink` studs) overlap by more

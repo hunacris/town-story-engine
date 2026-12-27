@@ -91,7 +91,8 @@
    ],
    "need": [
     "held:mug",
-    "prop:mug"
+    "prop:mug",
+    "prop:warm_mug"
    ]
   },
   {
@@ -203,7 +204,9 @@
     "set:bedroom",
     "set:maze_deadend",
     "set:maze_exit",
-    "prop:door_leaf"
+    "prop:door_leaf",
+    "prop:pull_door",
+    "prop:doorway"
    ]
   },
   {
@@ -248,7 +251,9 @@
    ],
    "need": [
     "bus",
-    "prop:bus"
+    "prop:bus",
+    "prop:love_bus",
+    "set:bus_inside"
    ]
   },
   {
@@ -257,7 +262,8 @@
    ],
    "need": [
     "set:bedroom",
-    "prop:desk"
+    "prop:desk",
+    "prop:school_desk"
    ]
   },
   {
@@ -312,7 +318,8 @@
     "staircase"
    ],
    "need": [
-    "prop:stairs"
+    "prop:stairs",
+    "set:cinema_stage"
    ]
   },
   {
@@ -331,7 +338,8 @@
     "toilet"
    ],
    "need": [
-    "set:bathroom"
+    "set:bathroom",
+    "prop:toilet"
    ]
   },
   {
@@ -389,7 +397,9 @@
     "room"
    ],
    "need": [
-    "set:bedroom"
+    "set:bedroom",
+    "set:vince_room",
+    "set:classroom"
    ]
   },
   {
@@ -423,7 +433,8 @@
    "need": [
     "set:driveway",
     "set:bedroom",
-    "set:dining_room"
+    "set:dining_room",
+    "set:bathroom"
    ]
   },
   {
@@ -454,7 +465,8 @@
     "seated"
    ],
    "need": [
-    "verb:sit"
+    "verb:sit",
+    "set:cinema"
    ]
   },
   {
@@ -637,12 +649,14 @@
    "words": [
     "laugh",
     "laughed",
-    "laughing"
+    "laughing",
+    "laughs"
    ],
    "need": [
     "face:joy",
     "face:grin",
-    "face:happy"
+    "face:happy",
+    "face:joy"
    ]
   },
   {
@@ -787,7 +801,11 @@
    "need": [
     "verb:fly",
     "verb:land",
-    "creature:firefly"
+    "creature:firefly",
+    "creature:pigeon",
+    "prop:sunny picture",
+    "verb:drop",
+    "verb:zmove"
    ]
   },
   {
@@ -890,7 +908,13 @@
    "need": [
     "verb:photo",
     "prop:shelf_photo",
-    "held:camera"
+    "held:camera",
+    "held:phone",
+    "held:ceiling_photo",
+    "prop:ceiling_photo",
+    "prop:last_photo",
+    "prop:picture",
+    "prop:sunny picture"
    ]
   },
   {
@@ -946,7 +970,8 @@
     "set:maze_deadend",
     "set:maze_exit",
     "set:maze_aerial",
-    "prop:maze_slab"
+    "prop:maze_slab",
+    "set:museum_basement"
    ]
   },
   {
@@ -994,6 +1019,492 @@
     "verb:rock_race",
     "verb:run",
     "prop:finish_ribbon"
+   ]
+  },
+  {
+   "words": [
+    "coffin"
+   ],
+   "need": [
+    "prop:coffin"
+   ]
+  },
+  {
+   "words": [
+    "funeral"
+   ],
+   "need": [
+    "set:funeral"
+   ]
+  },
+  {
+   "words": [
+    "ceiling",
+    "ceilings"
+   ],
+   "need": [
+    "prop:ceiling_photo",
+    "held:ceiling_photo",
+    "prop:ceiling_wall",
+    "prop:lava ceiling"
+   ]
+  },
+  {
+   "words": [
+    "thumb",
+    "blurry",
+    "crooked"
+   ],
+   "need": [
+    "prop:last_photo",
+    "prop:ceiling_photo"
+   ]
+  },
+  {
+   "words": [
+    "space"
+   ],
+   "need": [
+    "set:space"
+   ]
+  },
+  {
+   "words": [
+    "movie",
+    "movies"
+   ],
+   "need": [
+    "set:cinema",
+    "set:cinema_stage",
+    "set:cinema_lobby"
+   ]
+  },
+  {
+   "words": [
+    "poster"
+   ],
+   "need": [
+    "prop:poster_dance",
+    "prop:poster",
+    "held:wink_poster",
+    "prop:school poster"
+   ]
+  },
+  {
+   "words": [
+    "stage"
+   ],
+   "need": [
+    "set:cinema_stage"
+   ]
+  },
+  {
+   "words": [
+    "screen"
+   ],
+   "need": [
+    "set:cinema_stage"
+   ]
+  },
+  {
+   "words": [
+    "cape"
+   ],
+   "need": [
+    "held:cape"
+   ]
+  },
+  {
+   "words": [
+    "worm",
+    "wormed"
+   ],
+   "need": [
+    "verb:worm"
+   ]
+  },
+  {
+   "words": [
+    "mop"
+   ],
+   "need": [
+    "prop:mop"
+   ]
+  },
+  {
+   "words": [
+    "usher"
+   ],
+   "need": [
+    "set:cinema",
+    "set:cinema_stage",
+    "set:cinema_lobby"
+   ]
+  },
+  {
+   "words": [
+    "row"
+   ],
+   "need": [
+    "set:cinema"
+   ]
+  },
+  {
+   "words": [
+    "refund"
+   ],
+   "need": [
+    "prop:refund_desk"
+   ]
+  },
+  {
+   "words": [
+    "moon"
+   ],
+   "need": [
+    "set:moon"
+   ]
+  },
+  {
+   "words": [
+    "astronaut"
+   ],
+   "need": [
+    "set:moon"
+   ]
+  },
+  {
+   "words": [
+    "cake"
+   ],
+   "need": [
+    "prop:birthday_cake",
+    "prop:cake_smashed",
+    "held:small_cake",
+    "prop:small_cake"
+   ]
+  },
+  {
+   "words": [
+    "shampoo"
+   ],
+   "need": [
+    "held:foam"
+   ]
+  },
+  {
+   "words": [
+    "duck"
+   ],
+   "need": [
+    "held:rubber_duck"
+   ]
+  },
+  {
+   "words": [
+    "blanket"
+   ],
+   "need": [
+    "held:blanket"
+   ]
+  },
+  {
+   "words": [
+    "shower"
+   ],
+   "need": [
+    "set:bathroom"
+   ]
+  },
+  {
+   "words": [
+    "clapped"
+   ],
+   "need": [
+    "verb:clap"
+   ]
+  },
+  {
+   "words": [
+    "party"
+   ],
+   "need": [
+    "set:party"
+   ]
+  },
+  {
+   "words": [
+    "math"
+   ],
+   "need": [
+    "set:classroom"
+   ]
+  },
+  {
+   "words": [
+    "socks"
+   ],
+   "need": [
+    "held:sock_hat"
+   ]
+  },
+  {
+   "words": [
+    "lasagna"
+   ],
+   "need": [
+    "prop:lasagna"
+   ]
+  },
+  {
+   "words": [
+    "detention"
+   ],
+   "need": [
+    "prop:detention_board"
+   ]
+  },
+  {
+   "words": [
+    "garage"
+   ],
+   "need": [
+    "set:garage"
+   ]
+  },
+  {
+   "words": [
+    "snowman"
+   ],
+   "need": [
+    "prop:snowman"
+   ]
+  },
+  {
+   "words": [
+    "window"
+   ],
+   "need": [
+    "set:vince_room"
+   ]
+  },
+  {
+   "words": [
+    "fractions"
+   ],
+   "need": [
+    "held:fraction_book"
+   ]
+  },
+  {
+   "words": [
+    "christmas"
+   ],
+   "need": [
+    "set:xmas_room"
+   ]
+  },
+  {
+   "words": [
+    "peas"
+   ],
+   "need": [
+    "prop:peas"
+   ]
+  },
+  {
+   "words": [
+    "homeschool"
+   ],
+   "need": [
+    "prop:homeschool_board"
+   ]
+  },
+  {
+   "words": [
+    "froze"
+   ],
+   "need": [
+    "prop:ice"
+   ]
+  },
+  {
+   "words": [
+    "number"
+   ],
+   "need": [
+    "prop:phone screen",
+    "sign"
+   ]
+  },
+  {
+   "words": [
+    "volcano"
+   ],
+   "need": [
+    "prop:volcano"
+   ]
+  },
+  {
+   "words": [
+    "hamster"
+   ],
+   "need": [
+    "prop:hamster"
+   ]
+  },
+  {
+   "words": [
+    "bridge"
+   ],
+   "need": [
+    "prop:bridge"
+   ]
+  },
+  {
+   "words": [
+    "tape"
+   ],
+   "need": [
+    "held:tape_roll"
+   ]
+  },
+  {
+   "words": [
+    "rock"
+   ],
+   "need": [
+    "prop:rock"
+   ]
+  },
+  {
+   "words": [
+    "bottle"
+   ],
+   "need": [
+    "held:vinegar"
+   ]
+  },
+  {
+   "words": [
+    "bell"
+   ],
+   "need": [
+    "prop:bell",
+    "prop:clock"
+   ]
+  },
+  {
+   "words": [
+    "lava"
+   ],
+   "need": [
+    "prop:lava",
+    "held:lava_hat",
+    "prop:lava ceiling",
+    "prop:hamster"
+   ]
+  },
+  {
+   "words": [
+    "percent"
+   ],
+   "need": [
+    "sign"
+   ]
+  },
+  {
+   "words": [
+    "font"
+   ],
+   "need": [
+    "prop:font",
+    "prop:school poster"
+   ]
+  },
+  {
+   "words": [
+    "flat"
+   ],
+   "need": [
+    "verb:flatten"
+   ]
+  },
+  {
+   "words": [
+    "pluto"
+   ],
+   "need": [
+    "held:pluto"
+   ]
+  },
+  {
+   "words": [
+    "dodgeball"
+   ],
+   "need": [
+    "held:dodgeball",
+    "prop:dodgeball"
+   ]
+  },
+  {
+   "words": [
+    "sniper"
+   ],
+   "need": [
+    "set:school_roof"
+   ]
+  },
+  {
+   "words": [
+    "roof"
+   ],
+   "need": [
+    "set:school_roof"
+   ]
+  },
+  {
+   "words": [
+    "dot"
+   ],
+   "need": [
+    "held:dot_forehead",
+    "held:dot_nose",
+    "held:dot_tie",
+    "prop:red_dot",
+    "prop:floor_dot"
+   ]
+  },
+  {
+   "words": [
+    "sandwich"
+   ],
+   "need": [
+    "held:sandwich"
+   ]
+  },
+  {
+   "words": [
+    "book"
+   ],
+   "need": [
+    "held:rule_book"
+   ]
+  },
+  {
+   "words": [
+    "hat"
+   ],
+   "need": [
+    "prop:pizza_hat"
+   ]
+  },
+  {
+   "words": [
+    "desks"
+   ],
+   "need": [
+    "prop:school_desk"
    ]
   }
  ]

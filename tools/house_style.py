@@ -138,6 +138,11 @@ OUTFITS = {
         bottom=dict(color="#7D5A8C", length="longskirt", pattern=pat("dots", "#C9A9D6", size=.24), socks="#EBD9C6",
                     shoes="#5A3A4A", sole="#33202A"),
         hair={101712749746998: ("nana_bea", dict(tint="#C9C4D2")), 82104552249669: ("mr_pickett", None)}),
+    "mrs_crump": dict(                                         # "The Group Project"
+        top=dict(color="#6D3B8E", neck="collar", collar="#FFF2D8", trim="#4A2566", buttons="#F2C94C",
+                 pattern=pat("dots", "#A574C9", size=.24)),
+        bottom=dict(color="#2F5D62", length="longskirt", pattern=pat("pinstripe", "#5C8D92", size=.2), socks="#EBD9C6",
+                    shoes="#2B2B2F", sole="#15151A")),
     # school
     "mr_pickett": dict(
         top=dict(color="#E9F0F7", neck="collar", collar="#FFFFFF", trim="#B9C8D8", tie="#23406B",
@@ -184,6 +189,45 @@ OUTFITS = {
                  pattern=[pat("stripes", "#6A7344", size=.16)], pocket="#A8703F"),
         bottom=dict(color="#6B4D34", patch="#B8894F", shoes="#3E2C20", sole="#241910"),
         hair={74671705389941: ("old_walt", dict(tint="#8C8378")), 17844708555: ("old_walt", dict(tint="#8C8378"))}),
+    "finn_robe": dict(                                         # straight out of the shower ("On My Way")
+        top=dict(color="#7CC6F2", lapel="#FFFFFF", shirt="#F3DFC0", trim="#FFFFFF", belt="#3F8FCB", buckle="#FFFFFF",
+                 pattern=pat("dots", "#A9DCF8", size=.3)),
+        bottom=dict(color="#7CC6F2", length="longskirt", cuff="#FFFFFF", pattern=pat("dots", "#A9DCF8", size=.3),
+                    shoes="#FF8FAB", sole="#FFFFFF")),
+    "mr_pickett_pj": dict(
+        top=dict(color="#A9C4F5", neck="collar", collar="#FFFFFF", trim="#FFFFFF", buttons="#FFFFFF",
+                 pattern=pat("pinstripe", "#FFFFFF", size=.22)),
+        bottom=dict(color="#A9C4F5", pattern=pat("pinstripe", "#FFFFFF", size=.22), shoes="#8D6BF0", sole="#FFFFFF")),
+    # every age at once ("Full Name"): base character first copied by tools/make_ages.py
+    "finn_baby": dict(
+        top=dict(color="#FFD98A", neck="crew", trim="#F28C28", buttons="#F28C28", pattern=pat("dots", "#FFF4D6", size=.34),
+                 emblem=logo("star", "#F28C28", at=(0, -.15), size=.26)),
+        bottom=dict(color="#FFFFFF", length="shorts", trim="#F28C28", shoes="#FFD98A", sole="#F28C28"),
+        hair={139952763739095: ("finn", dict(tint="#3A2A22"))}),
+    "finn_emo": dict(
+        top=dict(color="#15151B", neck="crew", trim="#C4122F", pattern=pat("stripes", "#C4122F", size=.15, on="sleeves"),
+                 emblem=logo("heart", "#C4122F", at=(0, .02), size=.3)),
+        bottom=dict(color="#15151B", stripe="#C4122F", shoes="#15151B", sole="#FFFFFF"),
+        hair={71242032892085: ("vince", dict(tint="#1A1A22"))}),
+    "finn_old": dict(
+        top=dict(color="#C9752F", trim="#7A4320", inner="#F3E7D0", pocket="#A85F24", elbow="#7A4320",
+                 pattern=pat("argyle", "#E2A05F", size=.26)),
+        bottom=dict(color="#8A7A66", shoes="#6B4A34", sole="#3E2C20"),
+        hair={139952763739095: ("finn", dict(tint="#E9E6E0")), 82104552249669: ("mr_pickett", None)}),
+    "elena_baby": dict(
+        top=dict(color="#BFE0FF", neck="crew", trim="#D9607A", pattern=pat("dots", "#FFFFFF", size=.34),
+                 emblem=logo("heart", "#D9607A", at=(0, -.1), size=.26)),
+        bottom=dict(color="#FFFFFF", length="shorts", shoes="#D9607A", sole="#FFFFFF")),
+    "elena_teen": dict(
+        top=dict(color="#FF5FA8", neck="v", trim="#38E0E6", pattern=pat("zigzag", "#FFE14D", at=.05, width=.1),
+                 sleeve_color="#38E0E6"),
+        bottom=dict(color="#7A5BE0", length="skirt", socks="#FFFFFF", sock_top=-.1, sock_band="#FF5FA8", shoes="#38E0E6",
+                    sole="#FFFFFF"),
+        hair={10154313766: ("luna", dict(tint="#3B2723"))}),
+    "elena_old": dict(
+        top=dict(color="#A9C6E8", trim="#4A6C9B", inner="#FFFFFF", pocket="#8FB0D8", pattern=pat("flowers", "#FFFFFF", size=.34)),
+        bottom=dict(color="#4A6C9B", length="longskirt", socks="#F3DFC0", shoes="#D9607A"),
+        hair={112754742554681: ("elena", dict(tint="#E9E6EC")), 82104552249669: ("mr_pickett", None)}),
     # Christmas
     "st_nick": dict(
         top=dict(color="#B9202B", fur="#FFFDF7", neck="fur", belt="#23472F", buttons="#23472F", gloves="#23472F"),

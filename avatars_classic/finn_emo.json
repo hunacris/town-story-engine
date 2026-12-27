@@ -1,0 +1,52 @@
+{
+  "name": "finn_emo",
+  "role": "finn, emo",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#C68A5E",
+    "torso": "#C68A5E",
+    "left_arm": "#C68A5E",
+    "right_arm": "#C68A5E",
+    "left_leg": "#C68A5E",
+    "right_leg": "#C68A5E"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    71242032892085
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#15151B",
+      "neck": "crew",
+      "trim": "#C4122F",
+      "pattern": {
+        "type": "stripes",
+        "color": "#C4122F",
+        "size": 0.15,
+        "on": "sleeves"
+      },
+      "emblem": {
+        "kind": "heart",
+        "color": "#C4122F",
+        "at": [
+          0,
+          0.02
+        ],
+        "size": 0.3
+      }
+    },
+    "bottom": {
+      "color": "#15151B",
+      "stripe": "#C4122F",
+      "shoes": "#15151B",
+      "sole": "#FFFFFF"
+    }
+  },
+  "recolor": {
+    "71242032892085": {
+      "tint": "#1A1A22"
+    }
+  }
+}

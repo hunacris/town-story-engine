@@ -31,6 +31,8 @@ def _evidence(b):
     for d in b.get("do", []):
         v = d.get("do")
         ev.add("verb:" + str(v))
+        if v == "wear":
+            ev.add("held:" + d.get("item", ""))
         if v == "hold":
             ev.add("held:" + d.get("item", "phone"))
             ev.add("held:*")

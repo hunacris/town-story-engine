@@ -1,0 +1,44 @@
+{
+  "name": "elena_old",
+  "role": "elena, old",
+  "height": 1.16,
+  "body_colors": {
+    "head": "#C68A5E",
+    "torso": "#C68A5E",
+    "left_arm": "#C68A5E",
+    "right_arm": "#C68A5E",
+    "left_leg": "#C68A5E",
+    "right_leg": "#C68A5E"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    112754742554681,
+    82104552249669
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#A9C6E8",
+      "trim": "#4A6C9B",
+      "inner": "#FFFFFF",
+      "pocket": "#8FB0D8",
+      "pattern": {
+        "type": "flowers",
+        "color": "#FFFFFF",
+        "size": 0.34
+      }
+    },
+    "bottom": {
+      "color": "#4A6C9B",
+      "length": "longskirt",
+      "socks": "#F3DFC0",
+      "shoes": "#D9607A"
+    }
+  },
+  "recolor": {
+    "112754742554681": {
+      "tint": "#E9E6EC"
+    }
+  }
+}

@@ -80,6 +80,8 @@ LOOKS["room"] = dict(          # bedroom: warm lamp + window daylight
     dof=((16.0, 0.0), (10.0, 3.0), (5.5, 5.5)),
     sun=dict(energy=0.0, elev=40.0, az=-30.0, color="#fff1dc", angle=4.0, shadow=False),
     ambient=dict(color="#f6ecf0", strength=0.6), lights=1.0)
+LOOKS["room_night"] = dict(LOOKS["room"], exposure=0.25, night=True, lights=0.42,      # bedtime: one warm lamp, blue moonlight
+                          ambient=dict(color="#8e94e0", strength=0.92))
 LOOKS["dusk"] = dict(          # sunset: orange-pink sky, low warm sun, long shadows (the maze gates closing)
     exposure=0.05, sat=1.15, contrast=0.06, lift=(0.01, 0.0, 0.0),
     bloom=0.45, bloom_threshold=0.85, bloom_size=0.6,
@@ -91,6 +93,10 @@ LOOKS["dusk"] = dict(          # sunset: orange-pink sky, low warm sun, long sha
     clouds=[(0.5, "#d9879a"), (0.75, "#ffd2a8")])
 LOOKS["aerial"] = dict(LOOKS["day"], haze=None,
                        dof=((18.0, 0.0), (10.0, 0.0), (5.5, 0.0)))     # high aerials: no haze wash, no blur
+LOOKS["space"] = dict(LOOKS["night"], haze=None, exposure=0.1, night=True,
+                      dof=((18.0, 0.0), (10.0, 0.0), (5.5, 0.0)),
+                      sun=dict(energy=3.6, elev=35.0, az=-35.0, color="#fff6e8", angle=2.0),
+                      ambient=dict(color="#8088d8", strength=0.75))      # launched people floating over the Earth
 SET_LOOK = {"baseplate": "day", "baseplate_night": "night", "driveway": "day", "interior": "interior",
             "school_hall": "hall", "school_hall_night": "hall_night", "cafeteria": "hall", "bedroom": "room",
             "park": "day", "school_front": "day"}
@@ -388,7 +394,7 @@ def _noise_mat(name, c1, c2, scale=40.0, rough=0.85, speck=None, speck_scale=260
 TEX = os.path.join(ROOT, "assets", "textures")
 
 
-def tex_mat(name, kind, tile=10.0, tint="#ffffff", tint_mix=0.0, bright=1.0, rough=0.85, normal=0.6):
+def tex_mat(name, kind, tile=10.0, tint="#ffffff", tint_mix=0.0, bright=1.0, rough=0.85, normal=0.6, flat=0.0):
     """Image-textured ground (assets/textures/<kind>_col.jpg + _nrm.jpg, CC0), tiled every `tile` studs in object
     space (planes/batches sit at the origin, so this is world space), optionally tinted toward a Roblox colour."""
     m = bpy.data.materials.new(name)
@@ -421,6 +427,13 @@ def tex_mat(name, kind, tile=10.0, tint="#ffffff", tint_mix=0.0, bright=1.0, rou
         bc.inputs["Bright"].default_value = bright - 1.0
         nt.links.new(out, bc.inputs["Color"])
         out = bc.outputs["Color"]
+    if flat > 0:                                 # part plain tint colour: vivid Roblox ground, texture still shows
+        fm = nt.nodes.new("ShaderNodeMix")
+        fm.data_type = "RGBA"
+        fm.inputs[0].default_value = flat
+        nt.links.new(out, fm.inputs[6])
+        fm.inputs[7].default_value = hexcol(tint)
+        out = fm.outputs[2]
     nt.links.new(out, b.inputs["Base Color"])
     np_ = os.path.join(TEX, kind + "_nrm.jpg")
     if normal and os.path.exists(np_):
@@ -436,7 +449,7 @@ def tex_mat(name, kind, tile=10.0, tint="#ffffff", tint_mix=0.0, bright=1.0, rou
 
 
 def grass_mat(name="grass"):
-    return tex_mat(name, "grass", tile=9.0, tint="#7fd13b", tint_mix=0.5, bright=1.28, rough=0.95, normal=0.8)
+    return tex_mat(name, "grass", tile=9.0, tint="#6cc434", tint_mix=0.8, bright=1.05, rough=0.95, normal=0.8, flat=0.5)
 
 
 def concrete_mat(name="concrete", tint="#c9c5cf"):
@@ -1228,13 +1241,16 @@ def _sign(p, fps):
     rim = box("sign_rim", (0, -0.03, 0), (w + 0.3, 0.2, 1.7 * sz + 0.3), emit_mat("sign_rim", p.get("color", "#facc15"), 1.5),
               bevel=0.4)
     rim.parent = root
-    t = sets_school.text(txt, (0, 0.2, -0.45 * sz), 1.15 * sz, "#ffffff", emit=2.5)
+    t = sets_school.text(txt, (0, 0.2, 0.0), 1.15 * sz, "#ffffff", emit=2.5)
     t.parent = root
     root.location = (x, y, z)
     s0 = p.get("show", 0.0)
-    for (tt, sc) in ((max(0.0, s0 - 0.01), 0.001), (s0, 0.2), (s0 + 0.12, 1.2), (s0 + 0.22, 1.0)):
+    for (tt, sc) in ((max(0.0, s0 - 0.01), 0.001), (s0, 0.2), (s0 + 0.12, 1.2), (s0 + 0.22, 1.0)) if p.get("pop", True) else ((s0, 1.12), (s0 + 0.1, 1.0)):
         root.scale = (sc, sc, sc)
         root.keyframe_insert("scale", frame=int(round(tt * fps)) + 1)
+    for (tt, px, py, pz) in p.get("path", []):           # follows its person
+        root.location = (px, py, pz)
+        root.keyframe_insert("location", frame=int(round(tt * fps)) + 1)
     return root
 
 
