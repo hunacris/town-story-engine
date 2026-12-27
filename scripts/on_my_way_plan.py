@@ -52,13 +52,12 @@ beat("So you'd better be ready.", "cafeteria", {"luna": [0, 0.5, 0], "dash": [-4
       d("luna", "look", "w4+0.2", turn=-30)],
      [sh(0, ["dash", "luna", "jade"], "wide", az=0), sh("w3-0.1", "luna", "close", az=14, punch="w4")], life=[3, 1])
 # ---- the teacher
-beat("My teacher sent it from bed.", "bedroom", {"teacher": [-8.6, -3.6, 0]},
-     [d("teacher", "lie", 0, x=-8.6, y=-3.6, z=2.6, yaw=0, pre=True, face="smug"), d("teacher", "wear", 0, item="nightcap"),
-      phone("teacher"), d("teacher", "pose", 0, pre=True, keep=True, pose={"rarm.swing": 80, "rarm.raise": -10}),
-      d("teacher", "teleport_out", "w5+0.32", z=2.0)],
-     [sh(0, "prop:bed", "wide", "high", -38), sh("w3", {"x": -8.6, "y": -4.6}, "medium", "high", -55)],
-     props=[{"prop": "bed_cover", "name": "bed", "pos": [-8.6, -1.3, 2.95]}],
-     signs=[dict(text="on my way", pos=[-8.0, -4.6, 7.6], show="w2", color=BLUE, size=0.5, sfx="ding")])
+beat("My teacher sent it from bed.", "bedroom", {"teacher": [-8.6, -5.6, 0]},
+     [d("teacher", "sit", 0, on={"x": -8.6, "y": -6.2, "yaw": -10, "h": 2.6}, pre=True), d("teacher", "wear", 0, item="nightcap"),
+      phone("teacher"), d("teacher", "pose", 0, pose=PH, pre=True, keep=True, face="smug"), d("teacher", "teleport_out", "w5+0.32", z=2.0)],
+     [sh(0, "teacher", "wide", "high", -30, amount=0.35), sh("w3", "teacher", "medium", "shoulder", -18)],
+     props=[{"prop": "bed_cover", "name": "bed", "pos": [-8.6, -1.6, 2.75]}],
+     signs=[dict(text="on my way", pos=[-8.4, -6.0, 9.4], show="w2", color=BLUE, size=0.5, sfx="ding")])
 beat("He taught math in a blanket.", "classroom",
      {"teacher": [0, -4.6, 0], "hazel": [-6, -1.5, -40], "oscar": [6, -1.5, 40]},
      [d("teacher", "teleport_in", 0.04), d("teacher", "wear", 0, item="nightcap"), d("teacher", "wear", 0, item="blanket"),
