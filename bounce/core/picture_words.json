@@ -1042,7 +1042,8 @@
    "need": [
     "prop:ceiling_photo",
     "held:ceiling_photo",
-    "prop:ceiling_wall"
+    "prop:ceiling_wall",
+    "prop:lava ceiling"
    ]
   },
   {
@@ -1082,7 +1083,8 @@
    "need": [
     "prop:poster_dance",
     "prop:poster",
-    "held:wink_poster"
+    "held:wink_poster",
+    "prop:school poster"
    ]
   },
   {
@@ -1326,7 +1328,109 @@
     "number"
    ],
    "need": [
-    "prop:phone screen"
+    "prop:phone screen",
+    "sign"
+   ]
+  },
+  {
+   "words": [
+    "volcano"
+   ],
+   "need": [
+    "prop:volcano"
+   ]
+  },
+  {
+   "words": [
+    "hamster"
+   ],
+   "need": [
+    "prop:hamster"
+   ]
+  },
+  {
+   "words": [
+    "bridge"
+   ],
+   "need": [
+    "prop:bridge"
+   ]
+  },
+  {
+   "words": [
+    "tape"
+   ],
+   "need": [
+    "held:tape_roll"
+   ]
+  },
+  {
+   "words": [
+    "rock"
+   ],
+   "need": [
+    "prop:rock"
+   ]
+  },
+  {
+   "words": [
+    "bottle"
+   ],
+   "need": [
+    "held:vinegar"
+   ]
+  },
+  {
+   "words": [
+    "bell"
+   ],
+   "need": [
+    "prop:bell",
+    "prop:clock"
+   ]
+  },
+  {
+   "words": [
+    "lava"
+   ],
+   "need": [
+    "prop:lava",
+    "held:lava_hat",
+    "prop:lava ceiling",
+    "prop:hamster"
+   ]
+  },
+  {
+   "words": [
+    "percent"
+   ],
+   "need": [
+    "sign"
+   ]
+  },
+  {
+   "words": [
+    "font"
+   ],
+   "need": [
+    "prop:font",
+    "prop:school poster"
+   ]
+  },
+  {
+   "words": [
+    "flat"
+   ],
+   "need": [
+    "verb:flatten"
+   ]
+  },
+  {
+   "words": [
+    "pluto"
+   ],
+   "need": [
+    "held:pluto"
    ]
   }
  ]

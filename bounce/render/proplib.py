@@ -1426,6 +1426,357 @@ def blue_phone(k):
     k.cyl(.6, .1, (0, .34, 1.35), "#22c55e", rot=(90, 0, 0), emit=.6)
 
 
+# ------------------------------------------------------------------ "The Group Project" kit (2026-12-27)
+LAVA, LAVA2 = "#ff4a12", "#ffb324"
+
+
+def _volcano(k, hot=False):
+    """The school volcano on a low table (crater at z 5.0)."""
+    k.box((5.4, 3.8, .3), (0, 0, 1.75), "#e0a868")
+    for x in (-2.3, 2.3):
+        for y in (-1.5, 1.5):
+            k.box((.3, .3, 1.6), (x, y, .8), "#a86f3c")
+    k.box((5.0, 3.5, .25), (0, 0, 2.0), "#58b947", rough=.95)
+    k.cyl(1.65, 2.9, (0, 0, 3.5), "#8a5a3c", r2=.62, sides=11, rough=.95, bevel=0)
+    k.torus(.6, .17, (0, 0, 4.93), "#6b4028", seg=14)
+    k.cyl(.55, .1, (0, 0, 4.93), LAVA2 if hot else "#3a1d12", emit=2.0 if hot else 0)
+    r = random.Random(5)
+    for i in range(9):                               # drips down the sides (painted, or real and glowing)
+        a = 2 * math.pi * i / 9 + .3
+        L = r.uniform(.9, 2.3)
+        t = math.degrees(math.atan2(1.03, 2.9))
+        e = k.box((.42, .2, L), (0, 0, 0), LAVA if i % 3 or not hot else LAVA2, emit=1.4 if hot else 0, bevel=.09)
+        rr = .66 + (L / 2) * .355
+        e.location = (rr * math.sin(a), rr * math.cos(a), 4.95 - L / 2)
+        e.rotation_euler = (math.radians(t), 0, -a)
+    for x, y, h in ((-2.0, 1.1, 1.0), (2.05, .9, 1.2), (1.6, -1.2, .9), (-1.75, -1.1, 1.1)):
+        k.cyl(.09, .4, (x, y, 2.3), "#7a4a26", bevel=0)
+        k.cyl(.38, h, (x, y, 2.45 + h / 2), "#2c9147", r2=.02, sides=9, bevel=0)
+    if hot:
+        for i in range(12):
+            k.sphere(r.uniform(.2, .45), (r.uniform(-2.3, 2.3), r.uniform(-1.6, 1.8), 2.1), LAVA, scale=(1.4, 1.2, .35), emit=1.2)
+
+
+def volcano(k):
+    _volcano(k)
+
+
+def volcano_hot(k):
+    _volcano(k, True)
+
+
+def lava_jet(k):
+    """The eruption: grows out of the crater (animate its scale)."""
+    k.cyl(.5, 5.4, (0, 0, 2.7), LAVA2, r2=1.0, sides=14, emit=1.8, bevel=0)
+    k.cyl(.75, 4.6, (0, 0, 2.3), LAVA, r2=1.5, sides=14, emit=1.1, bevel=0)
+    r = random.Random(8)
+    for i in range(34):
+        a, q = r.uniform(0, 6.28), r.uniform(.4, 3.0)
+        k.sphere(r.uniform(.45, 1.05), (q * math.cos(a), q * .7 * math.sin(a), 5.8 - q * .35 + r.uniform(-.5, .8)), LAVA if i % 3 else LAVA2, emit=1.3)
+
+
+def lava_blob(k):
+    k.sphere(.62, (0, 0, 0), LAVA, emit=1.2)
+    k.sphere(.36, (.28, .3, .3), LAVA2, emit=1.4)
+    k.sphere(.34, (-.45, .1, -.3), LAVA, emit=1.2)
+
+
+def lava_puddle(k):
+    r = random.Random(2)
+    for i in range(11):
+        k.sphere(r.uniform(.6, 1.3), (r.uniform(-1.9, 1.9), r.uniform(-1.3, 1.3), .02), LAVA if i % 4 else LAVA2, scale=(1.2, 1, .14), emit=.9)
+
+
+def lava_ceiling(k):
+    """Ceiling tiles with lava dripping off them. Built as a panel facing +y: tip it with a path pitch of -60."""
+    for i in range(6):
+        for j in range(4):
+            k.box((2.9, .3, 2.9), (-7.5 + i * 3, 0, -4.5 + j * 3), "#f4efe4", rough=.9, bevel=.06)
+    for x in (-4.5, 4.5):
+        k.box((2.6, .34, .9), (x, .04, 1.5), "#ffffff", emit=1.6)
+    r = random.Random(6)
+    for i in range(34):
+        a, q = r.uniform(0, 6.28), r.uniform(0, 1) ** .6 * 4.0
+        k.sphere(r.uniform(.5, 1.15), (q * 1.25 * math.cos(a), .2, q * .8 * math.sin(a)), LAVA if i % 4 else LAVA2, scale=(1, .35, 1), emit=1.1)
+    for i in range(15):                              # drips
+        x, z, L = r.uniform(-4.4, 4.4), r.uniform(-2.8, 2.6), r.uniform(.6, 1.9)
+        k.cyl(.2, L, (x, .2 + L / 2, z), LAVA, r2=.1, rot=(-90, 0, 0), sides=10, emit=1.1, bevel=0)
+        k.sphere(.27, (x, .2 + L, z), LAVA2 if i % 3 == 0 else LAVA, emit=1.2)
+
+
+def _hamster(k, lava):
+    """A big hamster in a cage on a stand, not impressed."""
+    k.box((4.4, 2.8, 2.0), (0, 0, 1.0), "#7bdff2", rough=.6, bevel=.1)
+    k.box((4.2, 2.6, .5), (0, 0, 2.2), "#ff70a6", rough=.4, bevel=.12)
+    k.box((3.9, 2.3, .2), (0, 0, 2.5), "#ffe1a8", rough=1)
+    for x in (-1.95, -1.2, 1.2, 1.95):
+        k.cyl(.05, 3.0, (x, 1.15, 3.9), "#f3f6fb", sides=8, bevel=0)
+    for i in range(8):
+        k.cyl(.05, 3.0, (-1.95 + i * .557, -1.15, 3.9), "#f3f6fb", sides=8, bevel=0)
+    k.box((4.2, 2.6, .22), (0, 0, 5.45), "#ff70a6", rough=.4, bevel=.1)
+    k.torus(.85, .09, (1.15, -.5, 3.55), "#3a86ff", rot=(90, 0, 0))
+    b, l = "#e8a75c", "#fff3e0"
+    k.sphere(1.05, (-.2, .1, 3.35), b, scale=(1.08, .9, .95), rough=.95)
+    k.sphere(.72, (-.2, .55, 3.1), l, scale=(1.05, .75, .9), rough=.95)
+    for sx in (-1, 1):
+        x = -.2 + sx * .62
+        k.sphere(.3, (x, 0, 4.25), b, scale=(1, .5, 1), rough=.95)
+        k.sphere(.17, (x, .12, 4.25), "#ff9fb2", scale=(1, .5, 1), rough=.9)
+        k.sphere(.36, (-.2 + sx * .5, .78, 3.3), l, scale=(1, .8, .8), rough=.95)
+        k.sphere(.16, (-.2 + sx * .42, .92, 3.72), "#15161a", rough=.05)
+        k.sphere(.05, (-.2 + sx * .42 + .05, 1.06, 3.79), "#ffffff", emit=1)
+        k.box((.44, .1, .1), (-.2 + sx * .42, 1.0, 3.92), b, rough=.95, bevel=.03)       # half-shut, tired of this
+        k.sphere(.17, (-.2 + sx * .4, .95, 2.75), "#ff9fb2", rough=.9)
+    k.sphere(.1, (-.2, 1.13, 3.45), "#ff6f91", rough=.4)
+    k.box((.22, .06, .22), (-.2, 1.1, 3.17), "#ffffff", bevel=.02)
+    if lava:
+        k.sphere(.72, (-.2, .1, 4.25), LAVA, scale=(1.15, 1.0, .5), emit=1.0)
+        for x, L in ((-.85, .8), (-.2, .3), (.35, .55)):
+            k.cyl(.16, L, (x, .72 if abs(x + .2) < .3 else .5, 4.2 - L / 2), LAVA, r2=.12, sides=10, emit=1.0)
+            k.sphere(.17, (x, .72 if abs(x + .2) < .3 else .5, 4.2 - L), LAVA, emit=1.0)
+        r = random.Random(3)
+        for i in range(13):
+            k.sphere(r.uniform(.35, .6), (r.uniform(-1.9, 1.9), r.uniform(-1, 1.1), 5.62), LAVA if i % 4 else LAVA2, scale=(1.2, 1, .4), emit=1.0)
+        for x, L in ((-2.0, 1.6), (-1.3, .7), (.9, .9), (1.7, 2.1)):
+            k.cyl(.15, L, (x, 1.32, 5.5 - L / 2), LAVA, r2=.11, sides=10, emit=1.0)
+            k.sphere(.18, (x, 1.32, 5.5 - L), LAVA2, emit=1.0)
+
+
+def hamster(k):
+    _hamster(k, False)
+
+
+def hamster_lava(k):
+    _hamster(k, True)
+
+
+def lava_hat(k):
+    """Worn on the head: lava on top, dripping round the face."""
+    k.sphere(.82, (0, -.05, .62), LAVA, scale=(1.08, 1.05, .55), emit=.9)
+    for x, y, L in ((-.62, .38, .75), (.62, .38, .55), (-.75, -.2, 1.0), (.75, -.2, .9), (.12, .62, .16)):
+        k.cyl(.16, L, (x, y, .5 - L / 2), LAVA, r2=.11, sides=10, emit=.9)
+        k.sphere(.16, (x, y, .5 - L), LAVA2 if L > .7 else LAVA, emit=.9)
+
+
+def lava_specs(k):
+    """Worn on the head: two splats right on the glasses."""
+    for x in (-.28, .28):
+        k.sphere(.27, (x, .66, .08), LAVA, scale=(1.05, .35, .95), emit=.9)
+        k.cyl(.08, .36, (x + .06, .7, -.2), LAVA, r2=.05, sides=8, emit=.9)
+
+
+def lava_vest(k):
+    """Worn on the torso: splats over the shoulders and the front."""
+    r = random.Random(9)
+    for x in (-.8, 0, .8):
+        k.sphere(.5, (x, .1, .95), LAVA, scale=(1.1, 1.15, .4), emit=.9)
+    for i in range(11):
+        k.sphere(r.uniform(.14, .34), (r.uniform(-.85, .85), .52, r.uniform(-.8, .8)), LAVA if i % 4 else LAVA2, scale=(1, .3, 1), emit=.9)
+    for x, L in ((-.6, 1.0), (.15, .6), (.65, 1.3)):
+        k.cyl(.13, L, (x, .54, .9 - L / 2), LAVA, r2=.09, sides=10, emit=.9)
+
+
+def _paper_shoe(k):
+    """Worn on a leg: a shoe folded out of lined paper."""
+    w = "#fffdf4"
+    k.box((.93, 1.4, .5), (0, .2, -.78), w, rough=1, bevel=.02)
+    k.box((.95, 1.06, .75), (0, 0, -.5), w, rough=1, bevel=.02)
+    k.box((.9, .75, .06), (0, .62, -.4), "#f1ead6", rot=(-32, 0, 0), rough=1, bevel=0)
+    for z in (-.92, -.7):
+        k.box((.95, 1.42, .04), (0, .2, z), "#6fa8ff", rough=1, bevel=0)
+    k.box((.97, 1.08, .04), (0, 0, -.32), "#6fa8ff", rough=1, bevel=0)
+    for z in (-.42, -.56):
+        k.box((.5, .05, .06), (0, .56, z), "#ff5c7a", rot=(0, 18, 0), bevel=0)
+
+
+def paper_shoe_l(k):
+    _paper_shoe(k)
+
+
+def paper_shoe_r(k):
+    _paper_shoe(k)
+
+
+def _poster(img):
+    def fn(k):
+        """A big project poster on an easel (board z 1.0-8.9), front at y .2."""
+        for x in (-3.4, 3.4):
+            k.box((.28, .28, 9.2), (x, -.45, 4.5), "#8a5a33", rot=(4, 0, 0))
+        k.box((9.3, .25, 8.2), (0, 0, 4.95), "#c58b4e", bevel=.05)
+        k.pic(9.0, 7.875, (0, .14, 4.95), img, glow=.92)
+        for x in (-4.3, 4.3):
+            for z in (1.2, 8.7):
+                k.sphere(.16, (x, .2, z), "#e01b24", rough=.2)
+    return fn
+
+
+poster_dino, poster_maybe, poster_vince = _poster("gp_dino.png"), _poster("gp_maybe.png"), _poster("gp_vince.png")
+
+
+def font_screen(k):
+    """A big computer screen with Finn's font on it, on a stand."""
+    k.box((7.0, .4, 5.2), (0, 0, 5.0), "#23263a", rough=.3, bevel=.15)
+    k.pic(6.6, 4.73, (0, .22, 5.0), "gp_font.png", glow=.95)
+    k.box((.8, .3, 1.6), (0, -.1, 1.7), "#55627a")
+    k.box((2.8, 1.8, 1.0), (0, 0, .5), "#e0a868")
+
+
+def tape_roll(k):
+    k.torus(.62, .2, (0, 0, .85), "#ffd23f", rot=(90, 0, 0), ring=6, rough=.3)
+    k.torus(.45, .07, (0, 0, .85), "#a86f3c", rot=(90, 0, 0))
+    k.box((.1, .36, 1.3), (.72, 0, .2), "#ffe27a", rough=.2, bevel=0)
+
+
+def rock(k):
+    """A plain rock on a stool, one lonely stripe of paint."""
+    k.cyl(1.0, .25, (0, 0, 2.2), "#e0a868")
+    for a in (0, 2.1, 4.2):
+        k.cyl(.1, 2.1, (.65 * math.cos(a), .65 * math.sin(a), 1.05), "#a86f3c", bevel=0)
+    k.sphere(.95, (0, 0, 2.95), "#8d96a5", scale=(1.15, .95, .78), rough=1)
+    k.sphere(.5, (.55, -.1, 3.3), "#7c8594", rough=1)
+    k.sphere(.42, (-.2, .62, 3.1), "#ff4d6d", scale=(1.2, .75, .7), rough=.3)
+
+
+def paint_brush(k):
+    k.cyl(.1, 1.7, (0, 0, .85), "#e0a868", bevel=0)
+    k.cyl(.14, .35, (0, 0, 1.8), "#cfd6e2", bevel=0)
+    k.sphere(.24, (0, 0, 2.15), "#ff4d6d", scale=(.9, .9, 1.4), rough=.3)
+
+
+def mini_tree(k):
+    k.cyl(.12, .5, (0, 0, .25), "#7a4a26", bevel=0)
+    for z, r_ in ((.75, .62), (1.2, .5), (1.6, .36)):
+        k.cyl(r_, .75, (0, 0, z), "#2c9147", r2=.05, sides=10, bevel=0)
+
+
+def vinegar(k):
+    """A giant bottle of vinegar, held upside down to pour (cap end down)."""
+    k.cyl(.62, 1.9, (0, 0, 1.9), "#d9f7ff", rough=.1)
+    k.cyl(.62, .8, (0, 0, .62), "#d9f7ff", r2=.62, rough=.1)
+    k.cyl(.24, .55, (0, 0, -.02), "#d9f7ff", r2=.55, rough=.1, bevel=0)
+    k.box((1.0, 1.3, .9), (0, 0, 1.75), "#ff70a6", bevel=.05)
+    import sets_school
+    for y, rz in ((.68, 180), (-.68, 0)):
+        o = sets_school.text("FIZZ", (0, y, 1.75), .44, "#ffffff", rot=(math.radians(90), 0, math.radians(rz)), extrude=.02, emit=.6)
+        o.parent = k.root
+
+
+def pour_stream(k):
+    k.cyl(.17, 3.0, (0, 0, 1.5), "#bfefff", r2=.24, sides=12, rough=.1, emit=.6, bevel=0)
+    for i in range(7):
+        a = i * .9
+        k.sphere(.22, (.5 * math.cos(a), .5 * math.sin(a), .1 + .1 * (i % 3)), "#ffffff", emit=.6)
+
+
+def _timer(label, color):
+    def fn(k):
+        """A chunky countdown clock (digits face +y)."""
+        k.box((6.0, 1.5, 3.2), (0, 0, 1.7), "#23263a", rough=.4, bevel=.25)
+        k.box((5.4, .1, 2.5), (0, .76, 1.7), "#0a0c16", rough=.2, bevel=.05)
+        _txt(k, label, (0, .86, 1.7), 2.2, color, emit=3.0)
+        for x in (-1.5, 1.5):
+            k.sphere(.75, (x, 0, 3.55), "#ffb02e", scale=(1, 1, .7), rough=.25)
+        k.box((.25, .25, .9), (0, 0, 3.7), "#cfd6e2")
+    return fn
+
+
+timer_5, timer_1 = _timer("5:00", "#ffb43a"), _timer("1:00", "#ff4040")
+
+
+def school_bell(k):
+    """The big red wall bell."""
+    k.box((3.4, .4, 3.4), (0, -.3, 2.2), "#f4efe4", bevel=.1)
+    k.sphere(1.6, (0, .1, 2.2), "#e01b24", scale=(1, .55, 1), rough=.15)
+    k.torus(1.55, .14, (0, -.05, 2.2), "#a80f18", rot=(90, 0, 0))
+    k.sphere(.28, (0, 1.0, 2.2), "#ffd23f", rough=.15)
+    k.box((.22, .22, 1.3), (1.35, .3, .7), "#3a3f4d", rot=(0, 28, 0))
+    k.sphere(.3, (1.0, .4, 1.25), "#ffd23f", rough=.15)
+
+
+def a_plus(k):
+    """A giant A+ paper."""
+    k.box((5.0, .2, 6.2), (0, 0, 3.1), "#ffffff", bevel=.06)
+    for i in range(6):
+        k.box((4.3, .05, .06), (0, .11, .8 + i * .8), "#9cc2ff", bevel=0)
+    k.torus(1.95, .13, (0, .16, 3.4), "#e01b24", rot=(90, 0, 0))
+    _txt(k, "A+", (0, .2, 3.4), 2.5, "#e01b24", tilt=-8)
+    k.cyl(.75, .15, (1.75, .2, 5.5), "#ffd23f", rot=(90, 0, 0), sides=5, emit=.4)
+
+
+def pluto(k):
+    """Worn on the torso: you are the planet now. Head, hands and feet stick out."""
+    k.sphere(1.85, (0, 0, -.35), "#d9c2a0", scale=(1.0, .95, .88), rough=.95, emit=.12)
+    r = random.Random(4)
+    for i in range(12):
+        a, z = r.uniform(-1.4, 1.4), r.uniform(-1.2, .5)
+        q = 1.85 * math.sqrt(max(.05, 1 - (z / 1.7) ** 2))
+        k.sphere(r.uniform(.16, .34), (q * math.sin(a), q * .95 * math.cos(a), -.35 + z), "#b3936b", scale=(1, .35, 1), rough=1)
+    _txt(k, "PLUTO", (0, 1.8, -.3), .62, "#ffffff", emit=1.0)
+
+
+def _planet(c, c2, ring=False):
+    def fn(k):
+        k.sphere(2.0, (0, 0, 2.0), c, rough=.8, emit=.2)
+        for z, r_ in ((1.2, 1.85), (2.1, 2.02), (2.9, 1.8)):
+            k.cyl(r_, .28, (0, 0, z), c2, rough=.8, emit=.2, sides=36, bevel=.05)
+        if ring:
+            k.torus(3.0, .3, (0, 0, 2.0), "#ffe5a3", rot=(68, 0, 0), ring=4, seg=40, emit=.3)
+    return fn
+
+
+planet_red, planet_blue, planet_ring = _planet("#ff7043", "#ffab73"), _planet("#3a86ff", "#8ecaff"), _planet("#f4b860", "#d98e32", True)
+
+
+def solar_system(k):
+    """A classroom solar system: planets on sticks, one empty stick at the end."""
+    k.box((13.0, 2.4, .5), (0, 0, .25), "#23263a", bevel=.1)
+    k.sphere(1.6, (5.2, 0, 4.0), "#ffc21a", emit=1.0)
+    k.cyl(.12, 3.0, (5.2, 0, 1.6), "#cfd6e2", bevel=0)
+    for x, r_, z, c in ((2.7, .5, 3.6, "#b8a99a"), (1.2, .7, 4.5, "#3a86ff"), (-.5, .6, 3.5, "#ff5a3c"), (-2.5, 1.05, 4.6, "#f4b860")):
+        k.sphere(r_, (x, 0, z), c, emit=.15)
+        k.cyl(.09, z - .4, (x, 0, z / 2), "#cfd6e2", bevel=0)
+    k.torus(1.6, .14, (-2.5, 0, 4.6), "#ffe5a3", rot=(70, 0, 0), ring=5)
+    k.cyl(.09, 3.0, (-5.2, 0, 1.7), "#cfd6e2", bevel=0)
+    k.box((1.9, .12, .9), (-5.2, .1, 3.5), "#ffffff", bevel=.03)
+    _txt(k, "PLUTO?", (-5.2, .2, 3.5), .42, "#e01b24")
+
+
+def bridge(k):
+    """A new road bridge along x with a man-sized gap in the middle (gap x -3..3, road top z 2.6)."""
+    k.box((46.0, 9.0, .1), (0, 0, .06), "#39a9f0", rough=.15, emit=.15, bevel=0)
+    for i in range(16):
+        k.box((1.6, .16, .04), (-20 + (i * 7.3) % 40, -3.4 + (i * 2.7) % 7, .13), "#c9efff", emit=.5, bevel=0)
+    for s in (-1, 1):
+        k.box((13.0, 4.6, .6), (s * 9.5, 0, 2.3), "#6b7280", rough=.9)
+        k.box((13.0, .25, .5), (s * 9.5, 2.3, 2.45), "#ffffff")
+        for i in range(5):
+            k.box((1.3, .22, .05), (s * (4.6 + i * 2.6), 0, 2.62), "#ffd23f", bevel=0)
+        for x in (4.0, 14.5):
+            k.box((1.1, 4.0, 2.2), (s * x, 0, 1.1), "#c0c7d3")
+        for i in range(6):
+            k.box((.3, .3, 1.6), (s * (3.4 + i * 2.4), -2.2, 3.4), "#e0242c")
+        k.box((13.0, .3, .3), (s * 9.5, -2.2, 4.2), "#e0242c")
+    for x in (-9.0, 9.0):
+        k.box((.4, .4, 9.0), (x, -2.7, 5.0), "#e0242c")
+    k.box((19.0, .4, 2.2), (0, -2.7, 9.0), "#1f6b4a", bevel=.1)
+    _txt(k, "NEW BRIDGE", (0, -2.45, 9.0), 1.6, "#ffffff", emit=.8)
+
+
+def car(k):
+    """A chunky red car, front toward +x."""
+    c = "#ff3b5c"
+    k.box((6.0, 3.0, 1.3), (0, 0, 1.25), c, rough=.2, bevel=.25)
+    k.box((3.3, 2.7, 1.3), (-.4, 0, 2.45), c, rough=.2, bevel=.25)
+    k.box((2.8, 2.76, .85), (-.4, 0, 2.5), "#bfe9ff", rough=.1, emit=.3, bevel=.05)
+    k.box((.3, 2.8, 1.0), (-.4, 0, 2.5), c, bevel=.03)
+    for x in (-1.9, 1.9):
+        for y in (-1.4, 1.4):
+            k.cyl(.72, .55, (x, y, .72), "#1b1b1f", rot=(90, 0, 0))
+            k.cyl(.34, .6, (x, y, .72), "#e6ebf5", rot=(90, 0, 0))
+    for y in (-1.0, 1.0):
+        k.box((.15, .5, .4), (3.0, y, 1.45), "#fff3b0", emit=1.5)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
@@ -1439,7 +1790,10 @@ BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name 
     "refund_desk cape glasses3d "
     "beam toilet toilet_paper rubber_duck birthday_cake cake_smashed cake_chunk foam_blob shower_water bed_cover "
     "foam cake_hat nightcap blanket party_hat sock_hat "
-    "heart certificate lasagna grade_flag ice_block suitcase moving_box detention_board homeschool_board fraction_book clock_1150 clock_1159 snowman headset teddy pea_plate love_bus side_bus sleepy_bus wall_rubble blue_phone").split()}
+    "heart certificate lasagna grade_flag ice_block suitcase moving_box detention_board homeschool_board fraction_book clock_1150 clock_1159 snowman headset teddy pea_plate love_bus side_bus sleepy_bus wall_rubble blue_phone "
+    "volcano volcano_hot lava_jet lava_blob lava_puddle lava_ceiling hamster hamster_lava lava_hat lava_specs lava_vest paper_shoe_l paper_shoe_r "
+    "poster_dino poster_maybe poster_vince font_screen tape_roll rock paint_brush mini_tree vinegar pour_stream timer_5 timer_1 school_bell a_plus "
+    "pluto planet_red planet_blue planet_ring solar_system bridge car").split()}
 
 
 def build(name, parent=None):

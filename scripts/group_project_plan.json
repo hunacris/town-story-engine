@@ -1,0 +1,6513 @@
+{
+ "title": "The Group Project",
+ "cast": {
+  "me": "finn",
+  "maya": "sunny",
+  "vince": "vince",
+  "crump": "mrs_crump",
+  "kid": "blaze",
+  "hz": "hazel",
+  "os": "oscar",
+  "lu": "luna",
+  "co": "cody",
+  "da": "dash",
+  "cz": "toby",
+  "mayor": "mayor_plum",
+  "wk": "hank_rain",
+  "ro": "rocco"
+ },
+ "beats": [
+  {
+   "text": "In this town, if you skip the group work,",
+   "set": "classroom",
+   "place": {
+    "kid": [
+     0,
+     3.4,
+     0
+    ],
+    "hz": [
+     -5.4,
+     1.0,
+     -30
+    ],
+    "os": [
+     5.4,
+     1.0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "backwards",
+     "at": 0,
+     "dist": 7.75,
+     "dur": 1.3
+    },
+    {
+     "who": "kid",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       88,
+       88
+      ],
+      "arms.raise": [
+       14,
+       14
+      ],
+      "torso.pitch": 14,
+      "head.nod": -8
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "kid",
+     "do": "flatten",
+     "at": 1.27,
+     "z": 1.45,
+     "zdur": 0.16
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "at": 1.28,
+     "pose": {
+      "arms.swing": [
+       150,
+       150
+      ],
+      "arms.raise": [
+       -40,
+       -40
+      ],
+      "legs.raise": 8,
+      "head.tilt": 8
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "hz",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "os",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "hz",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "shock"
+    },
+    {
+     "who": "os",
+     "do": "pose",
+     "at": 0.2,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kid",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "follow": true
+    },
+    {
+     "at": 1.0,
+     "on": "prop:school poster",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 1.3,
+     "amount": 0.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "0%",
+     "show": 0,
+     "over": "kid",
+     "z": 6.7,
+     "size": 0.8,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "follow": true,
+     "hide": 1.27
+    }
+   ],
+   "props": [
+    {
+     "prop": "poster_dino",
+     "name": "school poster",
+     "pos": [
+      0,
+      -4.8,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     1.0
+    ],
+    [
+     "thud",
+     1.28,
+     1.0
+    ],
+    [
+     "plate",
+     1.3,
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "you become the project.",
+   "set": "classroom",
+   "place": {
+    "kid": [
+     0,
+     -4.35,
+     0
+    ],
+    "hz": [
+     -5.8,
+     0.9,
+     -35
+    ],
+    "os": [
+     5.8,
+     0.9,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "flatten",
+     "at": 0,
+     "pre": true,
+     "z": 1.45,
+     "zdur": 0.01
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       150,
+       150
+      ],
+      "arms.raise": [
+       -40,
+       -40
+      ],
+      "legs.raise": 8,
+      "head.tilt": 8
+     },
+     "keep": true,
+     "face": "terror",
+     "pre": true
+    },
+    {
+     "who": "kid",
+     "do": "face",
+     "at": "w3",
+     "face": "sob"
+    },
+    {
+     "who": "hz",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "os",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "os",
+     "do": "look",
+     "at": 0.1,
+     "turn": -20
+    },
+    {
+     "who": "hz",
+     "do": "look",
+     "at": 0.1,
+     "turn": 20
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kid",
+     "size": "close",
+     "height": "chest",
+     "az": 14,
+     "world_az": true,
+     "amount": 0.5
+    },
+    {
+     "at": "w3-0.05",
+     "on": "prop:school poster",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3+0.1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "poster_dino",
+     "name": "school poster",
+     "pos": [
+      0,
+      -4.8,
+      0
+     ],
+     "yaw": 0
+    }
+   ]
+  },
+  {
+   "text": "Forever.",
+   "set": "school_hall_night",
+   "place": {
+    "kid": [
+     0,
+     -4.35,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "flatten",
+     "at": 0,
+     "pre": true,
+     "z": 1.45,
+     "zdur": 0.01
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       150,
+       150
+      ],
+      "arms.raise": [
+       -40,
+       -40
+      ],
+      "legs.raise": 8,
+      "head.tilt": 8
+     },
+     "keep": true,
+     "face": "sob",
+     "pre": true
+    },
+    {
+     "who": "kid",
+     "do": "face",
+     "at": 0.5,
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:school poster",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.06
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "poster_dino",
+     "name": "school poster",
+     "pos": [
+      0,
+      -4.8,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "50 YEARS LATER",
+     "show": 0.02,
+     "color": "#facc15",
+     "sfx": "ding",
+     "size": 0.55,
+     "pos": [
+      0,
+      -3.9,
+      9.6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.02,
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "Everyone can see how much you did.",
+   "set": "school_hall",
+   "place": {
+    "os": [
+     3.8,
+     0.4,
+     15
+    ],
+    "lu": [
+     0,
+     1.0,
+     0
+    ],
+    "co": [
+     -3.8,
+     0.4,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "lu",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "lu",
+     "do": "nod",
+     "at": 0.1
+    },
+    {
+     "who": "os",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "os",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hips",
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "co",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "co",
+     "do": "pose",
+     "at": "w4",
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "blushing"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "os",
+      "lu",
+      "co"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4-0.05",
+     "on": "co",
+     "size": "medium",
+     "height": "chest",
+     "az": -8,
+     "world_az": true,
+     "punch": "w6"
+    }
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "signs": [
+    {
+     "text": "80%",
+     "show": 0.02,
+     "over": "os",
+     "z": 6.9,
+     "size": 0.8,
+     "color": "#22c55e",
+     "sfx": "ui_pop",
+     "follow": true
+    },
+    {
+     "text": "45%",
+     "show": 0.15,
+     "over": "lu",
+     "z": 6.9,
+     "size": 0.8,
+     "color": "#f97316",
+     "sfx": "ui_pop",
+     "follow": true
+    },
+    {
+     "text": "3%",
+     "show": 0.3,
+     "over": "co",
+     "z": 6.9,
+     "size": 0.8,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "It floats right over your head.",
+   "set": "school_hall",
+   "place": {
+    "da": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "da",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "da",
+     "do": "look",
+     "at": 0.1,
+     "nod": -14
+    },
+    {
+     "who": "da",
+     "do": "jump",
+     "at": "w3",
+     "height": 2.2
+    },
+    {
+     "who": "da",
+     "do": "jump",
+     "at": "w5",
+     "height": 2.2
+    },
+    {
+     "who": "da",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "arms.swing": [
+       172,
+       172
+      ],
+      "arms.raise": [
+       -12,
+       -12
+      ]
+     },
+     "keep": true,
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "da",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    },
+    {
+     "at": "w4-0.05",
+     "on": "da",
+     "size": "medium",
+     "height": "ground",
+     "az": -14,
+     "world_az": true
+    }
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "signs": [
+    {
+     "text": "6%",
+     "show": 0,
+     "over": "da",
+     "z": 7.9,
+     "size": 0.8,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "My cousin did zero percent of the solar system.",
+   "set": "classroom",
+   "place": {
+    "cz": [
+     -3.0,
+     1.8,
+     -10
+    ],
+    "hz": [
+     3.4,
+     1.0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "cz",
+     "do": "sit",
+     "at": 0,
+     "on": "floor",
+     "pre": true
+    },
+    {
+     "who": "cz",
+     "do": "hold",
+     "at": 0,
+     "item": "controller",
+     "face": "joy",
+     "pre": true
+    },
+    {
+     "who": "hz",
+     "do": "loop",
+     "at": 0,
+     "kind": "scrub"
+    },
+    {
+     "who": "hz",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "cz",
+     "do": "nod",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "cz",
+      "hz"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3-0.05",
+     "on": "cz",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true,
+     "punch": "w4"
+    },
+    {
+     "at": "w6-0.05",
+     "on": [
+      "prop:solar system",
+      "hz"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 8,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "solar_system",
+     "name": "solar system",
+     "pos": [
+      0,
+      -4.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "0%",
+     "show": 0.05,
+     "over": "cz",
+     "z": 5.0,
+     "size": 0.8,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "follow": true
+    },
+    {
+     "text": "100%",
+     "show": 0.1,
+     "over": "hz",
+     "z": 6.9,
+     "size": 0.8,
+     "color": "#22c55e",
+     "sfx": "ui_pop",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Now he's Pluto.",
+   "set": "space",
+   "place": {
+    "cz": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "cz",
+     "do": "wear",
+     "at": 0,
+     "item": "pluto"
+    },
+    {
+     "who": "cz",
+     "do": "float",
+     "at": 0,
+     "amp": 0.7
+    },
+    {
+     "who": "cz",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "cz",
+     "do": "face",
+     "at": "w2+0.3",
+     "face": "sob"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "cz",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "planet_ring",
+     "name": "planet a",
+     "pos": [
+      8.6,
+      -11,
+      2.5
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "planet_red",
+     "name": "planet b",
+     "pos": [
+      -7.4,
+      -9,
+      5.2
+     ],
+     "yaw": 0,
+     "scale": 0.8
+    },
+    {
+     "prop": "planet_blue",
+     "name": "planet c",
+     "pos": [
+      -8.4,
+      -10,
+      -4.6
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0,
+     0.8
+    ],
+    [
+     "sparkle",
+     0.05,
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "The mayor did nothing on the new bridge.",
+   "set": "park",
+   "place": {
+    "mayor": [
+     -2.6,
+     3.4,
+     -5
+    ],
+    "wk": [
+     5.6,
+     -5.2,
+     20,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "hold",
+     "at": 0,
+     "item": "soda",
+     "face": "smug",
+     "pre": true
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "mayor",
+     "do": "nod",
+     "at": "w3"
+    },
+    {
+     "who": "wk",
+     "do": "flatten",
+     "at": 0,
+     "pre": true,
+     "to": 0,
+     "z": 2.6,
+     "zdur": 0.01
+    },
+    {
+     "who": "wk",
+     "do": "loop",
+     "at": 0,
+     "kind": "scrub"
+    },
+    {
+     "who": "wk",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mayor",
+      "wk"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.15
+    },
+    {
+     "at": "w3-0.05",
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true,
+     "punch": "w3+0.1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "bridge",
+     "name": "bridge",
+     "pos": [
+      0,
+      -5.6,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "0%",
+     "show": 0.1,
+     "over": "mayor",
+     "z": 8.2,
+     "size": 0.8,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "follow": true
+    },
+    {
+     "text": "100%",
+     "show": 0.2,
+     "over": "wk",
+     "z": 9.2,
+     "size": 0.8,
+     "color": "#22c55e",
+     "sfx": "ui_pop",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Now we drive over him.",
+   "set": "park",
+   "place": {
+    "mayor": [
+     0.6,
+     -4.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "lie",
+     "at": 0,
+     "pre": true,
+     "x": 0.6,
+     "y": -4.6,
+     "z": 2.35,
+     "yaw": 90,
+     "face": "shock"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w2",
+     "face": "pain"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": "w4",
+     "face": "dizzy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:gap",
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2,
+     "kick": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "gap",
+     "pos": [
+      0,
+      -4.6,
+      1.4
+     ],
+     "size": [
+      11,
+      4,
+      4.6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "bridge",
+     "name": "bridge",
+     "pos": [
+      0,
+      -5.6,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "car",
+     "name": "car",
+     "pos": [
+      17,
+      -5.6,
+      2.6
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       17,
+       -5.6,
+       180,
+       2.6,
+       0
+      ],
+      [
+       "w1",
+       8,
+       -5.6,
+       180,
+       2.6,
+       0
+      ],
+      [
+       "w2",
+       3.2,
+       -5.6,
+       180,
+       3.0,
+       0
+      ],
+      [
+       "w3",
+       -1.2,
+       -5.6,
+       180,
+       3.45,
+       0
+      ],
+      [
+       "w4",
+       -7,
+       -5.6,
+       180,
+       2.6,
+       0
+      ],
+      [
+       "w4+0.36",
+       -14,
+       -5.6,
+       180,
+       2.6,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "bus_pass",
+     0,
+     0.35
+    ],
+    [
+     "hit_soft",
+     "w2+0.1",
+     1.0
+    ],
+    [
+     "hit_soft",
+     "w3+0.1",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "But if you say somebody else did it,",
+   "set": "school_hall",
+   "place": {
+    "ro": [
+     2.8,
+     0.8,
+     15
+    ],
+    "lu": [
+     -2.8,
+     0.8,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "ro",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "ro",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      -2.8,
+      1.6
+     ],
+     "face": "talk"
+    },
+    {
+     "who": "lu",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "lu",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    },
+    {
+     "who": "lu",
+     "do": "look",
+     "at": "w3",
+     "turn": 35
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ro",
+     "size": "medium",
+     "height": "chest",
+     "az": 6,
+     "world_az": true
+    },
+    {
+     "at": "w3-0.05",
+     "on": [
+      "ro",
+      "lu"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    2,
+    2
+   ],
+   "signs": [
+    {
+     "text": "90%",
+     "show": 0,
+     "over": "ro",
+     "z": 6.9,
+     "size": 0.8,
+     "color": "#22c55e",
+     "sfx": "ui_pop",
+     "follow": true
+    },
+    {
+     "text": "0%",
+     "show": 0,
+     "over": "lu",
+     "z": 6.9,
+     "size": 0.8,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "follow": true
+    },
+    {
+     "text": "RULE 2",
+     "show": 0.03,
+     "color": "#facc15",
+     "sfx": "ding",
+     "hide": "w3-0.05",
+     "size": 0.6,
+     "pos": [
+      2.8,
+      0.2,
+      9.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "they get your number.",
+   "set": "school_hall",
+   "place": {
+    "ro": [
+     2.8,
+     0.8,
+     5
+    ],
+    "lu": [
+     -2.8,
+     0.8,
+     -5
+    ]
+   },
+   "do": [
+    {
+     "who": "ro",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "ro",
+     "do": "face",
+     "at": "w3",
+     "face": "scream"
+    },
+    {
+     "who": "ro",
+     "do": "pose",
+     "at": "w3",
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "lu",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "lu",
+     "do": "face",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "lu",
+     "do": "pose",
+     "at": "w3+0.05",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "lu",
+     "do": "hop",
+     "at": "w3+0.1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ro",
+      "lu"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    2,
+    2
+   ],
+   "signs": [
+    {
+     "text": "90%",
+     "show": 0,
+     "over": "ro",
+     "z": 6.9,
+     "size": 0.8,
+     "color": "#22c55e",
+     "sfx": "ui_pop",
+     "follow": true,
+     "hide": "w2"
+    },
+    {
+     "text": "0%",
+     "show": 0,
+     "over": "lu",
+     "z": 6.9,
+     "size": 0.8,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "follow": true,
+     "hide": "w2"
+    },
+    {
+     "text": "0%",
+     "show": "w2",
+     "over": "ro",
+     "z": 6.9,
+     "size": 0.8,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "follow": true
+    },
+    {
+     "text": "90%",
+     "show": "w2",
+     "over": "lu",
+     "z": 6.9,
+     "size": 0.8,
+     "color": "#22c55e",
+     "sfx": "ui_pop",
+     "follow": true
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     1.0
+    ],
+    [
+     "whoosh",
+     "w1",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "I'm Finn.",
+   "set": "classroom",
+   "place": {
+    "me": [
+     0,
+     1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wave",
+     "at": 0.02,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "My group had a volcano,",
+   "set": "classroom",
+   "place": {
+    "me": [
+     4.6,
+     -1.0,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "point",
+     "at": 0.15,
+     "xy": [
+      0,
+      1.5
+     ],
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "prop:volcano"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3-0.02",
+     "on": "prop:volcano",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "volcano",
+     "name": "volcano",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ]
+  },
+  {
+   "text": "my best friend Maya,",
+   "set": "classroom",
+   "place": {
+    "me": [
+     2.3,
+     1.0,
+     8
+    ],
+    "maya": [
+     -2.3,
+     1.0,
+     -8
+    ]
+   },
+   "do": [
+    {
+     "who": "maya",
+     "do": "wave",
+     "at": 0.05,
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "maya",
+     "do": "hop",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "maya"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "volcano",
+     "name": "volcano",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ]
+  },
+  {
+   "text": "and Vince.",
+   "set": "classroom",
+   "place": {
+    "vince": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "vince",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "keep": true,
+     "face": "smug",
+     "pre": true
+    },
+    {
+     "who": "vince",
+     "do": "face",
+     "at": "w1",
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "vince",
+     "size": "medium",
+     "height": "ground",
+     "az": -8,
+     "world_az": true,
+     "kick": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "volcano",
+     "name": "volcano",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w1",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "Vince did ninety-eight percent.",
+   "set": "classroom",
+   "place": {
+    "vince": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "vince",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "keep": true,
+     "face": "smug",
+     "pre": true
+    },
+    {
+     "who": "vince",
+     "do": "pose",
+     "at": "w2",
+     "pose": "flex_r",
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "vince",
+     "do": "nod",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "vince",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "volcano",
+     "name": "volcano",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "98%",
+     "show": "w2",
+     "over": "vince",
+     "z": 6.9,
+     "size": 1.0,
+     "color": "#22c55e",
+     "sfx": "ding",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "He wouldn't let us touch anything.",
+   "set": "classroom",
+   "place": {
+    "vince": [
+     0,
+     0.2,
+     0
+    ],
+    "me": [
+     4.1,
+     1.8,
+     35
+    ],
+    "maya": [
+     -4.1,
+     1.8,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "rarm.swing": 85,
+      "rarm.raise": 4
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "larm.swing": 85,
+      "larm.raise": 4
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "vince",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "arms.raise": [
+       88,
+       88
+      ]
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "me",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "maya",
+     "do": "shock",
+     "at": "w3+0.1"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w5",
+     "face": "sad"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": "w5",
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "vince",
+      "maya"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w1+0.05"
+    },
+    {
+     "at": "w4",
+     "on": "vince",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "volcano",
+     "name": "volcano",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "98%",
+     "show": 0,
+     "over": "vince",
+     "z": 6.9,
+     "size": 0.8,
+     "color": "#22c55e",
+     "sfx": "ui_pop",
+     "follow": true
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w1",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "Maya held the tape. One percent.",
+   "set": "classroom",
+   "place": {
+    "maya": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "maya",
+     "do": "hold",
+     "at": 0,
+     "item": "tape_roll",
+     "face": "happy",
+     "pre": true
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": "w4",
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "maya",
+     "size": "medium",
+     "height": "chest",
+     "az": -14,
+     "world_az": true
+    },
+    {
+     "at": "w4-0.05",
+     "on": "maya",
+     "size": "medium",
+     "height": "high",
+     "az": 6,
+     "world_az": true,
+     "punch": "w4+0.1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "volcano",
+     "name": "volcano",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1%",
+     "show": "w4",
+     "over": "maya",
+     "z": 6.9,
+     "size": 0.8,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "I picked the font. One percent.",
+   "set": "classroom",
+   "place": {
+    "me": [
+     -3.4,
+     0.2,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      2.7,
+      1.2
+     ],
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w3",
+     "face": "smug"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w4",
+     "face": "blank"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w4+0.1",
+     "pose": "shrug",
+     "keep": true,
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "prop:font"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4-0.05",
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true,
+     "punch": "w4+0.1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "font_screen",
+     "name": "font",
+     "pos": [
+      2.7,
+      -3.0,
+      0
+     ],
+     "yaw": -6
+    }
+   ],
+   "signs": [
+    {
+     "text": "1%",
+     "show": "w4",
+     "over": "me",
+     "z": 6.9,
+     "size": 0.8,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "\"You need ten by the bell,\" said Mrs. Crump.",
+   "set": "classroom",
+   "place": {
+    "crump": [
+     2.4,
+     0.8,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "crump",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "crump",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      -2.8,
+      4
+     ],
+     "face": "angry"
+    },
+    {
+     "who": "crump",
+     "do": "pose",
+     "at": "w6",
+     "pose": "hips",
+     "keep": true,
+     "face": "angry"
+    },
+    {
+     "who": "crump",
+     "do": "nod",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "crump",
+      "prop:bell"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6-0.05",
+     "on": "crump",
+     "size": "close",
+     "height": "chest",
+     "az": -8,
+     "world_az": true,
+     "amount": 0.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "NEED 10%",
+     "show": "w2",
+     "color": "#ef4444",
+     "sfx": "ding",
+     "hide": "w6-0.05",
+     "size": 0.6,
+     "pos": [
+      0,
+      0.2,
+      8.4
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w2",
+     0.6
+    ]
+   ],
+   "props": [
+    {
+     "prop": "school_bell",
+     "name": "bell",
+     "pos": [
+      -2.8,
+      -0.6,
+      2.4
+     ],
+     "yaw": 0
+    }
+   ]
+  },
+  {
+   "text": "\"Or you're on the poster.\"",
+   "set": "classroom",
+   "place": {
+    "crump": [
+     6.2,
+     1.0,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "crump",
+     "do": "point",
+     "at": 0.1,
+     "xy": [
+      0,
+      0
+     ],
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "crump",
+      "prop:school poster"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "poster_maybe",
+     "name": "school poster",
+     "pos": [
+      0,
+      -4.6,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w4",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "Five minutes left.",
+   "set": "classroom",
+   "place": {
+    "me": [
+     -3.6,
+     -0.4,
+     -15
+    ],
+    "maya": [
+     -7.8,
+     -1.4,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:clock",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.15
+    },
+    {
+     "at": "w1+0.1",
+     "on": [
+      "prop:clock",
+      "me"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "timer_5",
+     "name": "clock",
+     "pos": [
+      2.4,
+      -1.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     0,
+     0.7
+    ],
+    [
+     "wood_knock",
+     0.5,
+     0.7
+    ],
+    [
+     "wood_knock",
+     1.0,
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "I tried to paint a rock.",
+   "set": "classroom",
+   "place": {
+    "me": [
+     2.9,
+     -0.4,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "at": 0,
+     "item": "paint_brush",
+     "face": "happy",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "rarm.swing": 58,
+      "rarm.raise": -4,
+      "torso.pitch": 8
+     },
+     "keep": true
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "rarm.swing": 48,
+      "rarm.raise": 8
+     },
+     "keep": true
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": -4
+     },
+     "keep": true
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "rarm.swing": 50,
+      "rarm.raise": 6
+     },
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "prop:rock"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "rock",
+     "name": "rock",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1%",
+     "show": 0,
+     "over": "me",
+     "z": 6.9,
+     "size": 0.8,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Vince slapped my hand.",
+   "set": "classroom",
+   "place": {
+    "me": [
+     2.9,
+     -0.4,
+     45
+    ],
+    "vince": [
+     -2.9,
+     -0.4,
+     -45
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "at": 0,
+     "item": "paint_brush",
+     "until": "w1",
+     "face": "happy",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 56
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "vince",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "rarm.swing": 150,
+      "rarm.raise": -10
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "vince",
+     "do": "pose",
+     "at": "w1-0.02",
+     "pose": {
+      "rarm.swing": 62,
+      "rarm.raise": 0,
+      "torso.pitch": 10
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w1",
+     "face": "pain"
+    },
+    {
+     "who": "me",
+     "do": "shock",
+     "at": "w1+0.05"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w3",
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "vince"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "rock",
+     "name": "rock",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "paint_brush",
+     "name": "flying brush",
+     "pos": [
+      1.1,
+      0.6,
+      3.4
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       "w1",
+       1.1,
+       0.6,
+       0,
+       3.4,
+       90,
+       1
+      ],
+      [
+       "w1+0.2",
+       0.3,
+       1.4,
+       160,
+       6.2,
+       200,
+       1
+      ],
+      [
+       "w1+0.5",
+       -0.8,
+       2.6,
+       300,
+       4.6,
+       400,
+       1
+      ],
+      [
+       "w1+0.75",
+       -1.6,
+       3.4,
+       380,
+       0.3,
+       450,
+       1
+      ]
+     ],
+     "show": "w1"
+    }
+   ],
+   "sfx": [
+    [
+     "punch_light",
+     "w1",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Maya tried to add a tree.",
+   "set": "classroom",
+   "place": {
+    "maya": [
+     4.4,
+     -1.0,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "maya",
+     "do": "hold",
+     "at": 0,
+     "item": "mini_tree",
+     "face": "happy",
+     "pre": true
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "rarm.swing": 52,
+      "rarm.raise": 4
+     },
+     "keep": true
+    },
+    {
+     "who": "maya",
+     "do": "nod",
+     "at": "w3"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": "w5",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "maya",
+      "prop:volcano"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "volcano",
+     "name": "volcano",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1%",
+     "show": 0,
+     "over": "maya",
+     "z": 6.9,
+     "size": 0.8,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Vince ate the tree.",
+   "set": "classroom",
+   "place": {
+    "vince": [
+     1.6,
+     1.2,
+     -5
+    ],
+    "maya": [
+     -3.2,
+     0.4,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "vince",
+     "do": "eat",
+     "at": 0,
+     "item": "mini_tree"
+    },
+    {
+     "who": "vince",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "vince",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true,
+     "punch": "w1"
+    },
+    {
+     "at": "w2",
+     "on": [
+      "vince",
+      "maya"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "volcano",
+     "name": "volcano",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "98%",
+     "show": 0,
+     "over": "vince",
+     "z": 6.9,
+     "size": 0.8,
+     "color": "#22c55e",
+     "sfx": "ui_pop",
+     "follow": true
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     "w1",
+     0.9
+    ],
+    [
+     "wood_knock",
+     "w3",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "\"Enjoy the poster,\" he smiled.",
+   "set": "classroom",
+   "place": {
+    "vince": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "vince",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "vince",
+     "do": "face",
+     "at": "w3",
+     "face": "grin"
+    },
+    {
+     "who": "vince",
+     "do": "look",
+     "at": "w3",
+     "turn": -10,
+     "nod": 6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "vince",
+     "size": "medium",
+     "height": "shoulder",
+     "az": -10,
+     "world_az": true
+    },
+    {
+     "at": "w3-0.05",
+     "on": "vince",
+     "size": "close",
+     "height": "chest",
+     "az": 6,
+     "world_az": true,
+     "amount": 0.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "poster_maybe",
+     "name": "school poster",
+     "pos": [
+      0,
+      -4.6,
+      0
+     ],
+     "yaw": 0
+    }
+   ]
+  },
+  {
+   "text": "One minute left.",
+   "set": "classroom",
+   "place": {
+    "me": [
+     -3.6,
+     -0.4,
+     -15
+    ],
+    "maya": [
+     -7.8,
+     -1.4,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face",
+     "keep": true,
+     "face": "terror",
+     "pre": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "prop:clock",
+      "me"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.05,
+     "amount": 0.12
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "timer_1",
+     "name": "clock",
+     "pos": [
+      2.4,
+      -1.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     0,
+     0.9
+    ],
+    [
+     "wood_knock",
+     0.33,
+     0.9
+    ],
+    [
+     "wood_knock",
+     0.66,
+     0.9
+    ],
+    [
+     "wood_knock",
+     1.0,
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "My shoes turned to paper.",
+   "set": "classroom",
+   "place": {
+    "me": [
+     0,
+     1.0,
+     -18
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "wear",
+     "at": "w2",
+     "item": "paper_shoe_l"
+    },
+    {
+     "who": "me",
+     "do": "wear",
+     "at": "w2+0.15",
+     "item": "paper_shoe_r"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0,
+     "nod": 26
+    },
+    {
+     "who": "me",
+     "do": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w4+0.3",
+     "nod": 22
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w4",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:feet",
+     "size": "medium",
+     "height": "chest",
+     "az": 18,
+     "world_az": true,
+     "punch": "w2"
+    },
+    {
+     "at": "w4-0.05",
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "feet",
+     "pos": [
+      0,
+      1.0,
+      -0.4
+     ],
+     "size": [
+      4.4,
+      2,
+      3.4
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "1%",
+     "show": 0,
+     "over": "me",
+     "z": 6.9,
+     "size": 0.8,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "follow": true
+    }
+   ],
+   "sfx": [
+    [
+     "cloth",
+     "w2",
+     1.0
+    ],
+    [
+     "ui_pop",
+     "w2",
+     0.8
+    ],
+    [
+     "ui_pop",
+     "w2+0.15",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "Then Maya's legs went flat.",
+   "set": "classroom",
+   "place": {
+    "maya": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "maya",
+     "do": "wear",
+     "at": 0,
+     "item": "paper_shoe_l",
+     "until": "w3+0.05"
+    },
+    {
+     "who": "maya",
+     "do": "wear",
+     "at": 0,
+     "item": "paper_shoe_r",
+     "until": "w3+0.05"
+    },
+    {
+     "who": "maya",
+     "do": "flatten",
+     "at": "w3",
+     "part": "legs"
+    },
+    {
+     "who": "maya",
+     "do": "turn",
+     "at": "w3+0.1",
+     "yaw": 62
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": "w3",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "maya",
+     "size": "medium",
+     "height": "chest",
+     "az": 6,
+     "world_az": true,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "1%",
+     "show": 0,
+     "over": "maya",
+     "z": 6.9,
+     "size": 0.8,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "So Vince showed off.",
+   "set": "classroom",
+   "place": {
+    "vince": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "vince",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "flex_r",
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "vince",
+     "do": "pose",
+     "at": "w2+0.1",
+     "pose": "flex_l",
+     "keep": true,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "vince",
+     "size": "medium",
+     "height": "ground",
+     "az": -8,
+     "world_az": true,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "volcano",
+     "name": "volcano",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "98%",
+     "show": 0,
+     "over": "vince",
+     "z": 6.9,
+     "size": 0.8,
+     "color": "#22c55e",
+     "sfx": "ui_pop",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "He poured in the whole bottle.",
+   "set": "classroom",
+   "place": {
+    "vince": [
+     -1.5,
+     -6.3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "vince",
+     "do": "hold",
+     "at": 0,
+     "item": "vinegar",
+     "face": "evil",
+     "pre": true
+    },
+    {
+     "who": "vince",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 122,
+      "rarm.raise": 0
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "vince",
+     "do": "face",
+     "at": "w4",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:volcano",
+     "size": "medium",
+     "height": "shoulder",
+     "az": -4,
+     "world_az": true
+    },
+    {
+     "at": "w4-0.05",
+     "on": "prop:volcano",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 6,
+     "world_az": true,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "volcano",
+     "name": "volcano",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pour_stream",
+     "name": "pour",
+     "pos": [
+      0,
+      -3.5,
+      4.9
+     ],
+     "yaw": 0,
+     "show": 0.15,
+     "scale": 0.5
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     0.2,
+     0.7
+    ],
+    [
+     "ui_drop",
+     0.6,
+     0.7
+    ],
+    [
+     "ui_drop",
+     1.0,
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "The volcano shook.",
+   "set": "classroom",
+   "place": {
+    "vince": [
+     4.1,
+     -0.2,
+     20
+    ],
+    "me": [
+     -4.1,
+     -0.2,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "vince",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "vince",
+     "do": "face",
+     "at": "w2",
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w2",
+     "pose": "cover",
+     "keep": true,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "vince",
+      "prop:volcano",
+      "me"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w2-0.05",
+     "on": "prop:volcano",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true,
+     "kick": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "volcano_hot",
+     "name": "volcano",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       0,
+       -3.4,
+       0,
+       0,
+       0
+      ],
+      [
+       "w1+0.00",
+       0.16,
+       -3.4,
+       2.5,
+       0.0,
+       1.6
+      ],
+      [
+       "w1+0.08",
+       -0.16,
+       -3.4,
+       -2.5,
+       0.05,
+       1.6
+      ],
+      [
+       "w1+0.16",
+       0.16,
+       -3.4,
+       2.5,
+       0.0,
+       -1.6
+      ],
+      [
+       "w1+0.24",
+       -0.16,
+       -3.4,
+       -2.5,
+       0.05,
+       -1.6
+      ],
+      [
+       "w1+0.32",
+       0.16,
+       -3.4,
+       2.5,
+       0.0,
+       1.6
+      ],
+      [
+       "w1+0.40",
+       -0.16,
+       -3.4,
+       -2.5,
+       0.05,
+       1.6
+      ],
+      [
+       "w1+0.48",
+       0.16,
+       -3.4,
+       2.5,
+       0.0,
+       -1.6
+      ],
+      [
+       "w1+0.56",
+       -0.16,
+       -3.4,
+       -2.5,
+       0.05,
+       -1.6
+      ],
+      [
+       "w1+0.64",
+       0.16,
+       -3.4,
+       2.5,
+       0.0,
+       1.6
+      ],
+      [
+       "w1+0.72",
+       -0.16,
+       -3.4,
+       -2.5,
+       0.05,
+       1.6
+      ],
+      [
+       "w1+0.80",
+       0.16,
+       -3.4,
+       2.5,
+       0.0,
+       -1.6
+      ],
+      [
+       "w1+0.88",
+       -0.16,
+       -3.4,
+       -2.5,
+       0.05,
+       -1.6
+      ],
+      [
+       "w1+0.96",
+       0.16,
+       -3.4,
+       2.5,
+       0.0,
+       1.6
+      ],
+      [
+       "w1+1.04",
+       -0.16,
+       -3.4,
+       -2.5,
+       0.05,
+       1.6
+      ],
+      [
+       "w1+1.12",
+       0.16,
+       -3.4,
+       2.5,
+       0.0,
+       -1.6
+      ],
+      [
+       "w1+1.20",
+       -0.16,
+       -3.4,
+       -2.5,
+       0.05,
+       -1.6
+      ],
+      [
+       "w1+1.28",
+       0.16,
+       -3.4,
+       2.5,
+       0.0,
+       1.6
+      ],
+      [
+       "w1+1.36",
+       -0.16,
+       -3.4,
+       -2.5,
+       0.05,
+       1.6
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "metal_heavy",
+     "w1",
+     0.8
+    ],
+    [
+     "wood_knock",
+     "w1+0.2",
+     0.9
+    ],
+    [
+     "wood_knock",
+     "w1+0.4",
+     0.9
+    ],
+    [
+     "metal_heavy",
+     "w2",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "The lights went out.",
+   "set": "classroom",
+   "place": {
+    "vince": [
+     4.1,
+     -0.2,
+     15
+    ],
+    "me": [
+     -4.1,
+     -0.2,
+     -15
+    ],
+    "maya": [
+     -8.4,
+     -1.2,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "vince",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w2",
+     "turn": 25
+    },
+    {
+     "who": "vince",
+     "do": "look",
+     "at": "w2",
+     "turn": -25
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "vince",
+      "prop:volcano",
+      "me"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "props": [
+    {
+     "prop": "volcano_hot",
+     "name": "volcano",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_toggle",
+     0,
+     1.0
+    ],
+    [
+     "metal_heavy",
+     0.05,
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Boom.",
+   "set": "classroom",
+   "place": {
+    "vince": [
+     4.8,
+     -0.6,
+     10
+    ],
+    "me": [
+     -4.8,
+     -0.6,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "vince",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "vince",
+     "do": "fall_back",
+     "at": 0.15
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:burst",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.06,
+     "amount": 0.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "burst",
+     "pos": [
+      0,
+      -2.4,
+      0
+     ],
+     "size": [
+      12,
+      4,
+      11
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "volcano_hot",
+     "name": "volcano",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "lava_jet",
+     "name": "lava",
+     "pos": [
+      0,
+      -3.4,
+      4.9
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       0,
+       -3.4,
+       0,
+       4.9,
+       0,
+       0.1
+      ],
+      [
+       0.12,
+       0,
+       -3.4,
+       10,
+       4.9,
+       0,
+       1.0
+      ],
+      [
+       0.3,
+       0,
+       -3.4,
+       25,
+       4.9,
+       0,
+       1.12
+      ],
+      [
+       0.86,
+       0,
+       -3.4,
+       50,
+       4.9,
+       0,
+       0.95
+      ]
+     ]
+    },
+    {
+     "prop": "lava_blob",
+     "name": "blob0",
+     "pos": [
+      0,
+      -3.4,
+      5
+     ],
+     "yaw": 0,
+     "scale": 1,
+     "path": [
+      [
+       0,
+       0,
+       -3.4,
+       0,
+       5,
+       0,
+       0.05
+      ],
+      [
+       0.14,
+       2.0,
+       -1.7999999999999998,
+       80,
+       7.4,
+       60,
+       1
+      ],
+      [
+       0.36,
+       4.0,
+       -0.19999999999999973,
+       200,
+       8,
+       160,
+       1
+      ],
+      [
+       0.86,
+       7.0,
+       2.0000000000000004,
+       420,
+       1.0,
+       380,
+       1
+      ]
+     ]
+    },
+    {
+     "prop": "lava_blob",
+     "name": "blob1",
+     "pos": [
+      0,
+      -3.4,
+      5
+     ],
+     "yaw": 0,
+     "scale": 1.2,
+     "path": [
+      [
+       0,
+       0,
+       -3.4,
+       0,
+       5,
+       0,
+       0.05
+      ],
+      [
+       0.14,
+       -2.0,
+       -1.7999999999999998,
+       80,
+       8.2,
+       60,
+       1.2
+      ],
+      [
+       0.36,
+       -4.0,
+       -0.19999999999999973,
+       200,
+       9,
+       160,
+       1.2
+      ],
+      [
+       0.86,
+       -7.0,
+       2.0000000000000004,
+       420,
+       1.0,
+       380,
+       1.2
+      ]
+     ]
+    },
+    {
+     "prop": "lava_blob",
+     "name": "blob2",
+     "pos": [
+      0,
+      -3.4,
+      5
+     ],
+     "yaw": 0,
+     "scale": 1.3,
+     "path": [
+      [
+       0,
+       0,
+       -3.4,
+       0,
+       5,
+       0,
+       0.05
+      ],
+      [
+       0.14,
+       0.8,
+       -1.2399999999999998,
+       80,
+       9.0,
+       60,
+       1.3
+      ],
+      [
+       0.36,
+       1.6,
+       0.9200000000000004,
+       200,
+       10,
+       160,
+       1.3
+      ],
+      [
+       0.86,
+       2.8,
+       3.890000000000001,
+       420,
+       1.0,
+       380,
+       1.3
+      ]
+     ]
+    },
+    {
+     "prop": "lava_blob",
+     "name": "blob3",
+     "pos": [
+      0,
+      -3.4,
+      5
+     ],
+     "yaw": 0,
+     "scale": 0.9,
+     "path": [
+      [
+       0,
+       0,
+       -3.4,
+       0,
+       5,
+       0,
+       0.05
+      ],
+      [
+       0.14,
+       -0.96,
+       -1.1600000000000001,
+       80,
+       7.08,
+       60,
+       0.9
+      ],
+      [
+       0.36,
+       -1.92,
+       1.0799999999999996,
+       200,
+       7.6,
+       160,
+       0.9
+      ],
+      [
+       0.86,
+       -3.36,
+       4.16,
+       420,
+       1.0,
+       380,
+       0.9
+      ]
+     ]
+    },
+    {
+     "prop": "lava_blob",
+     "name": "blob4",
+     "pos": [
+      0,
+      -3.4,
+      5
+     ],
+     "yaw": 0,
+     "scale": 0.9,
+     "path": [
+      [
+       0,
+       0,
+       -3.4,
+       0,
+       5,
+       0,
+       0.05
+      ],
+      [
+       0.14,
+       2.8000000000000003,
+       -2.5999999999999996,
+       80,
+       8.52,
+       60,
+       0.9
+      ],
+      [
+       0.36,
+       5.6000000000000005,
+       -1.7999999999999998,
+       200,
+       9.4,
+       160,
+       0.9
+      ],
+      [
+       0.86,
+       9.799999999999999,
+       -0.6999999999999997,
+       420,
+       1.0,
+       380,
+       0.9
+      ]
+     ]
+    },
+    {
+     "prop": "lava_blob",
+     "name": "blob5",
+     "pos": [
+      0,
+      -3.4,
+      5
+     ],
+     "yaw": 0,
+     "scale": 1,
+     "path": [
+      [
+       0,
+       0,
+       -3.4,
+       0,
+       5,
+       0,
+       0.05
+      ],
+      [
+       0.14,
+       -2.8000000000000003,
+       -2.76,
+       80,
+       7.720000000000001,
+       60,
+       1
+      ],
+      [
+       0.36,
+       -5.6000000000000005,
+       -2.1199999999999997,
+       200,
+       8.4,
+       160,
+       1
+      ],
+      [
+       0.86,
+       -9.799999999999999,
+       -1.2399999999999998,
+       420,
+       1.0,
+       380,
+       1
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "punch",
+     0,
+     1.0
+    ],
+    [
+     "metal_heavy",
+     0.02,
+     1.0
+    ],
+    [
+     "whoosh",
+     0.05,
+     1.0
+    ],
+    [
+     "thud",
+     0.15,
+     1.0
+    ]
+   ],
+   "flash_at": 0
+  },
+  {
+   "text": "Lava on the ceiling.",
+   "set": "classroom",
+   "place": {
+    "me": [
+     2.6,
+     2.0,
+     8
+    ],
+    "maya": [
+     -2.6,
+     2.0,
+     -8
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0,
+     "nod": -24
+    },
+    {
+     "who": "maya",
+     "do": "look",
+     "at": 0,
+     "nod": -24
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "prop:lava ceiling",
+      "me",
+      "maya"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "volcano_hot",
+     "name": "volcano",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "lava_ceiling",
+     "name": "lava ceiling",
+     "pos": [
+      0,
+      -1.6,
+      9.2
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       0,
+       -1.6,
+       0,
+       9.2,
+       -52
+      ],
+      [
+       3,
+       0,
+       -1.6,
+       0,
+       9.2,
+       -52
+      ]
+     ]
+    },
+    {
+     "prop": "lava_blob",
+     "name": "drip0",
+     "pos": [
+      0,
+      1.4,
+      8
+     ],
+     "yaw": 0,
+     "scale": 0.5,
+     "path": [
+      [
+       0.1,
+       0,
+       1.0,
+       0,
+       8,
+       0
+      ],
+      [
+       0.65,
+       0,
+       1.0,
+       0,
+       -1,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "lava_blob",
+     "name": "drip1",
+     "pos": [
+      4.6,
+      1.4,
+      8
+     ],
+     "yaw": 0,
+     "scale": 0.5,
+     "path": [
+      [
+       0.5,
+       4.6,
+       1.0,
+       0,
+       8,
+       0
+      ],
+      [
+       1.05,
+       4.6,
+       1.0,
+       0,
+       -1,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "lava_blob",
+     "name": "drip2",
+     "pos": [
+      -5,
+      1.4,
+      8
+     ],
+     "yaw": 0,
+     "scale": 0.5,
+     "path": [
+      [
+       0.8,
+       -5,
+       1.0,
+       0,
+       8,
+       0
+      ],
+      [
+       1.35,
+       -5,
+       1.0,
+       0,
+       -1,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "lava_blob",
+     "name": "drip3",
+     "pos": [
+      0.6,
+      1.4,
+      8
+     ],
+     "yaw": 0,
+     "scale": 0.5,
+     "path": [
+      [
+       1.0,
+       0.6,
+       1.0,
+       0,
+       8,
+       0
+      ],
+      [
+       1.55,
+       0.6,
+       1.0,
+       0,
+       -1,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "hit_soft",
+     0,
+     1.0
+    ],
+    [
+     "ui_drop",
+     0.6,
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Lava on the hamster.",
+   "set": "classroom",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:hamster",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "hamster_lava",
+     "name": "hamster",
+     "pos": [
+      0,
+      -1.5,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "hit_soft",
+     0,
+     1.0
+    ],
+    [
+     "ui_question",
+     "w3",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Lava all over Mrs. Crump.",
+   "set": "classroom",
+   "place": {
+    "crump": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "crump",
+     "do": "wear",
+     "at": 0,
+     "item": "lava_hat"
+    },
+    {
+     "who": "crump",
+     "do": "wear",
+     "at": 0,
+     "item": "lava_vest"
+    },
+    {
+     "who": "crump",
+     "do": "wear",
+     "at": 0,
+     "item": "lava_specs"
+    },
+    {
+     "who": "crump",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "crump",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.raise": [
+       38,
+       38
+      ]
+     },
+     "keep": true,
+     "face": "blank",
+     "pre": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "crump",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true
+    },
+    {
+     "at": "w3-0.05",
+     "on": "crump",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "volcano_hot",
+     "name": "volcano",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "lava_puddle",
+     "name": "puddle",
+     "pos": [
+      -4.6,
+      0.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "lava_puddle",
+     "name": "puddle",
+     "pos": [
+      5.0,
+      -2.4,
+      0
+     ],
+     "yaw": 70,
+     "scale": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "hit_soft",
+     0,
+     1.0
+    ],
+    [
+     "hit_soft",
+     "w1",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "She wiped her glasses.",
+   "set": "classroom",
+   "place": {
+    "crump": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "crump",
+     "do": "wear",
+     "at": 0,
+     "item": "lava_hat"
+    },
+    {
+     "who": "crump",
+     "do": "wear",
+     "at": 0,
+     "item": "lava_vest"
+    },
+    {
+     "who": "crump",
+     "do": "wear",
+     "at": 0,
+     "item": "lava_specs",
+     "until": "w3"
+    },
+    {
+     "who": "crump",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "crump",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "rarm.swing": 146,
+      "rarm.twist": 34,
+      "head.nod": 6
+     },
+     "keep": true,
+     "face": "blank"
+    },
+    {
+     "who": "crump",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "rarm.swing": 128,
+      "rarm.twist": 10
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "crump",
+     "do": "pose",
+     "at": "w3+0.4",
+     "pose": "hips",
+     "keep": true,
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "crump",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 8,
+     "world_az": true,
+     "punch": "w3+0.1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "volcano_hot",
+     "name": "volcano",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "lava_puddle",
+     "name": "lava",
+     "pos": [
+      -4.6,
+      0.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "lava_puddle",
+     "name": "lava",
+     "pos": [
+      5.0,
+      -2.4,
+      0
+     ],
+     "yaw": 70,
+     "scale": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "cloth",
+     "w1",
+     1.0
+    ],
+    [
+     "cloth",
+     "w3",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "\"Who. Did. This?\"",
+   "set": "classroom",
+   "place": {
+    "crump": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "crump",
+     "do": "wear",
+     "at": 0,
+     "item": "lava_hat"
+    },
+    {
+     "who": "crump",
+     "do": "wear",
+     "at": 0,
+     "item": "lava_vest"
+    },
+    {
+     "who": "crump",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "crump",
+     "do": "face",
+     "at": "w1",
+     "face": "furious"
+    },
+    {
+     "who": "crump",
+     "do": "look",
+     "at": 0,
+     "turn": 20
+    },
+    {
+     "who": "crump",
+     "do": "look",
+     "at": "w1",
+     "turn": -20
+    },
+    {
+     "who": "crump",
+     "do": "look",
+     "at": "w2",
+     "turn": 0
+    },
+    {
+     "who": "crump",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "keep": true,
+     "face": "angry",
+     "pre": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "crump",
+     "size": "medium",
+     "height": "ground",
+     "az": 14,
+     "world_az": true
+    },
+    {
+     "at": "w1-0.03",
+     "on": "crump",
+     "size": "medium",
+     "height": "shoulder",
+     "az": -10,
+     "world_az": true
+    },
+    {
+     "at": "w2-0.03",
+     "on": "crump",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "volcano_hot",
+     "name": "volcano",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "lava_puddle",
+     "name": "lava",
+     "pos": [
+      -4.6,
+      0.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "lava_puddle",
+     "name": "lava",
+     "pos": [
+      5.0,
+      -2.4,
+      0
+     ],
+     "yaw": 70,
+     "scale": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     0.8
+    ],
+    [
+     "thud",
+     "w1",
+     0.9
+    ],
+    [
+     "thud",
+     "w2",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Vince pointed right at us.",
+   "set": "classroom",
+   "place": {
+    "vince": [
+     4.2,
+     0.6,
+     30
+    ],
+    "me": [
+     -0.6,
+     0.4,
+     -10
+    ],
+    "maya": [
+     -5.0,
+     0.4,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "vince",
+     "do": "point",
+     "at": "w1-0.05",
+     "xy": [
+      -1.6,
+      3.2
+     ],
+     "face": "furious"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": "w2",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "vince",
+      "me"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w1"
+    },
+    {
+     "at": "w3",
+     "on": [
+      "me",
+      "maya"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "volcano_hot",
+     "name": "volcano",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "lava_puddle",
+     "name": "lava",
+     "pos": [
+      -4.6,
+      0.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "lava_puddle",
+     "name": "lava",
+     "pos": [
+      5.0,
+      -2.4,
+      0
+     ],
+     "yaw": 70,
+     "scale": 0.8
+    }
+   ],
+   "signs": [
+    {
+     "text": "98%",
+     "show": 0,
+     "over": "vince",
+     "z": 6.9,
+     "size": 0.8,
+     "color": "#22c55e",
+     "sfx": "ui_pop",
+     "follow": true
+    },
+    {
+     "text": "1%",
+     "show": 0,
+     "over": "me",
+     "z": 6.9,
+     "size": 0.8,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "follow": true
+    },
+    {
+     "text": "1%",
+     "show": 0,
+     "over": "maya",
+     "z": 6.9,
+     "size": 0.8,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "follow": true
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w1-0.05",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "\"They did! They did all of it!\"",
+   "set": "classroom",
+   "place": {
+    "vince": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "vince",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -6,
+      8
+     ],
+     "face": "scream"
+    },
+    {
+     "who": "vince",
+     "do": "face",
+     "at": "w2",
+     "face": "furious"
+    },
+    {
+     "who": "vince",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "vince",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 8,
+     "world_az": true
+    },
+    {
+     "at": "w2-0.05",
+     "on": "vince",
+     "size": "medium",
+     "height": "ground",
+     "az": -14,
+     "world_az": true,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "volcano_hot",
+     "name": "volcano",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "lava_puddle",
+     "name": "lava",
+     "pos": [
+      -4.6,
+      0.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "lava_puddle",
+     "name": "lava",
+     "pos": [
+      5.0,
+      -2.4,
+      0
+     ],
+     "yaw": 70,
+     "scale": 0.8
+    }
+   ],
+   "signs": [
+    {
+     "text": "98%",
+     "show": 0,
+     "over": "vince",
+     "z": 6.9,
+     "size": 0.8,
+     "color": "#22c55e",
+     "sfx": "ui_pop",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Silence.",
+   "set": "classroom",
+   "place": {
+    "vince": [
+     4.2,
+     0.6,
+     10
+    ],
+    "me": [
+     -0.6,
+     0.4,
+     -5
+    ],
+    "maya": [
+     -5.0,
+     0.4,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "vince",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0.35,
+     "turn": -20
+    },
+    {
+     "who": "maya",
+     "do": "look",
+     "at": 0.45,
+     "turn": 20
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "vince",
+      "me",
+      "maya"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "volcano_hot",
+     "name": "volcano",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "lava_puddle",
+     "name": "lava",
+     "pos": [
+      -4.6,
+      0.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "lava_puddle",
+     "name": "lava",
+     "pos": [
+      5.0,
+      -2.4,
+      0
+     ],
+     "yaw": 70,
+     "scale": 0.8
+    }
+   ],
+   "signs": [
+    {
+     "text": "98%",
+     "show": 0,
+     "over": "vince",
+     "z": 6.9,
+     "size": 0.8,
+     "color": "#22c55e",
+     "sfx": "ui_pop",
+     "follow": true
+    },
+    {
+     "text": "1%",
+     "show": 0,
+     "over": "me",
+     "z": 6.9,
+     "size": 0.8,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "follow": true
+    },
+    {
+     "text": "1%",
+     "show": 0,
+     "over": "maya",
+     "z": 6.9,
+     "size": 0.8,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Then his number started falling. Ninety. Forty. Zero.",
+   "set": "classroom",
+   "place": {
+    "vince": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "vince",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "vince",
+     "do": "face",
+     "at": "w3",
+     "face": "sus"
+    },
+    {
+     "who": "vince",
+     "do": "look",
+     "at": "w4",
+     "nod": -18
+    },
+    {
+     "who": "vince",
+     "do": "face",
+     "at": "w5",
+     "face": "worried"
+    },
+    {
+     "who": "vince",
+     "do": "face",
+     "at": "w6",
+     "face": "terror"
+    },
+    {
+     "who": "vince",
+     "do": "pose",
+     "at": "w6",
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "vince",
+     "do": "face",
+     "at": "w7",
+     "face": "scream"
+    },
+    {
+     "who": "vince",
+     "do": "shock",
+     "at": "w7"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "vince",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true,
+     "amount": 0.2
+    },
+    {
+     "at": "w5-0.04",
+     "on": "vince",
+     "size": "medium",
+     "height": "ground",
+     "az": -10,
+     "world_az": true
+    },
+    {
+     "at": "w6-0.04",
+     "on": "vince",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 14,
+     "world_az": true
+    },
+    {
+     "at": "w7-0.04",
+     "on": "vince",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "volcano_hot",
+     "name": "volcano",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "lava_puddle",
+     "name": "lava",
+     "pos": [
+      -4.6,
+      0.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "lava_puddle",
+     "name": "lava",
+     "pos": [
+      5.0,
+      -2.4,
+      0
+     ],
+     "yaw": 70,
+     "scale": 0.8
+    }
+   ],
+   "signs": [
+    {
+     "text": "98%",
+     "show": 0,
+     "over": "vince",
+     "z": 7.2,
+     "size": 1.0,
+     "color": "#22c55e",
+     "sfx": "ui_drop",
+     "follow": true,
+     "pop": false,
+     "hide": "w2"
+    },
+    {
+     "text": "97%",
+     "show": "w2",
+     "over": "vince",
+     "z": 7.2,
+     "size": 1.0,
+     "color": "#22c55e",
+     "sfx": "ui_drop",
+     "follow": true,
+     "pop": false,
+     "hide": "w3"
+    },
+    {
+     "text": "95%",
+     "show": "w3",
+     "over": "vince",
+     "z": 7.2,
+     "size": 1.0,
+     "color": "#22c55e",
+     "sfx": "ui_drop",
+     "follow": true,
+     "pop": false,
+     "hide": "w4"
+    },
+    {
+     "text": "93%",
+     "show": "w4",
+     "over": "vince",
+     "z": 7.2,
+     "size": 1.0,
+     "color": "#22c55e",
+     "sfx": "ui_drop",
+     "follow": true,
+     "pop": false,
+     "hide": "w5"
+    },
+    {
+     "text": "90%",
+     "show": "w5",
+     "over": "vince",
+     "z": 7.2,
+     "size": 1.0,
+     "color": "#22c55e",
+     "sfx": "ui_drop",
+     "follow": true,
+     "pop": true,
+     "hide": "w5+0.36"
+    },
+    {
+     "text": "74%",
+     "show": "w5+0.36",
+     "over": "vince",
+     "z": 7.2,
+     "size": 1.0,
+     "color": "#22c55e",
+     "sfx": "ui_drop",
+     "follow": true,
+     "pop": false,
+     "hide": "w5+0.54"
+    },
+    {
+     "text": "58%",
+     "show": "w5+0.54",
+     "over": "vince",
+     "z": 7.2,
+     "size": 1.0,
+     "color": "#22c55e",
+     "sfx": "ui_drop",
+     "follow": true,
+     "pop": false,
+     "hide": "w6"
+    },
+    {
+     "text": "40%",
+     "show": "w6",
+     "over": "vince",
+     "z": 7.2,
+     "size": 1.0,
+     "color": "#f97316",
+     "sfx": "ui_drop",
+     "follow": true,
+     "pop": true,
+     "hide": "w6+0.36"
+    },
+    {
+     "text": "27%",
+     "show": "w6+0.36",
+     "over": "vince",
+     "z": 7.2,
+     "size": 1.0,
+     "color": "#f97316",
+     "sfx": "ui_drop",
+     "follow": true,
+     "pop": false,
+     "hide": "w6+0.54"
+    },
+    {
+     "text": "12%",
+     "show": "w6+0.54",
+     "over": "vince",
+     "z": 7.2,
+     "size": 1.0,
+     "color": "#f97316",
+     "sfx": "ui_drop",
+     "follow": true,
+     "pop": false,
+     "hide": "w7"
+    },
+    {
+     "text": "0%",
+     "show": "w7",
+     "over": "vince",
+     "z": 7.2,
+     "size": 1.0,
+     "color": "#ef4444",
+     "sfx": "ui_error",
+     "follow": true,
+     "pop": true
+    }
+   ],
+   "not_shown": {
+    "falling": "it is the number that falls, and it counts down on screen"
+   }
+  },
+  {
+   "text": "I looked up. Fifty percent.",
+   "set": "classroom",
+   "place": {
+    "me": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w1",
+     "nod": -22
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "hop",
+     "at": "w4+0.1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    },
+    {
+     "at": "w3-0.04",
+     "on": "me",
+     "size": "medium",
+     "height": "ground",
+     "az": -8,
+     "world_az": true,
+     "punch": "w3+0.1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "volcano_hot",
+     "name": "volcano",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "lava_puddle",
+     "name": "lava",
+     "pos": [
+      -4.6,
+      0.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "lava_puddle",
+     "name": "lava",
+     "pos": [
+      5.0,
+      -2.4,
+      0
+     ],
+     "yaw": 70,
+     "scale": 0.8
+    }
+   ],
+   "signs": [
+    {
+     "text": "1%",
+     "show": 0,
+     "over": "me",
+     "z": 7.4,
+     "size": 0.8,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "follow": true,
+     "hide": "w3"
+    },
+    {
+     "text": "50%",
+     "show": "w3",
+     "over": "me",
+     "z": 7.4,
+     "size": 1.1,
+     "color": "#22c55e",
+     "sfx": "ding",
+     "follow": true
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Maya looked up. Fifty percent.",
+   "set": "classroom",
+   "place": {
+    "maya": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "maya",
+     "do": "look",
+     "at": "w1",
+     "nod": -22
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "maya",
+     "do": "hop",
+     "at": "w4+0.1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "maya",
+     "size": "medium",
+     "height": "chest",
+     "az": -8,
+     "world_az": true
+    },
+    {
+     "at": "w3-0.04",
+     "on": "maya",
+     "size": "medium",
+     "height": "ground",
+     "az": 8,
+     "world_az": true,
+     "punch": "w3+0.1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "volcano_hot",
+     "name": "volcano",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "lava_puddle",
+     "name": "lava",
+     "pos": [
+      -4.6,
+      0.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "lava_puddle",
+     "name": "lava",
+     "pos": [
+      5.0,
+      -2.4,
+      0
+     ],
+     "yaw": 70,
+     "scale": 0.8
+    }
+   ],
+   "signs": [
+    {
+     "text": "1%",
+     "show": 0,
+     "over": "maya",
+     "z": 7.4,
+     "size": 0.8,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "follow": true,
+     "hide": "w3"
+    },
+    {
+     "text": "50%",
+     "show": "w3",
+     "over": "maya",
+     "z": 7.4,
+     "size": 1.1,
+     "color": "#22c55e",
+     "sfx": "ding",
+     "follow": true
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "\"Wait,\" said Vince.",
+   "set": "classroom",
+   "place": {
+    "vince": [
+     0,
+     2.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "vince",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "vince",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "arms.swing": [
+       88,
+       88
+      ],
+      "arms.raise": [
+       12,
+       12
+      ]
+     },
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "vince",
+     "do": "wear",
+     "at": 0.1,
+     "item": "paper_shoe_l"
+    },
+    {
+     "who": "vince",
+     "do": "wear",
+     "at": 0.2,
+     "item": "paper_shoe_r"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "vince",
+     "size": "medium",
+     "height": "chest",
+     "az": 6,
+     "world_az": true,
+     "punch": 0.1
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "poster_vince",
+     "name": "school poster",
+     "pos": [
+      0,
+      -4.8,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "0%",
+     "show": 0,
+     "over": "vince",
+     "z": 6.9,
+     "size": 0.8,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "follow": true
+    }
+   ],
+   "sfx": [
+    [
+     "ui_scratch",
+     0,
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "\"I did it! I did everything!\"",
+   "set": "classroom",
+   "place": {
+    "vince": [
+     0,
+     2.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "vince",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "vince",
+     "do": "wear",
+     "at": 0,
+     "item": "paper_shoe_l",
+     "until": "w3"
+    },
+    {
+     "who": "vince",
+     "do": "wear",
+     "at": 0,
+     "item": "paper_shoe_r",
+     "until": "w3"
+    },
+    {
+     "who": "vince",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       90,
+       90
+      ],
+      "arms.raise": [
+       14,
+       14
+      ],
+      "torso.pitch": 16,
+      "head.nod": -8
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "vince",
+     "do": "flatten",
+     "at": "w3",
+     "part": "legs"
+    },
+    {
+     "who": "vince",
+     "do": "backwards",
+     "at": 0.2,
+     "dist": 6.2,
+     "dur": 1.9
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "vince",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "follow": true,
+     "amount": 0.1
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "poster_vince",
+     "name": "school poster",
+     "pos": [
+      0,
+      -4.8,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "0%",
+     "show": 0,
+     "over": "vince",
+     "z": 6.9,
+     "size": 0.8,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "follow": true
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.2,
+     0.9
+    ],
+    [
+     "cloth",
+     0.8,
+     0.8
+    ],
+    [
+     "whoosh",
+     1.2,
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "Ring.",
+   "set": "classroom",
+   "place": {
+    "vince": [
+     0,
+     -3.75,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "vince",
+     "do": "flatten",
+     "at": 0.4,
+     "z": 2.35,
+     "zdur": 0.1
+    },
+    {
+     "who": "vince",
+     "do": "zmove",
+     "at": 0,
+     "from": 0,
+     "to": 0,
+     "dur": 0.01
+    },
+    {
+     "who": "vince",
+     "do": "backwards",
+     "at": 0.34,
+     "dist": 0.6,
+     "dur": 0.08
+    },
+    {
+     "who": "vince",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "vince",
+     "do": "pose",
+     "at": 0.4,
+     "pose": {
+      "arms.swing": [
+       150,
+       150
+      ],
+      "arms.raise": [
+       -40,
+       -40
+      ],
+      "legs.raise": 8,
+      "head.tilt": 8
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:bell",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.4
+    },
+    {
+     "at": 0.3,
+     "on": "prop:school poster",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.42,
+     "amount": 0.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "poster_vince",
+     "name": "school poster",
+     "pos": [
+      0,
+      -4.8,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "school_bell",
+     "name": "bell",
+     "pos": [
+      6.9,
+      -5.4,
+      3.4
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0.0,
+       6.98,
+       -5.4,
+       4,
+       3.4,
+       0
+      ],
+      [
+       0.05,
+       6.82,
+       -5.4,
+       -4,
+       3.4,
+       0
+      ],
+      [
+       0.1,
+       6.98,
+       -5.4,
+       4,
+       3.4,
+       0
+      ],
+      [
+       0.15000000000000002,
+       6.82,
+       -5.4,
+       -4,
+       3.4,
+       0
+      ],
+      [
+       0.2,
+       6.98,
+       -5.4,
+       4,
+       3.4,
+       0
+      ],
+      [
+       0.25,
+       6.82,
+       -5.4,
+       -4,
+       3.4,
+       0
+      ],
+      [
+       0.30000000000000004,
+       6.98,
+       -5.4,
+       4,
+       3.4,
+       0
+      ],
+      [
+       0.35000000000000003,
+       6.82,
+       -5.4,
+       -4,
+       3.4,
+       0
+      ],
+      [
+       0.4,
+       6.98,
+       -5.4,
+       4,
+       3.4,
+       0
+      ],
+      [
+       0.45,
+       6.82,
+       -5.4,
+       -4,
+       3.4,
+       0
+      ],
+      [
+       0.5,
+       6.98,
+       -5.4,
+       4,
+       3.4,
+       0
+      ],
+      [
+       0.55,
+       6.82,
+       -5.4,
+       -4,
+       3.4,
+       0
+      ],
+      [
+       0.6000000000000001,
+       6.98,
+       -5.4,
+       4,
+       3.4,
+       0
+      ],
+      [
+       0.65,
+       6.82,
+       -5.4,
+       -4,
+       3.4,
+       0
+      ],
+      [
+       0.7000000000000001,
+       6.98,
+       -5.4,
+       4,
+       3.4,
+       0
+      ],
+      [
+       0.75,
+       6.82,
+       -5.4,
+       -4,
+       3.4,
+       0
+      ],
+      [
+       0.8,
+       6.98,
+       -5.4,
+       4,
+       3.4,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "fire_alarm",
+     0,
+     0.45
+    ],
+    [
+     "thud",
+     0.42,
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Maya and I got an A plus.",
+   "set": "classroom",
+   "place": {
+    "me": [
+     3.6,
+     1.0,
+     10
+    ],
+    "maya": [
+     -3.6,
+     1.0,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w5",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "at": "w5",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "hop",
+     "at": 0.1
+    },
+    {
+     "who": "maya",
+     "do": "hop",
+     "at": 0.2
+    },
+    {
+     "who": "me",
+     "do": "hop",
+     "at": "w5+0.1"
+    },
+    {
+     "who": "maya",
+     "do": "hop",
+     "at": "w5+0.15"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "prop:grade",
+      "maya"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "a_plus",
+     "name": "grade",
+     "pos": [
+      0,
+      -1.6,
+      0.6
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       0,
+       -1.6,
+       0,
+       12,
+       0
+      ],
+      [
+       "w4",
+       0,
+       -1.6,
+       0,
+       12,
+       0
+      ],
+      [
+       "w5",
+       0,
+       -1.6,
+       0,
+       0.3,
+       0
+      ],
+      [
+       "w5+0.1",
+       0,
+       -1.6,
+       0,
+       0.9,
+       5
+      ],
+      [
+       "w5+0.2",
+       0,
+       -1.6,
+       0,
+       0.6,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     1.0
+    ],
+    [
+     "thud",
+     "w5",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "And Vince looks great on the poster.",
+   "set": "classroom",
+   "place": {
+    "vince": [
+     0,
+     -4.35,
+     0
+    ],
+    "me": [
+     5.9,
+     1.0,
+     25
+    ],
+    "maya": [
+     -5.9,
+     1.0,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "vince",
+     "do": "flatten",
+     "at": 0,
+     "pre": true,
+     "z": 2.35,
+     "zdur": 0.01
+    },
+    {
+     "who": "vince",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       150,
+       150
+      ],
+      "arms.raise": [
+       -40,
+       -40
+      ],
+      "legs.raise": 8,
+      "head.tilt": 8
+     },
+     "keep": true,
+     "face": "furious",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0.3,
+     "turn": 25
+    },
+    {
+     "who": "maya",
+     "do": "look",
+     "at": 0.3,
+     "turn": -25
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "hips",
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "vince",
+     "do": "face",
+     "at": "w3",
+     "face": "sob"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "prop:school poster",
+      "maya"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.15
+    },
+    {
+     "at": "w3",
+     "on": "vince",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true,
+     "punch": "w3+0.1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "poster_vince",
+     "name": "school poster",
+     "pos": [
+      0,
+      -4.8,
+      0
+     ],
+     "yaw": 0
+    }
+   ]
+  },
+  {
+   "text": "I even picked his font.",
+   "set": "classroom",
+   "place": {
+    "vince": [
+     0,
+     -4.35,
+     0
+    ],
+    "me": [
+     5.7,
+     0.8,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "vince",
+     "do": "flatten",
+     "at": 0,
+     "pre": true,
+     "z": 2.35,
+     "zdur": 0.01
+    },
+    {
+     "who": "vince",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       150,
+       150
+      ],
+      "arms.raise": [
+       -40,
+       -40
+      ],
+      "legs.raise": 8,
+      "head.tilt": 8
+     },
+     "keep": true,
+     "face": "sob",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "me",
+     "do": "point",
+     "at": 0.15,
+     "xy": [
+      1.0,
+      -1.5
+     ],
+     "face": "smug"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w4",
+     "face": "wink"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:label",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2
+    },
+    {
+     "at": "w2+0.1",
+     "on": [
+      "me",
+      "prop:school poster"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "label",
+     "pos": [
+      0,
+      -4.6,
+      0.9
+     ],
+     "size": [
+      5.6,
+      0.4,
+      3.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "poster_vince",
+     "name": "school poster",
+     "pos": [
+      0,
+      -4.8,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w4",
+     0.8
+    ]
+   ]
+  }
+ ]
+}

@@ -138,6 +138,11 @@ OUTFITS = {
         bottom=dict(color="#7D5A8C", length="longskirt", pattern=pat("dots", "#C9A9D6", size=.24), socks="#EBD9C6",
                     shoes="#5A3A4A", sole="#33202A"),
         hair={101712749746998: ("nana_bea", dict(tint="#C9C4D2")), 82104552249669: ("mr_pickett", None)}),
+    "mrs_crump": dict(                                         # "The Group Project"
+        top=dict(color="#6D3B8E", neck="collar", collar="#FFF2D8", trim="#4A2566", buttons="#F2C94C",
+                 pattern=pat("dots", "#A574C9", size=.24)),
+        bottom=dict(color="#2F5D62", length="longskirt", pattern=pat("pinstripe", "#5C8D92", size=.2), socks="#EBD9C6",
+                    shoes="#2B2B2F", sole="#15151A")),
     # school
     "mr_pickett": dict(
         top=dict(color="#E9F0F7", neck="collar", collar="#FFFFFF", trim="#B9C8D8", tie="#23406B",

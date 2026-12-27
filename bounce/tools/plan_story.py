@@ -33,6 +33,7 @@ help_up (target), jump (dx, dy, height), hop, pose (pose, face), look (turn, nod
 point (xy), face (face), turn (yaw), alive (until), hide, show, sfx (name, gain), hold (item), sit (on), stand,
 wear (item: cape/glasses3d), clap (until), worm (to, dur, z: the dance move, face down along the floor);
 "pre": true = already done when the beat starts; beat "audience": {"n": 14, "faces": [...], "wear": item} fills cinema seats,
+flatten (paper-thin; part: legs, z: lift; signs: "follow": true),
 wear (item: foam/blanket/...), teleport_in / teleport_out (z), clap (until); "pre": true = done before the beat starts,
 lie, sleep (on: bed), eat (item, until), ride (to, until), give (to, item). See STORY_PIPELINE "Using the set".
 Actors with no actions in a beat stay alive (breathing). Shots: omitted -> automatic coverage (a cut every
@@ -916,6 +917,20 @@ def build_beat(plan, i):
                 u += 0.3
         elif verb == "hide":
             a.show(t, False)
+        elif verb == "flatten":                      # turns to paper: {"part": "legs" (default: all), "to": 1, "dur", "z": lift}
+            key_ = "flatlegs_keys" if d.get("part") == "legs" else "flat_keys"
+            if not hasattr(a, key_):
+                setattr(a, key_, [])
+            getattr(a, key_).append((t, float(d.get("to", 1.0)), d.get("dur", 0.12)))
+            if d.get("z"):                           # lifted off the floor (stuck on a poster)
+                @a.layer
+                def fn_(actor, tt, t_=t, z_=d["z"], du=d.get("zdur", 0.2)):
+                    return {"root.z": z_ * min(1.0, max(0.0, (tt - t_) / du))}
+            if not d.get("pre"):
+                S.effect(t, "sfx", name="cloth", gain=0.9)
+                S.effect(t, "sfx", name="ui_pop", gain=0.6)
+                S.effect(t, "sparkle", pos=(a.value("root.x", t), a.value("root.y", t) + 0.6, 2.0), n=4, area=1.6)
+                reactions.append((t, a))
         elif verb == "vanish":                       # gone forever: poof of sparkles and the person disappears
             a.show(t, False)
             S.effect(t, "sparkle", pos=(a.value("root.x", t), a.value("root.y", t), 2.5), n=6, area=1.6)
@@ -967,7 +982,11 @@ def build_beat(plan, i):
         if "hide" in sg:
             vis.append([at(sg["hide"]), False])
         S.props.append(dict(kind="sign", text=sg["text"], pos=pos, vis=vis, show=show, color=sg.get("color", "#facc15"),
-                            size=sg.get("size", 1.0), name="sign"))
+                            size=sg.get("size", 1.0), name="sign", pop=sg.get("pop", True)))
+        if sg.get("follow") and sg.get("over") in actors:      # "follow": true = the sign stays over their head as they move
+            z0 = o.value("root.z", show)
+            S.props[-1]["path"] = [(k_ / FPS, o.value("root.x", k_ / FPS) + sg.get("dx", 0.0), o.value("root.y", k_ / FPS),
+                                    sg.get("z", 6.4) + o.value("root.z", k_ / FPS) - z0) for k_ in range(0, int(dur * FPS) + 1, 2)]
         S.effect(show, "sfx", name=sg.get("sfx", "ding"), gain=0.5)
     for pr in b.get("props", []):
         if pr.get("prop"):                           # prop library: {"prop": "cookie_jar", "on": "dining_table", "x"}

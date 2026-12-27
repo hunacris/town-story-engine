@@ -529,6 +529,7 @@ if DOF > 0:
 
 # ------------------------------------------------------------------ keyframes (one per frame for everything)
 dof_log = []
+FLAT = {n for fr in frames for n, st in fr["actors"].items() if st.get("flat") or st.get("flatlegs")}
 for i, fr in enumerate(frames):
     f = i + 1
     c = fr["cam"]
@@ -559,6 +560,15 @@ for i, fr in enumerate(frames):
         r.rotation_euler = (0, 0, st["yaw"])
         r.keyframe_insert("location", frame=f)
         r.keyframe_insert("rotation_euler", frame=f)
+        if name in FLAT:                          # paper people (plan verb "flatten"): thin front to back
+            g, gl = st.get("flat", 0.0), st.get("flatlegs", 0.0)
+            r.scale = (1.0 + 0.06 * g, 1.0 - 0.95 * g, 1.0)
+            r.keyframe_insert("scale", frame=f)
+            for p_ in ("Left Leg", "Right Leg"):
+                o_ = rig["parts"].get(p_)
+                if o_ is not None:
+                    o_.scale = (1.0 + 0.12 * gl, 1.0 - 0.94 * gl, 1.0)
+                    o_.keyframe_insert("scale", frame=f)
         r.hide_render = not st.get("vis", True)
         r.keyframe_insert("hide_render", frame=f)
         for part, e in st["joints"].items():

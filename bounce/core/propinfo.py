@@ -147,11 +147,36 @@ PROPS = {
     "sleepy_bus":   dict(size=(8.6, 36.0, 14.5)),
     "wall_rubble":  dict(size=(12.0, 5.0, 9.0)),
     "blue_phone":   dict(size=(5.0, 0.6, 8.4)),
+    # "The Group Project" (2026-12-27)
+    "volcano":      dict(size=(5.4, 3.8, 5.1)), "volcano_hot": dict(size=(5.4, 3.8, 5.1)),
+    "lava_jet":     dict(size=(6.0, 4.0, 7.4)), "lava_blob": dict(size=(1.2, 1.2, 1.2)), "lava_puddle": dict(size=(5.0, 3.6, 0.2)),
+    "lava_ceiling": dict(size=(18.0, 2.0, 12.0)),
+    "hamster":      dict(size=(4.4, 2.8, 5.6)), "hamster_lava": dict(size=(4.4, 2.8, 5.9)),
+    "lava_hat":     dict(size=(1.8, 1.8, 1.2)), "lava_specs": dict(size=(1.2, 0.4, 0.6)), "lava_vest": dict(size=(2.2, 1.2, 2.0)),
+    "paper_shoe_l": dict(size=(1.1, 1.8, 1.0)), "paper_shoe_r": dict(size=(1.1, 1.8, 1.0)),
+    **{"poster_" + n: dict(size=(9.3, 0.5, 9.0)) for n in "dino maybe vince".split()},
+    "font_screen":  dict(size=(7.0, 1.0, 7.6)),
+    "tape_roll":    dict(size=(1.7, 0.5, 1.7), hand=True),
+    "rock":         dict(size=(2.4, 2.0, 3.8)),
+    "paint_brush":  dict(size=(0.5, 0.5, 2.4), hand=True),
+    "mini_tree":    dict(size=(1.2, 1.2, 2.0), hand=True),
+    "vinegar":      dict(size=(1.3, 1.3, 3.0), hand=True, grip=(0.0, 0.7, -2.5)),
+    "pour_stream":  dict(size=(1.0, 1.0, 3.0)),
+    "timer_5":      dict(size=(6.0, 1.5, 4.2)), "timer_1": dict(size=(6.0, 1.5, 4.2)),
+    "school_bell":  dict(size=(3.4, 1.6, 4.0)),
+    "a_plus":       dict(size=(5.0, 0.4, 6.3)),
+    "pluto":        dict(size=(3.7, 3.5, 3.3)),
+    **{"planet_" + n: dict(size=(5.0, 4.0, 4.0)) for n in "red blue ring".split()},
+    "solar_system": dict(size=(13.0, 2.4, 6.0)),
+    "bridge":       dict(size=(32.0, 6.0, 10.2)),
+    "car":          dict(size=(6.0, 3.0, 3.2)),
 }
 # items worn on a body part instead of held: {"who", "do": "wear", "item": "cape", "at", "until"}
 WEAR = {"cape": "Torso", "glasses3d": "Head",
         "foam": "Head", "cake_hat": "Head", "nightcap": "Head", "party_hat": "Head", "sock_hat": "Head",
-        "blanket": "Torso", "headset": "Head"}
+        "blanket": "Torso", "headset": "Head",
+        "lava_hat": "Head", "lava_specs": "Head", "lava_vest": "Torso", "pluto": "Torso",
+        "paper_shoe_l": "Left Leg", "paper_shoe_r": "Right Leg"}
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 
 # Furniture tops per set: name -> (x0, y0, x1, y1, z). A prop "on" one gets z = top and x/y clamped inside.

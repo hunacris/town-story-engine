@@ -665,6 +665,19 @@ class Scene:
                         else:
                             break
                     fr["actors"][a.name]["girth"] = round(g, 4)
+                for key_ in ("flat", "flatlegs"):                     # paper people (plan_story flatten)
+                    ks = getattr(a, key_ + "_keys", None)
+                    if ks:
+                        g = 0.0
+                        for (t0, val, dur) in sorted(ks):
+                            if t >= t0 + dur:
+                                g = val
+                            elif t > t0:
+                                g = g + (val - g) * (t - t0) / dur
+                                break
+                            else:
+                                break
+                        fr["actors"][a.name][key_] = round(g, 4)
                 if getattr(a, "bug_keys", None):                      # cooties stage 0..3 (plan_story bug/cure)
                     g = 0.0
                     for (t0, val, dur) in sorted(a.bug_keys):
