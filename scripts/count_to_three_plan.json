@@ -1,0 +1,6078 @@
+{
+ "title": "Two and a Half",
+ "cast": {
+  "me": "finn",
+  "mom": "elena",
+  "dad": "hank",
+  "pres": "president",
+  "hm": "joy",
+  "hk": "poppy",
+  "bm": "coral",
+  "b1": "toby",
+  "b2": "daisy",
+  "t1": "dash",
+  "t2": "miss_dolly",
+  "t3": "mr_parcel",
+  "t4": "luna",
+  "t5": "big_sal",
+  "n1": "miss_dolly",
+  "n2": "mr_parcel",
+  "n3": "big_sal",
+  "k1": "sunny",
+  "k2": "oscar",
+  "s1": "soldier_a",
+  "s2": "soldier_b",
+  "s3": "soldier_a"
+ },
+ "scales": {
+  "hk": [
+   0.8,
+   1.1
+  ],
+  "k1": [
+   0.8,
+   1.1
+  ],
+  "k2": [
+   0.8,
+   1.1
+  ]
+ },
+ "beats": [
+  {
+   "text": "In this town,",
+   "set": "driveway",
+   "place": {
+    "hm": [
+     0,
+     3.2,
+     0
+    ],
+    "t1": [
+     -3.6,
+     -1.4,
+     10
+    ],
+    "t2": [
+     3.8,
+     -1.8,
+     -10
+    ],
+    "t3": [
+     -1.6,
+     -5.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hm",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "hm",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "scream",
+     "pre": true
+    },
+    {
+     "who": "t1",
+     "do": "launch",
+     "at": 0,
+     "v": 9
+    },
+    {
+     "who": "t2",
+     "do": "launch",
+     "at": 0.1,
+     "v": 8
+    },
+    {
+     "who": "t3",
+     "do": "launch",
+     "at": 0.3,
+     "v": 8
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "hm",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.05
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "THREE!",
+     "show": 0,
+     "color": "#ff4040",
+     "sfx": "thud",
+     "size": 0.62,
+     "z": 6.6,
+     "over": "hm"
+    }
+   ],
+   "props": [
+    {
+     "prop": "car",
+     "name": "car",
+     "pos": [
+      6.0,
+      -7.0,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       6.0,
+       -7,
+       10,
+       1.0,
+       0
+      ],
+      [
+       0.5,
+       4.6,
+       -7,
+       40,
+       7.5,
+       40
+      ],
+      [
+       1.1,
+       1.0,
+       -8,
+       110,
+       19,
+       150
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "punch",
+     0,
+     1.0
+    ],
+    [
+     "whoosh",
+     0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "if your mom counts to three,",
+   "set": "driveway",
+   "place": {
+    "hm": [
+     2.0,
+     0.4,
+     28
+    ],
+    "hk": [
+     -2.4,
+     1.0,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "hm",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "hm",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 165,
+      "rarm.raise": -8,
+      "larm.raise": 18
+     },
+     "keep": true,
+     "face": "furious",
+     "pre": true
+    },
+    {
+     "who": "hm",
+     "do": "face",
+     "at": "w5",
+     "face": "scream"
+    },
+    {
+     "who": "hk",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "hk",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "hm",
+      "hk"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "hm",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "show": 0,
+     "color": "#ff4040",
+     "sfx": "thud",
+     "size": 0.9,
+     "z": 7.3,
+     "hide": "w3",
+     "over": "hm"
+    },
+    {
+     "text": "2",
+     "show": "w3",
+     "color": "#ff4040",
+     "sfx": "thud",
+     "size": 0.9,
+     "z": 7.3,
+     "hide": "w4",
+     "over": "hm"
+    },
+    {
+     "text": "3",
+     "show": "w5",
+     "color": "#ff4040",
+     "sfx": "thud",
+     "size": 0.8,
+     "z": 6.3,
+     "over": "hm"
+    }
+   ]
+  },
+  {
+   "text": "the whole town",
+   "set": "driveway",
+   "place": {
+    "t1": [
+     -5.2,
+     0.6,
+     10
+    ],
+    "t2": [
+     5.2,
+     0.4,
+     -10
+    ],
+    "t3": [
+     0,
+     2.0,
+     0
+    ],
+    "t4": [
+     -2.7,
+     -6.4,
+     0
+    ],
+    "t5": [
+     2.7,
+     -6.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "t3",
+     "do": "launch",
+     "at": 0.05,
+     "v": 6,
+     "acc": 22
+    },
+    {
+     "who": "t1",
+     "do": "launch",
+     "at": 0.15,
+     "v": 6,
+     "acc": 22
+    },
+    {
+     "who": "t2",
+     "do": "launch",
+     "at": 0.3,
+     "v": 6,
+     "acc": 22
+    },
+    {
+     "who": "t4",
+     "do": "launch",
+     "at": 0.42,
+     "v": 6,
+     "acc": 22
+    },
+    {
+     "who": "t5",
+     "do": "launch",
+     "at": 0.5,
+     "v": 6,
+     "acc": 22
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "t1",
+      "t2",
+      "t3"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.05,
+     "shake": [
+      0,
+      1.0,
+      0.015
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.9
+    ],
+    [
+     "whoosh",
+     0.1,
+     1.0
+    ]
+   ],
+   "flash_at": "w2+0.35"
+  },
+  {
+   "text": "is gone.",
+   "set": "baseplate",
+   "place": {
+    "hm": [
+     -0.6,
+     1.4,
+     -8
+    ],
+    "hk": [
+     -4.4,
+     2.0,
+     -14
+    ]
+   },
+   "do": [
+    {
+     "who": "hm",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "hk",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "hk",
+     "do": "look",
+     "at": "w1",
+     "turn": -20
+    },
+    {
+     "who": "hm",
+     "do": "pose",
+     "at": "w1",
+     "pose": "shrug",
+     "keep": true,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "hk",
+      "hm",
+      "prop:sign"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.08
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "crater",
+     "name": "crater",
+     "pos": [
+      0,
+      -10.5,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "town_sign",
+     "name": "sign",
+     "pos": [
+      4.6,
+      0.2,
+      0
+     ],
+     "yaw": -8
+    }
+   ]
+  },
+  {
+   "text": "Forever.",
+   "set": "baseplate",
+   "place": {
+    "hk": [
+     1.0,
+     1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hk",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "hk",
+      "prop:sign"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.05
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "crater",
+     "name": "crater",
+     "pos": [
+      0,
+      -10.5,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "town_sign",
+     "name": "sign",
+     "pos": [
+      4.6,
+      0.2,
+      0
+     ],
+     "yaw": -8
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "In 1987, one mom",
+   "set": "beach",
+   "place": {
+    "bm": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bm",
+     "do": "wear",
+     "at": 0,
+     "item": "shades"
+    },
+    {
+     "who": "bm",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "rarm.swing": 165,
+      "rarm.raise": -8,
+      "larm.raise": 18
+     },
+     "keep": true,
+     "face": "angry"
+    },
+    {
+     "who": "bm",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "bm",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.15
+    },
+    {
+     "at": "w2",
+     "on": "bm",
+     "size": "medium",
+     "height": "ground",
+     "az": -8,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "beach_kit",
+     "name": "umbrella",
+     "pos": [
+      -2.6,
+      -6.5,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1987",
+     "show": 0,
+     "color": "#facc15",
+     "sfx": "ding",
+     "z": 6.8,
+     "hide": "w2",
+     "size": 0.7,
+     "over": "bm"
+    },
+    {
+     "text": "2",
+     "show": "w3",
+     "color": "#ff4040",
+     "sfx": "thud",
+     "size": 0.9,
+     "z": 7.3,
+     "over": "bm"
+    }
+   ]
+  },
+  {
+   "text": "got to three.",
+   "set": "beach",
+   "place": {
+    "bm": [
+     0,
+     1.0,
+     0
+    ],
+    "b1": [
+     -4.4,
+     -2.4,
+     10
+    ],
+    "b2": [
+     4.4,
+     -2.8,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "bm",
+     "do": "wear",
+     "at": 0,
+     "item": "shades"
+    },
+    {
+     "who": "bm",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 165,
+      "rarm.raise": -8,
+      "larm.raise": 18
+     },
+     "keep": true,
+     "face": "scream",
+     "pre": true
+    },
+    {
+     "who": "bm",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "b1",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "b2",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "b1",
+     "do": "launch",
+     "at": "w2",
+     "v": 7
+    },
+    {
+     "who": "b2",
+     "do": "launch",
+     "at": "w2+0.08",
+     "v": 7
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "bm",
+     "size": "medium",
+     "height": "ground",
+     "az": 6,
+     "world_az": true,
+     "punch": "w2",
+     "shake": [
+      "w2",
+      "w2+0.8",
+      0.02
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "3",
+     "show": "w2",
+     "color": "#ff4040",
+     "sfx": "thud",
+     "size": 1.0,
+     "z": 7.3,
+     "over": "bm"
+    }
+   ],
+   "flash_at": "w2+0.55",
+   "sfx": [
+    [
+     "punch",
+     "w2",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "We used to have a beach.",
+   "set": "beach_gone",
+   "place": {
+    "b1": [
+     -1.8,
+     1.4,
+     -6
+    ]
+   },
+   "do": [
+    {
+     "who": "b1",
+     "do": "hold",
+     "at": 0,
+     "item": "soda",
+     "pre": true
+    },
+    {
+     "who": "b1",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "b1",
+     "do": "look",
+     "at": "w3",
+     "turn": -24
+    },
+    {
+     "who": "b1",
+     "do": "face",
+     "at": "w5",
+     "face": "teary"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "b1",
+      "prop:beach"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.08,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "crater",
+     "name": "crater",
+     "pos": [
+      0,
+      -10.5,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "beach_sign",
+     "name": "beach",
+     "pos": [
+      3.0,
+      -0.4,
+      0
+     ],
+     "yaw": -6
+    },
+    {
+     "prop": "rubber_duck",
+     "name": "duck",
+     "pos": [
+      -4.6,
+      1.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ]
+  },
+  {
+   "text": "But there's a loophole.",
+   "set": "kitchen",
+   "place": {
+    "mom": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "arms_crossed",
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w3",
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "ground",
+     "az": -8,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "LOOPHOLE",
+     "show": 0,
+     "color": "#facc15",
+     "sfx": "ding",
+     "z": 6.6,
+     "size": 0.5,
+     "over": "mom"
+    }
+   ]
+  },
+  {
+   "text": "Moms are allowed to use fractions.",
+   "set": "kitchen",
+   "place": {
+    "mom": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": 0,
+     "item": "fraction_book",
+     "face": "smug",
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w5",
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    },
+    {
+     "at": "w5-0.1",
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "2 1/2",
+     "show": "w3",
+     "color": "#ff4040",
+     "sfx": "ding",
+     "z": 6.7,
+     "hide": "w5-0.1",
+     "size": 0.7,
+     "over": "mom"
+    }
+   ]
+  },
+  {
+   "text": "I'm Finn.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "headset"
+    },
+    {
+     "who": "me",
+     "do": "wave",
+     "at": 0.02,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "On Sunday, I was one level away from winning.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "headset"
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "at": 0,
+     "item": "controller",
+     "face": "joy",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w2",
+     "turn": 18
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w5",
+     "face": "smug"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w4",
+     "turn": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w7",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "prop:tv"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.15
+    },
+    {
+     "at": "w4",
+     "on": "me",
+     "size": "medium",
+     "height": "ground",
+     "az": -10,
+     "world_az": true,
+     "punch": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "console",
+     "name": "tv",
+     "pos": [
+      3.4,
+      -2.6,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "SUNDAY",
+     "show": 0,
+     "color": "#f97316",
+     "sfx": "ding",
+     "z": 6.5,
+     "hide": "w4",
+     "size": 0.42,
+     "dx": 0.9,
+     "over": "me"
+    },
+    {
+     "text": "LEVEL 99",
+     "show": "w4",
+     "color": "#facc15",
+     "sfx": "ui_maximize",
+     "z": 6.7,
+     "size": 0.52,
+     "over": "me"
+    }
+   ]
+  },
+  {
+   "text": "\"Finn. Dishes.\"",
+   "set": "kitchen",
+   "place": {
+    "mom": [
+     -2.0,
+     1.2,
+     -5
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "keep": true,
+     "face": "angry",
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "mom",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      2.6,
+      3.6
+     ],
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w1-0.05",
+     "on": [
+      "mom",
+      "prop:plates"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w1",
+     "amount": 0.08
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "sink_island",
+     "name": "sink_island",
+     "pos": [
+      0.6,
+      -2.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "dish_mountain",
+     "name": "plates",
+     "pos": [
+      2.2,
+      -2.4,
+      3.2
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "plate",
+     "w1",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "\"One sec.\"",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "headset"
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "at": 0,
+     "item": "controller",
+     "face": "happy",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w1",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "close",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The whole street went quiet.",
+   "set": "driveway",
+   "place": {
+    "n1": [
+     -4.4,
+     0.8,
+     -10
+    ],
+    "n2": [
+     0,
+     2.0,
+     0
+    ],
+    "n3": [
+     4.4,
+     0.4,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "n1",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "n2",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "n3",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "n1",
+     "do": "wave",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "n1",
+     "do": "shock",
+     "at": "w3+0.00"
+    },
+    {
+     "who": "n2",
+     "do": "shock",
+     "at": "w3+0.08"
+    },
+    {
+     "who": "n3",
+     "do": "shock",
+     "at": "w3+0.16"
+    },
+    {
+     "who": "n1",
+     "do": "face",
+     "at": "w3+0.00",
+     "face": "shock"
+    },
+    {
+     "who": "n2",
+     "do": "face",
+     "at": "w3+0.08",
+     "face": "shock"
+    },
+    {
+     "who": "n3",
+     "do": "face",
+     "at": "w3+0.16",
+     "face": "shock"
+    },
+    {
+     "who": "n1",
+     "do": "look",
+     "at": "w4",
+     "turn": 20
+    },
+    {
+     "who": "n2",
+     "do": "look",
+     "at": "w4",
+     "turn": 20
+    },
+    {
+     "who": "n3",
+     "do": "look",
+     "at": "w4",
+     "turn": 20
+    },
+    {
+     "who": "n1",
+     "do": "face",
+     "at": "w4",
+     "face": "terror"
+    },
+    {
+     "who": "n2",
+     "do": "face",
+     "at": "w4",
+     "face": "terror"
+    },
+    {
+     "who": "n3",
+     "do": "face",
+     "at": "w4",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "n1",
+      "n2",
+      "n3"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.1
+    },
+    {
+     "at": "w3",
+     "on": "n2",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ui_scratch",
+     "w3",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "\"I'm counting to three.\"",
+   "set": "kitchen",
+   "place": {
+    "mom": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "keep": true,
+     "face": "angry",
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "rarm.swing": 165,
+      "rarm.raise": -8,
+      "larm.raise": 18
+     },
+     "keep": true,
+     "face": "furious"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w3",
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "ground",
+     "az": -10,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "sink_island",
+     "name": "sink_island",
+     "pos": [
+      4.2,
+      -4.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "dish_mountain",
+     "name": "plates",
+     "pos": [
+      5.800000000000001,
+      -4.4,
+      3.2
+     ],
+     "yaw": 0
+    }
+   ]
+  },
+  {
+   "text": "\"One.\"",
+   "set": "kitchen",
+   "place": {
+    "mom": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 165,
+      "rarm.raise": -8,
+      "larm.raise": 18
+     },
+     "keep": true,
+     "face": "angry",
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "ground",
+     "az": 8,
+     "world_az": true,
+     "kick": 0.05
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "show": 0,
+     "color": "#ff4040",
+     "sfx": "thud",
+     "size": 0.95,
+     "z": 7.4,
+     "over": "mom"
+    }
+   ],
+   "props": [
+    {
+     "prop": "sink_island",
+     "name": "sink_island",
+     "pos": [
+      4.2,
+      -4.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "dish_mountain",
+     "name": "plates",
+     "pos": [
+      5.800000000000001,
+      -4.4,
+      3.2
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Every siren in town went off.",
+   "set": "driveway",
+   "place": {
+    "n1": [
+     -3.9,
+     0.6,
+     -12
+    ],
+    "n3": [
+     3.9,
+     0.4,
+     12
+    ]
+   },
+   "do": [
+    {
+     "who": "n1",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "n3",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "n1",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "n3",
+     "do": "pose",
+     "at": 0.3,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "n1",
+     "do": "look",
+     "at": "w1",
+     "nod": -12
+    },
+    {
+     "who": "n3",
+     "do": "look",
+     "at": "w1",
+     "nod": -12
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:siren",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.05,
+     "amount": 0.1
+    },
+    {
+     "at": "w3",
+     "on": [
+      "n1",
+      "n3",
+      "prop:siren"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w4",
+     "amount": 0.06
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "siren",
+     "name": "siren",
+     "pos": [
+      0,
+      -4.0,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       0,
+       -4,
+       0,
+       0,
+       0
+      ],
+      [
+       3,
+       0,
+       -4,
+       720,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "siren",
+     "name": "siren2",
+     "pos": [
+      -8.5,
+      -14,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       -8.5,
+       -14,
+       0,
+       0,
+       0
+      ],
+      [
+       3,
+       -8.5,
+       -14,
+       -720,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "siren",
+     "name": "siren3",
+     "pos": [
+      8.5,
+      -14,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       8.5,
+       -14,
+       0,
+       0,
+       0
+      ],
+      [
+       3,
+       8.5,
+       -14,
+       720,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "siren_ring",
+     "name": "ring",
+     "pos": [
+      0,
+      -4.0,
+      8.4
+     ],
+     "yaw": 0,
+     "show": 0.0,
+     "hide": 0.8,
+     "path": [
+      [
+       0.0,
+       0,
+       -4.0,
+       0,
+       8.4,
+       0,
+       0.6
+      ],
+      [
+       0.8,
+       0,
+       -4.0,
+       0,
+       8.4,
+       0,
+       5.0
+      ]
+     ]
+    },
+    {
+     "prop": "siren_ring",
+     "name": "ring",
+     "pos": [
+      0,
+      -4.0,
+      8.4
+     ],
+     "yaw": 0,
+     "show": 0.33,
+     "hide": 1.1300000000000001,
+     "path": [
+      [
+       0.33,
+       0,
+       -4.0,
+       0,
+       8.4,
+       0,
+       0.6
+      ],
+      [
+       1.1300000000000001,
+       0,
+       -4.0,
+       0,
+       8.4,
+       0,
+       5.0
+      ]
+     ]
+    },
+    {
+     "prop": "siren_ring",
+     "name": "ring",
+     "pos": [
+      0,
+      -4.0,
+      8.4
+     ],
+     "yaw": 0,
+     "show": 0.66,
+     "hide": 1.46,
+     "path": [
+      [
+       0.66,
+       0,
+       -4.0,
+       0,
+       8.4,
+       0,
+       0.6
+      ],
+      [
+       1.46,
+       0,
+       -4.0,
+       0,
+       8.4,
+       0,
+       5.0
+      ]
+     ]
+    },
+    {
+     "prop": "siren_ring",
+     "name": "ring",
+     "pos": [
+      0,
+      -4.0,
+      8.4
+     ],
+     "yaw": 0,
+     "show": 0.99,
+     "hide": 1.79,
+     "path": [
+      [
+       0.99,
+       0,
+       -4.0,
+       0,
+       8.4,
+       0,
+       0.6
+      ],
+      [
+       1.79,
+       0,
+       -4.0,
+       0,
+       8.4,
+       0,
+       5.0
+      ]
+     ]
+    },
+    {
+     "prop": "siren_ring",
+     "name": "ring",
+     "pos": [
+      0,
+      -4.0,
+      8.4
+     ],
+     "yaw": 0,
+     "show": 1.32,
+     "hide": 2.12,
+     "path": [
+      [
+       1.32,
+       0,
+       -4.0,
+       0,
+       8.4,
+       0,
+       0.6
+      ],
+      [
+       2.12,
+       0,
+       -4.0,
+       0,
+       8.4,
+       0,
+       5.0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "fire_alarm",
+     0,
+     0.75
+    ]
+   ]
+  },
+  {
+   "text": "The neighbors grabbed their kids and ran.",
+   "set": "driveway",
+   "place": {
+    "n1": [
+     9.4,
+     -1.8,
+     90
+    ],
+    "k1": [
+     7.8,
+     2.4,
+     90
+    ],
+    "n3": [
+     16.4,
+     -2.2,
+     90
+    ],
+    "k2": [
+     14.6,
+     1.6,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "n1",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -8.8,
+      -1.8
+     ],
+     "stop": false
+    },
+    {
+     "who": "k1",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -10.4,
+      2.4
+     ],
+     "stop": false
+    },
+    {
+     "who": "n3",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1.8,
+      -2.2
+     ],
+     "stop": false
+    },
+    {
+     "who": "k2",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -3.6,
+      1.6
+     ],
+     "stop": false
+    },
+    {
+     "who": "n1",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "k1",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "n3",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "k2",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "k1",
+     "size": "medium",
+     "height": "chest",
+     "az": 48,
+     "world_az": true,
+     "follow": true,
+     "amount": 0.05,
+     "pose_at": 0.15
+    },
+    {
+     "at": "w4",
+     "on": "k2",
+     "size": "medium",
+     "height": "chest",
+     "az": 48,
+     "world_az": true,
+     "follow": true,
+     "amount": 0.05,
+     "pose_at": "w4+0.1"
+    }
+   ],
+   "life": [
+    4,
+    0
+   ],
+   "look": "dusk",
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.8
+    ],
+    [
+     "whoosh",
+     "w4",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "Dad ran past me with a suitcase.",
+   "set": "driveway",
+   "place": {
+    "me": [
+     -3.0,
+     -1.6,
+     -20
+    ],
+    "dad": [
+     8.0,
+     1.6,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "hold",
+     "at": 0,
+     "item": "suitcase_hand",
+     "arm": "down",
+     "pre": true
+    },
+    {
+     "who": "dad",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -14,
+      1.6
+     ],
+     "stop": false
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w3",
+     "turn": 25
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 48,
+     "world_az": true,
+     "follow": true,
+     "amount": 0.05,
+     "pose_at": 0.15
+    },
+    {
+     "at": "w4",
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     1.0
+    ]
+   ],
+   "signs": [
+    {
+     "text": "DAD?!",
+     "show": "w5",
+     "color": "#facc15",
+     "sfx": "ding",
+     "z": 6.5,
+     "size": 0.6,
+     "over": "me"
+    }
+   ]
+  },
+  {
+   "text": "\"Good luck, buddy.\"",
+   "set": "driveway",
+   "place": {
+    "dad": [
+     0,
+     0.8,
+     -14
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "hold",
+     "at": 0,
+     "item": "suitcase_hand",
+     "arm": "down",
+     "pre": true
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "dad",
+     "do": "wave",
+     "at": 0.05,
+     "side": "l",
+     "face": "worried"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": "w2",
+     "face": "teary"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 6,
+     "world_az": true,
+     "amount": 0.35
+    }
+   ],
+   "life": [
+    3,
+    0
+   ],
+   "look": "dusk"
+  },
+  {
+   "text": "\"Two.\"",
+   "set": "kitchen",
+   "place": {
+    "mom": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 165,
+      "rarm.raise": -8,
+      "larm.raise": 18
+     },
+     "keep": true,
+     "face": "furious",
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "ground",
+     "az": -8,
+     "world_az": true,
+     "kick": 0.05
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "2",
+     "show": 0,
+     "color": "#ff4040",
+     "sfx": "thud",
+     "size": 0.95,
+     "z": 7.4,
+     "over": "mom"
+    }
+   ],
+   "props": [
+    {
+     "prop": "sink_island",
+     "name": "sink_island",
+     "pos": [
+      4.2,
+      -4.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "dish_mountain",
+     "name": "plates",
+     "pos": [
+      5.800000000000001,
+      -4.4,
+      3.2
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "The army showed up.",
+   "set": "driveway",
+   "place": {
+    "s1": [
+     -5.2,
+     -4.0,
+     0
+    ],
+    "s2": [
+     5.2,
+     -4.0,
+     0
+    ],
+    "s3": [
+     0,
+     -11.3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "s1",
+     "do": "wear",
+     "at": 0,
+     "item": "army_helmet"
+    },
+    {
+     "who": "s2",
+     "do": "wear",
+     "at": 0,
+     "item": "army_helmet"
+    },
+    {
+     "who": "s3",
+     "do": "wear",
+     "at": 0,
+     "item": "army_helmet"
+    },
+    {
+     "who": "s3",
+     "do": "zmove",
+     "at": 0,
+     "pre": true,
+     "from": 4.35,
+     "to": 4.35,
+     "dur": 0.1
+    },
+    {
+     "who": "s3",
+     "do": "slide",
+     "at": 0,
+     "dist": 6.0,
+     "dur": 1.0
+    },
+    {
+     "who": "s3",
+     "do": "pose",
+     "at": "w2",
+     "pose": "point",
+     "keep": true,
+     "face": "angry"
+    },
+    {
+     "who": "s1",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -4.7,
+      1.0
+     ],
+     "stop": true
+    },
+    {
+     "who": "s2",
+     "do": "run",
+     "at": 0,
+     "to": [
+      4.7,
+      1.0
+     ],
+     "stop": true
+    },
+    {
+     "who": "s1",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "s2",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "s3",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "s1",
+      "s2",
+      "prop:rider"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w2",
+     "amount": 0.1,
+     "pose_at": 0.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "tank",
+     "name": "tank",
+     "pos": [
+      0,
+      -6,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0.0,
+       0,
+       -10.5,
+       0,
+       0,
+       0
+      ],
+      [
+       0.1,
+       0,
+       -8.874,
+       0,
+       0,
+       0
+      ],
+      [
+       0.2,
+       0,
+       -7.572000000000001,
+       0,
+       0,
+       0
+      ],
+      [
+       0.30000000000000004,
+       0,
+       -6.558,
+       0,
+       0,
+       0
+      ],
+      [
+       0.4,
+       0,
+       -5.795999999999999,
+       0,
+       0,
+       0
+      ],
+      [
+       0.5,
+       0,
+       -5.25,
+       0,
+       0,
+       0
+      ],
+      [
+       0.6000000000000001,
+       0,
+       -4.8839999999999995,
+       0,
+       0,
+       0
+      ],
+      [
+       0.7000000000000001,
+       0,
+       -4.662,
+       0,
+       0,
+       0
+      ],
+      [
+       0.8,
+       0,
+       -4.548,
+       0,
+       0,
+       0
+      ],
+      [
+       0.9,
+       0,
+       -4.506,
+       0,
+       0,
+       0
+      ],
+      [
+       1.0,
+       0,
+       -4.5,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "rider",
+     "pos": [
+      0,
+      -4.5,
+      4.35
+     ],
+     "size": [
+      2,
+      2,
+      5.4
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "metal_heavy",
+     0,
+     0.8
+    ],
+    [
+     "metal_heavy",
+     0.5,
+     0.7
+    ],
+    [
+     "thud",
+     0.9,
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "Then they saw",
+   "set": "driveway",
+   "place": {
+    "s1": [
+     -4.7,
+     1.0,
+     -6
+    ],
+    "s2": [
+     4.7,
+     1.0,
+     6
+    ],
+    "s3": [
+     0,
+     -5.3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "s1",
+     "do": "wear",
+     "at": 0,
+     "item": "army_helmet"
+    },
+    {
+     "who": "s2",
+     "do": "wear",
+     "at": 0,
+     "item": "army_helmet"
+    },
+    {
+     "who": "s3",
+     "do": "wear",
+     "at": 0,
+     "item": "army_helmet"
+    },
+    {
+     "who": "s3",
+     "do": "zmove",
+     "at": 0,
+     "pre": true,
+     "from": 4.35,
+     "to": 4.35,
+     "dur": 0.1
+    },
+    {
+     "who": "s1",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "s2",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "s3",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "s1",
+     "do": "shock",
+     "at": "w2+0.00"
+    },
+    {
+     "who": "s2",
+     "do": "shock",
+     "at": "w2+0.07"
+    },
+    {
+     "who": "s3",
+     "do": "shock",
+     "at": "w2+0.14"
+    },
+    {
+     "who": "s1",
+     "do": "face",
+     "at": "w2+0.00",
+     "face": "terror"
+    },
+    {
+     "who": "s2",
+     "do": "face",
+     "at": "w2+0.07",
+     "face": "terror"
+    },
+    {
+     "who": "s3",
+     "do": "face",
+     "at": "w2+0.14",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "s1",
+      "s2",
+      "prop:rider"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2",
+     "amount": 0.08
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "tank",
+     "name": "tank",
+     "pos": [
+      0,
+      -6,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       0,
+       -4.5,
+       0,
+       0,
+       0
+      ],
+      [
+       1.6,
+       0,
+       -4.5,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "rider",
+     "pos": [
+      0,
+      -4.5,
+      4.35
+     ],
+     "size": [
+      2,
+      2,
+      5.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "my mom.",
+   "set": "kitchen",
+   "place": {
+    "mom": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "keep": true,
+     "face": "evil",
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.05,
+     "amount": 0.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "sink_island",
+     "name": "sink_island",
+     "pos": [
+      4.2,
+      -4.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "dish_mountain",
+     "name": "plates",
+     "pos": [
+      5.800000000000001,
+      -4.4,
+      3.2
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "The army went home.",
+   "set": "driveway",
+   "place": {
+    "s1": [
+     2.0,
+     1.6,
+     90
+    ],
+    "s2": [
+     6.4,
+     -2.6,
+     90
+    ],
+    "s3": [
+     8.6,
+     1.8,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "s1",
+     "do": "wear",
+     "at": 0,
+     "item": "army_helmet"
+    },
+    {
+     "who": "s2",
+     "do": "wear",
+     "at": 0,
+     "item": "army_helmet"
+    },
+    {
+     "who": "s3",
+     "do": "wear",
+     "at": 0,
+     "item": "army_helmet"
+    },
+    {
+     "who": "s1",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -13,
+      1.4
+     ],
+     "stop": false
+    },
+    {
+     "who": "s2",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -8.6,
+      -2.6
+     ],
+     "stop": false
+    },
+    {
+     "who": "s3",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -6.4,
+      1.8
+     ],
+     "stop": false
+    },
+    {
+     "who": "s1",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "s2",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "s3",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "s1",
+     "size": "medium",
+     "height": "chest",
+     "az": 48,
+     "world_az": true,
+     "follow": true,
+     "amount": 0.05,
+     "pose_at": 0.15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "props": [
+    {
+     "prop": "tank",
+     "name": "tank",
+     "pos": [
+      0,
+      -6,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       0,
+       -7.2,
+       0,
+       0,
+       0
+      ],
+      [
+       1.4,
+       0,
+       -20,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.9
+    ],
+    [
+     "metal_heavy",
+     0.2,
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "My phone rang.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "at": 0,
+     "item": "phone",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 95,
+      "rarm.raise": -10,
+      "head.nod": 10
+     },
+     "keep": true,
+     "face": "sus",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true,
+     "amount": 0.4,
+     "punch": "w2",
+     "shake": [
+      "w2",
+      "w2+0.4",
+      0.006
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "RING RING",
+     "show": "w1",
+     "color": "#3b9dff",
+     "sfx": "ui_question",
+     "z": 6.5,
+     "size": 0.46,
+     "over": "me"
+    }
+   ]
+  },
+  {
+   "text": "It was the president.",
+   "set": "office",
+   "place": {
+    "pres": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "pres",
+     "do": "hold",
+     "at": 0,
+     "item": "phone",
+     "pre": true
+    },
+    {
+     "who": "pres",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 134,
+      "rarm.raise": -13,
+      "rarm.twist": 12,
+      "head.tilt": -6
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "pres",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "pres",
+     "do": "face",
+     "at": "w3",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "pres",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "PRESIDENT",
+     "show": "w3",
+     "color": "#facc15",
+     "sfx": "ding",
+     "z": 6.7,
+     "size": 0.46,
+     "over": "pres"
+    }
+   ]
+  },
+  {
+   "text": "\"Finn. Please.",
+   "set": "office",
+   "place": {
+    "pres": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "pres",
+     "do": "hold",
+     "at": 0,
+     "item": "phone",
+     "pre": true
+    },
+    {
+     "who": "pres",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 134,
+      "rarm.raise": -13,
+      "rarm.twist": 12,
+      "head.tilt": -6
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "pres",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "pres",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "pres",
+     "do": "face",
+     "at": "w1",
+     "face": "terror"
+    },
+    {
+     "who": "pres",
+     "do": "look",
+     "at": "w1",
+     "nod": 8
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "pres",
+     "size": "close",
+     "height": "chest",
+     "az": 6,
+     "world_az": true
+    },
+    {
+     "at": "w1-0.05",
+     "on": "pres",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true,
+     "kick": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Do the dishes.",
+   "set": "office",
+   "place": {
+    "pres": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "pres",
+     "do": "hold",
+     "at": 0,
+     "item": "phone",
+     "pre": true
+    },
+    {
+     "who": "pres",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 134,
+      "rarm.raise": -13,
+      "rarm.twist": 12,
+      "head.tilt": -6
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "pres",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "pres",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "pres",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "rarm.swing": 134,
+      "rarm.raise": -13,
+      "rarm.twist": 12,
+      "head.tilt": -6,
+      "larm.swing": 90,
+      "larm.raise": 20,
+      "torso.pitch": 10
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "pres",
+     "size": "close",
+     "height": "chest",
+     "az": -4,
+     "world_az": true,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I have a family.\"",
+   "set": "office",
+   "place": {
+    "pres": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "pres",
+     "do": "hold",
+     "at": 0,
+     "item": "family_photo",
+     "face": "teary",
+     "pre": true
+    },
+    {
+     "who": "pres",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "pres",
+     "do": "face",
+     "at": "w3",
+     "face": "sob"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "pres",
+     "size": "medium",
+     "height": "chest",
+     "az": 6,
+     "world_az": true,
+     "amount": 0.35
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"I can't pause it. It's online.\"",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     -1.2,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "at": 0,
+     "item": "phone",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 134,
+      "rarm.raise": -13,
+      "rarm.twist": 12,
+      "head.tilt": -6
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "headset"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "rarm.swing": 134,
+      "rarm.raise": -13,
+      "rarm.twist": 12,
+      "head.tilt": -6,
+      "larm.raise": 48,
+      "larm.swing": 40
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w4",
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": -8,
+     "world_az": true,
+     "punch": "w2"
+    },
+    {
+     "at": "w4",
+     "on": [
+      "me",
+      "prop:tv"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.12
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "console",
+     "name": "tv",
+     "pos": [
+      2.4,
+      -1.8,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "ONLINE",
+     "show": "w5",
+     "color": "#22c55e",
+     "sfx": "ding",
+     "z": 6.5,
+     "size": 0.5,
+     "over": "me"
+    }
+   ]
+  },
+  {
+   "text": "The president started crying.",
+   "set": "office",
+   "place": {
+    "pres": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "pres",
+     "do": "hold",
+     "at": 0,
+     "item": "phone",
+     "pre": true
+    },
+    {
+     "who": "pres",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 134,
+      "rarm.raise": -13,
+      "rarm.twist": 12,
+      "head.tilt": -6
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "pres",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "pres",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "pres",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "rarm.swing": 134,
+      "rarm.raise": -13,
+      "rarm.twist": 12,
+      "head.tilt": -6,
+      "torso.pitch": 14,
+      "head.nod": 16,
+      "larm.swing": 130,
+      "larm.twist": 30
+     },
+     "keep": true,
+     "face": "sob"
+    },
+    {
+     "who": "pres",
+     "do": "face",
+     "at": "w2",
+     "face": "sob"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "pres",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3-0.05",
+     "on": "pres",
+     "size": "close",
+     "height": "chest",
+     "az": 8,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "WAAAH",
+     "show": "w3",
+     "color": "#3b9dff",
+     "sfx": "ui_error",
+     "z": 6.2,
+     "size": 0.36,
+     "over": "pres"
+    }
+   ]
+  },
+  {
+   "text": "\"Two and a half.\"",
+   "set": "kitchen",
+   "place": {
+    "mom": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 165,
+      "rarm.raise": -8,
+      "larm.raise": 18
+     },
+     "keep": true,
+     "face": "scream",
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.05
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "2 1/2",
+     "show": 0,
+     "color": "#ff4040",
+     "sfx": "thud",
+     "size": 0.7,
+     "z": 7.4,
+     "over": "mom"
+    }
+   ],
+   "props": [
+    {
+     "prop": "sink_island",
+     "name": "sink_island",
+     "pos": [
+      4.2,
+      -4.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "dish_mountain",
+     "name": "plates",
+     "pos": [
+      5.800000000000001,
+      -4.4,
+      3.2
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "room_night",
+   "sfx": [
+    [
+     "thud",
+     0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "The house started shaking.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     -1.0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "headset"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0.1,
+     "pose": {
+      "arms.raise": [
+       60,
+       60
+      ],
+      "torso.roll": 8
+     },
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "arms.raise": [
+       60,
+       60
+      ],
+      "torso.roll": -9
+     },
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "arms.raise": [
+       70,
+       70
+      ],
+      "torso.roll": 10
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "prop:lamp"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "shake": [
+      0,
+      2.0,
+      0.03
+     ],
+     "amount": 0.1
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "console",
+     "name": "tv2",
+     "pos": [
+      -5.0,
+      -2.6,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "lamp",
+     "name": "lamp",
+     "pos": [
+      2.6,
+      -0.8,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       2.6,
+       -0.8,
+       0,
+       0,
+       0
+      ],
+      [
+       "w1",
+       2.8,
+       -0.8,
+       20,
+       0.3,
+       8
+      ],
+      [
+       "w2",
+       2.4,
+       -0.8,
+       -20,
+       0.1,
+       -10
+      ],
+      [
+       "w3",
+       2.8,
+       -0.6,
+       10,
+       0.4,
+       -30
+      ],
+      [
+       "w3+0.3",
+       2.8,
+       0.3,
+       10,
+       0.3,
+       -88
+      ]
+     ]
+    },
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      4.2,
+      1.4,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       4.2,
+       1.4,
+       0,
+       0,
+       0
+      ],
+      [
+       0.3,
+       3.6,
+       1.5,
+       60,
+       2.2,
+       0
+      ],
+      [
+       0.6,
+       2.9,
+       1.8,
+       120,
+       0,
+       0
+      ],
+      [
+       0.95,
+       2.0,
+       2.1,
+       180,
+       1.6,
+       0
+      ],
+      [
+       1.3,
+       1.4,
+       2.4,
+       240,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.9
+    ],
+    [
+     "metal_heavy",
+     0.1,
+     0.7
+    ],
+    [
+     "plate",
+     0.5,
+     0.8
+    ],
+    [
+     "wood_knock",
+     0.3,
+     0.8
+    ],
+    [
+     "wood_knock",
+     0.8,
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "\"Two and three quarters.\"",
+   "set": "kitchen",
+   "place": {
+    "mom": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 165,
+      "rarm.raise": -8,
+      "larm.raise": 18
+     },
+     "keep": true,
+     "face": "scream",
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.05,
+     "shake": [
+      0,
+      1.6,
+      0.012
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "2 3/4",
+     "show": 0,
+     "color": "#ff4040",
+     "sfx": "thud",
+     "size": 0.55,
+     "z": 6.3,
+     "over": "mom"
+    }
+   ],
+   "props": [
+    {
+     "prop": "sink_island",
+     "name": "sink_island",
+     "pos": [
+      4.2,
+      -4.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "dish_mountain",
+     "name": "plates",
+     "pos": [
+      5.800000000000001,
+      -4.4,
+      3.2
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "room_night",
+   "sfx": [
+    [
+     "thud",
+     0,
+     1.0
+    ],
+    [
+     "rise",
+     0.3,
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "That's when I realized.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "headset"
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "at": 0,
+     "item": "controller",
+     "face": "sus",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true,
+     "amount": 0.5,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w3",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "She was running out of fractions.",
+   "set": "kitchen",
+   "place": {
+    "mom": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": 0,
+     "item": "fraction_book",
+     "face": "worried",
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "at": "w2",
+     "turn": 14,
+     "nod": 8
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w3",
+     "face": "sus"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w5",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 6,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "2 7/8 ?",
+     "show": "w1",
+     "color": "#ff4040",
+     "sfx": "ui_question",
+     "size": 0.55,
+     "z": 6.8,
+     "hide": "w3",
+     "over": "mom"
+    }
+   ],
+   "not_shown": {
+    "running": "running out = the last page"
+   }
+  },
+  {
+   "text": "So I dropped the controller.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "headset"
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "at": 0,
+     "item": "controller",
+     "until": "w2",
+     "face": "shock",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w2+0.22",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "controller",
+     "name": "controller",
+     "pos": [
+      1.3,
+      2.7,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.7,
+     "show": "w2",
+     "path": [
+      [
+       "w2",
+       1.3,
+       2.7,
+       0,
+       3.4,
+       0,
+       1.7
+      ],
+      [
+       "w2+0.18",
+       1.2,
+       3.0,
+       60,
+       2.6,
+       60,
+       1.7
+      ],
+      [
+       "w2+0.36",
+       1.1,
+       3.2,
+       120,
+       0.1,
+       0,
+       1.7
+      ],
+      [
+       "w2+0.5",
+       1.1,
+       3.3,
+       150,
+       0.8,
+       -30,
+       1.7
+      ],
+      [
+       "w2+0.66",
+       1.0,
+       3.4,
+       170,
+       0.1,
+       0,
+       1.7
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     "w2+0.36",
+     1.0
+    ],
+    [
+     "wood_knock",
+     "w2+0.66",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "I slid into the kitchen.",
+   "set": "kitchen",
+   "place": {
+    "me": [
+     4.6,
+     -1.2,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "torso.pitch": -14,
+      "arms.raise": [
+       55,
+       55
+      ],
+      "legs.swing": 14
+     },
+     "keep": true,
+     "face": "scream",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "slide",
+     "at": 0,
+     "dist": 6.0,
+     "dur": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 22,
+     "world_az": true,
+     "follow": true,
+     "amount": 0.05,
+     "kick": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     1.0
+    ],
+    [
+     "ui_scratch",
+     0.1,
+     0.8
+    ]
+   ],
+   "props": [
+    {
+     "prop": "sink_island",
+     "name": "sink_island",
+     "pos": [
+      -4.6,
+      -3.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "dish_mountain",
+     "name": "plates",
+     "pos": [
+      -4.0,
+      -3.0,
+      3.2
+     ],
+     "yaw": 0
+    }
+   ]
+  },
+  {
+   "text": "Forty plates.",
+   "set": "kitchen",
+   "place": {
+    "me": [
+     -1.8,
+     -1.6,
+     -8
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "zmove",
+     "at": 0,
+     "pre": true,
+     "from": 1.35,
+     "to": 1.35,
+     "dur": 0.1
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0,
+     "turn": -20,
+     "nod": -14
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "prop:plates"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2,
+     "kick": 0.05
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "sink_island",
+     "name": "sink_island",
+     "pos": [
+      1.0,
+      0.8,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "dish_mountain",
+     "name": "plates",
+     "pos": [
+      2.0,
+      0.8,
+      3.2
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "x40",
+     "show": "w1",
+     "color": "#ff4040",
+     "sfx": "thud",
+     "size": 0.8,
+     "pos": [
+      2.0,
+      0.8,
+      8.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Nine seconds.",
+   "set": "kitchen",
+   "place": {
+    "me": [
+     -0.4,
+     -1.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "zmove",
+     "at": 0,
+     "pre": true,
+     "from": 1.35,
+     "to": 1.35,
+     "dur": 0.1
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "me",
+     "do": "loop",
+     "at": 0,
+     "kind": "scrub"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "sink_island",
+     "name": "sink_island",
+     "pos": [
+      0,
+      1.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "dish_mountain",
+     "name": "plates",
+     "pos": [
+      3.0,
+      0.6,
+      3.2
+     ],
+     "yaw": 0,
+     "scale": 0.62
+    }
+   ],
+   "signs": [
+    {
+     "text": "0:09",
+     "show": 0,
+     "color": "#ff4040",
+     "sfx": "thud",
+     "size": 0.75,
+     "z": 8.1,
+     "hide": "w1",
+     "over": "me"
+    },
+    {
+     "text": "0:08",
+     "show": "w1",
+     "color": "#ff4040",
+     "sfx": "thud",
+     "size": 0.75,
+     "z": 8.1,
+     "over": "me"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_toggle",
+     0,
+     1.0
+    ],
+    [
+     "ui_toggle",
+     "w1",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "I have never washed a plate before.",
+   "set": "kitchen",
+   "place": {
+    "me": [
+     -0.4,
+     -1.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "zmove",
+     "at": 0,
+     "pre": true,
+     "from": 1.35,
+     "to": 1.35,
+     "dur": 0.1
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "at": 0,
+     "item": "plate_dirty",
+     "face": "worried",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w2",
+     "face": "dizzy"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 95,
+      "larm.swing": 95,
+      "larm.raise": -22
+     },
+     "keep": true,
+     "face": "worried",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w3",
+     "turn": -10,
+     "nod": 14
+    },
+    {
+     "who": "me",
+     "do": "wear",
+     "at": "w4",
+     "item": "foam"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w5",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": -6,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "me",
+     "size": "close",
+     "height": "chest",
+     "az": 6,
+     "world_az": true,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "sink_island",
+     "name": "sink_island",
+     "pos": [
+      0,
+      1.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "dish_mountain",
+     "name": "plates",
+     "pos": [
+      3.0,
+      0.6,
+      3.2
+     ],
+     "yaw": 0,
+     "scale": 0.62
+    },
+    {
+     "prop": "foam_blob",
+     "name": "foam",
+     "pos": [
+      -2.4,
+      1.0,
+      3.2
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w4",
+     0.8
+    ]
+   ],
+   "signs": [
+    {
+     "text": "0:04",
+     "show": "w1",
+     "color": "#ff4040",
+     "sfx": "thud",
+     "size": 0.75,
+     "z": 8.1,
+     "hide": "w4",
+     "over": "me"
+    }
+   ]
+  },
+  {
+   "text": "\"Thr...\"",
+   "set": "kitchen",
+   "place": {
+    "mom": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 165,
+      "rarm.raise": -8,
+      "larm.raise": 18
+     },
+     "keep": true,
+     "face": "scream",
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.6,
+     "shake": [
+      0,
+      0.7,
+      0.02
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "room_night",
+   "signs": [
+    {
+     "text": "2.99",
+     "show": 0,
+     "color": "#ff4040",
+     "sfx": "thud",
+     "size": 0.6,
+     "z": 6.3,
+     "over": "mom"
+    }
+   ]
+  },
+  {
+   "text": "\"Done!\"",
+   "set": "kitchen",
+   "place": {
+    "me": [
+     -0.6,
+     -1.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "zmove",
+     "at": 0,
+     "pre": true,
+     "from": 1.35,
+     "to": 1.35,
+     "dur": 0.1
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "foam"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.05,
+     "amount": 0.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "sink_island",
+     "name": "sink_island",
+     "pos": [
+      0,
+      1.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "dishes_clean",
+     "name": "plates",
+     "pos": [
+      2.4,
+      0.8,
+      3.2
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     1.0
+    ],
+    [
+     "ding",
+     0.05,
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "Mom looked at the sink.",
+   "set": "kitchen",
+   "place": {
+    "mom": [
+     -2.2,
+     0.9,
+     -14
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "at": "w1",
+     "turn": -22,
+     "nod": 8
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w4",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "prop:plates"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.12
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "sink_island",
+     "name": "sink_island",
+     "pos": [
+      0.4,
+      -2.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "dishes_clean",
+     "name": "plates",
+     "pos": [
+      2.4,
+      -2.0,
+      3.2
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Mom looked at me.",
+   "set": "kitchen",
+   "place": {
+    "mom": [
+     -2.4,
+     0.8,
+     -30
+    ],
+    "me": [
+     2.4,
+     0.8,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "at": "w1",
+     "turn": -8
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w3",
+     "face": "terror"
+    },
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "foam"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "me"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.12,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Thank you, sweetie.\"",
+   "set": "kitchen",
+   "place": {
+    "mom": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "arms.swing": [
+       60,
+       60
+      ],
+      "arms.raise": [
+       20,
+       20
+      ],
+      "head.tilt": 10
+     },
+     "keep": true,
+     "face": "love"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w2",
+     "face": "love"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.9
+    ]
+   ],
+   "props": [
+    {
+     "prop": "heart",
+     "name": "heart",
+     "pos": [
+      1.6,
+      0.6,
+      5.2
+     ],
+     "yaw": 0,
+     "scale": 0.4,
+     "path": [
+      [
+       0,
+       1.2,
+       0.6,
+       0,
+       5.2,
+       0,
+       0.1
+      ],
+      [
+       0.15,
+       1.2,
+       0.6,
+       10,
+       5.6,
+       0,
+       0.4
+      ],
+      [
+       1.0,
+       1.3,
+       0.6,
+       -10,
+       6.6,
+       0,
+       0.4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The whole town cheered.",
+   "set": "driveway",
+   "place": {
+    "n1": [
+     -5.6,
+     -1.4,
+     -8
+    ],
+    "n2": [
+     -2.8,
+     0.4,
+     -4
+    ],
+    "n3": [
+     5.6,
+     -1.4,
+     8
+    ],
+    "k1": [
+     2.8,
+     0.8,
+     4
+    ],
+    "s1": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "s1",
+     "do": "wear",
+     "at": 0,
+     "item": "army_helmet"
+    },
+    {
+     "who": "n1",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy",
+     "pre": true
+    },
+    {
+     "who": "n2",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy",
+     "pre": true
+    },
+    {
+     "who": "n3",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy",
+     "pre": true
+    },
+    {
+     "who": "k1",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy",
+     "pre": true
+    },
+    {
+     "who": "s1",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy",
+     "pre": true
+    },
+    {
+     "who": "n1",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "n2",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "n3",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "k1",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "s1",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "n1",
+     "do": "hop",
+     "at": 0.1
+    },
+    {
+     "who": "n2",
+     "do": "hop",
+     "at": 0.23
+    },
+    {
+     "who": "n3",
+     "do": "hop",
+     "at": 0.36
+    },
+    {
+     "who": "k1",
+     "do": "hop",
+     "at": 0.49
+    },
+    {
+     "who": "s1",
+     "do": "hop",
+     "at": 0.62
+    },
+    {
+     "who": "n1",
+     "do": "hop",
+     "at": 0.75
+    },
+    {
+     "who": "n2",
+     "do": "hop",
+     "at": 0.86
+    },
+    {
+     "who": "n3",
+     "do": "hop",
+     "at": 0.97
+    },
+    {
+     "who": "k1",
+     "do": "hop",
+     "at": 1.08
+    },
+    {
+     "who": "s1",
+     "do": "hop",
+     "at": 1.19
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "n1",
+      "n2",
+      "n3",
+      "k1",
+      "s1"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.12,
+     "kick": "w3"
+    }
+   ],
+   "life": [
+    3,
+    0
+   ],
+   "props": [
+    {
+     "prop": "balloons",
+     "name": "balloons",
+     "pos": [
+      -6.6,
+      -3,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "balloons",
+     "name": "balloons2",
+     "pos": [
+      6.6,
+      -3,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.9
+    ],
+    [
+     "rise",
+     0.1,
+     0.6
+    ],
+    [
+     "sparkle",
+     "w3",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "The president gave me a medal.",
+   "set": "driveway",
+   "place": {
+    "pres": [
+     -2.3,
+     0.8,
+     -28
+    ],
+    "me": [
+     2.3,
+     0.8,
+     24
+    ]
+   },
+   "do": [
+    {
+     "who": "pres",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "pres",
+     "do": "hold",
+     "at": 0,
+     "item": "medal_hand",
+     "until": "w4",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "me",
+     "do": "wear",
+     "at": "w4",
+     "item": "medal"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w5",
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hips",
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "pres",
+     "do": "clap",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "pres",
+      "me"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.1
+    },
+    {
+     "at": "w4-0.05",
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 4,
+     "world_az": true,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    3,
+    0
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w4",
+     0.9
+    ],
+    [
+     "sparkle",
+     "w4",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "Dad came back.",
+   "set": "driveway",
+   "place": {
+    "dad": [
+     3.4,
+     0.8,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "hold",
+     "at": 0,
+     "item": "suitcase_hand",
+     "arm": "down",
+     "pre": true
+    },
+    {
+     "who": "dad",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -3,
+      1.0
+     ],
+     "stop": true
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "at": "w1",
+     "turn": -30
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 42,
+     "world_az": true,
+     "follow": true,
+     "amount": 0.06
+    }
+   ],
+   "life": [
+    3,
+    0
+   ]
+  },
+  {
+   "text": "Then Mom picked up one dirty pan.",
+   "set": "kitchen",
+   "place": {
+    "mom": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "torso.pitch": 24,
+      "rarm.swing": 50
+     },
+     "keep": true,
+     "face": "happy",
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": "w2",
+     "item": "dirty_pan",
+     "face": "sus"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w4",
+     "face": "sus"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w6",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 16,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "mom",
+      "prop:pan"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 18,
+     "world_az": true,
+     "amount": 0.3,
+     "kick": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "pan",
+     "pos": [
+      1.7,
+      2.6,
+      3.0
+     ],
+     "size": [
+      3.2,
+      1,
+      4.4
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "metal",
+     "w2",
+     1.0
+    ],
+    [
+     "ui_scratch",
+     "w5",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "\"Finn. What's this?\"",
+   "set": "kitchen",
+   "place": {
+    "mom": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": 0,
+     "item": "dirty_pan",
+     "face": "furious",
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w1",
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "prop:pan"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 18,
+     "world_az": true,
+     "punch": "w1",
+     "amount": 0.15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "pan",
+     "pos": [
+      1.7,
+      2.6,
+      3.0
+     ],
+     "size": [
+      3.2,
+      1,
+      4.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "\"It's... soaking.\"",
+   "set": "kitchen",
+   "place": {
+    "me": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "medal"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0,
+     "turn": 20
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w1",
+     "pose": "shrug",
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w1",
+     "turn": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 6,
+     "world_az": true,
+     "amount": 0.35
+    },
+    {
+     "at": "w1-0.05",
+     "on": "me",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The cheering stopped.",
+   "set": "driveway",
+   "place": {
+    "n1": [
+     -5.6,
+     -1.4,
+     -8
+    ],
+    "n2": [
+     -2.8,
+     0.4,
+     -4
+    ],
+    "n3": [
+     5.6,
+     -1.4,
+     8
+    ],
+    "k1": [
+     2.8,
+     0.8,
+     4
+    ],
+    "s1": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "s1",
+     "do": "wear",
+     "at": 0,
+     "item": "army_helmet"
+    },
+    {
+     "who": "n1",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy",
+     "pre": true
+    },
+    {
+     "who": "n2",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy",
+     "pre": true
+    },
+    {
+     "who": "n3",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy",
+     "pre": true
+    },
+    {
+     "who": "k1",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy",
+     "pre": true
+    },
+    {
+     "who": "s1",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy",
+     "pre": true
+    },
+    {
+     "who": "n1",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "n2",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "n3",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "k1",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "s1",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "n1",
+     "do": "face",
+     "at": "w1+0.0",
+     "face": "shock"
+    },
+    {
+     "who": "n2",
+     "do": "face",
+     "at": "w1+0.1",
+     "face": "shock"
+    },
+    {
+     "who": "n3",
+     "do": "face",
+     "at": "w1+0.2",
+     "face": "shock"
+    },
+    {
+     "who": "k1",
+     "do": "face",
+     "at": "w1+0.3",
+     "face": "shock"
+    },
+    {
+     "who": "s1",
+     "do": "face",
+     "at": "w1+0.0",
+     "face": "shock"
+    },
+    {
+     "who": "n1",
+     "do": "pose",
+     "at": "w2+0.0",
+     "pose": "neutral",
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "n2",
+     "do": "pose",
+     "at": "w2+0.1",
+     "pose": "neutral",
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "n3",
+     "do": "pose",
+     "at": "w2+0.2",
+     "pose": "neutral",
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "k1",
+     "do": "pose",
+     "at": "w2+0.0",
+     "pose": "neutral",
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "s1",
+     "do": "pose",
+     "at": "w2+0.1",
+     "pose": "neutral",
+     "keep": true,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "n1",
+      "n2",
+      "n3",
+      "k1",
+      "s1"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.1,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ui_scratch",
+     "w2",
+     1.0
+    ]
+   ],
+   "look": "dusk"
+  },
+  {
+   "text": "Dad picked up his suitcase.",
+   "set": "driveway",
+   "place": {
+    "dad": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": "w1",
+     "face": "blank"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "torso.pitch": 20,
+      "rarm.swing": 18,
+      "head.nod": 8
+     },
+     "keep": true,
+     "face": "blank"
+    },
+    {
+     "who": "dad",
+     "do": "hold",
+     "at": "w2",
+     "item": "suitcase_hand",
+     "arm": "down"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "torso.pitch": 0,
+      "rarm.swing": 0,
+      "head.nod": 0
+     },
+     "keep": true,
+     "face": "blank"
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "at": "w4",
+     "turn": 28
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "suitcase_hand",
+     "name": "suitcase",
+     "pos": [
+      1.5,
+      1.2,
+      0
+     ],
+     "yaw": 0,
+     "hide": "w2"
+    }
+   ],
+   "look": "dusk",
+   "sfx": [
+    [
+     "wood_knock",
+     "w2",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "\"One.\"",
+   "set": "kitchen",
+   "place": {
+    "mom": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 165,
+      "rarm.raise": -8,
+      "larm.raise": 18
+     },
+     "keep": true,
+     "face": "furious",
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.05,
+     "amount": 0.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "show": 0,
+     "color": "#ff4040",
+     "sfx": "thud",
+     "size": 0.8,
+     "z": 6.3,
+     "over": "mom"
+    }
+   ],
+   "look": "room_night",
+   "sfx": [
+    [
+     "thud",
+     0,
+     1.0
+    ],
+    [
+     "fire_alarm",
+     0.15,
+     0.5
+    ]
+   ]
+  }
+ ]
+}

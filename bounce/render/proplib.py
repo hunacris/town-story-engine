@@ -2193,18 +2193,19 @@ def tank(k):
     k.cyl(.5, .7, (0, 5.2, 3.5), g, rot=(90, 0, 0))
     k.cyl(.8, .3, (0, -.8, 4.2), g)
     import sets_school
-    o = sets_school.text("\u2605", (0, 3.78, 2.0), 1.1, "#ffffff", emit=.4)
+    o = sets_school.text("ARMY", (0, 3.78, 1.8), .8, "#ffffff", emit=.4)
     o.parent = k.root
-    for x in (-1.5, 1.5):
-        k.sphere(.28, (x, 3.75, 2.2), "#fff3b0", emit=1.5)
+    for x in (-1.7, 1.7):
+        k.sphere(.28, (x, 3.75, 2.35), "#fff3b0", emit=1.5)
 
 
 def army_helmet(k):
-    """Worn on the head (origin = head centre)."""
-    k.sphere(.92, (0, -.02, .34), "#5f7f35", scale=(1, 1.05, .78), rough=.7)
-    k.cyl(.98, .14, (0, 0, .3), "#4c6b2a", r2=.93, rough=.7)
-    for x, y, z in ((.4, .62, .7), (-.35, .5, .82), (.1, -.5, .9), (.62, -.2, .75), (-.68, .1, .68)):
-        k.sphere(.22, (x, y, z), "#3f5a22", scale=(1.3, 1, .6), rough=.8)
+    """Worn on the head (origin = head centre). Sits high, so the eyes stay visible."""
+    k.sphere(.86, (0, -.06, .62), "#5f7f35", scale=(1, 1.04, .7), rough=.7)
+    k.cyl(.94, .13, (0, -.06, .58), "#4c6b2a", r2=.88, rough=.7)
+    k.box((1.1, .4, .1), (0, .82, .56), "#4c6b2a", rot=(-8, 0, 0), bevel=.03)
+    for x, y, z in ((.38, .5, .98), (-.32, .42, 1.06), (.1, -.5, 1.08), (.58, -.2, .98), (-.6, .02, .94)):
+        k.sphere(.2, (x, y, z), "#3f5a22", scale=(1.3, 1, .6), rough=.8)
 
 
 def medal(k):
