@@ -5851,16 +5851,35 @@
    "shots": [
     {
      "at": 0,
-     "on": "grandma",
+     "on": [
+      "grandma",
+      "prop:pop"
+     ],
      "size": "medium",
      "height": "chest",
      "az": 8,
-     "punch": "w1"
+     "punch": "w1",
+     "world_az": true
     }
    ],
    "life": [
     0,
     2
+   ],
+   "frames": [
+    {
+     "name": "pop",
+     "pos": [
+      2.1,
+      0.6,
+      1
+     ],
+     "size": [
+      2.4,
+      1,
+      4
+     ]
+    }
    ],
    "sfx": [
     [
