@@ -1086,10 +1086,10 @@ for _n in TERMS:
 
 def _clock(k, body):
     """A giant red digital alarm clock."""
-    w = 7.6 if len(body) < 5 else 11.0
+    w = 7.6
     k.box((w, 1.6, 3.8), (0, 0, 2.3), "#dc2626", rough=0.35, bevel=0.35)
     k.box((w - 0.9, 0.3, 2.8), (0, 0.75, 2.3), "#0b0d12", rough=0.3, bevel=0.15)
-    _txt(k, body, (0, 0.98, 2.25), 2.7 if len(body) < 5 else 2.3, "#ff3b3b", emit=3.0)
+    _txt(k, body, (0, 0.98, 2.25), 2.7 if len(body) < 5 else 1.62, "#ff3b3b", emit=3.0)
     for sx in (-1, 1):
         k.sphere(0.85, (sx * w * 0.3, 0, 4.6), "#facc15", scale=(1, 1, 0.7), rough=0.25)
         k.box((0.6, 0.9, 0.5), (sx * w * 0.33, 0, 0.25), "#7f1d1d")
@@ -1109,14 +1109,14 @@ def goat_ears(k):
 
 
 def goat_tail(k):
-    k.box((0.5, 0.8, 0.5), (0, -0.8, -0.65), "#efe6d6", rot=(-35, 0, 0), rough=0.95, bevel=0.15)
-    k.sphere(0.55, (0, -1.25, -0.2), "#fffaf0", scale=(0.9, 0.9, 1.25), rough=0.95)
+    k.box((0.5, 1.1, 0.5), (0, -0.95, -0.65), "#efe6d6", rot=(-35, 0, 0), rough=0.95, bevel=0.15)
+    k.sphere(0.72, (0, -1.6, -0.1), "#fffaf0", scale=(0.9, 0.9, 1.25), rough=0.95)
 
 
 def long_beard(k):
-    k.box((1.35, 0.4, 0.7), (0, 0.6, -0.6), "#4a372b", rough=0.95, bevel=0.15)
-    k.box((1.0, 0.36, 1.1), (0, 0.72, -1.3), "#4a372b", rough=0.95, bevel=0.15)
-    k.box((0.55, 0.3, 0.8), (0, 0.76, -2.05), "#4a372b", rough=0.95, bevel=0.12)
+    k.box((1.15, 0.34, 0.5), (0, 0.56, -0.72), "#4a372b", rough=0.95, bevel=0.14)
+    k.box((0.85, 0.32, 0.8), (0, 0.66, -1.25), "#4a372b", rough=0.95, bevel=0.14)
+    k.box((0.45, 0.28, 0.6), (0, 0.7, -1.85), "#4a372b", rough=0.95, bevel=0.12)
 
 
 def _beam_mat():

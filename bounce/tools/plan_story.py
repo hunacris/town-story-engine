@@ -808,6 +808,10 @@ def build_beat(plan, i):
             S.effect(t, "sfx", name="whoosh", gain=0.7)
         elif verb == "float":                        # weightless in space: slow bob, tumble, loose limbs
             float_layer(a, d.get("seed", len(a.name)), d.get("amp", 1.0))
+        elif verb == "overhead":                     # arms straight up on top of any gait (carrying something overhead)
+            @a.layer
+            def _up(actor, tt, t0_=t):
+                return {} if tt < t0_ else {"larm.swing": 172 - 0.8 * actor.value("larm.swing", tt), "rarm.swing": 172 - 0.8 * actor.value("rarm.swing", tt)}
         elif verb == "wear":                         # {"item": propinfo.WEAR name, "until"}
             hold_item(a, d["item"], max(0.0, t), at(d["until"]) if "until" in d else dur)
         elif verb in ("teleport_in", "teleport_out"):   # a cyan beam snaps on; the person is there / gone behind it

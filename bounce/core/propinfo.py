@@ -119,7 +119,7 @@ PROPS = {
     # "I AGREE" (2026-12-27)
     **{"terms_" + n: dict(size=(4.1, 0.5, 7.1)) for n in
        "agree agreed light font p47 p48 late add own p49 new wall last calc".split()},
-    **{n: dict(size=(7.6, 1.6, 5.2)) for n in ("clock_550", "clock_558", "clock_559")}, "clock_last": dict(size=(11.0, 1.6, 5.2)),
+    **{n: dict(size=(7.6, 1.6, 5.2)) for n in ("clock_550", "clock_558", "clock_559")}, "clock_last": dict(size=(7.6, 1.6, 5.2)),
     "petals": dict(size=(4.4, 14.0, 0.1)),
     "goat_ears": dict(size=(3.4, 1.0, 2.4)), "goat_tail": dict(size=(1.0, 1.4, 1.4)), "long_beard": dict(size=(1.4, 0.5, 2.4)),
     "flash_head": dict(size=(3.2, 1.2, 3.2)), "flash_body": dict(size=(2.7, 2.7, 2.1)),
