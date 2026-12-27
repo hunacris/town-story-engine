@@ -1,0 +1,6060 @@
+{
+ "title": "On My Way",
+ "cast": {
+  "finn": "finn",
+  "finnr": "finn_robe",
+  "sunny": "sunny",
+  "vince": "vince",
+  "mom": "elena",
+  "dad": "hank",
+  "nana": "nana_bea",
+  "finch": "dr_finch_suit",
+  "teacher": "mr_pickett_pj",
+  "toby": "toby",
+  "poppy": "poppy",
+  "cody": "cody",
+  "blaze": "blaze",
+  "luna": "luna",
+  "dash": "dash",
+  "jade": "jade",
+  "hazel": "hazel",
+  "oscar": "oscar",
+  "sal": "big_sal",
+  "miss": "miss_dolly",
+  "mayor": "mayor_plum"
+ },
+ "beats": [
+  {
+   "text": "In this town, texting \"on my way\"",
+   "set": "school_front",
+   "place": {
+    "toby": [
+     -2.6,
+     0.6,
+     12
+    ],
+    "poppy": [
+     2.6,
+     0.9,
+     -12
+    ],
+    "cody": [
+     0.2,
+     -1.9,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "toby",
+     "do": "teleport_in",
+     "at": 0.04
+    },
+    {
+     "who": "toby",
+     "do": "zmove",
+     "at": 0.04,
+     "from": 7,
+     "to": 0,
+     "dur": 0.32
+    },
+    {
+     "who": "toby",
+     "do": "pose",
+     "at": 0.4,
+     "pose": "both_arms_up",
+     "face": "shock"
+    },
+    {
+     "who": "toby",
+     "do": "hold",
+     "at": 0.0,
+     "item": "phone"
+    },
+    {
+     "who": "poppy",
+     "do": "teleport_in",
+     "at": "w3-0.1"
+    },
+    {
+     "who": "poppy",
+     "do": "hold",
+     "at": 0.0,
+     "item": "phone"
+    },
+    {
+     "who": "poppy",
+     "do": "pose",
+     "at": "w3+0.1",
+     "pose": "tada",
+     "face": "joy"
+    },
+    {
+     "who": "cody",
+     "do": "teleport_in",
+     "at": "w5-0.05"
+    },
+    {
+     "who": "cody",
+     "do": "hold",
+     "at": 0.0,
+     "item": "phone"
+    },
+    {
+     "who": "cody",
+     "do": "hop",
+     "at": "w5+0.2"
+    },
+    {
+     "who": "cody",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "toby",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true,
+     "kick": 0.36,
+     "amount": 0.3,
+     "pose_at": 0.6
+    },
+    {
+     "at": "w3-0.15",
+     "on": [
+      "toby",
+      "poppy",
+      "cody"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 8,
+     "world_az": true,
+     "punch": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "on my way",
+     "over": "poppy",
+     "show": "w4",
+     "color": "#3b9dff",
+     "size": 0.5,
+     "z": 7.0,
+     "sfx": "ding"
+    }
+   ],
+   "life": [
+    4,
+    1
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.36,
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "teleports you",
+   "set": "bedroom",
+   "place": {
+    "blaze": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "blaze",
+     "do": "hold",
+     "at": 0.0,
+     "item": "phone"
+    },
+    {
+     "who": "blaze",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 95,
+      "rarm.raise": -10,
+      "head.nod": 12
+     },
+     "pre": true,
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "blaze",
+     "do": "teleport_out",
+     "at": "w1-0.02"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "blaze",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "world_az": true,
+     "amount": 0.4
+    }
+   ],
+   "signs": [
+    {
+     "text": "on my way",
+     "over": "blaze",
+     "show": 0.0,
+     "color": "#3b9dff",
+     "size": 0.5,
+     "z": 7.0,
+     "sfx": "ding"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "there. Instantly.",
+   "set": "park",
+   "place": {
+    "blaze": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "blaze",
+     "do": "teleport_in",
+     "at": 0.05
+    },
+    {
+     "who": "blaze",
+     "do": "hold",
+     "at": 0.0,
+     "item": "phone"
+    },
+    {
+     "who": "blaze",
+     "do": "pose",
+     "at": 0.2,
+     "pose": "tada",
+     "face": "shock"
+    },
+    {
+     "who": "blaze",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "blaze",
+     "do": "look",
+     "at": "w1+0.3",
+     "turn": 35
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "blaze",
+     "size": "medium",
+     "height": "chest",
+     "az": -18,
+     "world_az": true,
+     "kick": 0.1
+    },
+    {
+     "at": "w1",
+     "on": "blaze",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    4,
+    2
+   ]
+  },
+  {
+   "text": "So you'd better be ready.",
+   "set": "cafeteria",
+   "place": {
+    "luna": [
+     0,
+     0.5,
+     0
+    ],
+    "dash": [
+     -4.0,
+     -1.8,
+     -30
+    ],
+    "jade": [
+     4.0,
+     -1.8,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "luna",
+     "do": "teleport_in",
+     "at": 0.12
+    },
+    {
+     "who": "luna",
+     "do": "hold",
+     "at": 0,
+     "item": "toothbrush"
+    },
+    {
+     "who": "luna",
+     "do": "wear",
+     "at": 0,
+     "item": "foam"
+    },
+    {
+     "who": "luna",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "dash",
+     "do": "shock",
+     "at": 0.3
+    },
+    {
+     "who": "jade",
+     "do": "pose",
+     "at": 0.35,
+     "pose": "hands_on_head",
+     "face": "shock"
+    },
+    {
+     "who": "luna",
+     "do": "look",
+     "at": "w4+0.2",
+     "turn": -30
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dash",
+      "luna",
+      "jade"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3-0.1",
+     "on": "luna",
+     "size": "close",
+     "height": "chest",
+     "az": 14,
+     "world_az": true,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ]
+  },
+  {
+   "text": "My teacher sent it from bed.",
+   "set": "bedroom",
+   "place": {
+    "teacher": [
+     -8.6,
+     -5.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": -8.6,
+      "y": -6.2,
+      "yaw": -10,
+      "h": 2.6
+     },
+     "pre": true
+    },
+    {
+     "who": "teacher",
+     "do": "wear",
+     "at": 0,
+     "item": "nightcap"
+    },
+    {
+     "who": "teacher",
+     "do": "hold",
+     "at": 0.0,
+     "item": "phone"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 95,
+      "rarm.raise": -10,
+      "head.nod": 12
+     },
+     "pre": true,
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "teacher",
+     "do": "teleport_out",
+     "at": "w5+0.32",
+     "z": 2.0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "wide",
+     "height": "high",
+     "az": -30,
+     "world_az": true,
+     "amount": 0.35
+    },
+    {
+     "at": "w3",
+     "on": "teacher",
+     "size": "medium",
+     "height": "shoulder",
+     "az": -18,
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "bed_cover",
+     "name": "bed",
+     "pos": [
+      -8.6,
+      -1.6,
+      2.75
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "on my way",
+     "pos": [
+      -8.4,
+      -6.0,
+      9.4
+     ],
+     "show": "w2",
+     "color": "#3b9dff",
+     "size": 0.5,
+     "sfx": "ding"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He taught math in a blanket.",
+   "set": "classroom",
+   "place": {
+    "teacher": [
+     0,
+     -4.6,
+     0
+    ],
+    "hazel": [
+     -6,
+     -1.5,
+     -40
+    ],
+    "oscar": [
+     6,
+     -1.5,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "teleport_in",
+     "at": 0.04
+    },
+    {
+     "who": "teacher",
+     "do": "wear",
+     "at": 0,
+     "item": "nightcap"
+    },
+    {
+     "who": "teacher",
+     "do": "wear",
+     "at": 0,
+     "item": "blanket"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0.25,
+     "pose": "flex_r",
+     "face": "happy"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": "w4-0.1",
+     "pose": "hold_forward",
+     "face": "worried"
+    },
+    {
+     "who": "hazel",
+     "do": "sit",
+     "at": 0,
+     "on": "chair1",
+     "pre": true
+    },
+    {
+     "who": "oscar",
+     "do": "sit",
+     "at": 0,
+     "on": "chair2",
+     "pre": true
+    },
+    {
+     "who": "hazel",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "oscar",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "hazel",
+      "teacher",
+      "oscar"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3-0.1",
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": -16,
+     "world_az": true,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    0,
+    2
+   ]
+  },
+  {
+   "text": "Dad sent it from the toilet.",
+   "set": "bathroom",
+   "place": {
+    "dad": [
+     5.6,
+     -5.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 5.6,
+      "y": -6.0,
+      "yaw": 0,
+      "h": 1.5
+     },
+     "pre": true
+    },
+    {
+     "who": "dad",
+     "do": "hold",
+     "at": 0.0,
+     "item": "phone"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 95,
+      "rarm.raise": -10,
+      "head.nod": 12
+     },
+     "pre": true,
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "dad",
+     "do": "teleport_out",
+     "at": "w5+0.42"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": -22,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "dad",
+     "size": "wide",
+     "height": "chest",
+     "az": 18,
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "toilet",
+     "pos": [
+      5.6,
+      -6.2,
+      0
+     ],
+     "hide": "w5+0.48"
+    }
+   ],
+   "signs": [
+    {
+     "text": "on my way",
+     "over": "dad",
+     "show": "w1+0.1",
+     "color": "#3b9dff",
+     "size": 0.5,
+     "z": 7.4,
+     "sfx": "ding"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The toilet came too.",
+   "set": "school_front",
+   "place": {
+    "dad": [
+     0,
+     0.8,
+     0
+    ],
+    "miss": [
+     -4.4,
+     -1.6,
+     -35
+    ],
+    "mayor": [
+     4.4,
+     -1.6,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.2,
+      "yaw": 0,
+      "h": 1.5
+     },
+     "pre": true
+    },
+    {
+     "who": "dad",
+     "do": "teleport_in",
+     "at": 0.05
+    },
+    {
+     "who": "dad",
+     "do": "hold",
+     "at": 0,
+     "item": "toilet_paper"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "at": "w2",
+     "turn": 35
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "at": "w3+0.1",
+     "turn": -35
+    },
+    {
+     "who": "miss",
+     "do": "shock",
+     "at": 0.3
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "at": 0.4,
+     "pose": "facepalm",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "miss",
+      "dad",
+      "mayor"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": 0.12
+    },
+    {
+     "at": "w2-0.1",
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 16,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "toilet",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "show": 0.09
+    }
+   ],
+   "bus": "w3",
+   "life": [
+    3,
+    1
+   ]
+  },
+  {
+   "text": "Because there's a second rule.",
+   "set": "bathroom",
+   "place": {
+    "finn": [
+     1.2,
+     -1.8,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "finn",
+     "do": "hold",
+     "at": 0,
+     "item": "toothbrush"
+    },
+    {
+     "who": "finn",
+     "do": "look",
+     "at": "w2",
+     "turn": -15,
+     "nod": 16
+    },
+    {
+     "who": "finn",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "finn",
+     "do": "turn",
+     "at": "w3",
+     "yaw": 0
+    },
+    {
+     "who": "finn",
+     "do": "pose",
+     "at": "w3+0.1",
+     "pose": "shrug",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 4.0,
+      "y": -4.5
+     },
+     "size": "wide",
+     "height": "high",
+     "az": -8,
+     "world_az": true
+    },
+    {
+     "at": "w2+0.1",
+     "on": "finn",
+     "size": "medium",
+     "height": "chest",
+     "az": -6,
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "RULE 2",
+     "over": "finn",
+     "show": "w3",
+     "color": "#facc15",
+     "size": 0.6,
+     "z": 7.2,
+     "sfx": "ding"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Whatever you're touching",
+   "set": "driveway",
+   "place": {
+    "sal": [
+     2.0,
+     0,
+     28
+    ],
+    "dash": [
+     -2.6,
+     -1.5,
+     -45
+    ]
+   },
+   "do": [
+    {
+     "who": "sal",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice"
+    },
+    {
+     "who": "dash",
+     "do": "hold",
+     "at": 0.0,
+     "item": "phone"
+    },
+    {
+     "who": "dash",
+     "do": "walk",
+     "at": 0.05,
+     "to": [
+      -0.7,
+      0.5
+     ]
+    },
+    {
+     "who": "dash",
+     "do": "pose",
+     "at": "w2-0.05",
+     "pose": {
+      "larm.swing": 88,
+      "larm.raise": -20
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "sal",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "sal",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "dash",
+     "do": "teleport_out",
+     "at": "w2+0.4"
+    },
+    {
+     "who": "sal",
+     "do": "teleport_out",
+     "at": "w2+0.4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dash",
+      "sal"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w2-0.12",
+     "on": [
+      "dash",
+      "sal"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": -14,
+     "world_az": true,
+     "punch": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "on my way",
+     "over": "dash",
+     "show": "w1",
+     "color": "#3b9dff",
+     "size": 0.5,
+     "z": 7.2,
+     "sfx": "ding"
+    }
+   ],
+   "contacts": [
+    [
+     "dash",
+     "sal",
+     0,
+     "end"
+    ]
+   ],
+   "life": [
+    3,
+    0
+   ]
+  },
+  {
+   "text": "comes with you.",
+   "set": "playground",
+   "place": {
+    "sal": [
+     2.2,
+     0,
+     14
+    ],
+    "dash": [
+     -1.4,
+     0.4,
+     -14
+    ]
+   },
+   "do": [
+    {
+     "who": "sal",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice"
+    },
+    {
+     "who": "sal",
+     "do": "teleport_in",
+     "at": 0.05
+    },
+    {
+     "who": "dash",
+     "do": "teleport_in",
+     "at": 0.05
+    },
+    {
+     "who": "dash",
+     "do": "pose",
+     "at": 0.2,
+     "pose": "tada",
+     "face": "joy"
+    },
+    {
+     "who": "sal",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "sal",
+     "do": "look",
+     "at": "w1",
+     "turn": 40
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dash",
+      "sal"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true,
+     "kick": 0.1
+    }
+   ],
+   "look": "day",
+   "contacts": [
+    [
+     "dash",
+     "sal",
+     0,
+     "end"
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I'm Finn. I say \"on my way\" before I've even found my socks.",
+   "set": "bedroom",
+   "place": {
+    "finn": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "finn",
+     "do": "wave",
+     "at": 0.05
+    },
+    {
+     "who": "finn",
+     "do": "wear",
+     "at": "w2",
+     "item": "sock_hat"
+    },
+    {
+     "who": "finn",
+     "do": "hold",
+     "at": "w3-0.1",
+     "item": "phone",
+     "until": "w7-0.05"
+    },
+    {
+     "who": "finn",
+     "do": "pose",
+     "at": "w3-0.1",
+     "pose": {
+      "rarm.swing": 95,
+      "rarm.raise": -10,
+      "head.nod": 12
+     },
+     "face": "smug",
+     "hold": 1.1
+    },
+    {
+     "who": "finn",
+     "do": "look",
+     "at": "w8",
+     "turn": 34,
+     "nod": 8
+    },
+    {
+     "who": "finn",
+     "do": "look",
+     "at": "w9+0.1",
+     "turn": -34,
+     "nod": 8
+    },
+    {
+     "who": "finn",
+     "do": "look",
+     "at": "w11-0.1",
+     "turn": 0
+    },
+    {
+     "who": "finn",
+     "do": "pose",
+     "at": "w11",
+     "pose": "shrug",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "finn",
+     "size": "medium",
+     "height": "chest",
+     "az": -14,
+     "world_az": true,
+     "amount": 0.4
+    },
+    {
+     "at": "w2",
+     "on": "finn",
+     "size": "close",
+     "height": "chest",
+     "az": 16,
+     "world_az": true
+    },
+    {
+     "at": "w7-0.05",
+     "on": "finn",
+     "size": "medium",
+     "height": "high",
+     "az": -10,
+     "world_az": true
+    },
+    {
+     "at": "w10",
+     "on": "finn",
+     "size": "close",
+     "height": "chest",
+     "az": 6,
+     "world_az": true,
+     "punch": "w11"
+    }
+   ],
+   "signs": [
+    {
+     "text": "on my way",
+     "over": "finn",
+     "show": "w3",
+     "color": "#3b9dff",
+     "size": 0.5,
+     "z": 7.0,
+     "sfx": "ding",
+     "hide": "w7-0.05"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Saturday was my best friend Sunny's birthday.",
+   "set": "party",
+   "place": {
+    "sunny": [
+     0,
+     0.6,
+     0
+    ],
+    "toby": [
+     -4.0,
+     -1.8,
+     -25
+    ],
+    "poppy": [
+     4.0,
+     -1.8,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "sunny",
+     "do": "wear",
+     "at": 0,
+     "item": "party_hat"
+    },
+    {
+     "who": "toby",
+     "do": "wear",
+     "at": 0,
+     "item": "party_hat"
+    },
+    {
+     "who": "sunny",
+     "do": "hop",
+     "at": 0.1
+    },
+    {
+     "who": "sunny",
+     "do": "pose",
+     "at": 0.35,
+     "pose": "tada",
+     "face": "joy"
+    },
+    {
+     "who": "toby",
+     "do": "clap",
+     "at": 0.1
+    },
+    {
+     "who": "poppy",
+     "do": "clap",
+     "at": 0.2
+    },
+    {
+     "who": "sunny",
+     "do": "wave",
+     "at": "w5"
+    },
+    {
+     "who": "sunny",
+     "do": "hop",
+     "at": "w6+0.1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "toby",
+      "sunny",
+      "poppy"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5-0.1",
+     "on": "sunny",
+     "size": "medium",
+     "height": "chest",
+     "az": 14,
+     "world_az": true,
+     "punch": "w6"
+    }
+   ],
+   "props": [
+    {
+     "prop": "birthday_cake",
+     "name": "cake",
+     "pos": [
+      0,
+      -6.8,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    6
+   ]
+  },
+  {
+   "text": "I was in the shower.",
+   "set": "bathroom",
+   "place": {
+    "finnr": [
+     -7.8,
+     -6.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "finnr",
+     "do": "zmove",
+     "at": 0,
+     "from": 0.95,
+     "to": 0.95
+    },
+    {
+     "who": "finnr",
+     "do": "wear",
+     "at": 0,
+     "item": "foam"
+    },
+    {
+     "who": "finnr",
+     "do": "loop",
+     "at": 0,
+     "kind": "headscrub"
+    },
+    {
+     "who": "finnr",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "finnr",
+     "do": "sfx",
+     "at": 0,
+     "name": "cloth",
+     "gain": 0.4
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "finnr",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 14,
+     "world_az": true,
+     "amount": 0.35
+    }
+   ],
+   "props": [
+    {
+     "prop": "shower_water",
+     "pos": [
+      -7.8,
+      -6.3,
+      0.3
+     ],
+     "path": [
+      [
+       0.0,
+       -7.8,
+       -6.3,
+       0,
+       0.3
+      ],
+      [
+       0.08333333333333333,
+       -7.72,
+       -6.3,
+       73,
+       -0.04999999999999999
+      ],
+      [
+       0.16666666666666666,
+       -7.64,
+       -6.3,
+       146,
+       0.3
+      ],
+      [
+       0.25,
+       -7.8,
+       -6.3,
+       219,
+       -0.04999999999999999
+      ],
+      [
+       0.3333333333333333,
+       -7.72,
+       -6.3,
+       292,
+       0.3
+      ],
+      [
+       0.4166666666666667,
+       -7.64,
+       -6.3,
+       5,
+       -0.04999999999999999
+      ],
+      [
+       0.5,
+       -7.8,
+       -6.3,
+       78,
+       0.3
+      ],
+      [
+       0.5833333333333334,
+       -7.72,
+       -6.3,
+       151,
+       -0.04999999999999999
+      ],
+      [
+       0.6666666666666666,
+       -7.64,
+       -6.3,
+       224,
+       0.3
+      ],
+      [
+       0.75,
+       -7.8,
+       -6.3,
+       297,
+       -0.04999999999999999
+      ],
+      [
+       0.8333333333333334,
+       -7.72,
+       -6.3,
+       10,
+       0.3
+      ],
+      [
+       0.9166666666666666,
+       -7.64,
+       -6.3,
+       83,
+       -0.04999999999999999
+      ],
+      [
+       1.0,
+       -7.8,
+       -6.3,
+       156,
+       0.3
+      ],
+      [
+       1.0833333333333333,
+       -7.72,
+       -6.3,
+       229,
+       -0.04999999999999999
+      ],
+      [
+       1.1666666666666667,
+       -7.64,
+       -6.3,
+       302,
+       0.3
+      ],
+      [
+       1.25,
+       -7.8,
+       -6.3,
+       15,
+       -0.04999999999999999
+      ],
+      [
+       1.3333333333333333,
+       -7.72,
+       -6.3,
+       88,
+       0.3
+      ],
+      [
+       1.4166666666666667,
+       -7.64,
+       -6.3,
+       161,
+       -0.04999999999999999
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "She texted, \"Where are you?\"",
+   "set": "party",
+   "place": {
+    "sunny": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "sunny",
+     "do": "wear",
+     "at": 0,
+     "item": "party_hat"
+    },
+    {
+     "who": "sunny",
+     "do": "hold",
+     "at": 0.0,
+     "item": "phone"
+    },
+    {
+     "who": "sunny",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 95,
+      "rarm.raise": -10,
+      "head.nod": 12
+     },
+     "pre": true,
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "sunny",
+     "do": "look",
+     "at": "w4",
+     "turn": 20
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "sunny",
+     "size": "medium",
+     "height": "chest",
+     "az": -14,
+     "world_az": true,
+     "punch": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "where are you?",
+     "over": "sunny",
+     "show": "w2-0.05",
+     "color": "#ff6fb5",
+     "size": 0.42,
+     "z": 7.0,
+     "sfx": "ding"
+    }
+   ],
+   "props": [
+    {
+     "prop": "birthday_cake",
+     "name": "cake",
+     "pos": [
+      0,
+      -6.8,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    6
+   ]
+  },
+  {
+   "text": "And my thumb just did it. \"On my way.\"",
+   "set": "bathroom",
+   "place": {
+    "finnr": [
+     -2.4,
+     -1.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "finnr",
+     "do": "wear",
+     "at": 0,
+     "item": "foam"
+    },
+    {
+     "who": "finnr",
+     "do": "hold",
+     "at": 0.0,
+     "item": "phone"
+    },
+    {
+     "who": "finnr",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 95,
+      "rarm.raise": -10,
+      "head.nod": 12
+     },
+     "pre": true,
+     "keep": true,
+     "face": "neutral"
+    },
+    {
+     "who": "finnr",
+     "do": "face",
+     "at": "w3",
+     "face": "worried"
+    },
+    {
+     "who": "finnr",
+     "do": "shock",
+     "at": "w6-0.1"
+    },
+    {
+     "who": "finnr",
+     "do": "teleport_out",
+     "at": "w8+0.25"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "finnr",
+     "size": "close",
+     "height": "chest",
+     "az": 18,
+     "world_az": true,
+     "amount": 0.4
+    },
+    {
+     "at": "w5+0.1",
+     "on": "finnr",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true,
+     "punch": "w6"
+    }
+   ],
+   "signs": [
+    {
+     "text": "on my way",
+     "over": "finnr",
+     "show": "w6-0.05",
+     "color": "#3b9dff",
+     "size": 0.5,
+     "z": 8.2,
+     "sfx": "ding"
+    }
+   ],
+   "not_shown": {
+    "thumb": "his thumb is on the phone in his hand"
+   },
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Poof. Bathrobe. Shampoo hair. One rubber duck.",
+   "set": "party",
+   "place": {
+    "finnr": [
+     0,
+     1.0,
+     0
+    ],
+    "sunny": [
+     -3.9,
+     -1.6,
+     -30
+    ],
+    "toby": [
+     3.9,
+     -1.6,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "finnr",
+     "do": "wear",
+     "at": 0,
+     "item": "foam"
+    },
+    {
+     "who": "finnr",
+     "do": "teleport_in",
+     "at": 0.04
+    },
+    {
+     "who": "finnr",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "finnr",
+     "do": "pose",
+     "at": "w1-0.1",
+     "pose": "tada",
+     "face": "worried"
+    },
+    {
+     "who": "finnr",
+     "do": "look",
+     "at": "w2+0.2",
+     "turn": 25
+    },
+    {
+     "who": "finnr",
+     "do": "hold",
+     "at": "w4-0.1",
+     "item": "rubber_duck",
+     "face": "worried"
+    },
+    {
+     "who": "sunny",
+     "do": "wear",
+     "at": 0,
+     "item": "party_hat"
+    },
+    {
+     "who": "toby",
+     "do": "wear",
+     "at": 0,
+     "item": "party_hat"
+    },
+    {
+     "who": "sunny",
+     "do": "shock",
+     "at": 0.3
+    },
+    {
+     "who": "toby",
+     "do": "shock",
+     "at": 0.4
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "sunny",
+      "finnr",
+      "toby"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": 0.1
+    },
+    {
+     "at": "w1-0.08",
+     "on": "finnr",
+     "size": "medium",
+     "height": "chest",
+     "az": -14,
+     "world_az": true,
+     "punch": "w1"
+    },
+    {
+     "at": "w2-0.05",
+     "on": "finnr",
+     "size": "close",
+     "height": "chest",
+     "az": 14,
+     "world_az": true,
+     "punch": "w3"
+    },
+    {
+     "at": "w4",
+     "on": "finnr",
+     "size": "medium",
+     "height": "chest",
+     "az": 3,
+     "world_az": true,
+     "amount": 0.05,
+     "punch": "w6"
+    }
+   ],
+   "props": [
+    {
+     "prop": "birthday_cake",
+     "name": "cake",
+     "pos": [
+      0,
+      -6.8,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    6
+   ]
+  },
+  {
+   "text": "In front of the entire party. Grandma clapped.",
+   "set": "party",
+   "place": {
+    "finnr": [
+     0,
+     1.0,
+     0
+    ],
+    "sunny": [
+     -3.9,
+     -1.6,
+     -30
+    ],
+    "toby": [
+     3.9,
+     -1.6,
+     30
+    ],
+    "nana": [
+     8.4,
+     1.4,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "finnr",
+     "do": "wear",
+     "at": 0,
+     "item": "foam"
+    },
+    {
+     "who": "finnr",
+     "do": "hold",
+     "at": 0,
+     "item": "rubber_duck",
+     "pre": false
+    },
+    {
+     "who": "finnr",
+     "do": "look",
+     "at": 0.4,
+     "turn": 45
+    },
+    {
+     "who": "finnr",
+     "do": "look",
+     "at": 1.1,
+     "turn": -45
+    },
+    {
+     "who": "finnr",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "sunny",
+     "do": "wear",
+     "at": 0,
+     "item": "party_hat"
+    },
+    {
+     "who": "toby",
+     "do": "wear",
+     "at": 0,
+     "item": "party_hat"
+    },
+    {
+     "who": "nana",
+     "do": "clap",
+     "at": "w6-0.1",
+     "face": "joy"
+    },
+    {
+     "who": "nana",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "sunny",
+      "finnr",
+      "toby"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6-0.1",
+     "on": "nana",
+     "size": "medium",
+     "height": "chest",
+     "az": 22,
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "birthday_cake",
+     "name": "cake",
+     "pos": [
+      0,
+      -6.8,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    6
+   ]
+  },
+  {
+   "text": "Then Vince showed up. Nobody invited Vince.",
+   "set": "party",
+   "place": {
+    "vince": [
+     0,
+     1.2,
+     0
+    ],
+    "sunny": [
+     -4.3,
+     -1.4,
+     -35
+    ],
+    "toby": [
+     4.3,
+     -1.4,
+     35
+    ],
+    "finnr": [
+     -7.4,
+     0.2,
+     -50
+    ]
+   },
+   "do": [
+    {
+     "who": "vince",
+     "do": "teleport_in",
+     "at": "w1-0.05"
+    },
+    {
+     "who": "vince",
+     "do": "pose",
+     "at": "w1+0.2",
+     "pose": "hips",
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "who": "vince",
+     "do": "look",
+     "at": "w5",
+     "turn": -25
+    },
+    {
+     "who": "sunny",
+     "do": "wear",
+     "at": 0,
+     "item": "party_hat"
+    },
+    {
+     "who": "toby",
+     "do": "wear",
+     "at": 0,
+     "item": "party_hat"
+    },
+    {
+     "who": "finnr",
+     "do": "wear",
+     "at": 0,
+     "item": "foam"
+    },
+    {
+     "who": "sunny",
+     "do": "pose",
+     "at": "w1+0.25",
+     "pose": "hips",
+     "face": "angry"
+    },
+    {
+     "who": "toby",
+     "do": "shock",
+     "at": "w1+0.2"
+    },
+    {
+     "who": "finnr",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "sunny",
+      "vince",
+      "toby"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w1"
+    },
+    {
+     "at": "w2+0.1",
+     "on": "vince",
+     "size": "medium",
+     "height": "ground",
+     "az": -12,
+     "world_az": true
+    },
+    {
+     "at": "w4-0.1",
+     "on": [
+      "finnr",
+      "sunny"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true
+    },
+    {
+     "at": "w6-0.1",
+     "on": "vince",
+     "size": "close",
+     "height": "chest",
+     "az": 14,
+     "world_az": true,
+     "punch": "w6"
+    }
+   ],
+   "props": [
+    {
+     "prop": "birthday_cake",
+     "name": "cake",
+     "pos": [
+      0,
+      -6.8,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    6
+   ],
+   "sfx": [
+    [
+     "punch",
+     "w1",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "He grabbed Sunny's phone, and texted",
+   "set": "party",
+   "place": {
+    "vince": [
+     3.0,
+     -1.3,
+     35
+    ],
+    "sunny": [
+     -1.6,
+     0.6,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "sunny",
+     "do": "wear",
+     "at": 0,
+     "item": "party_hat"
+    },
+    {
+     "who": "sunny",
+     "do": "hold",
+     "at": 0.0,
+     "item": "phone",
+     "until": "w1+0.12"
+    },
+    {
+     "who": "sunny",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 95,
+      "rarm.raise": -10,
+      "head.nod": 12
+     },
+     "pre": true,
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "vince",
+     "do": "walk",
+     "at": 0.0,
+     "to": [
+      1.5,
+      0.8
+     ]
+    },
+    {
+     "who": "vince",
+     "do": "pose",
+     "at": "w1-0.1",
+     "pose": {
+      "rarm.swing": 95,
+      "rarm.raise": -25
+     },
+     "face": "smug",
+     "hold": 0.5
+    },
+    {
+     "who": "vince",
+     "do": "hold",
+     "at": "w1+0.12",
+     "item": "phone"
+    },
+    {
+     "who": "sunny",
+     "do": "shock",
+     "at": "w1+0.2"
+    },
+    {
+     "who": "vince",
+     "do": "turn",
+     "at": "w3",
+     "yaw": -15
+    },
+    {
+     "who": "vince",
+     "do": "pose",
+     "at": "w3+0.15",
+     "pose": {
+      "rarm.swing": 95,
+      "rarm.raise": -10,
+      "head.nod": 12
+     },
+     "keep": true,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "sunny",
+      "vince"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w1+0.1"
+    },
+    {
+     "at": "w4",
+     "on": "vince",
+     "size": "close",
+     "height": "chest",
+     "az": 18,
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "birthday_cake",
+     "name": "cake",
+     "pos": [
+      0,
+      -6.8,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    6
+   ],
+   "contacts": [
+    [
+     "vince",
+     "sunny",
+     0,
+     "end"
+    ]
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w1",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "the only astronaut in town.",
+   "set": "moon",
+   "place": {
+    "finch": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "finch",
+     "do": "hold",
+     "at": 0.0,
+     "item": "phone"
+    },
+    {
+     "who": "finch",
+     "do": "wave",
+     "at": 0.15,
+     "side": "l"
+    },
+    {
+     "who": "finch",
+     "do": "hop",
+     "at": "w2"
+    },
+    {
+     "who": "finch",
+     "do": "look",
+     "at": "w4",
+     "turn": 20
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "finch",
+     "size": "wide",
+     "height": "ground",
+     "az": -20,
+     "world_az": true,
+     "amount": 0.3
+    },
+    {
+     "at": "w2+0.15",
+     "on": "finch",
+     "size": "medium",
+     "height": "chest",
+     "az": 14,
+     "world_az": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "ding!",
+     "over": "finch",
+     "show": "w1",
+     "hide": "w4+0.1",
+     "color": "#3b9dff",
+     "size": 0.5,
+     "z": 8.0,
+     "sfx": "ding"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"On my way.\"",
+   "set": "party",
+   "place": {
+    "vince": [
+     2.4,
+     0.8,
+     30
+    ],
+    "sunny": [
+     -1.8,
+     0.6,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "sunny",
+     "do": "wear",
+     "at": 0,
+     "item": "party_hat"
+    },
+    {
+     "who": "vince",
+     "do": "hold",
+     "at": 0.0,
+     "item": "phone"
+    },
+    {
+     "who": "vince",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 95,
+      "rarm.raise": -10,
+      "head.nod": 12
+     },
+     "pre": true,
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "sunny",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hands_on_head",
+     "face": "shock"
+    },
+    {
+     "who": "sunny",
+     "do": "teleport_out",
+     "at": "w2+0.3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "sunny",
+      "vince"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": 0.1
+    }
+   ],
+   "signs": [
+    {
+     "text": "on my way",
+     "over": "vince",
+     "show": 0.05,
+     "color": "#3b9dff",
+     "size": 0.5,
+     "z": 7.0,
+     "sfx": "ding"
+    }
+   ],
+   "props": [
+    {
+     "prop": "birthday_cake",
+     "name": "cake",
+     "pos": [
+      0,
+      -6.8,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    6
+   ]
+  },
+  {
+   "text": "Poof. Sunny was on the moon.",
+   "set": "moon",
+   "place": {
+    "sunny": [
+     0,
+     0.5,
+     0
+    ],
+    "finch": [
+     6.0,
+     -0.5,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "sunny",
+     "do": "wear",
+     "at": 0,
+     "item": "party_hat"
+    },
+    {
+     "who": "sunny",
+     "do": "teleport_in",
+     "at": 0.05
+    },
+    {
+     "who": "sunny",
+     "do": "shock",
+     "at": 0.35
+    },
+    {
+     "who": "sunny",
+     "do": "look",
+     "at": "w3",
+     "turn": 40
+    },
+    {
+     "who": "sunny",
+     "do": "jump",
+     "at": "w5-0.1",
+     "height": 2.5
+    },
+    {
+     "who": "finch",
+     "do": "wave",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "sunny",
+     "size": "medium",
+     "height": "chest",
+     "az": -14,
+     "world_az": true,
+     "kick": 0.1
+    },
+    {
+     "at": "w2",
+     "on": [
+      "sunny",
+      "finch"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "She didn't even get cake.",
+   "set": "party",
+   "place": {
+    "finnr": [
+     -3.9,
+     -2.2,
+     -35
+    ],
+    "nana": [
+     4.6,
+     -2.4,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "finnr",
+     "do": "wear",
+     "at": 0,
+     "item": "foam"
+    },
+    {
+     "who": "finnr",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "finnr",
+     "do": "pose",
+     "at": "w3",
+     "pose": "hands_on_head",
+     "face": "cry"
+    },
+    {
+     "who": "nana",
+     "do": "pose",
+     "at": 0.2,
+     "pose": "facepalm",
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "finnr",
+      "prop:cake",
+      "nana"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.35
+    }
+   ],
+   "props": [
+    {
+     "prop": "birthday_cake",
+     "name": "cake",
+     "pos": [
+      0,
+      -6.8,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    5
+   ]
+  },
+  {
+   "text": "I had one move. I texted",
+   "set": "party",
+   "place": {
+    "finnr": [
+     0,
+     1.0,
+     0
+    ],
+    "vince": [
+     7.6,
+     -0.4,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "finnr",
+     "do": "wear",
+     "at": 0,
+     "item": "foam"
+    },
+    {
+     "who": "finnr",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "finnr",
+     "do": "nod",
+     "at": "w2"
+    },
+    {
+     "who": "finnr",
+     "do": "hold",
+     "at": "w4-0.2",
+     "item": "phone"
+    },
+    {
+     "who": "finnr",
+     "do": "pose",
+     "at": "w4-0.2",
+     "pose": {
+      "rarm.swing": 95,
+      "rarm.raise": -10,
+      "head.nod": 12
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "vince",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "finnr",
+     "size": "close",
+     "height": "chest",
+     "az": -14,
+     "world_az": true,
+     "amount": 0.4
+    },
+    {
+     "at": "w4-0.05",
+     "on": "finnr",
+     "size": "medium",
+     "height": "chest",
+     "az": 12,
+     "world_az": true,
+     "punch": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "on my way",
+     "over": "finnr",
+     "show": "w5",
+     "color": "#3b9dff",
+     "size": 0.5,
+     "z": 8.2,
+     "sfx": "ding"
+    }
+   ],
+   "props": [
+    {
+     "prop": "birthday_cake",
+     "name": "cake",
+     "pos": [
+      0,
+      -6.8,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    6
+   ]
+  },
+  {
+   "text": "the astronaut too.",
+   "set": "moon",
+   "place": {
+    "finch": [
+     0,
+     0.5,
+     0
+    ],
+    "sunny": [
+     -3.8,
+     -0.4,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "finch",
+     "do": "hold",
+     "at": 0.0,
+     "item": "phone"
+    },
+    {
+     "who": "finch",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 95,
+      "rarm.raise": -10,
+      "head.nod": 12
+     },
+     "pre": true,
+     "keep": true
+    },
+    {
+     "who": "sunny",
+     "do": "wear",
+     "at": 0,
+     "item": "party_hat"
+    },
+    {
+     "who": "finch",
+     "do": "nod",
+     "at": "w1"
+    },
+    {
+     "who": "sunny",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "sunny",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "sunny",
+      "finch"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true,
+     "amount": 0.3
+    }
+   ],
+   "signs": [
+    {
+     "text": "on my way",
+     "over": "finch",
+     "show": 0.1,
+     "color": "#3b9dff",
+     "size": 0.5,
+     "z": 8.0,
+     "sfx": "ding"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "But Vince grabbed my robe to stop me.",
+   "set": "party",
+   "place": {
+    "finnr": [
+     -1.6,
+     0.8,
+     20
+    ],
+    "vince": [
+     7.0,
+     -3.4,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "finnr",
+     "do": "wear",
+     "at": 0,
+     "item": "foam"
+    },
+    {
+     "who": "finnr",
+     "do": "hold",
+     "at": 0.0,
+     "item": "phone"
+    },
+    {
+     "who": "finnr",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 95,
+      "rarm.raise": -10,
+      "head.nod": 12
+     },
+     "pre": true,
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "vince",
+     "do": "run",
+     "at": 0.02,
+     "to": [
+      1.5,
+      0.6
+     ],
+     "stop": true
+    },
+    {
+     "who": "vince",
+     "do": "pose",
+     "at": "w2-0.05",
+     "pose": {
+      "arms.swing": [
+       88,
+       88
+      ],
+      "arms.raise": [
+       -12,
+       -12
+      ],
+      "torso.pitch": 12
+     },
+     "keep": true,
+     "face": "angry"
+    },
+    {
+     "who": "finnr",
+     "do": "pose",
+     "at": "w2+0.1",
+     "pose": {
+      "rarm.swing": 95,
+      "torso.roll": 10,
+      "larm.raise": 40
+     },
+     "keep": true,
+     "face": "shock"
+    },
+    {
+     "who": "finnr",
+     "do": "look",
+     "at": "w4",
+     "turn": -35
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "finnr",
+      "vince"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w2-0.1",
+     "on": [
+      "finnr",
+      "vince"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true,
+     "kick": "w2"
+    }
+   ],
+   "contacts": [
+    [
+     "vince",
+     "finnr",
+     0,
+     "end"
+    ]
+   ],
+   "props": [
+    {
+     "prop": "birthday_cake",
+     "name": "cake",
+     "pos": [
+      0,
+      -6.8,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    6
+   ]
+  },
+  {
+   "text": "Bro. Whatever you're touching comes with you.",
+   "set": "party",
+   "place": {
+    "finnr": [
+     -1.6,
+     0.8,
+     0
+    ],
+    "vince": [
+     1.4,
+     0.6,
+     38
+    ]
+   },
+   "do": [
+    {
+     "who": "finnr",
+     "do": "wear",
+     "at": 0,
+     "item": "foam"
+    },
+    {
+     "who": "finnr",
+     "do": "hold",
+     "at": 0.0,
+     "item": "phone"
+    },
+    {
+     "who": "finnr",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "vince",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       88,
+       88
+      ],
+      "arms.raise": [
+       -12,
+       -12
+      ],
+      "torso.pitch": 10
+     },
+     "pre": true,
+     "keep": true,
+     "face": "angry"
+    },
+    {
+     "who": "finnr",
+     "do": "look",
+     "at": "w1",
+     "turn": -30,
+     "nod": 8
+    },
+    {
+     "who": "vince",
+     "do": "look",
+     "at": "w3-0.1",
+     "turn": 10,
+     "nod": 16
+    },
+    {
+     "who": "vince",
+     "do": "face",
+     "at": "w3",
+     "face": "worried"
+    },
+    {
+     "who": "vince",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    },
+    {
+     "who": "finnr",
+     "do": "look",
+     "at": "w4",
+     "turn": 0
+    },
+    {
+     "who": "finnr",
+     "do": "teleport_out",
+     "at": "w6+0.25"
+    },
+    {
+     "who": "vince",
+     "do": "teleport_out",
+     "at": "w6+0.25"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "finnr",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "world_az": true,
+     "punch": 0.05
+    },
+    {
+     "at": "w1-0.05",
+     "on": [
+      "finnr",
+      "vince"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    },
+    {
+     "at": "w4-0.1",
+     "on": "vince",
+     "size": "close",
+     "height": "chest",
+     "az": 30,
+     "world_az": true,
+     "punch": "w4"
+    },
+    {
+     "at": "w6-0.12",
+     "on": [
+      "finnr",
+      "vince"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "contacts": [
+    [
+     "vince",
+     "finnr",
+     0,
+     "end"
+    ]
+   ],
+   "props": [
+    {
+     "prop": "birthday_cake",
+     "name": "cake",
+     "pos": [
+      0,
+      -6.8,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    6
+   ]
+  },
+  {
+   "text": "Poof. Now we're all on the moon.",
+   "set": "moon",
+   "place": {
+    "finnr": [
+     -2.0,
+     0.8,
+     -10
+    ],
+    "vince": [
+     2.0,
+     0.6,
+     15
+    ],
+    "sunny": [
+     -5.4,
+     -1.8,
+     -35
+    ],
+    "finch": [
+     6.0,
+     -2.4,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "finnr",
+     "do": "wear",
+     "at": 0,
+     "item": "foam"
+    },
+    {
+     "who": "finnr",
+     "do": "hold",
+     "at": 0.0,
+     "item": "phone"
+    },
+    {
+     "who": "finnr",
+     "do": "teleport_in",
+     "at": 0.05
+    },
+    {
+     "who": "vince",
+     "do": "teleport_in",
+     "at": 0.05
+    },
+    {
+     "who": "sunny",
+     "do": "wear",
+     "at": 0,
+     "item": "party_hat"
+    },
+    {
+     "who": "finnr",
+     "do": "pose",
+     "at": 0.3,
+     "pose": "tada",
+     "face": "happy"
+    },
+    {
+     "who": "vince",
+     "do": "pose",
+     "at": 0.3,
+     "pose": "hands_on_head",
+     "face": "shock"
+    },
+    {
+     "who": "vince",
+     "do": "loop",
+     "at": "w4",
+     "kind": "tantrum"
+    },
+    {
+     "who": "vince",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    },
+    {
+     "who": "sunny",
+     "do": "wave",
+     "at": 0.4
+    },
+    {
+     "who": "finch",
+     "do": "wave",
+     "at": 0.7
+    },
+    {
+     "who": "finch",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "finnr",
+      "vince"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.1
+    },
+    {
+     "at": "w2+0.05",
+     "on": [
+      "sunny",
+      "finnr",
+      "vince",
+      "finch"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "vince",
+     "size": "medium",
+     "height": "chest",
+     "az": -16,
+     "world_az": true,
+     "punch": "w6"
+    }
+   ],
+   "contacts": [
+    [
+     "vince",
+     "finnr",
+     0,
+     "end"
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I hugged Sunny, and texted",
+   "set": "moon",
+   "place": {
+    "finnr": [
+     1.35,
+     0.8,
+     60
+    ],
+    "sunny": [
+     -1.35,
+     0.8,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "finnr",
+     "do": "wear",
+     "at": 0,
+     "item": "foam"
+    },
+    {
+     "who": "sunny",
+     "do": "wear",
+     "at": 0,
+     "item": "party_hat"
+    },
+    {
+     "who": "finnr",
+     "do": "hug",
+     "at": 0.1,
+     "to": "sunny",
+     "until": "w3-0.05"
+    },
+    {
+     "who": "finnr",
+     "do": "hold",
+     "at": "w3",
+     "item": "phone"
+    },
+    {
+     "who": "finnr",
+     "do": "turn",
+     "at": "w3-0.05",
+     "yaw": 12
+    },
+    {
+     "who": "finnr",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "rarm.swing": 95,
+      "rarm.raise": -10,
+      "head.nod": 12
+     },
+     "keep": true,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "finnr",
+      "sunny"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": 0.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "my mom, who was standing next to the cake.",
+   "set": "party",
+   "place": {
+    "mom": [
+     4.8,
+     -3.4,
+     8
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": 0.0,
+     "item": "phone"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 95,
+      "rarm.raise": -10,
+      "head.nod": 12
+     },
+     "pre": true,
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "point",
+     "at": "w8-0.35",
+     "xy": [
+      0,
+      -3.0
+     ],
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w5-0.1",
+     "on": [
+      "mom",
+      "prop:cake"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "birthday_cake",
+     "name": "cake",
+     "pos": [
+      0,
+      -6.8,
+      0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    6
+   ]
+  },
+  {
+   "text": "\"On my way.\" Vince jumped for my arm.",
+   "set": "moon",
+   "place": {
+    "finnr": [
+     -1.8,
+     0.8,
+     -12
+    ],
+    "sunny": [
+     -4.6,
+     0.7,
+     -20
+    ],
+    "vince": [
+     6.6,
+     -2.4,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "finnr",
+     "do": "wear",
+     "at": 0,
+     "item": "foam"
+    },
+    {
+     "who": "sunny",
+     "do": "wear",
+     "at": 0,
+     "item": "party_hat"
+    },
+    {
+     "who": "finnr",
+     "do": "hold",
+     "at": 0.0,
+     "item": "phone"
+    },
+    {
+     "who": "finnr",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 95,
+      "rarm.raise": -10,
+      "head.nod": 12
+     },
+     "pre": true,
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "vince",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "vince",
+     "do": "run",
+     "at": "w2+0.2",
+     "to": [
+      4.2,
+      -0.6
+     ],
+     "stop": false
+    },
+    {
+     "who": "vince",
+     "do": "jump",
+     "at": "w4",
+     "dx": -3.2,
+     "dy": 1.2,
+     "height": 3.0
+    },
+    {
+     "who": "vince",
+     "do": "pose",
+     "at": "w4+0.1",
+     "pose": {
+      "arms.swing": [
+       120,
+       120
+      ]
+     },
+     "keep": true,
+     "face": "angry"
+    },
+    {
+     "who": "finnr",
+     "do": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "sunny",
+     "do": "shock",
+     "at": "w5+0.1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "sunny",
+      "finnr"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": [
+      "sunny",
+      "finnr",
+      "vince"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "on my way",
+     "over": "finnr",
+     "show": 0.05,
+     "color": "#3b9dff",
+     "size": 0.5,
+     "z": 8.2,
+     "sfx": "ding",
+     "hide": "w3"
+    }
+   ],
+   "contacts": [
+    [
+     "vince",
+     "finnr",
+     0,
+     "end"
+    ],
+    [
+     "finnr",
+     "sunny",
+     0,
+     "end"
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "But I was still covered in shampoo.",
+   "set": "moon",
+   "place": {
+    "finnr": [
+     -1.6,
+     0.8,
+     0
+    ],
+    "vince": [
+     1.3,
+     0.8,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "finnr",
+     "do": "wear",
+     "at": 0,
+     "item": "foam"
+    },
+    {
+     "who": "finnr",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "vince",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       88,
+       88
+      ],
+      "arms.raise": [
+       -10,
+       -10
+      ],
+      "torso.pitch": 14
+     },
+     "pre": true,
+     "keep": true,
+     "face": "angry"
+    },
+    {
+     "who": "finnr",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "larm.swing": 150,
+      "larm.raise": -8
+     },
+     "face": "smug"
+    },
+    {
+     "who": "vince",
+     "do": "face",
+     "at": "w5",
+     "face": "worried"
+    },
+    {
+     "who": "vince",
+     "do": "look",
+     "at": "w5",
+     "nod": 10
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "finnr",
+      "vince"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4-0.05",
+     "on": "finnr",
+     "size": "close",
+     "height": "chest",
+     "az": -12,
+     "world_az": true,
+     "punch": "w6"
+    }
+   ],
+   "props": [
+    {
+     "prop": "foam_blob",
+     "pos": [
+      -0.35,
+      1.1,
+      2.7
+     ],
+     "scale": 0.8
+    },
+    {
+     "prop": "foam_blob",
+     "pos": [
+      -0.2,
+      0.9,
+      3.5
+     ],
+     "scale": 0.6
+    },
+    {
+     "prop": "foam_blob",
+     "pos": [
+      0.4,
+      2.2,
+      0.0
+     ]
+    },
+    {
+     "prop": "foam_blob",
+     "pos": [
+      -2.8,
+      2.0,
+      0.0
+     ],
+     "scale": 1.2
+    }
+   ],
+   "contacts": [
+    [
+     "vince",
+     "finnr",
+     0,
+     "end"
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He slid right off.",
+   "set": "moon",
+   "place": {
+    "finnr": [
+     -3.0,
+     0.4,
+     -20
+    ],
+    "sunny": [
+     -6.2,
+     0.2,
+     -30
+    ],
+    "vince": [
+     -0.6,
+     1.6,
+     -80
+    ]
+   },
+   "do": [
+    {
+     "who": "finnr",
+     "do": "wear",
+     "at": 0,
+     "item": "foam"
+    },
+    {
+     "who": "sunny",
+     "do": "wear",
+     "at": 0,
+     "item": "party_hat"
+    },
+    {
+     "who": "vince",
+     "do": "fall",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "vince",
+     "do": "slide",
+     "at": "w1",
+     "dist": 7.0,
+     "dur": 0.7
+    },
+    {
+     "who": "finnr",
+     "do": "wave",
+     "at": "w2+0.1",
+     "face": "happy"
+    },
+    {
+     "who": "finnr",
+     "do": "teleport_out",
+     "at": "w3+0.4"
+    },
+    {
+     "who": "sunny",
+     "do": "teleport_out",
+     "at": "w3+0.4"
+    },
+    {
+     "who": "sunny",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "vince",
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "follow": true
+    },
+    {
+     "at": "w2+0.15",
+     "on": [
+      "sunny",
+      "finnr"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "foam_blob",
+     "pos": [
+      1.2,
+      1.6,
+      0
+     ],
+     "scale": 0.7,
+     "show": "w1+0.00"
+    },
+    {
+     "prop": "foam_blob",
+     "pos": [
+      2.6,
+      1.9000000000000001,
+      0
+     ],
+     "scale": 0.7,
+     "show": "w1+0.08"
+    },
+    {
+     "prop": "foam_blob",
+     "pos": [
+      4.2,
+      1.6,
+      0
+     ],
+     "scale": 0.7,
+     "show": "w1+0.16"
+    },
+    {
+     "prop": "foam_blob",
+     "pos": [
+      5.8,
+      1.9000000000000001,
+      0
+     ],
+     "scale": 0.7,
+     "show": "w1+0.24"
+    }
+   ],
+   "contacts": [
+    [
+     "vince",
+     "finnr",
+     0,
+     "end"
+    ],
+    [
+     "finnr",
+     "sunny",
+     0,
+     "end"
+    ]
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w1",
+     0.8
+    ],
+    [
+     "ui_scratch",
+     "w1",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Poof. We landed in the cake. Best party ever.",
+   "set": "party",
+   "place": {
+    "finnr": [
+     -1.25,
+     -6.6,
+     0
+    ],
+    "sunny": [
+     1.25,
+     -6.6,
+     0
+    ],
+    "nana": [
+     -5.8,
+     -3.0,
+     -40
+    ],
+    "mom": [
+     5.8,
+     -3.0,
+     40
+    ],
+    "toby": [
+     -8.6,
+     1.2,
+     -55
+    ]
+   },
+   "do": [
+    {
+     "who": "finnr",
+     "do": "wear",
+     "at": 0,
+     "item": "foam",
+     "until": "w2"
+    },
+    {
+     "who": "sunny",
+     "do": "wear",
+     "at": 0,
+     "item": "party_hat",
+     "until": "w2"
+    },
+    {
+     "who": "finnr",
+     "do": "wear",
+     "at": "w2",
+     "item": "cake_hat"
+    },
+    {
+     "who": "sunny",
+     "do": "wear",
+     "at": "w2",
+     "item": "cake_hat"
+    },
+    {
+     "who": "finnr",
+     "do": "teleport_in",
+     "at": "w0+0.05",
+     "z": 6.6
+    },
+    {
+     "who": "sunny",
+     "do": "teleport_in",
+     "at": "w0+0.05",
+     "z": 6.6,
+     "silent": true
+    },
+    {
+     "who": "finnr",
+     "do": "zmove",
+     "at": "w2-0.3",
+     "from": 6.6,
+     "to": 0.3,
+     "dur": 0.3
+    },
+    {
+     "who": "sunny",
+     "do": "zmove",
+     "at": "w2-0.3",
+     "from": 6.6,
+     "to": 0.3,
+     "dur": 0.3
+    },
+    {
+     "who": "finnr",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "both_arms_up",
+     "face": "shock",
+     "keep": true
+    },
+    {
+     "who": "sunny",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "both_arms_up",
+     "face": "shock",
+     "keep": true
+    },
+    {
+     "who": "nana",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "mom",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "toby",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "finnr",
+     "do": "pose",
+     "at": "w6-0.1",
+     "pose": "tada",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "sunny",
+     "do": "pose",
+     "at": "w6",
+     "pose": "tada",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "nana",
+     "do": "clap",
+     "at": "w6",
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "clap",
+     "at": "w6+0.1",
+     "face": "joy"
+    },
+    {
+     "who": "toby",
+     "do": "pose",
+     "at": "w6",
+     "pose": "tada",
+     "face": "joy"
+    },
+    {
+     "who": "toby",
+     "do": "hop",
+     "at": "w7"
+    },
+    {
+     "who": "mom",
+     "do": "hop",
+     "at": "w7+0.3"
+    },
+    {
+     "who": "nana",
+     "do": "hop",
+     "at": "w8"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nana",
+      "prop:cake",
+      "mom"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w2-0.25",
+     "on": "prop:cake",
+     "size": "wide",
+     "height": "chest",
+     "az": 10,
+     "world_az": true,
+     "punch": "w2"
+    },
+    {
+     "at": "w4",
+     "on": [
+      "finnr",
+      "sunny"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true
+    },
+    {
+     "at": "w6-0.08",
+     "on": [
+      "finnr",
+      "sunny"
+     ],
+     "size": "medium",
+     "height": "shoulder",
+     "az": 12,
+     "world_az": true,
+     "punch": "w6"
+    },
+    {
+     "at": "w7+0.15",
+     "on": [
+      "nana",
+      "finnr",
+      "sunny",
+      "mom"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "birthday_cake",
+     "name": "cake",
+     "pos": [
+      0,
+      -6.8,
+      0
+     ],
+     "hide": "w2"
+    },
+    {
+     "prop": "cake_smashed",
+     "name": "smashed cake",
+     "pos": [
+      0,
+      -6.8,
+      0
+     ],
+     "show": "w2"
+    },
+    {
+     "prop": "cake_chunk",
+     "pos": [
+      0,
+      -6.8,
+      2.5
+     ],
+     "scale": 0.9019600192980972,
+     "show": "w2",
+     "path": [
+      [
+       "w2+0.000",
+       0.0,
+       -6.8,
+       0,
+       2.5,
+       0
+      ],
+      [
+       "w2+0.140",
+       0.09,
+       -5.65,
+       60,
+       3.81,
+       50
+      ],
+      [
+       "w2+0.280",
+       0.18,
+       -4.49,
+       120,
+       4.49,
+       100
+      ],
+      [
+       "w2+0.420",
+       0.26,
+       -3.34,
+       180,
+       4.55,
+       150
+      ],
+      [
+       "w2+0.560",
+       0.35,
+       -2.18,
+       240,
+       3.97,
+       200
+      ],
+      [
+       "w2+0.700",
+       0.44,
+       -1.03,
+       300,
+       2.77,
+       250
+      ],
+      [
+       "w2+0.840",
+       0.53,
+       0.12,
+       360,
+       0.95,
+       300
+      ],
+      [
+       "w2+0.980",
+       0.62,
+       1.28,
+       420,
+       0.1,
+       350
+      ],
+      [
+       "w2+1.120",
+       0.71,
+       2.43,
+       480,
+       0.1,
+       400
+      ]
+     ]
+    },
+    {
+     "prop": "cake_chunk",
+     "pos": [
+      0,
+      -6.8,
+      2.5
+     ],
+     "scale": 1.01873454104823,
+     "show": "w2",
+     "path": [
+      [
+       "w2+0.000",
+       -0.0,
+       -6.8,
+       40,
+       2.5,
+       0
+      ],
+      [
+       "w2+0.140",
+       -0.53,
+       -6.26,
+       100,
+       3.46,
+       50
+      ],
+      [
+       "w2+0.280",
+       -1.07,
+       -5.73,
+       160,
+       3.79,
+       100
+      ],
+      [
+       "w2+0.420",
+       -1.6,
+       -5.19,
+       220,
+       3.5,
+       150
+      ],
+      [
+       "w2+0.560",
+       -2.13,
+       -4.66,
+       280,
+       2.57,
+       200
+      ],
+      [
+       "w2+0.700",
+       -2.66,
+       -4.12,
+       340,
+       1.02,
+       250
+      ],
+      [
+       "w2+0.840",
+       -3.2,
+       -3.59,
+       400,
+       0.1,
+       300
+      ],
+      [
+       "w2+0.980",
+       -3.73,
+       -3.05,
+       460,
+       0.1,
+       350
+      ],
+      [
+       "w2+1.120",
+       -4.26,
+       -2.52,
+       520,
+       0.1,
+       400
+      ]
+     ]
+    },
+    {
+     "prop": "cake_chunk",
+     "pos": [
+      0,
+      -6.8,
+      2.5
+     ],
+     "scale": 0.835131753761224,
+     "show": "w2",
+     "path": [
+      [
+       "w2+0.000",
+       -0.0,
+       -6.8,
+       80,
+       2.5,
+       0
+      ],
+      [
+       "w2+0.140",
+       -0.05,
+       -5.9,
+       140,
+       4.42,
+       50
+      ],
+      [
+       "w2+0.280",
+       -0.1,
+       -5.01,
+       200,
+       5.72,
+       100
+      ],
+      [
+       "w2+0.420",
+       -0.16,
+       -4.11,
+       260,
+       6.38,
+       150
+      ],
+      [
+       "w2+0.560",
+       -0.21,
+       -3.22,
+       320,
+       6.43,
+       200
+      ],
+      [
+       "w2+0.700",
+       -0.26,
+       -2.32,
+       380,
+       5.84,
+       250
+      ],
+      [
+       "w2+0.840",
+       -0.31,
+       -1.43,
+       440,
+       4.62,
+       300
+      ],
+      [
+       "w2+0.980",
+       -0.36,
+       -0.53,
+       500,
+       2.78,
+       350
+      ],
+      [
+       "w2+1.120",
+       -0.42,
+       0.36,
+       560,
+       0.32,
+       400
+      ]
+     ]
+    },
+    {
+     "prop": "cake_chunk",
+     "pos": [
+      0,
+      -6.8,
+      2.5
+     ],
+     "scale": 0.6753082120117619,
+     "show": "w2",
+     "path": [
+      [
+       "w2+0.000",
+       0.0,
+       -6.8,
+       120,
+       2.5,
+       0
+      ],
+      [
+       "w2+0.140",
+       0.57,
+       -5.86,
+       180,
+       4.07,
+       50
+      ],
+      [
+       "w2+0.280",
+       1.13,
+       -4.91,
+       240,
+       5.02,
+       100
+      ],
+      [
+       "w2+0.420",
+       1.7,
+       -3.97,
+       300,
+       5.34,
+       150
+      ],
+      [
+       "w2+0.560",
+       2.26,
+       -3.03,
+       360,
+       5.03,
+       200
+      ],
+      [
+       "w2+0.700",
+       2.83,
+       -2.08,
+       420,
+       4.09,
+       250
+      ],
+      [
+       "w2+0.840",
+       3.4,
+       -1.14,
+       480,
+       2.53,
+       300
+      ],
+      [
+       "w2+0.980",
+       3.96,
+       -0.2,
+       540,
+       0.34,
+       350
+      ],
+      [
+       "w2+1.120",
+       4.53,
+       0.75,
+       600,
+       0.1,
+       400
+      ]
+     ]
+    },
+    {
+     "prop": "cake_chunk",
+     "pos": [
+      0,
+      -6.8,
+      2.5
+     ],
+     "scale": 0.9706259281007452,
+     "show": "w2",
+     "path": [
+      [
+       "w2+0.000",
+       -0.0,
+       -6.8,
+       160,
+       2.5,
+       0
+      ],
+      [
+       "w2+0.140",
+       -0.95,
+       -5.73,
+       220,
+       3.96,
+       50
+      ],
+      [
+       "w2+0.280",
+       -1.9,
+       -4.66,
+       280,
+       4.79,
+       100
+      ],
+      [
+       "w2+0.420",
+       -2.84,
+       -3.59,
+       340,
+       5.0,
+       150
+      ],
+      [
+       "w2+0.560",
+       -3.79,
+       -2.52,
+       400,
+       4.57,
+       200
+      ],
+      [
+       "w2+0.700",
+       -4.74,
+       -1.45,
+       460,
+       3.52,
+       250
+      ],
+      [
+       "w2+0.840",
+       -5.69,
+       -0.38,
+       520,
+       1.85,
+       300
+      ],
+      [
+       "w2+0.980",
+       -6.64,
+       0.68,
+       580,
+       0.1,
+       350
+      ],
+      [
+       "w2+1.120",
+       -7.59,
+       1.75,
+       640,
+       0.1,
+       400
+      ]
+     ]
+    },
+    {
+     "prop": "cake_chunk",
+     "pos": [
+      0,
+      -6.8,
+      2.5
+     ],
+     "scale": 0.8955497914656588,
+     "show": "w2",
+     "path": [
+      [
+       "w2+0.000",
+       -0.0,
+       -6.8,
+       200,
+       2.5,
+       0
+      ],
+      [
+       "w2+0.140",
+       -0.36,
+       -6.14,
+       260,
+       4.19,
+       50
+      ],
+      [
+       "w2+0.280",
+       -0.72,
+       -5.47,
+       320,
+       5.25,
+       100
+      ],
+      [
+       "w2+0.420",
+       -1.08,
+       -4.81,
+       380,
+       5.69,
+       150
+      ],
+      [
+       "w2+0.560",
+       -1.43,
+       -4.15,
+       440,
+       5.49,
+       200
+      ],
+      [
+       "w2+0.700",
+       -1.79,
+       -3.49,
+       500,
+       4.68,
+       250
+      ],
+      [
+       "w2+0.840",
+       -2.15,
+       -2.82,
+       560,
+       3.23,
+       300
+      ],
+      [
+       "w2+0.980",
+       -2.51,
+       -2.16,
+       620,
+       1.16,
+       350
+      ],
+      [
+       "w2+1.120",
+       -2.87,
+       -1.5,
+       680,
+       0.1,
+       400
+      ]
+     ]
+    },
+    {
+     "prop": "cake_chunk",
+     "pos": [
+      0,
+      -6.8,
+      2.5
+     ],
+     "scale": 0.8363745443327335,
+     "show": "w2",
+     "path": [
+      [
+       "w2+0.000",
+       -0.0,
+       -6.8,
+       240,
+       2.5,
+       0
+      ],
+      [
+       "w2+0.140",
+       -0.23,
+       -6.11,
+       300,
+       4.29,
+       50
+      ],
+      [
+       "w2+0.280",
+       -0.46,
+       -5.42,
+       360,
+       5.46,
+       100
+      ],
+      [
+       "w2+0.420",
+       -0.69,
+       -4.73,
+       420,
+       6.0,
+       150
+      ],
+      [
+       "w2+0.560",
+       -0.92,
+       -4.04,
+       480,
+       5.92,
+       200
+      ],
+      [
+       "w2+0.700",
+       -1.15,
+       -3.36,
+       540,
+       5.2,
+       250
+      ],
+      [
+       "w2+0.840",
+       -1.38,
+       -2.67,
+       600,
+       3.86,
+       300
+      ],
+      [
+       "w2+0.980",
+       -1.6,
+       -1.98,
+       660,
+       1.89,
+       350
+      ],
+      [
+       "w2+1.120",
+       -1.83,
+       -1.29,
+       720,
+       0.1,
+       400
+      ]
+     ]
+    },
+    {
+     "prop": "cake_chunk",
+     "pos": [
+      0,
+      -6.8,
+      2.5
+     ],
+     "scale": 1.0605493337919374,
+     "show": "w2",
+     "path": [
+      [
+       "w2+0.000",
+       -0.0,
+       -6.8,
+       280,
+       2.5,
+       0
+      ],
+      [
+       "w2+0.140",
+       -0.28,
+       -5.39,
+       340,
+       4.15,
+       50
+      ],
+      [
+       "w2+0.280",
+       -0.57,
+       -3.98,
+       400,
+       5.17,
+       100
+      ],
+      [
+       "w2+0.420",
+       -0.85,
+       -2.57,
+       460,
+       5.56,
+       150
+      ],
+      [
+       "w2+0.560",
+       -1.13,
+       -1.16,
+       520,
+       5.32,
+       200
+      ],
+      [
+       "w2+0.700",
+       -1.42,
+       0.25,
+       580,
+       4.46,
+       250
+      ],
+      [
+       "w2+0.840",
+       -1.7,
+       1.66,
+       640,
+       2.97,
+       300
+      ],
+      [
+       "w2+0.980",
+       -1.98,
+       3.07,
+       700,
+       0.85,
+       350
+      ],
+      [
+       "w2+1.120",
+       -2.27,
+       4.48,
+       760,
+       0.1,
+       400
+      ]
+     ]
+    },
+    {
+     "prop": "cake_chunk",
+     "pos": [
+      0,
+      -6.8,
+      2.5
+     ],
+     "scale": 1.0677933608522605,
+     "show": "w2",
+     "path": [
+      [
+       "w2+0.000",
+       -0.0,
+       -6.8,
+       320,
+       2.5,
+       0
+      ],
+      [
+       "w2+0.140",
+       -1.08,
+       -5.96,
+       380,
+       3.88,
+       50
+      ],
+      [
+       "w2+0.280",
+       -2.17,
+       -5.11,
+       440,
+       4.64,
+       100
+      ],
+      [
+       "w2+0.420",
+       -3.25,
+       -4.27,
+       500,
+       4.76,
+       150
+      ],
+      [
+       "w2+0.560",
+       -4.33,
+       -3.43,
+       560,
+       4.27,
+       200
+      ],
+      [
+       "w2+0.700",
+       -5.42,
+       -2.59,
+       620,
+       3.14,
+       250
+      ],
+      [
+       "w2+0.840",
+       -6.5,
+       -1.74,
+       680,
+       1.38,
+       300
+      ],
+      [
+       "w2+0.980",
+       -7.58,
+       -0.9,
+       740,
+       0.1,
+       350
+      ],
+      [
+       "w2+1.120",
+       -8.67,
+       -0.06,
+       800,
+       0.1,
+       400
+      ]
+     ]
+    },
+    {
+     "prop": "cake_chunk",
+     "pos": [
+      0,
+      -6.8,
+      2.5
+     ],
+     "scale": 0.7084934706165686,
+     "show": "w2",
+     "path": [
+      [
+       "w2+0.000",
+       0.0,
+       -6.8,
+       360,
+       2.5,
+       0
+      ],
+      [
+       "w2+0.140",
+       0.56,
+       -6.26,
+       420,
+       3.58,
+       50
+      ],
+      [
+       "w2+0.280",
+       1.13,
+       -5.72,
+       480,
+       4.03,
+       100
+      ],
+      [
+       "w2+0.420",
+       1.69,
+       -5.18,
+       540,
+       3.86,
+       150
+      ],
+      [
+       "w2+0.560",
+       2.26,
+       -4.64,
+       600,
+       3.06,
+       200
+      ],
+      [
+       "w2+0.700",
+       2.82,
+       -4.1,
+       660,
+       1.63,
+       250
+      ],
+      [
+       "w2+0.840",
+       3.39,
+       -3.55,
+       720,
+       0.1,
+       300
+      ],
+      [
+       "w2+0.980",
+       3.95,
+       -3.01,
+       780,
+       0.1,
+       350
+      ],
+      [
+       "w2+1.120",
+       4.52,
+       -2.47,
+       840,
+       0.1,
+       400
+      ]
+     ]
+    },
+    {
+     "prop": "cake_chunk",
+     "pos": [
+      0,
+      -6.8,
+      2.5
+     ],
+     "scale": 0.7505130992127527,
+     "show": "w2",
+     "path": [
+      [
+       "w2+0.000",
+       0.0,
+       -6.8,
+       400,
+       2.5,
+       0
+      ],
+      [
+       "w2+0.140",
+       1.04,
+       -6.57,
+       460,
+       4.06,
+       50
+      ],
+      [
+       "w2+0.280",
+       2.08,
+       -6.33,
+       520,
+       4.99,
+       100
+      ],
+      [
+       "w2+0.420",
+       3.12,
+       -6.1,
+       580,
+       5.3,
+       150
+      ],
+      [
+       "w2+0.560",
+       4.16,
+       -5.87,
+       640,
+       4.98,
+       200
+      ],
+      [
+       "w2+0.700",
+       5.2,
+       -5.64,
+       700,
+       4.03,
+       250
+      ],
+      [
+       "w2+0.840",
+       6.24,
+       -5.4,
+       760,
+       2.46,
+       300
+      ],
+      [
+       "w2+0.980",
+       7.28,
+       -5.17,
+       820,
+       0.25,
+       350
+      ],
+      [
+       "w2+1.120",
+       8.33,
+       -4.94,
+       880,
+       0.1,
+       400
+      ]
+     ]
+    },
+    {
+     "prop": "cake_chunk",
+     "pos": [
+      0,
+      -6.8,
+      2.5
+     ],
+     "scale": 0.8925370537026818,
+     "show": "w2",
+     "path": [
+      [
+       "w2+0.000",
+       -0.0,
+       -6.8,
+       440,
+       2.5,
+       0
+      ],
+      [
+       "w2+0.140",
+       -1.02,
+       -6.76,
+       500,
+       3.79,
+       50
+      ],
+      [
+       "w2+0.280",
+       -2.05,
+       -6.71,
+       560,
+       4.45,
+       100
+      ],
+      [
+       "w2+0.420",
+       -3.07,
+       -6.67,
+       620,
+       4.49,
+       150
+      ],
+      [
+       "w2+0.560",
+       -4.09,
+       -6.62,
+       680,
+       3.9,
+       200
+      ],
+      [
+       "w2+0.700",
+       -5.12,
+       -6.58,
+       740,
+       2.68,
+       250
+      ],
+      [
+       "w2+0.840",
+       -6.14,
+       -6.53,
+       800,
+       0.83,
+       300
+      ],
+      [
+       "w2+0.980",
+       -7.16,
+       -6.49,
+       860,
+       0.1,
+       350
+      ],
+      [
+       "w2+1.120",
+       -8.19,
+       -6.44,
+       920,
+       0.1,
+       400
+      ]
+     ]
+    },
+    {
+     "prop": "cake_chunk",
+     "pos": [
+      0,
+      -6.8,
+      2.5
+     ],
+     "scale": 1.0644728006000086,
+     "show": "w2",
+     "path": [
+      [
+       "w2+0.000",
+       -0.0,
+       -6.8,
+       480,
+       2.5,
+       0
+      ],
+      [
+       "w2+0.140",
+       -1.26,
+       -6.07,
+       540,
+       4.11,
+       50
+      ],
+      [
+       "w2+0.280",
+       -2.52,
+       -5.33,
+       600,
+       5.1,
+       100
+      ],
+      [
+       "w2+0.420",
+       -3.78,
+       -4.6,
+       660,
+       5.46,
+       150
+      ],
+      [
+       "w2+0.560",
+       -5.04,
+       -3.86,
+       720,
+       5.2,
+       200
+      ],
+      [
+       "w2+0.700",
+       -6.31,
+       -3.13,
+       780,
+       4.3,
+       250
+      ],
+      [
+       "w2+0.840",
+       -7.57,
+       -2.39,
+       840,
+       2.78,
+       300
+      ],
+      [
+       "w2+0.980",
+       -8.83,
+       -1.66,
+       900,
+       0.63,
+       350
+      ],
+      [
+       "w2+1.120",
+       -10.09,
+       -0.92,
+       960,
+       0.1,
+       400
+      ]
+     ]
+    },
+    {
+     "prop": "cake_chunk",
+     "pos": [
+      0,
+      -6.8,
+      2.5
+     ],
+     "scale": 0.6815498109855349,
+     "show": "w2",
+     "path": [
+      [
+       "w2+0.000",
+       0.0,
+       -6.8,
+       520,
+       2.5,
+       0
+      ],
+      [
+       "w2+0.140",
+       0.95,
+       -5.59,
+       580,
+       4.1,
+       50
+      ],
+      [
+       "w2+0.280",
+       1.89,
+       -4.39,
+       640,
+       5.08,
+       100
+      ],
+      [
+       "w2+0.420",
+       2.84,
+       -3.18,
+       700,
+       5.43,
+       150
+      ],
+      [
+       "w2+0.560",
+       3.79,
+       -1.98,
+       760,
+       5.15,
+       200
+      ],
+      [
+       "w2+0.700",
+       4.73,
+       -0.77,
+       820,
+       4.25,
+       250
+      ],
+      [
+       "w2+0.840",
+       5.68,
+       0.43,
+       880,
+       2.72,
+       300
+      ],
+      [
+       "w2+0.980",
+       6.63,
+       1.64,
+       940,
+       0.56,
+       350
+      ],
+      [
+       "w2+1.120",
+       7.57,
+       2.84,
+       1000,
+       0.1,
+       400
+      ]
+     ]
+    }
+   ],
+   "contacts": [
+    [
+     "finnr",
+     "sunny",
+     0,
+     "end"
+    ]
+   ],
+   "life": [
+    0,
+    5
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w2",
+     1.0
+    ],
+    [
+     "bodyfall",
+     "w2",
+     0.9
+    ],
+    [
+     "punch",
+     "w2+0.03",
+     0.8
+    ],
+    [
+     "ding",
+     "w6",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "And Vince? He's still up there. He could text somebody.",
+   "set": "moon",
+   "place": {
+    "vince": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "vince",
+     "do": "sit",
+     "at": 0,
+     "on": "floor",
+     "pre": true
+    },
+    {
+     "who": "vince",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "vince",
+     "do": "look",
+     "at": "w3",
+     "turn": 35,
+     "nod": -10
+    },
+    {
+     "who": "vince",
+     "do": "hold",
+     "at": "w6-0.1",
+     "item": "phone"
+    },
+    {
+     "who": "vince",
+     "do": "look",
+     "at": "w6-0.15",
+     "turn": 0,
+     "nod": 8
+    },
+    {
+     "who": "vince",
+     "do": "pose",
+     "at": "w6-0.1",
+     "pose": {
+      "rarm.swing": 95,
+      "rarm.raise": -10,
+      "head.nod": 12
+     },
+     "keep": true,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "vince",
+     "size": "medium",
+     "height": "chest",
+     "az": 14,
+     "world_az": true
+    },
+    {
+     "at": "w2",
+     "on": "vince",
+     "size": "wide",
+     "height": "high",
+     "az": -10,
+     "world_az": true,
+     "amount": -0.25
+    },
+    {
+     "at": "w6",
+     "on": "vince",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true,
+     "punch": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "But nobody ever gave him their number.",
+   "set": "moon",
+   "place": {
+    "vince": [
+     0,
+     0.5,
+     0
+    ],
+    "finch": [
+     5.6,
+     -0.6,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "vince",
+     "do": "sit",
+     "at": 0,
+     "on": "floor",
+     "pre": true
+    },
+    {
+     "who": "vince",
+     "do": "hold",
+     "at": 0.0,
+     "item": "phone"
+    },
+    {
+     "who": "vince",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 95,
+      "rarm.raise": -10,
+      "head.nod": 12
+     },
+     "pre": true,
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "vince",
+     "do": "face",
+     "at": "w3",
+     "face": "cry"
+    },
+    {
+     "who": "finch",
+     "do": "look",
+     "at": "w1",
+     "turn": 20
+    },
+    {
+     "who": "finch",
+     "do": "pose",
+     "at": "w3+0.1",
+     "pose": "shrug"
+    },
+    {
+     "who": "vince",
+     "do": "look",
+     "at": "w5",
+     "nod": 18
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "vince",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w2+0.1",
+     "on": [
+      "vince",
+      "finch"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w6"
+    }
+   ],
+   "signs": [
+    {
+     "text": "0 CONTACTS",
+     "over": "vince",
+     "show": "w3",
+     "color": "#f87171",
+     "size": 0.55,
+     "z": 6.2,
+     "sfx": "ui_error"
+    }
+   ],
+   "not_shown": {
+    "gave": "a negative: nobody gave it; the sign shows 0 contacts"
+   },
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So I went home, and finally rinsed my hair.",
+   "set": "bathroom",
+   "place": {
+    "finnr": [
+     -7.8,
+     -6.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "finnr",
+     "do": "zmove",
+     "at": 0,
+     "from": 0.95,
+     "to": 0.95
+    },
+    {
+     "who": "finnr",
+     "do": "wear",
+     "at": 0,
+     "item": "foam",
+     "until": "w6+0.3"
+    },
+    {
+     "who": "finnr",
+     "do": "loop",
+     "at": 0,
+     "kind": "headscrub",
+     "until": "w6+0.4"
+    },
+    {
+     "who": "finnr",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "finnr",
+     "do": "pose",
+     "at": "w8",
+     "pose": "tada",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "finnr",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 20,
+     "world_az": true
+    },
+    {
+     "at": "w5-0.05",
+     "on": "finnr",
+     "size": "close",
+     "height": "shoulder",
+     "az": -10,
+     "world_az": true,
+     "punch": "w6+0.3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "shower_water",
+     "pos": [
+      -7.8,
+      -6.3,
+      0.3
+     ],
+     "path": [
+      [
+       0.0,
+       -7.8,
+       -6.3,
+       0,
+       0.3
+      ],
+      [
+       0.08333333333333333,
+       -7.72,
+       -6.3,
+       73,
+       -0.04999999999999999
+      ],
+      [
+       0.16666666666666666,
+       -7.64,
+       -6.3,
+       146,
+       0.3
+      ],
+      [
+       0.25,
+       -7.8,
+       -6.3,
+       219,
+       -0.04999999999999999
+      ],
+      [
+       0.3333333333333333,
+       -7.72,
+       -6.3,
+       292,
+       0.3
+      ],
+      [
+       0.4166666666666667,
+       -7.64,
+       -6.3,
+       5,
+       -0.04999999999999999
+      ],
+      [
+       0.5,
+       -7.8,
+       -6.3,
+       78,
+       0.3
+      ],
+      [
+       0.5833333333333334,
+       -7.72,
+       -6.3,
+       151,
+       -0.04999999999999999
+      ],
+      [
+       0.6666666666666666,
+       -7.64,
+       -6.3,
+       224,
+       0.3
+      ],
+      [
+       0.75,
+       -7.8,
+       -6.3,
+       297,
+       -0.04999999999999999
+      ],
+      [
+       0.8333333333333334,
+       -7.72,
+       -6.3,
+       10,
+       0.3
+      ],
+      [
+       0.9166666666666666,
+       -7.64,
+       -6.3,
+       83,
+       -0.04999999999999999
+      ],
+      [
+       1.0,
+       -7.8,
+       -6.3,
+       156,
+       0.3
+      ],
+      [
+       1.0833333333333333,
+       -7.72,
+       -6.3,
+       229,
+       -0.04999999999999999
+      ],
+      [
+       1.1666666666666667,
+       -7.64,
+       -6.3,
+       302,
+       0.3
+      ],
+      [
+       1.25,
+       -7.8,
+       -6.3,
+       15,
+       -0.04999999999999999
+      ],
+      [
+       1.3333333333333333,
+       -7.72,
+       -6.3,
+       88,
+       0.3
+      ],
+      [
+       1.4166666666666667,
+       -7.64,
+       -6.3,
+       161,
+       -0.04999999999999999
+      ],
+      [
+       1.5,
+       -7.8,
+       -6.3,
+       234,
+       0.3
+      ],
+      [
+       1.5833333333333333,
+       -7.72,
+       -6.3,
+       307,
+       -0.04999999999999999
+      ],
+      [
+       1.6666666666666667,
+       -7.64,
+       -6.3,
+       20,
+       0.3
+      ],
+      [
+       1.75,
+       -7.8,
+       -6.3,
+       93,
+       -0.04999999999999999
+      ],
+      [
+       1.8333333333333333,
+       -7.72,
+       -6.3,
+       166,
+       0.3
+      ],
+      [
+       1.9166666666666667,
+       -7.64,
+       -6.3,
+       239,
+       -0.04999999999999999
+      ],
+      [
+       2.0,
+       -7.8,
+       -6.3,
+       312,
+       0.3
+      ],
+      [
+       2.0833333333333335,
+       -7.72,
+       -6.3,
+       25,
+       -0.04999999999999999
+      ],
+      [
+       2.1666666666666665,
+       -7.64,
+       -6.3,
+       98,
+       0.3
+      ],
+      [
+       2.25,
+       -7.8,
+       -6.3,
+       171,
+       -0.04999999999999999
+      ],
+      [
+       2.3333333333333335,
+       -7.72,
+       -6.3,
+       244,
+       0.3
+      ],
+      [
+       2.4166666666666665,
+       -7.64,
+       -6.3,
+       317,
+       -0.04999999999999999
+      ],
+      [
+       2.5,
+       -7.8,
+       -6.3,
+       30,
+       0.3
+      ],
+      [
+       2.5833333333333335,
+       -7.72,
+       -6.3,
+       103,
+       -0.04999999999999999
+      ],
+      [
+       2.6666666666666665,
+       -7.64,
+       -6.3,
+       176,
+       0.3
+      ],
+      [
+       2.75,
+       -7.8,
+       -6.3,
+       249,
+       -0.04999999999999999
+      ],
+      [
+       2.8333333333333335,
+       -7.72,
+       -6.3,
+       322,
+       0.3
+      ],
+      [
+       2.9166666666666665,
+       -7.64,
+       -6.3,
+       35,
+       -0.04999999999999999
+      ],
+      [
+       3.0,
+       -7.8,
+       -6.3,
+       108,
+       0.3
+      ],
+      [
+       3.0833333333333335,
+       -7.72,
+       -6.3,
+       181,
+       -0.04999999999999999
+      ],
+      [
+       3.1666666666666665,
+       -7.64,
+       -6.3,
+       254,
+       0.3
+      ],
+      [
+       3.25,
+       -7.8,
+       -6.3,
+       327,
+       -0.04999999999999999
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then my phone buzzed. It was Dad. \"On my way.\"",
+   "set": "bathroom",
+   "place": {
+    "finnr": [
+     1.2,
+     -1.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "finnr",
+     "do": "hold",
+     "at": "w2-0.1",
+     "item": "phone"
+    },
+    {
+     "who": "finnr",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "finnr",
+     "do": "look",
+     "at": "w1",
+     "turn": 25
+    },
+    {
+     "who": "finnr",
+     "do": "look",
+     "at": "w2",
+     "turn": 0,
+     "nod": 8
+    },
+    {
+     "who": "finnr",
+     "do": "pose",
+     "at": "w2-0.1",
+     "pose": {
+      "rarm.swing": 95,
+      "rarm.raise": -10,
+      "head.nod": 12
+     },
+     "keep": true,
+     "face": "neutral"
+    },
+    {
+     "who": "finnr",
+     "do": "face",
+     "at": "w6",
+     "face": "worried"
+    },
+    {
+     "who": "finnr",
+     "do": "shock",
+     "at": "w8+0.25"
+    },
+    {
+     "who": "finnr",
+     "do": "look",
+     "at": "w9",
+     "turn": -30
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "finnr",
+     "size": "medium",
+     "height": "chest",
+     "az": -16,
+     "world_az": true
+    },
+    {
+     "at": "w4-0.05",
+     "on": "finnr",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "finnr",
+     "size": "close",
+     "height": "chest",
+     "az": -6,
+     "world_az": true,
+     "punch": "w8"
+    }
+   ],
+   "signs": [
+    {
+     "text": "DAD",
+     "over": "finnr",
+     "show": "w4+0.1",
+     "color": "#3b9dff",
+     "size": 0.5,
+     "z": 7.0,
+     "sfx": "ding",
+     "hide": "w7-0.02"
+    },
+    {
+     "text": "on my way",
+     "over": "finnr",
+     "show": "w7",
+     "color": "#3b9dff",
+     "size": 0.34,
+     "z": 6.35,
+     "sfx": "ding"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_glitch",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He brought the toilet.",
+   "set": "bathroom",
+   "place": {
+    "dad": [
+     5.6,
+     -5.4,
+     0
+    ],
+    "finnr": [
+     1.2,
+     -2.0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 5.6,
+      "y": -6.0,
+      "yaw": 0,
+      "h": 1.5
+     },
+     "pre": true
+    },
+    {
+     "who": "dad",
+     "do": "teleport_in",
+     "at": 0.05
+    },
+    {
+     "who": "dad",
+     "do": "hold",
+     "at": 0,
+     "item": "toilet_paper"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "at": "w2",
+     "turn": 25
+    },
+    {
+     "who": "finnr",
+     "do": "shock",
+     "at": 0.25
+    },
+    {
+     "who": "finnr",
+     "do": "pose",
+     "at": "w3-0.1",
+     "pose": "facepalm",
+     "face": "worried",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "finnr",
+      "dad"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": -4,
+     "world_az": true,
+     "punch": 0.12
+    },
+    {
+     "at": "w3-0.2",
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "toilet",
+     "pos": [
+      5.6,
+      -6.2,
+      0
+     ],
+     "show": 0.09
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  }
+ ]
+}
