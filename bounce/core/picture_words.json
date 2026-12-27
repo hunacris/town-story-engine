@@ -91,7 +91,8 @@
    ],
    "need": [
     "held:mug",
-    "prop:mug"
+    "prop:mug",
+    "prop:warm_mug"
    ]
   },
   {
@@ -204,7 +205,8 @@
     "set:maze_deadend",
     "set:maze_exit",
     "prop:door_leaf",
-    "prop:pull_door"
+    "prop:pull_door",
+    "prop:doorway"
    ]
   },
   {
@@ -260,7 +262,8 @@
    ],
    "need": [
     "set:bedroom",
-    "prop:desk"
+    "prop:desk",
+    "prop:school_desk"
    ]
   },
   {
@@ -1174,7 +1177,9 @@
    ],
    "need": [
     "prop:birthday_cake",
-    "prop:cake_smashed"
+    "prop:cake_smashed",
+    "held:small_cake",
+    "prop:small_cake"
    ]
   },
   {
@@ -1327,6 +1332,75 @@
    ],
    "need": [
     "prop:phone screen"
+   ]
+  },
+  {
+   "words": [
+    "dodgeball"
+   ],
+   "need": [
+    "held:dodgeball",
+    "prop:dodgeball"
+   ]
+  },
+  {
+   "words": [
+    "sniper"
+   ],
+   "need": [
+    "set:school_roof"
+   ]
+  },
+  {
+   "words": [
+    "roof"
+   ],
+   "need": [
+    "set:school_roof"
+   ]
+  },
+  {
+   "words": [
+    "dot"
+   ],
+   "need": [
+    "held:dot_forehead",
+    "held:dot_nose",
+    "held:dot_tie",
+    "prop:red_dot",
+    "prop:floor_dot"
+   ]
+  },
+  {
+   "words": [
+    "sandwich"
+   ],
+   "need": [
+    "held:sandwich"
+   ]
+  },
+  {
+   "words": [
+    "book"
+   ],
+   "need": [
+    "held:rule_book"
+   ]
+  },
+  {
+   "words": [
+    "hat"
+   ],
+   "need": [
+    "prop:pizza_hat"
+   ]
+  },
+  {
+   "words": [
+    "desks"
+   ],
+   "need": [
+    "prop:school_desk"
    ]
   }
  ]
