@@ -13,7 +13,6 @@
   "face": "assets/generated/faces_classic/neutral.png",
   "accessories": [
     139952763739095,
-    17844708555,
     82104552249669
   ],
   "shirt": null,
@@ -39,9 +38,6 @@
   },
   "recolor": {
     "139952763739095": {
-      "tint": "#E9E6E0"
-    },
-    "17844708555": {
       "tint": "#E9E6E0"
     }
   }

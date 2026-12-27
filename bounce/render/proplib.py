@@ -1519,6 +1519,14 @@ def glue_hand_l(k):
     k.box((.4, .1, .5), (-.1, .58, -.7), "#ffd23f", rot=(-10, 10, -30), rough=.15)
 
 
+def white_beard(k):
+    """Worn on the head: a fluffy white beard and moustache (origin = head centre)."""
+    for x, y, z, q in ((-.5, .32, -.42, .24), (.5, .32, -.42, .24), (-.32, .5, -.62, .27), (.32, .5, -.62, .27), (0, .56, -.7, .3), (-.16, .54, -.95, .25), (.16, .54, -.95, .25), (0, .54, -1.2, .19)):
+        k.sphere(q, (x, y, z), "#f1efea", rough=1.0)
+    for sx in (-1, 1):
+        k.sphere(.15, (sx * .13, .68, -.2), "#ffffff", scale=(1.5, .6, .7), rough=1.0)
+
+
 def cane(k):
     k.cyl(.12, 3.4, (0, 0, 1.7), "#7a4a26")
     k.box((.24, 1.0, .24), (0, .2, 3.4), "#7a4a26", bevel=.1)
@@ -1541,7 +1549,7 @@ def spatula(k):
 
 def _flame(k, x, y, z, s):
     for r, h, c, e in ((.8, 2.4, "#ff4a12", 2.6), (.55, 1.8, "#ff9d1c", 3.4), (.3, 1.1, "#ffe873", 5.0)):
-        k.cyl(r * s, h * s, (x, y + (.8 - r) * .6, z + h * s / 2), c, r2=.02, sides=14, emit=e, bevel=0)
+        k.cyl(r * s, h * s, (x, y + (.8 - r) * 2.0 * s, z + h * s / 2), c, r2=.02, sides=14, emit=e, bevel=0)
 
 
 def pan_fire(k):
@@ -1564,7 +1572,6 @@ def poof_cloud(k):
     for i in range(14):
         a = 2 * math.pi * i / 14
         k.sphere(r.uniform(.6, 1.0), (1.7 * math.cos(a), .4 * math.sin(a), 1.8 + 1.5 * math.sin(a * 2 + 1)), "#ffffff", rough=1.0, emit=.25)
-    k.sphere(1.5, (0, 0, 2.0), "#ffffff", rough=1.0, emit=.25)
 
 
 def grounded_board(k):
@@ -1599,7 +1606,7 @@ BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name 
     "beam toilet toilet_paper rubber_duck birthday_cake cake_smashed cake_chunk foam_blob shower_water bed_cover "
     "foam cake_hat nightcap blanket party_hat sock_hat "
     "heart certificate lasagna grade_flag ice_block suitcase moving_box detention_board homeschool_board fraction_book clock_1150 clock_1159 snowman headset teddy pea_plate love_bus side_bus sleepy_bus wall_rubble blue_phone "
-    "vase vase_stand vase_broken vase_glued pacifier chef_hat ankle_monitor glue_hand_r glue_hand_l cane poem_paper poof_cloud spatula pan_fire smoke_puff grounded_board grounded_mom_board vote_box").split()}
+    "vase vase_stand vase_broken vase_glued pacifier chef_hat ankle_monitor glue_hand_r glue_hand_l cane poem_paper poof_cloud spatula white_beard pan_fire smoke_puff grounded_board grounded_mom_board vote_box").split()}
 
 
 def build(name, parent=None):

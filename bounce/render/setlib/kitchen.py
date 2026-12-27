@@ -10,7 +10,7 @@ from setlib.vince_room import _walls
 
 def build(rng, lk):
     X, Y, H = 13.0, 10.0, 11.0
-    plane("ki_floor", -X - 20, -Y - .5, X + 20, Y + 20, 0.0, K.checker_mat("ki_tiles", "#e2cfae", "#c98f55", 2.0))
+    plane("ki_floor", -X - 20, -Y - .5, X + 30, Y + 70, 0.0, K.checker_mat("ki_tiles", "#e2cfae", "#c98f55", 2.0))
     plane("ki_lawn", -70, -80, 70, -Y - .5, -.05, S.grass_mat())
     trim, cab, top = mat("trim", "#ffffff", .5), mat("ki_cab", "#3fa7a0", .5), mat("ki_top", "#fff8ec", .25)
     steel, blk = mat("ki_steel", "#cfd6dd", .3), mat("ki_blk", "#22252c", .35)

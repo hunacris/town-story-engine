@@ -160,13 +160,13 @@ PROPS = {
     "smoke_puff":   dict(size=(3.4, 2.4, 2.8)),
     "grounded_board": dict(size=(9.1, 0.8, 8.2)), "grounded_mom_board": dict(size=(9.1, 0.8, 8.2)),
     "vote_box":     dict(size=(3.8, 2.6, 3.6)),
-    "pacifier": dict(size=(0.6, 0.3, 0.6)), "chef_hat": dict(size=(1.7, 1.7, 2.0)), "ankle_monitor": dict(size=(1.2, 1.4, 0.6)),
+    "white_beard": dict(size=(1.3, 0.8, 1.2)), "pacifier": dict(size=(0.6, 0.3, 0.6)), "chef_hat": dict(size=(1.7, 1.7, 2.0)), "ankle_monitor": dict(size=(1.2, 1.4, 0.6)),
     "glue_hand_r": dict(size=(1.2, 1.2, 1.6)), "glue_hand_l": dict(size=(1.2, 1.2, 1.6)),
 }
 # items worn on a body part instead of held: {"who", "do": "wear", "item": "cape", "at", "until"}
 WEAR = {"cape": "Torso", "glasses3d": "Head",
         "foam": "Head", "cake_hat": "Head", "nightcap": "Head", "party_hat": "Head", "sock_hat": "Head",
-        "blanket": "Torso", "headset": "Head", "pacifier": "Head", "chef_hat": "Head", "ankle_monitor": "Right Leg",
+        "blanket": "Torso", "headset": "Head", "pacifier": "Head", "white_beard": "Head", "chef_hat": "Head", "ankle_monitor": "Right Leg",
         "glue_hand_r": "Right Arm", "glue_hand_l": "Left Arm"}
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 

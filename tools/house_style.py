@@ -208,8 +208,7 @@ OUTFITS = {
         top=dict(color="#C9752F", trim="#7A4320", inner="#F3E7D0", pocket="#A85F24", elbow="#7A4320",
                  pattern=pat("argyle", "#E2A05F", size=.26)),
         bottom=dict(color="#8A7A66", shoes="#6B4A34", sole="#3E2C20"),
-        hair={139952763739095: ("finn", dict(tint="#E9E6E0")), 17844708555: ("old_walt", dict(tint="#E9E6E0")),
-              82104552249669: ("mr_pickett", None)}),
+        hair={139952763739095: ("finn", dict(tint="#E9E6E0")), 82104552249669: ("mr_pickett", None)}),
     "elena_baby": dict(
         top=dict(color="#BFE0FF", neck="crew", trim="#D9607A", pattern=pat("dots", "#FFFFFF", size=.34),
                  emblem=logo("heart", "#D9607A", at=(0, -.1), size=.26)),
