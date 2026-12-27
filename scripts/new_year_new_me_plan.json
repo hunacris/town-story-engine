@@ -1042,13 +1042,13 @@
    "set": "driveway",
    "place": {
     "ns": [
-     -3.4,
-     -0.6,
-     0
+     -3.6,
+     -0.4,
+     -50
     ],
     "k2": [
-     2.8,
-     0.4,
+     3.4,
+     0.2,
      25
     ]
    },
@@ -1108,7 +1108,7 @@
       "k2"
      ],
      "size": "medium",
-     "height": "chest",
+     "height": "shoulder",
      "az": 0,
      "world_az": true
     },
@@ -1135,8 +1135,8 @@
      "prop": "salad_big",
      "name": "salad",
      "pos": [
-      0.3,
-      2.2,
+      0.6,
+      2.9,
       0
      ],
      "yaw": 0
@@ -3553,9 +3553,9 @@
      -30
     ],
     "me": [
-     2.9,
-     0.6,
-     30
+     3.2,
+     1.0,
+     78
     ]
    },
    "do": [
@@ -3625,7 +3625,7 @@
       "nf"
      ],
      "size": "medium",
-     "height": "chest",
+     "height": "shoulder",
      "az": 0,
      "world_az": true,
      "punch": "w4"

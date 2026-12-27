@@ -101,7 +101,7 @@ beat("One hour left.", GA, {"me": [3.8, -.2, 20]}, [F("me", "worried"), D("me", 
 beat("My hands started to disappear.", GA, {"me": [0, .8, 0]}, [PO("me", {"arms.swing": (78, 78), "arms.raise": (22, 22), "head.nod": 2}, 0, "worried", pre=True), F("me", "worried"), F("me", "shock", "w2"), D("me", "gone", "w2", parts=["Left Arm"], keep=.55), D("me", "gone", "w3", parts=["Right Arm"], keep=.55, until="w4"), D("me", "gone", "w4+0.25", parts=["Right Arm"], keep=.75, until="w4+0.6"), F("me", "scream", "w4")],
      [S(0, "me", "medium", 14, "shoulder"), S("w3+0.1", "me", "medium", -12, "chest", kick="w4")], props=[pr("pixels", 1.6, 2.4, 3.0, "pixels", show="w2", path=[["w2", 1.5, 2.6, 0, 3.0, 0, .3], ["w4+0.8", 1.7, 2.8, 80, 6.4, 0, 1.0]])], not_shown={"hands": "they fade away"})
 TW = {"nf": [-2.7, .4, -30], "me": [2.9, .6, 30]}
-beat("So I brought him pizza.", BR, TW, fit("nf") + LA() + [D("me", "hold", 0, item="pizza_box", face="evil"), F("me", "evil"), PO("nf", "arms_crossed", 0, "sus", pre=True), F("nf", "sus"), F("nf", "shock", "w4")], [S(0, ["me", "nf"], "medium", 0, "high", punch="w4")])
+beat("So I brought him pizza.", BR, dict(TW, me=[3.2, 1.0, 78]), fit("nf") + LA() + [D("me", "hold", 0, item="pizza_box", face="evil"), F("me", "evil"), PO("nf", "arms_crossed", 0, "sus", pre=True), F("nf", "sus"), F("nf", "shock", "w4")], [S(0, ["me", "nf"], "medium", 0, "shoulder", punch="w4")])
 beat("He ate the box.", BR, TW, fit("nf") + LA() + [D("nf", "eat", 0, item="box_bitten"), F("nf", "joy"), F("me", "shock"), PO("me", {"torso.pitch": -8, "head.nod": -4}, .1, "shock")], [S(0, "nf", "medium", -14), S("w3-0.05", ["me", "nf"], "medium", 0, punch="w3")], sfx=[["hit_soft_light", .15, .9], ["hit_soft_light", .5, .9], ["hit_soft_light", .85, .9]], not_shown={"box": "he is eating it"})
 beat("For the fiber.", BR, {"nf": [0, .8, 0]}, fit("nf") + [F("nf", "grin"), D("nf", "hold", 0, item="box_bitten", face="grin"), D("nf", "nod", "w2")], [S(0, "nf", "medium", 14, amount=.5, punch="w2")], signs=[sign("FIBER", "w2", over="nf", z=6.7, size=.6, color="#7ddc5a")])
 beat("Ten minutes left.", BR, {"me": [3.8, -.2, 20]}, LA() + [F("me", "terror"), D("me", "look", .1, turn=-30), PO("me", {"rarm.swing": 160, "rarm.raise": 14}, "w1", "terror")], [S(0, ["me", "prop:timer"], "medium", 0, "high", punch="w1")], props=[pr("timer_10", -1.6, .6, 0, "timer")], sfx=[["wood_knock", 0, .7], ["wood_knock", .4, .7], ["wood_knock", .8, .7]])
@@ -119,7 +119,7 @@ beat("Straight from the dryer.", GA, {"me": [3.2, .4, 25]}, BL + [D("me", "hold"
 SOFA = pr("sofa", 0, -3.4, 0, "sofa")
 seat = lambda who, x: sit(who, {"x": x, "y": -3.2, "yaw": 0, "h": 1.7})
 beat("\"Just sit down. Five minutes.\"", BR, {"me": [3.2, 1.2, 40], "nf": [-2.8, .8, -35]}, BL + fit("nf") + [D("me", "hold", 0, item="blanket_fold", face="happy"), F("me", "happy"), F("nf", "sus"), F("me", "evil", "w3"), F("nf", "worried", "w3"), D("nf", "look", "w1", turn=30)],
-     [S(0, ["me", "nf"], "medium", 0, "high"), S("w3-0.05", "nf", "close", -10)], props=[SOFA], not_shown={"sit": "he is being asked to"})
+     [S(0, ["me", "nf"], "medium", 0, "chest"), S("w3-0.05", "nf", "close", -10)], props=[SOFA], not_shown={"sit": "he is being asked to"})
 WR = [D("nf", "wear", 0, item="blanket_wrap"), D("nf", "wear", 0, item="headband_big")]
 WB = WR + [D("me", "wear", 0, item="blanket_wrap")]
 beat("\"Five minutes,\" he said.", BR, {"nf": [0, -3.2, 0]}, WR + [seat("nf", 0), F("nf", "sus"), D("nf", "look", .1, turn=20)], [S(0, "nf", "medium", 6, "chest")], props=[SOFA])

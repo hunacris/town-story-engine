@@ -2148,13 +2148,10 @@ def water_jug(k):
 
 
 def blanket_fold(k):
-    """Held flat: a warm folded blanket, steam coming off it."""
+    """Held flat: a warm folded blanket."""
     for i in range(3):
         k.box((2.6 - i * .06, 2.0, .22), (0, 0, .12 + i * .22), "#ff9a3c" if i % 2 == 0 else "#ffb469", rough=.98, bevel=.15)
     k.box((.3, 2.04, .7), (0, 0, .35), "#fff0d6", rough=.98, bevel=.05)
-    for x in (-1.1, 1.1):
-        for j in range(2):
-            k.sphere(.1 - j * .03, (x + .08 * (-1) ** j, 0, .95 + j * .3), "#ffffff", emit=.7)
 
 
 def box_bitten(k):
