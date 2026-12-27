@@ -119,7 +119,7 @@ beat("Straight from the dryer.", GA, {"me": [3.2, .4, 25]}, BL + [D("me", "hold"
 SOFA = pr("sofa", 0, -3.4, 0, "sofa")
 seat = lambda who, x: sit(who, {"x": x, "y": -3.2, "yaw": 0, "h": 1.7})
 beat("\"Just sit down. Five minutes.\"", BR, {"me": [3.2, 1.2, 40], "nf": [-2.8, .8, -35]}, BL + fit("nf") + [D("me", "hold", 0, item="blanket_fold", face="happy"), F("me", "happy"), F("nf", "sus"), F("me", "evil", "w3"), F("nf", "worried", "w3"), D("nf", "look", "w1", turn=30)],
-     [S(0, ["me", "nf"], "medium", 0, "chest"), S("w3-0.05", "nf", "close", -10)], props=[SOFA], not_shown={"sit": "he is being asked to"})
+     [S(0, ["me", "nf"], "medium", 0, "high"), S("w3-0.05", "nf", "close", -10)], props=[SOFA], not_shown={"sit": "he is being asked to"})
 WR = [D("nf", "wear", 0, item="blanket_wrap"), D("nf", "wear", 0, item="headband_big")]
 WB = WR + [D("me", "wear", 0, item="blanket_wrap")]
 beat("\"Five minutes,\" he said.", BR, {"nf": [0, -3.2, 0]}, WR + [seat("nf", 0), F("nf", "sus"), D("nf", "look", .1, turn=20)], [S(0, "nf", "medium", 6, "chest")], props=[SOFA])
