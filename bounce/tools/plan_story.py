@@ -870,7 +870,7 @@ def build_beat(plan, i):
         for sh in b["shots"]:
             on = sh.get("on")
             if isinstance(on, dict):                 # frame a spot (e.g. a turkey): invisible stand-in actor there
-                px = S.actor("_spot%d" % len(S.actors), avatar=group[0].avatar if group else "leo", x=on["x"], y=on["y"], yaw=on.get("yaw", 0))
+                px = S.actor("_spot%d" % len(S.actors), avatar=group[0].avatar if group else "finn", x=on["x"], y=on["y"], yaw=on.get("yaw", 0))
                 px.visible = [(0.0, False)]
                 px.extra = False
                 SI.hold(px, 0.0, dur, kind="dead")
