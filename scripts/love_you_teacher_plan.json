@@ -4186,8 +4186,7 @@
      "height": "chest",
      "az": 0,
      "world_az": true,
-     "amount": 0.2,
-     "punch": "w1"
+     "amount": 0.12
     }
    ],
    "life": [
@@ -4398,7 +4397,7 @@
     },
     {
      "who": "vince",
-     "do": "hop",
+     "do": "nod",
      "at": "w3"
     },
     {
@@ -5062,11 +5061,6 @@
      "pose": "hands_on_head",
      "keep": true,
      "face": "scream"
-    },
-    {
-     "who": "vince",
-     "do": "hop",
-     "at": "w7"
     }
    ],
    "shots": [
