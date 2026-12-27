@@ -2884,12 +2884,12 @@
     {
      "name": "two",
      "pos": [
-      2.6,
+      0,
       0,
       0
      ],
      "size": [
-      8.6,
+      4,
       2,
       4
      ]
@@ -3069,9 +3069,9 @@
    "set": "classroom",
    "place": {
     "me": [
-     6.5,
-     1.0,
-     90
+     5.0,
+     -4.0,
+     50
     ]
    },
    "do": [
@@ -3080,8 +3080,8 @@
      "do": "run",
      "at": 0,
      "to": [
-      -7,
-      1.0
+      -6,
+      4.6
      ],
      "stop": false
     },
@@ -3096,9 +3096,9 @@
     {
      "at": 0,
      "on": "me",
-     "size": "wide",
+     "size": "medium",
      "height": "chest",
-     "az": 40,
+     "az": 30,
      "world_az": true,
      "follow": true
     }
@@ -4268,7 +4268,7 @@
      "at": 0,
      "on": "prop:up",
      "size": "medium",
-     "height": "ground",
+     "height": "chest",
      "az": -8,
      "world_az": true
     },
@@ -4276,7 +4276,7 @@
      "at": "w1-0.04",
      "on": "prop:up",
      "size": "medium",
-     "height": "ground",
+     "height": "chest",
      "az": 8,
      "world_az": true,
      "punch": "w1"
@@ -4319,9 +4319,9 @@
      "show": 0,
      "color": "#facc15",
      "sfx": "ding",
-     "dx": 1.9,
-     "z": 11.0,
-     "size": 0.9,
+     "dx": 2.1,
+     "z": 9.7,
+     "size": 0.7,
      "over": "me"
     },
     {
@@ -4329,9 +4329,9 @@
      "show": "w1",
      "color": "#ef4444",
      "sfx": "ding",
-     "dx": -1.9,
-     "z": 11.0,
-     "size": 0.9,
+     "dx": -2.1,
+     "z": 9.7,
+     "size": 0.7,
      "over": "me"
     }
    ],
@@ -5097,11 +5097,11 @@
     {
      "at": 0,
      "on": "me",
-     "size": "wide",
-     "height": "high",
+     "size": "medium",
+     "height": "chest",
      "az": 0,
      "world_az": true,
-     "amount": 0.4,
+     "amount": -0.2,
      "punch": "w3"
     }
    ],
@@ -5716,12 +5716,10 @@
     },
     {
      "who": "poppy",
-     "do": "pose",
-     "at": 0,
-     "pose": "think",
-     "keep": true,
-     "face": "happy",
-     "pre": true
+     "do": "look",
+     "at": 0.1,
+     "turn": 12,
+     "nod": -8
     },
     {
      "who": "me",
