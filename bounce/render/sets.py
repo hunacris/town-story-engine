@@ -1245,9 +1245,12 @@ def _sign(p, fps):
     t.parent = root
     root.location = (x, y, z)
     s0 = p.get("show", 0.0)
-    for (tt, sc) in ((max(0.0, s0 - 0.01), 0.001), (s0, 0.2), (s0 + 0.12, 1.2), (s0 + 0.22, 1.0)):
+    for (tt, sc) in ((max(0.0, s0 - 0.01), 0.001), (s0, 0.2), (s0 + 0.12, 1.2), (s0 + 0.22, 1.0)) if p.get("pop", True) else ((s0, 1.12), (s0 + 0.1, 1.0)):
         root.scale = (sc, sc, sc)
         root.keyframe_insert("scale", frame=int(round(tt * fps)) + 1)
+    for (tt, px, py, pz) in p.get("path", []):           # follows its person
+        root.location = (px, py, pz)
+        root.keyframe_insert("location", frame=int(round(tt * fps)) + 1)
     return root
 
 
