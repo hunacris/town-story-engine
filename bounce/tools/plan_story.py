@@ -832,7 +832,7 @@ def build_beat(plan, i):
             _contact(S, a, tg, t - 0.2, dur)
             yaw = math.radians(a.value("root.yaw", t))
             fx, fy = -math.sin(yaw), math.cos(yaw)
-            U.lie(tg, t + 0.1, a.value("root.x", t) + fx * 1.5, a.value("root.y", t) + fy * 1.5, 3.0,
+            U.lie(tg, t + 0.1, a.value("root.x", t) + fx * 1.5, a.value("root.y", t) + fy * 1.5, d.get("h", 3.0),
                   a.value("root.yaw", t) + 90.0, face=d.get("face"))
             S.effect(t, "sfx", name="whoosh", gain=0.4)
             reactions.append((t, a))

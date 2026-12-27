@@ -18,6 +18,7 @@ def sign(text, show=0, over=None, pos=None, color="#facc15", sfx="ding", **k):
     return d
 def beat(text, set_, place, do, shots, life=(0, 0), **k):
     do = [y for d in do for y in ([d] + ([dict(who=d["who"], do="face", at=d["at"], face=d["face"])] if d["do"] == "hold" and d.get("face") else []))]
+    if set_ == BR: k.setdefault("look", {"tidy": True})
     B.append(dict(text=text, set=set_, place=place, do=do, shots=shots, life=list(life), **k))
 RED, GR = "#ef4444", "#22c55e"
 CI, CS, LB, BR, CL = "cinema", "cinema_stage", "cinema_lobby", "bedroom", "classroom"
@@ -32,8 +33,8 @@ ME, MOM, JA = "r1s4", "r1s5", "r0s3"
 
 # ---- hook
 beat("In this town, your most embarrassing memory", BR, {"me": [-3.4, 1, -75]},
-     [D("me", "worm", 0, to=[4.6, 2.6], dur=2.3, pre=True), F("me", "joy"), cape()],
-     [S(0, "me", "wide", 58, follow=True, punch=.08), S("w4-0.05", "me", "medium", 42, follow=True)], sfx=[["whoosh", 0, .9], ["boing", .3, .6], ["sparkle", .05, .6]])
+     [D("me", "worm", 0, to=[2.6, 2.6], dur=2.3, pre=True), F("me", "joy"), cape()],
+     [S(0, "me", "wide", 58, follow=True, punch=.08), S("w4-0.05", "me", "medium", 28, follow=True)], sfx=[["whoosh", 0, .9], ["boing", .3, .6], ["sparkle", .05, .6]])
 beat("becomes a movie.", CS, {"me": [0, -1.5, 0]}, [F("me", "terror"), PO("me", "hands_on_head", .02, "terror"), D("me", "hop", .1)], [S(0, ["me", "prop:screen"], "medium", 0, "ground", kick="w2")],
      props=[screen("worm")], sfx=[["thud", 0, .9]])
 beat("And you have to watch it.", CI, {"me": at_(ME)}, [sit("me", ME), F("me", "terror"), D("me", "look", "w1", turn=22), PO("me", "hands_on_face", "w4", "pain")],
@@ -57,7 +58,7 @@ beat("And don't laugh.", CI, {"me": at_(ME)}, [sit("me", ME), F("me", "sus"), D(
      not_shown={"laugh": "the rule is NO laughing: straight faces and a NO LAUGHING sign"},
      signs=[sign("NO LAUGHING", "w1", over="me", z=9.0, color=RED, size=.62, sfx="ui_error")])
 beat("Whoever laughs the loudest is up next.", CI, {"dash": at_("r0s4"), "usher": [-4.8, 2.0, -50]}, [sit("dash", "r0s4"), F("dash", "joy"), F("dash", "grin", .5), F("dash", "joy", .8), PO("dash", "both_arms_up", .1, "joy"), F("usher", "angry"), D("usher", "point", "w4", xy=[1, 1], face="angry"), PO("dash", "hands_on_head", "w5", "terror")],
-     [S(0, "dash", "medium", -8), S("w4-0.05", ["dash", "usher"], "medium", 0, punch="w5")], audience=au(16, "blank", "neutral", to_face=["w5", "shock"], skip=["r0s3", "r0s5"]), signs=[sign("NEXT!", "w5", over="dash", z=7.0, color=RED, size=.9)])
+     [S(0, "dash", "medium", -8), S("w4-0.05", ["dash", "usher"], "medium", 0, punch="w5")], audience=au(16, "blank", "neutral", to_face=["w5", "shock"], skip=["r0s3", "r0s5"]), signs=[sign("NEXT!", "w5", over="dash", z=9.2, color=RED, size=.9)])
 # ---- Finn
 beat("I'm Finn.", LB, {"me": [0, 1, 0]}, [D("me", "wave", 0.02, face="happy")], [S(0, "me", "medium", 6)], life=(0, 2), signs=[sign("FINN", "w1", over="me", z=6.6, color="#f97316")])
 beat("And on Friday, I saw the poster.", LB, {"me": [6, .6, 80]}, [D("me", "walk", 0, to=[2.6, -1.2], stop=True), F("me", "happy"), D("me", "turn", "w4-0.15", yaw=35), D("me", "shock", "w6"), F("me", "shock", "w6")],
@@ -77,7 +78,7 @@ beat("And right in front?", CI, {"me": at_(ME), "mom": at_(MOM)}, [sit("me", ME)
 beat("Jade.", CI, {"jade": at_("r0s4")}, [sit("jade", "r0s4"), D("jade", "hold", 0, item="popcorn", face="happy"), D("jade", "look", .1, turn=-14)], [S(0, "jade", "medium", 0)], audience=au(14, "happy", "neutral", skip=["r1s4"]), sfx=[["sparkle", 0, .9]])
 beat("My crush.", CI, {"me": at_(ME)}, [sit("me", ME), F("me", "love"), F("me", "blushing", "w1")], [S(0, "me", "medium", 0, "shoulder", punch=.1, amount=.5)], audience=au(12, "happy", "neutral"), signs=[sign("<3", 0, over="me", z=9.0, color="#f472b6")])
 beat("I tried to run.", CI, {"me": [-7, 3.6, -80]}, [D("me", "run", 0, to=[9, 6.0], stop=False), F("me", "scream")], [S(0, "me", "medium", 30, follow=True)], audience=au(18, "sus", "neutral", skip=[]), sfx=[["whoosh", 0, .8]])
-beat("The usher carried me back.", CI, {"usher": [0, 4, 0], "me": [4.2, 4.0, 35]}, [F("usher", "blank"), D("usher", "scoop", .12, target="me", face="terror"), F("me", "terror")], [S(0, ["usher", "me"], "medium", 0, punch=.2), S("w3", "usher", "medium", 14)],
+beat("The usher carried me back.", CI, {"usher": [0, 4, 0], "me": [4.2, 4.0, 35]}, [F("usher", "blank"), D("usher", "scoop", .12, target="me", face="terror", h=1.7), F("me", "terror")], [S(0, ["usher", "me"], "medium", 0, punch=.2), S("w3", "usher", "medium", 14)],
      audience=au(16, "grin", "neutral", skip=[]), sfx=[["ui_pop", .15, .7]], contacts=[["usher", "me", 0, "end"]], not_shown={"carried": "the usher holds Finn in his arms"})
 beat("\"Sir, you're the star.\"", CI, {"usher": [-2.4, 3.6, -25], "me": [2.4, 3.6, 25]}, [F("usher", "talk"), D("usher", "point", "w2", xy=[2, 5], face="talk"), F("me", "teary"), D("me", "look", .1, turn=20)],
      [S(0, "usher", "close", 10), S("w2-0.05", ["usher", "me"], "medium", 0)], audience=au(16, "grin", "happy", skip=[]), signs=[sign("STAR", "w3", over="me", z=6.7)])
@@ -94,19 +95,19 @@ beat("Everybody knew the rule.", CI, {"me": at_(ME)}, [sit("me", ME), F("me", "w
 # ---- Vince
 beat("Then Vince grabbed the remote.", CI, {"vince": [6, 4.6, 80]}, [D("vince", "run", 0, to=[0, 5.0], stop=True), F("vince", "evil"), D("vince", "turn", "w2", yaw=0), D("vince", "hold", "w2+0.05", item="remote", face="evil")], [S(0, "vince", "medium", -30, follow=True), S("w2", "vince", "medium", 6, world_az=True, punch="w2+0.1")],
      audience=au(18, "neutral", "shock", skip=[]), sfx=[["whoosh", "w2-0.1", .7]])
-beat("\"Play it again.\"", CI, {"vince": [0, 3.5, 0]}, [D("vince", "hold", 0, item="remote", face="evil"), D("vince", "look", "w2", nod=8)], [S(0, "vince", "close", -10, "ground")], audience=au(16, "shock", skip=[]), sfx=[["ui_toggle", "w3", 1.0]])
+beat("\"Play it again.\"", CI, {"vince": [0, 3.5, 0]}, [D("vince", "hold", 0, item="remote", face="evil"), D("vince", "look", "w2", nod=8)], [S(0, "vince", "medium", -10, "ground", amount=.4)], audience=au(16, "shock", skip=[]), sfx=[["ui_toggle", "w3", 1.0]])
 beat("Nine more minutes.", CI, {"me": at_(ME), "mom": at_(MOM)}, [sit("me", ME), sit("mom", MOM), F("me", "sob"), PO("me", "hands_on_head", .1, "sob"), D("mom", "hold", 0, item="popcorn", face="joy")], [S(0, ["me", "mom"], "medium", 0, "shoulder")],
      audience=au(16, "pain", "shock", skip=["r0s4", "r0s5"]), signs=[sign("+9:00", "w0", over="me", z=9.0, color=RED)])
 beat("My soul left my body.", CI, {"me": at_(ME), "soul": at_(ME)}, [sit("me", ME), sit("soul", ME), F("me", "dizzy"), F("soul", "sad"), D("soul", "fly", "w1", h=5.2, dur=.9), PO("soul", "shrug", "w3", "sob")],
      [S(0, "me", "wide", 0, "shoulder", move="hold")], audience=au(16, "pain", "blank"), sfx=[["rise", "w1", .8], ["sparkle", "w1", .7]], contacts=[["me", "soul", 0, "end"]])
 beat("It wanted a refund.", LB, {"soul": [2.4, .8, 25], "usher": [-2.4, 0.4, -20]}, [F("soul", "angry"), PO("soul", {"rarm.swing": 88}, .1, "angry"), D("soul", "hop", "w3"), F("usher", "blank"), PO("usher", "shrug", "w3", "blank")], [S(0, ["soul", "usher", "prop:desk"], "medium", 0)],
      props=[pr("refund_desk", 0, -1.6, 0, "desk")], flying={"soul": .8}, sfx=[["ding", .1, .8], ["ui_error", "w3+0.15", .7]])
-beat("\"Again!\" said Vince.", CI, {"vince": [0, 3.5, 0]}, [D("vince", "hold", 0, item="remote", arm="down"), PO("vince", "both_arms_up", .02, "evil"), D("vince", "hop", .1)], [S(0, "vince", "medium", 8, "ground", kick=.1)], audience=au(18, "pain", "shock", skip=[]))
+beat("\"Again!\" said Vince.", CI, {"vince": [0, 3.5, 0]}, [D("vince", "hold", 0, item="remote", face="evil"), D("vince", "hop", .1)], [S(0, "vince", "medium", 8, "ground", kick=.1)], audience=au(18, "pain", "shock", skip=[]))
 shake = [D("vince", "pose", .05 + .11 * i, pose={"head.tilt": 9 if i % 2 else -9, "torso.roll": 3 if i % 2 else -3, "arms.swing": (140, 140), "arms.twist": (20, 20)}, keep=True, dur=.05) for i in range(12)]
 beat("But his cheeks were shaking.", CI, {"vince": [0, 3.5, 0]}, [D("vince", "face", .22 * i, face="pain" if i % 2 else "grin") for i in range(8)] + [D("vince", "pose", .05 + .12 * i, pose={"head.tilt": 10 if i % 2 else -10, "torso.roll": 3 if i % 2 else -3}, keep=True) for i in range(13)],
      [S(0, "vince", "close", 0, amount=.5)], audience=au(14, "blank", skip=[]))
 beat("That's when I realized.", CI, {"me": at_(ME)}, [sit("me", ME), F("me", "sus"), D("me", "look", 0, turn=22), D("me", "look", "w3", turn=0, nod=-6), F("me", "shock", "w3")], [S(0, "me", "medium", 8, "shoulder"), S("w3-0.1", "me", "close", 0, "shoulder", punch="w3")],
-     audience=au(14, "blank", "pain"), signs=[sign("!", "w3", over="me", z=9.0)])
+     audience=au(14, "blank", "pain"), signs=[sign("!", "w3", over="me", z=8.0, size=.8)])
 beat("He was one worm away.", CI, {"vince": [0, 3.5, 0]}, [F("vince", "pain"), PO("vince", "hands_on_face", .05, "pain"), F("vince", "grin", "w2")] + [D("vince", "pose", .3 + .12 * i, pose={"head.tilt": 9 if i % 2 else -9, "arms.swing": (118, 118), "arms.twist": (40, 40)}, keep=True) for i in range(9)],
      [S(0, "vince", "medium", 0, amount=.4)], audience=au(14, "blank", "sus", skip=[]), signs=[sign("LAUGH 99%", "w2", over="vince", z=6.8, color=RED, size=.75, sfx="ui_error")], not_shown={"worm": "the laugh meter: he is one worm away from laughing"})
 # ---- live
@@ -114,7 +115,7 @@ beat("So I grabbed the cape,", CI, {"me": [0, 3.5, 0]}, [F("me", "angry"), cape(
 beat("ran up on stage,", CS, {"me": [-9, -.5, -90]}, [cape(), D("me", "run", 0, to=[9, -.5], stop=False), F("me", "angry")], [S(0, "me", "wide", 50, follow=True, amount=.5)], props=[screen("worm")])
 beat("and did it live.", CS, {"me": [-.6, 0, -50]}, [cape(), D("me", "worm", pre=True), F("me", "joy")], [S(0, ["me", "prop:screen"], "medium", 0, "chest", kick="w3")], props=[screen("worm")], sfx=[["thud", 0, .9]])
 beat("I wormed across the stage.", CS, {"me": [-5.5, .5, -80]}, [cape(), D("me", "worm", pre=True, to=[5.5, 1.5], dur=2.0), F("me", "joy")], [S(0, "me", "wide", 58, follow=True)], props=[screen("worm")])
-beat("I wormed down the stairs.", CS, {"me": [0, 2.4, 0]}, [cape(), D("me", "worm", pre=True, to=[0, 9.8], dur=1.7, z=[[0, 0], [.5, 0], [1.5, -2.4]]), F("me", "scream")], [S(0, "me", "wide", 24, "chest", move="hold")], props=[screen("worm")], sfx=[["wood_knock", .6, .9], ["wood_knock", .85, .9], ["wood_knock", 1.1, .9]])
+beat("I wormed down the stairs.", CS, {"me": [0, 2.4, 0]}, [cape(), D("me", "worm", pre=True, to=[0, 9.8], dur=1.7, z=[[0, 0], [.5, 0], [1.5, -2.4]]), F("me", "scream")], [S(0, "me", "wide", 20, follow=True)], props=[screen("worm")], sfx=[["wood_knock", .6, .9], ["wood_knock", .85, .9], ["wood_knock", 1.1, .9]])
 beat("I wormed right up to his seat.", CI, {"me": [-8.0, 4.2, -75], "vince": at_("r0s5")}, [cape(), D("me", "worm", pre=True, to=[.3, 5.4], dur=1.7), F("me", "grin"), sit("vince", "r0s5"), F("vince", "pain"), F("vince", "terror", "w4")], [S(0, "me", "wide", 50, follow=True), S("w4-0.05", ["me", "vince"], "medium", -28)],
      audience=au(16, "blank", "shock", skip=["r0s4"]))
 beat("\"HA!\"", CI, {"vince": at_("r0s5")}, [sit("vince", "r0s5"), F("vince", "joy"), PO("vince", "both_arms_up", 0, "joy", pre=True)], [S(0, "vince", "close", 0, kick=.05, amount=.5)], audience=au(18, "shock", skip=["r0s4", "r0s6"]), sfx=[["thud", 0, 1.0], ["metal_heavy", .03, .6]])
@@ -123,12 +124,12 @@ beat("\"Up next: Vince.\"", CS, {"vince": [0, -1, 0]}, [F("vince", "terror"), PO
 # ---- Vince's movie
 V3 = {"vince": [1.9, 0, 30], "teacher": [-1.9, -.6, -30], "cody": [5.4, -3.2, 25], "daisy": [-5.4, -3.2, -25]}
 beat("It was him, calling the teacher \"Mom.\"", CL, V3, [D("vince", "wave", .1, face="talk"), F("vince", "love", "w3"), F("teacher", "happy"), F("teacher", "shock", "w6"), F("cody", "sus"), F("daisy", "sus"), F("cody", "shock", "w6"), F("daisy", "grin", "w6"), D("teacher", "shock", "w6")],
-     [S(0, "vince", "medium", -20), S("w3", ["vince", "teacher"], "medium", 0, punch="w6")], signs=[sign("MOM", "w6", over="vince", z=6.8, color="#f472b6")])
+     [S(0, "vince", "medium", -20), S("w3", ["vince", "teacher"], "medium", 0, punch="w6")], signs=[sign("MOM", "w6", pos=[1.4, 0, 6.9], color="#f472b6")])
 beat("Then hugging her.", CL, {"vince": [1.1, 0, 60], "teacher": [-1.1, 0, -60]}, [D("vince", "hug", .1, to="teacher", face="love"), F("teacher", "terror", .15)], [S(0, ["vince", "teacher"], "medium", 0)])
 beat("Then asking what's for dinner.", CL, V3, [D("vince", "hold", 0, item="tray", face="talk"), F("vince", "happy", "w3"), F("teacher", "shock"), PO("teacher", "facepalm", "w3", "pain"), F("cody", "shock"), F("daisy", "joy")],
-     [S(0, "vince", "medium", -16), S("w3-0.05", ["vince", "teacher"], "medium", 0)], signs=[sign("DINNER?", "w4", over="vince", z=6.8, size=.8)])
+     [S(0, "vince", "medium", -16), S("w3-0.05", ["vince", "teacher"], "medium", 0)], signs=[sign("DINNER?", "w4", pos=[1.0, 0, 6.9], size=.8)])
 beat("He's still in there.", CI, {"vince": at_("r0s4")}, [sit("vince", "r0s4"), F("vince", "sob"), PO("vince", "hands_on_head", "w1", "sob")], [S(0, "vince", "wide", 0)], look="hall_night")
-beat("It's a trilogy.", CI, {"vince": at_("r0s4"), "usher": [4.4, 2.2, 25]}, [sit("vince", "r0s4"), F("vince", "terror"), F("usher", "smug"), D("usher", "hold", 0, item="popcorn", face="smug")], [S(0, ["vince", "usher"], "medium", 0, punch="w2")], look="hall_night", signs=[sign("PART 1 OF 3", "w1", over="vince", z=7.0, color=RED, size=.72)])
+beat("It's a trilogy.", CI, {"vince": at_("r0s4"), "usher": [4.4, 2.2, 25]}, [sit("vince", "r0s4"), F("vince", "terror"), F("usher", "smug"), D("usher", "hold", 0, item="popcorn", face="smug")], [S(0, ["vince", "usher"], "medium", 0, punch="w2")], look="hall_night", signs=[sign("PART 1 OF 3", "w1", pos=[1.6, 0, 7.4], color=RED, size=.6)])
 # ---- Jade
 beat("Then Jade walked right up to me.", CI, {"me": [2.0, 3.5, 35], "jade": [-9, 3.5, -90]}, [cape(), F("me", "shock"), D("me", "look", .1, turn=20), D("jade", "walk", 0, to=[-1.9, 3.5], stop=True), F("jade", "happy"), D("jade", "turn", "w4-0.1", yaw=-35), F("me", "blushing", "w5")],
      [S(0, "jade", "medium", 45, follow=True), S("w4+0.1", ["me", "jade"], "medium", 0)], audience=au(16, "happy", "shock", skip=[]))
@@ -139,10 +140,10 @@ beat("But my mom yelled, \"Sit down!", CI, {"mom": at_(ME)}, [sit("mom", ME), F(
 beat("There's a scene after the credits!\"", CS, {"me": [2.0, -1, 20], "jade": [-2.0, -1, -20]}, [cape(), F("me", "sus"), D("me", "look", .1, turn=20, nod=-8), F("jade", "happy"), F("me", "terror", "w4"), D("jade", "look", "w2", turn=-15, nod=-8)], [S(0, ["me", "jade", "prop:screen"], "medium", 0), S("w4", "me", "medium", 5, punch="w5")], props=[screen("credits")], sfx=[["ding", .1, .8]])
 beat("It was me.", CS, {"me": [0, -1, 0]}, [cape(), F("me", "terror"), PO("me", "hands_on_head", .1, "terror")], [S(0, ["me", "prop:screen"], "medium", 0, kick="w2")], props=[screen("mop")], sfx=[["thud", 0, .9]])
 MOP = lambda **k: pr("mop", -1.9, 0, 0, "mop", yaw=-15, **k)
-beat("Last Tuesday.", BR, {"me": [1.9, 0, 0]}, [D("me", "hold", 0, item="bouquet", face="happy"), D("me", "hop", .1)], [S(0, "me", "medium", 0)], signs=[sign("TUESDAY", .05, over="me", z=6.7, size=.85)])
-beat("Asking out a mop.", BR, {"me": [1.9, 0, 40]}, [D("me", "hold", 0, item="bouquet", face="love"), F("me", "blushing", "w2")], [S(0, ["me", "prop:mop"], "medium", 0, punch="w3")], props=[MOP()], sfx=[["sparkle", .1, .7]])
-beat("For practice.", BR, {"me": [1.9, 0, 10]}, [D("me", "hold", 0, item="bouquet", face="grin"), F("me", "wink", "w1")], [S(0, "me", "close", 0)], sfx=[["ding", "w1", .8]])
-beat("The mop said no.", BR, {"me": [1.9, 0, 30]}, [D("me", "hold", 0, item="bouquet", face="happy"), F("me", "shock", "w2"), F("me", "sob", "w3+0.1")], [S(0, ["me", "prop:mop"], "medium", 0, amount=.2)],
+beat("Last Tuesday.", BR, {"me": [1.9, 0, 0]}, [D("me", "hold", 0, item="bouquet", arm="down", face="happy"), D("me", "hop", .1)], [S(0, "me", "medium", 0)], signs=[sign("TUESDAY", .05, over="me", z=6.7, size=.85)])
+beat("Asking out a mop.", BR, {"me": [1.9, 0, 40]}, [D("me", "hold", 0, item="bouquet", arm="down", face="love"), F("me", "blushing", "w2")], [S(0, ["me", "prop:mop"], "medium", 0, punch="w3")], props=[MOP()], sfx=[["sparkle", .1, .7]])
+beat("For practice.", BR, {"me": [1.9, 0, 10]}, [D("me", "hold", 0, item="bouquet", arm="down", face="grin"), F("me", "wink", "w1")], [S(0, "me", "close", 0)], sfx=[["ding", "w1", .8]])
+beat("The mop said no.", BR, {"me": [1.9, 0, 30]}, [D("me", "hold", 0, item="bouquet", arm="down", face="happy"), F("me", "shock", "w2"), F("me", "sob", "w3+0.1")], [S(0, "prop:end", "medium", 0, amount=.25)], frames=[dict(name="end", pos=[.2, 0, 0], size=[8.4, 1, 7.6])],
      props=[MOP(path=[[0, -1.9, 0, -15, 0, 0], ["w2", -1.9, 0, -15, 0, 0], ["w2+0.12", -1.9, 0, -15, 0, 14], ["w3", -1.9, 0, -15, 0, 88], ["w3+0.08", -1.9, 0, -15, 0, 82], ["w3+0.16", -1.9, 0, -15, 0, 88]])], sfx=[["wood_knock", "w3", 1.0], ["thud", "w3", .8]])
 
 cast = dict(me="finn", soul="finn_soul", mom="elena", dad="hank", grandma="nana_bea", jade="jade", vince="vince", mayor="mayor_plum", teacher="joy", usher="principal_stone", dash="dash", cody="cody", daisy="daisy", sunny="sunny")
