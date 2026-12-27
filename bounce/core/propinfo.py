@@ -201,6 +201,20 @@ PROPS = {
     "solar_system": dict(size=(13.0, 2.4, 6.0)),
     "bridge":       dict(size=(32.0, 6.0, 10.2)),
     "car":          dict(size=(6.0, 3.0, 3.2)),
+    # "Two and a Half" (2026-12-27); army_helmet and medal are worn
+    "dish_mountain": dict(size=(5.2, 2.0, 4.6)), "dishes_clean": dict(size=(4.0, 2.2, 2.4)),
+    "sink_island":  dict(size=(8.8, 2.8, 3.2)),
+    "plate_dirty":  dict(size=(1.9, 0.2, 1.9), hand=True, grip=(-0.1, -1.6, -1.7), hold_rot=(-90.0, 0.0, 0.0)),
+    "dirty_pan":    dict(size=(3.0, 0.5, 4.0), hand=True, grip=(-0.1, -0.45, -1.4)),
+    "suitcase_hand": dict(size=(0.9, 2.3, 1.9), hand=True, grip=(0.0, 0.0, -2.95), hold_rot=(0.0, 0.0, 0.0)),
+    "siren":        dict(size=(4.4, 4.4, 10.0)), "siren_ring": dict(size=(2.0, 0.2, 0.2)),
+    "tank":         dict(size=(6.9, 9.6, 4.4)),
+    "army_helmet":  dict(size=(1.9, 2.0, 1.2)), "medal": dict(size=(1.2, 0.3, 1.6)),
+    "medal_hand":   dict(size=(1.4, 0.2, 2.1), hand=True, grip=(-0.1, 0.3, -1.7)),
+    "family_photo": dict(size=(3.0, 0.3, 2.4), hand=True, grip=(-0.1, -1.9, -1.8), hold_rot=(-90.0, 0.0, 0.0)),
+    "crater":       dict(size=(19.0, 19.0, 1.0)),
+    "town_sign":    dict(size=(6.6, 0.8, 6.3)), "beach_sign": dict(size=(6.6, 0.8, 6.3)),
+    "beach_kit":    dict(size=(7.8, 6.6, 7.6)),
 }
 # items worn on a body part instead of held: {"who", "do": "wear", "item": "cape", "at", "until"}
 WEAR = {"cape": "Torso", "glasses3d": "Head",
@@ -211,7 +225,8 @@ WEAR = {"cape": "Torso", "glasses3d": "Head",
         "dot_forehead": "Head", "dot_nose": "Head", "dot_tie": "Torso", "shades": "Head", "mouth_sandwich": "Head",
         "blanket": "Torso", "headset": "Head",
         "lava_hat": "Head", "lava_specs": "Head", "lava_vest": "Torso", "pluto": "Torso",
-        "paper_shoe_l": "Left Leg", "paper_shoe_r": "Right Leg"}
+        "paper_shoe_l": "Left Leg", "paper_shoe_r": "Right Leg",
+        "army_helmet": "Head", "medal": "Torso"}
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 
 # Furniture tops per set: name -> (x0, y0, x1, y1, z). A prop "on" one gets z = top and x/y clamped inside.

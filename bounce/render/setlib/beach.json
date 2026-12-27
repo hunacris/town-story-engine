@@ -1,0 +1,14 @@
+{
+ "use": "a sunny beach, sea, holiday",
+ "look": "day",
+ "surface": "grass",
+ "ambience": null,
+ "stage": [
+  -10,
+  -6,
+  10,
+  6
+ ],
+ "lanes": [],
+ "spots": []
+}

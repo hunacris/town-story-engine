@@ -1083,6 +1083,8 @@ def build_beat(plan, i):
                 c = C.shot(S, t, subj, size=sh.get("size", "medium"), height=sh.get("height", "chest"),
                            az=base_az, move=sh.get("move", "push"), amount=sh.get("amount", 0.25),
                            follow=sh.get("follow", False), world_az=sh.get("world_az", False))
+            if "shake" in sh:                        # "shake": ["w1", "w5", 0.02] = the camera trembles (earthquake)
+                C.shake(c, at(sh["shake"][0]), at(sh["shake"][1]), amp=sh["shake"][2], vamp=sh["shake"][2] * .7)
             if "kick" in sh:
                 C.kick(c, at(sh["kick"]))
             if "punch" in sh:

@@ -1,0 +1,14 @@
+{
+ "use": "the president's office",
+ "look": "room",
+ "surface": "carpet",
+ "ambience": null,
+ "stage": [
+  -9,
+  -2,
+  9,
+  6
+ ],
+ "lanes": [],
+ "spots": []
+}

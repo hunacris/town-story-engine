@@ -1,0 +1,66 @@
+{
+  "name": "soldier_a",
+  "role": "soldier a",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#F5CDB0",
+    "torso": "#F5CDB0",
+    "left_arm": "#F5CDB0",
+    "right_arm": "#F5CDB0",
+    "left_leg": "#F5CDB0",
+    "right_leg": "#F5CDB0"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    10376960504
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#7C9A4A",
+      "neck": "collar",
+      "collar": "#4C6B2A",
+      "trim": "#4C6B2A",
+      "belt": "#3A3324",
+      "buckle": "#D8B23A",
+      "pocket": "#5F7F35",
+      "pattern": [
+        {
+          "type": "dots",
+          "color": "#4C6B2A",
+          "size": 0.5
+        },
+        {
+          "type": "dots",
+          "color": "#A9B26A",
+          "size": 0.33
+        }
+      ]
+    },
+    "bottom": {
+      "color": "#7C9A4A",
+      "pattern": [
+        {
+          "type": "dots",
+          "color": "#4C6B2A",
+          "size": 0.5
+        },
+        {
+          "type": "dots",
+          "color": "#A9B26A",
+          "size": 0.33
+        }
+      ],
+      "boots": true,
+      "shoes": "#2B2620",
+      "boot_trim": "#4A4030",
+      "sole": "#15120E"
+    }
+  },
+  "recolor": {
+    "10376960504": {
+      "tint": "#7A4526"
+    }
+  }
+}

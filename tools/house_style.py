@@ -228,6 +228,21 @@ OUTFITS = {
         top=dict(color="#A9C6E8", trim="#4A6C9B", inner="#FFFFFF", pocket="#8FB0D8", pattern=pat("flowers", "#FFFFFF", size=.34)),
         bottom=dict(color="#4A6C9B", length="longskirt", socks="#F3DFC0", shoes="#D9607A"),
         hair={112754742554681: ("elena", dict(tint="#E9E6EC")), 82104552249669: ("mr_pickett", None)}),
+    # "Two and a Half": copied from rocco / cody / dr_finch by tools/make_army.py
+    "soldier_a": dict(
+        top=dict(color="#7C9A4A", neck="collar", collar="#4C6B2A", trim="#4C6B2A", belt="#3A3324", buckle="#D8B23A", pocket="#5F7F35",
+                 pattern=[pat("dots", "#4C6B2A", size=.5), pat("dots", "#A9B26A", size=.33)]),
+        bottom=dict(color="#7C9A4A", pattern=[pat("dots", "#4C6B2A", size=.5), pat("dots", "#A9B26A", size=.33)], boots=True,
+                    shoes="#2B2620", boot_trim="#4A4030", sole="#15120E")),
+    "soldier_b": dict(
+        top=dict(color="#6E8B40", neck="collar", collar="#4C6B2A", trim="#4C6B2A", belt="#3A3324", buckle="#D8B23A", pocket="#5F7F35",
+                 pattern=[pat("dots", "#42591F", size=.45), pat("dots", "#B7B878", size=.3)]),
+        bottom=dict(color="#6E8B40", pattern=[pat("dots", "#42591F", size=.45), pat("dots", "#B7B878", size=.3)], boots=True,
+                    shoes="#2B2620", boot_trim="#4A4030", sole="#15120E")),
+    "president": dict(
+        top=dict(color="#1E3A8A", lapel="#162B66", tie="#DC2626", trim="#162B66", shirt="#FFFFFF",
+                 emblem=logo("star", "#FACC15", at=(.62, .3), size=.12)),
+        bottom=dict(color="#1E3A8A", shoes="#1C1C22", sole="#0E0E12")),
     # Christmas
     "st_nick": dict(
         top=dict(color="#B9202B", fur="#FFFDF7", neck="fur", belt="#23472F", buttons="#23472F", gloves="#23472F"),

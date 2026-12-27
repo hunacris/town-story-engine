@@ -1,0 +1,14 @@
+{
+ "use": "the empty sand where the beach was",
+ "look": "day",
+ "surface": "grass",
+ "ambience": null,
+ "stage": [
+  -10,
+  -6,
+  10,
+  6
+ ],
+ "lanes": [],
+ "spots": []
+}

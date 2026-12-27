@@ -1,0 +1,47 @@
+{
+  "name": "president",
+  "role": "president",
+  "height": 1.2,
+  "body_colors": {
+    "head": "#C68A5E",
+    "torso": "#C68A5E",
+    "left_arm": "#C68A5E",
+    "right_arm": "#C68A5E",
+    "left_leg": "#C68A5E",
+    "right_leg": "#C68A5E"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    11111488248
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#1E3A8A",
+      "lapel": "#162B66",
+      "tie": "#DC2626",
+      "trim": "#162B66",
+      "shirt": "#FFFFFF",
+      "emblem": {
+        "kind": "star",
+        "color": "#FACC15",
+        "at": [
+          0.62,
+          0.3
+        ],
+        "size": 0.12
+      }
+    },
+    "bottom": {
+      "color": "#1E3A8A",
+      "shoes": "#1C1C22",
+      "sole": "#0E0E12"
+    }
+  },
+  "recolor": {
+    "11111488248": {
+      "tint": "#2D2422"
+    }
+  }
+}

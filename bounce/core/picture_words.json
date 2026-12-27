@@ -130,7 +130,10 @@
    ],
    "need": [
     "prop:plates",
-    "set:dining_room"
+    "set:dining_room",
+    "prop:sink_island",
+    "held:plate_dirty",
+    "prop:dish_mountain"
    ]
   },
   {
@@ -541,7 +544,8 @@
     "hands"
    ],
    "need": [
-    "verb:give"
+    "verb:give",
+    "held:medal"
    ]
   },
   {
@@ -578,7 +582,8 @@
     "sinks"
    ],
    "need": [
-    "verb:sink"
+    "verb:sink",
+    "prop:sink_island"
    ]
   },
   {
@@ -1505,6 +1510,40 @@
    ],
    "need": [
     "prop:school_desk"
+   ]
+  },
+  {
+   "words": [
+    "siren",
+    "sirens"
+   ],
+   "need": [
+    "prop:siren"
+   ]
+  },
+  {
+   "words": [
+    "army",
+    "soldiers"
+   ],
+   "need": [
+    "held:army_helmet"
+   ]
+  },
+  {
+   "words": [
+    "medal"
+   ],
+   "need": [
+    "held:medal"
+   ]
+  },
+  {
+   "words": [
+    "pan"
+   ],
+   "need": [
+    "held:dirty_pan"
    ]
   }
  ]
