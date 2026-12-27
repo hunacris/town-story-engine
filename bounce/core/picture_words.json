@@ -333,7 +333,8 @@
     "toilet"
    ],
    "need": [
-    "set:bathroom"
+    "set:bathroom",
+    "prop:toilet"
    ]
   },
   {
@@ -425,7 +426,8 @@
    "need": [
     "set:driveway",
     "set:bedroom",
-    "set:dining_room"
+    "set:dining_room",
+    "set:bathroom"
    ]
   },
   {
@@ -795,7 +797,8 @@
     "creature:firefly",
     "creature:pigeon",
     "prop:sunny picture",
-    "verb:drop"
+    "verb:drop",
+    "verb:zmove"
    ]
   },
   {
@@ -1143,6 +1146,95 @@
    ],
    "need": [
     "prop:refund_desk"
+   ]
+  },
+  {
+   "words": [
+    "moon"
+   ],
+   "need": [
+    "set:moon"
+   ]
+  },
+  {
+   "words": [
+    "astronaut"
+   ],
+   "need": [
+    "set:moon"
+   ]
+  },
+  {
+   "words": [
+    "cake"
+   ],
+   "need": [
+    "prop:birthday_cake",
+    "prop:cake_smashed"
+   ]
+  },
+  {
+   "words": [
+    "shampoo"
+   ],
+   "need": [
+    "held:foam"
+   ]
+  },
+  {
+   "words": [
+    "duck"
+   ],
+   "need": [
+    "held:rubber_duck"
+   ]
+  },
+  {
+   "words": [
+    "blanket"
+   ],
+   "need": [
+    "held:blanket"
+   ]
+  },
+  {
+   "words": [
+    "shower"
+   ],
+   "need": [
+    "set:bathroom"
+   ]
+  },
+  {
+   "words": [
+    "clapped"
+   ],
+   "need": [
+    "verb:clap"
+   ]
+  },
+  {
+   "words": [
+    "party"
+   ],
+   "need": [
+    "set:party"
+   ]
+  },
+  {
+   "words": [
+    "math"
+   ],
+   "need": [
+    "set:classroom"
+   ]
+  },
+  {
+   "words": [
+    "socks"
+   ],
+   "need": [
+    "held:sock_hat"
    ]
   }
  ]

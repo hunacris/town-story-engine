@@ -33,6 +33,7 @@ help_up (target), jump (dx, dy, height), hop, pose (pose, face), look (turn, nod
 point (xy), face (face), turn (yaw), alive (until), hide, show, sfx (name, gain), hold (item), sit (on), stand,
 wear (item: cape/glasses3d), clap (until), worm (to, dur, z: the dance move, face down along the floor);
 "pre": true = already done when the beat starts; beat "audience": {"n": 14, "faces": [...], "wear": item} fills cinema seats,
+wear (item: foam/blanket/...), teleport_in / teleport_out (z), clap (until); "pre": true = done before the beat starts,
 lie, sleep (on: bed), eat (item, until), ride (to, until), give (to, item). See STORY_PIPELINE "Using the set".
 Actors with no actions in a beat stay alive (breathing). Shots: omitted -> automatic coverage (a cut every
 <= 2.2 s, size/angle variety, follow on walkers, a low kick shot on every fall, a punch on reactions).
@@ -882,6 +883,25 @@ def build_beat(plan, i):
             while u < (at(d["until"]) if "until" in d else dur):
                 S.effect(u, "sfx", name="hit_soft_light", gain=0.45)
                 u += WORM_T
+        elif verb in ("teleport_in", "teleport_out"):   # a cyan beam snaps on; the person is there / gone behind it
+            tv = t + 0.04 if verb == "teleport_in" else t + 0.06
+            if verb == "teleport_in":
+                a.visible = [(0.0, False), (tv, True)]
+            else:
+                a.show(tv, False)
+            px, py, pz = a.value("root.x", tv), a.value("root.y", tv), d.get("z", 0.0)
+            if not d.get("silent"):
+                b0 = max(0.0, t - 0.04)
+                S.props.append(dict(kind="lib", prop="beam", name="beam", said=False, pos=(px, py, pz), yaw=0, scale=1.0,
+                                    size=propinfo.size("beam"), vis=[[0.0, b0 <= 0.0]] + ([[b0, True]] if b0 > 0 else []) +
+                                    [[t + 0.32, False]],
+                                    path=[(b0, px, py, 0, pz, 0, 0.35), (t + 0.04, px, py, 20, pz, 0, 1.0),
+                                          (t + 0.12, px, py, 60, pz, 0, 0.9), (t + 0.32, px, py, 180, pz, 0, 0.05)]))
+                S.effect(t + 0.04, "sparkle", pos=(px, py, pz + 3.0), n=6, area=2.0)
+                S.effect(t + 0.04, "dust", pos=(px, py, pz), n=8, spread=2.6)
+                S.effect(max(0.0, t - 0.03), "sfx", name="whoosh", gain=0.7)
+                S.effect(t + 0.02, "sfx", name="ui_maximize" if verb == "teleport_in" else "ui_drop", gain=0.6)
+            reactions.append((t, a))
         elif verb == "clap":                         # hands together in front of the chest, on and off
             t_end = at(d["until"]) if "until" in d else dur
             u = t

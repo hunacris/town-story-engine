@@ -1,0 +1,51 @@
+{
+  "name": "finn_robe",
+  "role": "main kid (selfies)",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#C68A5E",
+    "torso": "#C68A5E",
+    "left_arm": "#C68A5E",
+    "right_arm": "#C68A5E",
+    "left_leg": "#C68A5E",
+    "right_leg": "#C68A5E"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    139952763739095
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#7CC6F2",
+      "lapel": "#FFFFFF",
+      "shirt": "#F3DFC0",
+      "trim": "#FFFFFF",
+      "belt": "#3F8FCB",
+      "buckle": "#FFFFFF",
+      "pattern": {
+        "type": "dots",
+        "color": "#A9DCF8",
+        "size": 0.3
+      }
+    },
+    "bottom": {
+      "color": "#7CC6F2",
+      "length": "longskirt",
+      "cuff": "#FFFFFF",
+      "pattern": {
+        "type": "dots",
+        "color": "#A9DCF8",
+        "size": 0.3
+      },
+      "shoes": "#FF8FAB",
+      "sole": "#FFFFFF"
+    }
+  },
+  "recolor": {
+    "139952763739095": {
+      "tint": "#3A2A22"
+    }
+  }
+}

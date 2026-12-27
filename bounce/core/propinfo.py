@@ -110,9 +110,26 @@ PROPS = {
     # worn items (see WEAR): origin = the centre of the body part
     "cape":         dict(size=(2.6, 1.4, 4.0)),
     "glasses3d":    dict(size=(1.5, 1.4, 0.6)),
+    # "On My Way" (2026-12-26)
+    "beam":         dict(size=(3.0, 3.0, 11.0)),
+    "toilet":       dict(size=(2.5, 3.0, 3.7)),
+    "toilet_paper": dict(size=(1.0, 1.0, 1.0), hand=True),
+    "rubber_duck":  dict(size=(1.2, 1.7, 1.7), hand=True, grip=(0.0, 0.4, -1.5)),
+    "birthday_cake": dict(size=(6.6, 6.6, 6.5)),
+    "cake_smashed": dict(size=(7.0, 7.0, 2.0)),
+    "cake_chunk":   dict(size=(0.9, 0.9, 1.2)),
+    "foam_blob":    dict(size=(1.0, 0.9, 0.9)),
+    "shower_water": dict(size=(0.3, 0.3, 0.3)),
+    "bed_cover":    dict(size=(5.9, 6.4, 1.3)),
+    # worn items (see WEAR): origin = the centre of the body part
+    "foam": dict(size=(1.8, 1.8, 2.0)), "cake_hat": dict(size=(1.8, 1.8, 2.0)), "nightcap": dict(size=(1.8, 1.6, 1.6)),
+    "party_hat": dict(size=(1.1, 1.1, 1.4)), "sock_hat": dict(size=(1.2, 0.5, 1.2)),
+    "blanket": dict(size=(3.3, 2.0, 4.3)),
 }
 # items worn on a body part instead of held: {"who", "do": "wear", "item": "cape", "at", "until"}
-WEAR = {"cape": "Torso", "glasses3d": "Head"}
+WEAR = {"cape": "Torso", "glasses3d": "Head",
+        "foam": "Head", "cake_hat": "Head", "nightcap": "Head", "party_hat": "Head", "sock_hat": "Head",
+        "blanket": "Torso"}
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 
 # Furniture tops per set: name -> (x0, y0, x1, y1, z). A prop "on" one gets z = top and x/y clamped inside.

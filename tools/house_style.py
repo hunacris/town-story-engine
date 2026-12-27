@@ -184,6 +184,15 @@ OUTFITS = {
                  pattern=[pat("stripes", "#6A7344", size=.16)], pocket="#A8703F"),
         bottom=dict(color="#6B4D34", patch="#B8894F", shoes="#3E2C20", sole="#241910"),
         hair={74671705389941: ("old_walt", dict(tint="#8C8378")), 17844708555: ("old_walt", dict(tint="#8C8378"))}),
+    "finn_robe": dict(                                         # straight out of the shower ("On My Way")
+        top=dict(color="#7CC6F2", lapel="#FFFFFF", shirt="#F3DFC0", trim="#FFFFFF", belt="#3F8FCB", buckle="#FFFFFF",
+                 pattern=pat("dots", "#A9DCF8", size=.3)),
+        bottom=dict(color="#7CC6F2", length="longskirt", cuff="#FFFFFF", pattern=pat("dots", "#A9DCF8", size=.3),
+                    shoes="#FF8FAB", sole="#FFFFFF")),
+    "mr_pickett_pj": dict(
+        top=dict(color="#A9C4F5", neck="collar", collar="#FFFFFF", trim="#FFFFFF", buttons="#FFFFFF",
+                 pattern=pat("pinstripe", "#FFFFFF", size=.22)),
+        bottom=dict(color="#A9C4F5", pattern=pat("pinstripe", "#FFFFFF", size=.22), shoes="#8D6BF0", sole="#FFFFFF")),
     # Christmas
     "st_nick": dict(
         top=dict(color="#B9202B", fur="#FFFDF7", neck="fur", belt="#23472F", buttons="#23472F", gloves="#23472F"),
