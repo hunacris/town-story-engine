@@ -146,7 +146,7 @@ beat("He had never seen his own face.", CL, {"bro": [0, .6, 0]}, [D("bro", "wind
      [S(0, "bro", "medium", 0), S("w4-0.05", "bro", "close", 0, amount=.4, punch="w6")], signs=[sign("?", "w2", pos=[2.0, .2, 7.6], size=.7, hide="w4-0.06")], scales={"bro": 1.22})
 # ---- the climb
 PH = lambda prop="phone_flat", **k: pr(prop, 0, 0, 0, "phone", **k)
-beat("So I ran across the desk.", DT, {"me": [-8, -9, -35]}, [D("me", "run", 0, to=[6, 11]), F("me", "scream")], [S(0, "me", .45, 0, follow=True, amount=.05)], props=[pr("giant_pencil", 4.5, -7, 0, "pencil", yaw=14), pr("giant_eraser", -7.5, -2, 0, "eraser", yaw=-18), pr("giant_pencil", 10, 2, 0, "pencil b", yaw=50)], sfx=[["whoosh", 0, .8]])
+beat("So I ran across the desk.", DT, {"me": [-8, -9, -35]}, [D("me", "run", 0, to=[6, 11]), F("me", "scream")], [S(0, "me", .45, 0, follow=True, amount=.05)], props=[pr("giant_pencil", 4.5, -7, 0, "pencil", yaw=14), pr("giant_eraser", -9.5, -8, 0, "eraser", yaw=-18), pr("giant_pencil", 10, 2, 0, "pencil b", yaw=50)], sfx=[["whoosh", 0, .8]])
 beat("I climbed Maya's phone.", DT, {"me": [0, -6.9, 0]}, [Z("me", -3.4), Z("me", 0, 4.2, at="w1-0.05", dur=.55), PO("me", {"arms.swing": (150, 150)}, 0, "pain", pre=True), F("me", "pain"), D("me", "walk", "w1+0.35", to=[0, -2.4], stop=True), PO("me", "both_arms_up", "w3", "grin"), F("me", "grin", "w3")],
      [S(0, "prop:view", "medium", 18, "high", amount=.15, punch="w3")], frames=[fr("view", [0, -4, 0], [8, 4, 6])], props=[PH()])
 beat("I jumped on the camera button.", DT, {"me": [0, -2.4, 0]}, [Z("me", .8), F("me", "furious"), D("me", "jump", "w1", dx=0, dy=6.2, height=4.6), F("me", "scream", "w1")],
