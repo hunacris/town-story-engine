@@ -223,6 +223,19 @@ WEAR = {"giant_beard": "Head", "guard_cap": "Head", "cape": "Torso", "glasses3d"
         "blanket": "Torso", "headset": "Head",
         "lava_hat": "Head", "lava_specs": "Head", "lava_vest": "Torso", "pluto": "Torso",
         "paper_shoe_l": "Left Leg", "paper_shoe_r": "Right Leg"}
+
+# "Don't Get Caught Sleeping" (2026-12-28)
+PROPS.update({"score_" + n: dict(size=(2.15, .3, 2.9)) for n in ("0", "4", "5", "6", "9", "95", "10")})
+PROPS.update({
+    "judge_table": dict(size=(6.4, 1.2, 3.2)), "closet_l": dict(size=(.3, .3, 8.1)), "closet_r": dict(size=(.3, .3, 8.1)),
+    "vacuum": dict(size=(1.9, 2.4, 3.4), hand=True, grip=(0.0, 0.0, -1.0)), "dig_stick": dict(size=(.4, 1.0, 4.4), hand=True, grip=(0.0, 0.0, -1.0)),
+    "dinner_plate": dict(size=(2.3, .5, 1.2), hand=True),
+    "pillow_plain": dict(size=(2.1, .9, 1.7)), "pillow_lit": dict(size=(2.1, .9, 1.7)), "phone_glow": dict(size=(1.1, .2, 1.9)),
+    "phone_bezel": dict(size=(10.4, .5, 17.0)), "pool_hole": dict(size=(8.0, 4.4, .2)), "timer_2am": dict(size=(6.0, 1.5, 4.1)),
+    "thought_pizza": dict(size=(6.0, 1.0, 5.6)), "thought_pancakes": dict(size=(6.0, 1.0, 5.6)), "trash_pile": dict(size=(6.6, 2.4, 5.4)),
+    "drool": dict(size=(.4, .3, .8)), "tired_eyes": dict(size=(1.4, .6, .9)), "horse": dict(size=(1.7, 6.5, 6.0)), "gold_medal": dict(size=(1.1, .3, 1.8)),
+})
+WEAR.update({"drool": "Head", "tired_eyes": "Head", "horse": "Torso", "gold_medal": "Torso"})
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 
 # Furniture tops per set: name -> (x0, y0, x1, y1, z). A prop "on" one gets z = top and x/y clamped inside.

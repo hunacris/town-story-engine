@@ -878,7 +878,8 @@ def build_beat(plan, i):
             S.effect(t, "sfx", name="whoosh", gain=1.0)
         elif verb == "zmove":                        # {"from": -14, "to": 0, "dur": 0.6}: slide in/out vertically
             zmove_layer(a, t, d.get("from", 0.0), d.get("to", 0.0), d.get("dur", 0.6))
-            S.effect(t, "sfx", name="whoosh", gain=0.7)
+            if not d.get("silent"):
+                S.effect(t, "sfx", name="whoosh", gain=0.7)
         elif verb == "float":                        # weightless in space: slow bob, tumble, loose limbs
             float_layer(a, d.get("seed", len(a.name)), d.get("amp", 1.0))
         elif verb == "wear":                         # {"item": propinfo.WEAR name, "until"}

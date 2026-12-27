@@ -2384,3 +2384,205 @@ timer_4, timer_10 = _timer("4:00", "#35f06a"), _timer("10:00", "#ff4040")
 BUILDERS.update({n: globals()[n] for n in (
     "vault_frame vault_door vault_door_green steel_wall cell_wall study_desk desk_mess pencil_army shavings history_book book_hand book_page_1 book_page_6 "
     "book_page_12 study_plan exam_calendar tax_pile gym_kit home_sign ceiling_shine sponge giant_beard guard_cap timer_4 timer_10").split()})
+
+
+# ------------------------------------------------------------------ "Don't Get Caught Sleeping" (2026-12-28)
+
+def _score(label, color):
+    def fn(k):
+        """A judge's score card on a stick (origin = bottom of the stick)."""
+        k.box((.16, .12, 1.3), (0, -.05, .65), "#8a5a33", bevel=.02)
+        k.box((2.15, .16, 1.75), (0, 0, 2.0), "#23263a", bevel=.05)
+        k.box((1.95, .1, 1.55), (0, .08, 2.0), "#ffffff", bevel=.03)
+        _txt(k, label, (0, .16, 2.0), 1.5 if len(label) < 3 else 1.05, color, emit=.25)
+    return fn
+
+
+score_0, score_4, score_5, score_6 = _score("0", "#e01b24"), _score("4", "#e8590c"), _score("5", "#e8590c"), _score("6", "#e8590c")
+score_9, score_95, score_10 = _score("9", "#12924a"), _score("9.5", "#12924a"), _score("10", "#b8860b")
+
+
+def judge_table(k):
+    k.box((6.4, 1.1, .25), (0, 0, 3.1), "#5b2a86", bevel=.05)
+    k.box((6.4, .2, 3.0), (0, .45, 1.55), "#7b3fc4", bevel=.05)
+    k.box((6.44, .24, .3), (0, .47, 2.8), "#ffd23f", bevel=.03)
+    _txt(k, "JUDGES", (0, .6, 1.6), 1.25, "#ffe14d", emit=.7)
+
+
+def _closet_leaf(s):
+    def fn(k):
+        """One closet door, hinged at its x 0 edge."""
+        k.box((3.36, .25, 8.1), (s * 1.7, 0, 4.1), "#fff3dc", bevel=.05)
+        for z in (2.3, 6.0):
+            k.box((2.5, .1, 3.0), (s * 1.7, .15, z), "#e6cfa4", bevel=.05)
+        k.sphere(.2, (s * 3.0, .28, 4.1), "#d4a017", rough=.25)
+    return fn
+
+
+closet_l, closet_r = _closet_leaf(1), _closet_leaf(-1)
+
+
+def vacuum(k):
+    """An upright vacuum held by its handle (origin = the grip); the head sits on the floor in front."""
+    k.cyl(.12, 1.7, (0, .45, -.6), "#cfd6dd", rot=(35, 0, 0), sides=12, bevel=0)
+    k.cyl(.17, .7, (0, 0, .05), "#23263a", rot=(35, 0, 0), sides=12)
+    k.cyl(.62, 1.5, (0, 1.05, -1.75), "#e01b24", rot=(25, 0, 0), rough=.25)
+    k.cyl(.64, .3, (0, .86, -1.35), "#ffd23f", rot=(25, 0, 0), rough=.25)
+    k.box((1.9, 1.1, .5), (0, 1.75, -2.9), "#e01b24", rough=.25, bevel=.14)
+    k.box((1.94, .3, .2), (0, 2.25, -2.95), "#23263a", bevel=.05)
+    for x in (-.6, .6):
+        k.sphere(.13, (x, 2.25, -2.68), "#fff6c9", emit=2.5)
+
+
+def pillow_plain(k):
+    k.box((2.1, .85, 1.7), (0, 0, .85), "#fff8e6", rot=(-14, 0, 0), rough=.95, bevel=.32)
+
+
+def pillow_lit(k):
+    """The same pillow with a phone glowing through it."""
+    k.box((2.1, .85, 1.7), (0, 0, .85), "#bfeaff", rot=(-14, 0, 0), rough=.95, emit=.45, bevel=.32)
+    for a in (-60, -30, 0, 30, 60):
+        s, c = math.sin(math.radians(a)), math.cos(math.radians(a))
+        k.box((.14, .06, .8), (1.75 * s, .1, 1.0 + 1.75 * c), "#7fdcff", rot=(0, a, 0), emit=3.0, bevel=0)
+
+
+def _pool_screen(k, w, h, z0, y):
+    k.box((w, .05, h), (0, y, z0 + h / 2), "#8fd8ff", emit=.8, bevel=0)
+    k.box((w, .06, h * .42), (0, y + .01, z0 + h * .21), "#6cc434", emit=.4, bevel=0)
+    k.box((w * .62, .07, h * .16), (0, y + .02, z0 + h * .2), "#2f8fe0", emit=.8, bevel=0)
+    k.box((w * .16, .08, h * .26), (w * .18, y + .03, z0 + h * .44), "#7a8450", bevel=0)
+    k.box((w * .13, .08, h * .1), (w * .18, y + .03, z0 + h * .62), "#f0c8a0", bevel=0)
+    k.box((w * .04, .08, h * .34), (-w * .02, y + .04, z0 + h * .38), "#8a5a33", rot=(0, 25, 0), bevel=0)
+
+
+def phone_glow(k):
+    """A phone standing up, still playing the pool video."""
+    k.box((1.1, .16, 1.9), (0, 0, .95), "#15161a", rough=.2, bevel=.07)
+    _pool_screen(k, .96, 1.7, .1, .08)
+
+
+def phone_bezel(k):
+    """A giant phone round the picture (open in the middle, 8.6 wide, 15.4 high)."""
+    c = "#15161a"
+    for x in (-4.75, 4.75):
+        k.box((.95, .5, 17.0), (x, 0, 8.5), c, rough=.25, bevel=.15)
+    k.box((10.4, .5, 1.0), (0, 0, 16.6), c, rough=.25, bevel=.15)
+    k.box((10.4, .5, 1.0), (0, 0, .4), c, rough=.25, bevel=.15)
+    k.cyl(.62, .2, (-3.5, .2, 6.6), "#ff3b5c", rot=(90, 0, 0), emit=1.0)
+    for z in (5.0, 3.6):
+        k.cyl(.55, .2, (-3.5, .2, z), "#ffffff", rot=(90, 0, 0), emit=.6)
+
+
+def pool_hole(k):
+    """A swimming pool dug by hand: rough edge, a bit of water, dirt heaps."""
+    r = random.Random(4)
+    k.box((8.0, 4.4, .12), (0, 0, .03), "#8a5a33", rough=1, bevel=0)
+    k.box((7.0, 3.5, .14), (0, 0, .06), "#2f9be8", rough=.08, emit=.35, bevel=0)
+    for i in range(34):
+        a = 2 * math.pi * i / 34
+        k.sphere(r.uniform(.25, .5), (3.9 * math.cos(a), 2.1 * math.sin(a), .1), r.choice(("#8a5a33", "#a06a3c", "#744a28")), rough=1)
+    for x, y in ((-5.4, -1.6), (5.2, -2.2)):
+        for i in range(12):
+            u = i / 12
+            k.sphere(.75 * (1.2 - u), (x + r.uniform(-.9, .9) * (1 - u), y + r.uniform(-.6, .6) * (1 - u), .3 + 1.7 * u), r.choice(("#8a5a33", "#a06a3c")), rough=1)
+
+
+def dig_stick(k):
+    k.cyl(.11, 4.4, (0, .55, -1.5), "#8a5a33", rot=(20, 0, 0), sides=8, bevel=0)
+    k.cyl(.07, .8, (.2, .5, -1.0), "#744a28", rot=(20, 50, 0), sides=8, bevel=0)
+
+
+def drool(k):
+    """Worn on the head: one proud line of drool from the corner of the mouth."""
+    c = "#9fe3ff"
+    k.sphere(.06, (-.17, .6, -.3), c, rough=.05, emit=.5)
+    k.box((.08, .06, .4), (-.19, .6, -.48), c, rough=.05, emit=.5, bevel=.04)
+    k.sphere(.1, (-.19, .63, -.72), c, scale=(1, .8, 1.25), rough=.05, emit=.5)
+
+
+def tired_eyes(k):
+    """Worn on the head: the eyes of somebody who can never sleep again."""
+    for s in (-1, 1):
+        k.sphere(.32, (s * .3, .5, .06), "#ffffff", scale=(1, .65, 1.1), rough=.15, emit=.25)
+        k.sphere(.1, (s * .28, .7, .06), "#15161a", rough=.2)
+        for a in (20, 95, 160, 250, 310):
+            k.box((.035, .02, .17), (s * .3 + .21 * math.cos(math.radians(a)), .665, .06 + .22 * math.sin(math.radians(a))), "#ff3b3b", rot=(0, 90 - a, 0), bevel=0)
+        k.box((.56, .1, .13), (s * .33, .63, -.33), "#7a5a8c", rot=(0, s * -8, 0), rough=.9, bevel=.04)
+
+
+def _bubble(k, w=2.3, h=1.7, tail=1):
+    for i in range(12):
+        a = 2 * math.pi * i / 12
+        k.sphere(.85, (w * math.cos(a), -.35, 3.2 + h * math.sin(a)), "#ffffff", scale=(1, .5, 1), rough=.9, emit=.25)
+    k.sphere(1.0, (0, -.45, 3.2), "#ffffff", scale=(w * 1.05, .5, h * 1.1), rough=.9, emit=.25)
+    for r, x, z in ((.38, 1.7, .75), (.24, 2.2, .1)):
+        k.sphere(r, (tail * x, -.2, z), "#ffffff", scale=(1, .6, 1), rough=.9, emit=.25)
+
+
+def thought_pizza(k):
+    _bubble(k, tail=-1)
+    k.cyl(1.7, .22, (0, .15, 3.2), "#e0a050", rot=(90, 0, 0), sides=28)
+    k.cyl(1.45, .26, (0, .18, 3.2), "#ffd24a", rot=(90, 0, 0), sides=28)
+    for x, z in ((-.7, .5), (.6, .7), (.1, -.1), (-.6, -.7), (.8, -.5)):
+        k.cyl(.3, .3, (x, .2, 3.2 + z), "#d8342b", rot=(90, 0, 0), sides=16)
+
+
+def thought_pancakes(k):
+    _bubble(k)
+    k.cyl(1.9, .16, (0, .7, 2.2), "#ffffff", sides=28)
+    for i in range(4):
+        k.cyl(1.35 - i * .05, .32, (.06 * (-1) ** i, .7, 2.46 + i * .34), "#e8a95a" if i % 2 else "#d98f3e", sides=28, bevel=.1)
+    k.cyl(.8, .1, (0, .75, 3.7), "#9a4a12", sides=20, rough=.1)
+    k.box((.5, .5, .25), (0, .8, 3.85), "#ffe98a", rot=(0, 0, 20), bevel=.05)
+
+
+def horse(k):
+    """Worn on the torso: the horse Grandma is sitting on (origin = the rider's torso centre, horse faces +y)."""
+    c, m, z = "#a5673a", "#3b2418", -2.0
+    k.box((1.7, 4.2, 1.7), (0, .1, z - .1), c, bevel=.2)
+    k.box((1.75, 1.5, .25), (0, -.1, z + .8), "#e0242c", bevel=.06)
+    k.box((1.1, 1.0, 2.6), (0, 2.3, z + 1.3), c, rot=(-24, 0, 0), bevel=.15)
+    k.box((1.05, 2.0, 1.05), (0, 3.2, z + 2.6), c, rot=(-14, 0, 0), bevel=.15)
+    k.box((1.08, .6, .75), (0, 4.1, z + 2.35), "#e9c9a3", rot=(-14, 0, 0), bevel=.12)
+    k.box((.35, .9, 2.6), (0, 1.75, z + 1.75), m, rot=(-24, 0, 0), bevel=.05)
+    for x in (-.35, .35):
+        k.box((.25, .2, .55), (x, 2.6, z + 3.35), c, bevel=.04)
+        k.sphere(.17, (x * 1.55, 3.3, z + 2.85), "#15161a", rough=.1)
+    k.box((.4, .45, 2.0), (0, -2.2, z - .3), m, rot=(-18, 0, 0), bevel=.08)
+    for x in (-.55, .55):
+        for y, a in ((1.6, 28), (-1.4, -28)):
+            k.box((.5, .55, 2.0), (x, y + (.35 if a > 0 else -.35), z - 1.6), c, rot=(a, 0, 0), bevel=.06)
+            k.box((.55, .6, .4), (x, y + (.8 if a > 0 else -.8), z - 2.5), m, rot=(a, 0, 0), bevel=.05)
+
+
+def gold_medal(k):
+    """Worn on the torso."""
+    for s in (-1, 1):
+        k.box((.22, .06, 1.3), (s * .33, .56, .45), "#e0242c", rot=(0, s * 27, 0), bevel=0)
+    k.cyl(.52, .16, (0, .62, -.35), "#ffc928", rot=(90, 0, 0), sides=28, rough=.15, emit=.35)
+    _txt(k, "1", (0, .72, -.35), .75, "#a86a00")
+
+
+def dinner_plate(k):
+    """A big empty plate held up in front, with a napkin and a fork."""
+    k.cyl(1.15, .14, (0, .2, .5), "#ffffff", rot=(70, 0, 0), sides=32, rough=.15)
+    k.torus(.8, .05, (0, .28, .52), "#7fb4ff", rot=(70, 0, 0))
+
+
+def trash_pile(k):
+    """The trash nobody took out."""
+    r = random.Random(9)
+    for x, z, s in ((-1.7, 0, 1.25), (.6, 0, 1.4), (2.6, 0, 1.0), (-.6, 1.9, 1.1), (1.5, 1.9, .95), (.3, 3.4, .9)):
+        k.sphere(s, (x, r.uniform(-.3, .3), z + s * .8), "#2b2f3a", scale=(1, .9, .9), rough=.3)
+        k.cyl(.12, .5, (x, 0, z + s * 1.75), "#2b2f3a", r2=.3, sides=10)
+    for x, z, c in ((-2.3, 1.7, "#ffd23f"), (3.0, 1.7, "#ff5d73"), (.9, 5.0, "#e0a050")):
+        k.box((.8, .6, .6), (x, .5, z), c, rot=(10, 25, 0), bevel=.05)
+    for x in (-1.0, 1.9):
+        k.box((.2, .1, 1.1), (x, 1.3, 1.3), "#8fdc5a", rot=(0, 20 * x, 0), emit=.5, bevel=0)
+
+
+timer_2am = _timer("2:00", "#5ecbff")
+
+BUILDERS.update({n: globals()[n] for n in (
+    "score_0 score_4 score_5 score_6 score_9 score_95 score_10 judge_table closet_l closet_r vacuum pillow_plain pillow_lit phone_glow phone_bezel pool_hole "
+    "dig_stick drool tired_eyes thought_pizza thought_pancakes horse gold_medal dinner_plate trash_pile timer_2am").split()})

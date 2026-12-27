@@ -18,7 +18,8 @@
     "selfies"
    ],
    "need": [
-    "held:phone"
+    "held:phone",
+    "prop:phone"
    ]
   },
   {
@@ -41,7 +42,8 @@
     "held:pizza_box_open",
     "prop:pizza_box_open",
     "held:pizza_slice",
-    "set:maze_exit"
+    "set:maze_exit",
+    "prop:thought_pizza"
    ]
   },
   {
@@ -130,7 +132,8 @@
    ],
    "need": [
     "prop:plates",
-    "set:dining_room"
+    "set:dining_room",
+    "held:dinner_plate"
    ]
   },
   {
@@ -209,7 +212,8 @@
     "prop:doorway",
     "prop:vault door",
     "prop:vault_door",
-    "prop:vault_door_green"
+    "prop:vault_door_green",
+    "set:sleep_room"
    ]
   },
   {
@@ -402,7 +406,9 @@
    "need": [
     "set:bedroom",
     "set:vince_room",
-    "set:classroom"
+    "set:classroom",
+    "set:sleep_room",
+    "set:parents_room"
    ]
   },
   {
@@ -1575,6 +1581,97 @@
    "need": [
     "prop:sandwich",
     "held:sandwich"
+   ]
+  },
+  {
+   "words": [
+    "closet"
+   ],
+   "need": [
+    "set:sleep_room",
+    "set:parents_room"
+   ]
+  },
+  {
+   "words": [
+    "judge",
+    "judges"
+   ],
+   "need": [
+    "prop:judge_table"
+   ]
+  },
+  {
+   "words": [
+    "vacuum",
+    "vacuumed"
+   ],
+   "need": [
+    "held:vacuum"
+   ]
+  },
+  {
+   "words": [
+    "pillow"
+   ],
+   "need": [
+    "prop:pillow"
+   ]
+  },
+  {
+   "words": [
+    "horse"
+   ],
+   "need": [
+    "held:horse"
+   ]
+  },
+  {
+   "words": [
+    "stick"
+   ],
+   "need": [
+    "held:dig_stick"
+   ]
+  },
+  {
+   "words": [
+    "pool"
+   ],
+   "need": [
+    "prop:pool"
+   ]
+  },
+  {
+   "words": [
+    "drool"
+   ],
+   "need": [
+    "held:drool"
+   ]
+  },
+  {
+   "words": [
+    "medal"
+   ],
+   "need": [
+    "held:gold_medal"
+   ]
+  },
+  {
+   "words": [
+    "trash"
+   ],
+   "need": [
+    "prop:trash_pile"
+   ]
+  },
+  {
+   "words": [
+    "pancakes"
+   ],
+   "need": [
+    "prop:thought_pancakes"
    ]
   }
  ]
