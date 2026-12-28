@@ -2778,9 +2778,9 @@
      "on": "me",
      "size": "medium",
      "height": "high",
-     "az": -55,
+     "az": -24,
      "world_az": true,
-     "amount": 0.4
+     "amount": 0.3
     }
    ],
    "props": [],
@@ -2794,11 +2794,11 @@
      "show": "w1",
      "color": "#ef4444",
      "sfx": "ui_pop",
-     "size": 0.42,
+     "size": 0.58,
      "pos": [
-      -8.6,
+      -8.3,
       -4.6,
-      6.0
+      6.2
      ]
     }
    ]

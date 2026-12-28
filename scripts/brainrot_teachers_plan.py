@@ -84,7 +84,7 @@ beat("Even teachers.", HALL, {}, [], [S(0, "prop:staff", 0, amount=.15, punch="w
      frames=[fr("staff", .3, 0, 9.6, 9.0)], signs=[sign("HERE!", "w1", pos=[2.7, .4, 9.0], size=.6, color=GRN), sign("HERE!", "w1+0.2", pos=[-2.5, .4, 9.0], size=.6, color=GRN)], life=(1, 1))
 # ---- Monday
 BS = {"me": [-5.9, -3.0, -90]}
-beat("So, Monday. I'm Finn.", BED, BS, [D("me", "sleep", 0, on="bed", pre=True)], [S(0, "me", -55, height="high", amount=.4)], signs=[sign("8:59", "w1", pos=[-8.6, -4.6, 6.0], size=.42, color=RED, sfx="ui_pop")])
+beat("So, Monday. I'm Finn.", BED, BS, [D("me", "sleep", 0, on="bed", pre=True)], [S(0, "me", -24, height="high", amount=.3)], signs=[sign("8:59", "w1", pos=[-8.3, -4.6, 6.2], size=.58, color=RED, sfx="ui_pop")])
 beat("I wake up late.", BED, BS, [D("me", "sit", on="bed", pre=True), F("me", "dizzy"), F("me", "shock", "w3"), D("me", "shock", "w3"), PO("me", "hands_on_head", "w3+0.15", "terror")], [S(0, "me", -80, punch="w3")], sfx=[["fire_alarm", 0, .35]])
 beat("Luna texts me.", BED, {"me": [1.5, 0, 10]}, [D("me", "hold", 0, item="phone"), PO("me", {"rarm.swing": 100, "rarm.twist": 24, "head.nod": 10}, 0, "worried", pre=True), F("me", "worried"), D("me", "look", .1, nod=14)], [S(0, "me", 6, amount=.4)], sfx=[["ui_confirm", .1, 1.0]])
 beat("\"Bro, he's on the F's.\"", BED, {}, [], [S(0, "prop:phone", 0, amount=.4, punch="w4")], [pr("luna_text", 0, -1, .3, "phone")], sfx=[["ui_pop", 0, 1.0], ["ui_pop", "w1", 1.0]])
