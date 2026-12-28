@@ -2553,3 +2553,188 @@ clock_259 = _timer("2:59", "#ffb43a")
 BUILDERS.update({n: globals()[n] for n in (
     "door_wall door_wall_hall door_wall_home class_leaf room12_leaf home_leaf padlock pupil_desk finn_beard red_nose veil chips_bag cobweb head_web "
     "no_pencil tree wait_100 wait_056 wait_010 wait_005 wait_003 wait_002 wait_001 clock_259").split()})
+
+
+# ------------------------------------------------------------------ "Keep Mewing" (2026-12-28)
+
+def _chin(skin, shade, line, w, h):
+    def fn(k):
+        """An enormous square jaw (worn, origin = head centre): wraps round the lower face and juts forward; one cleft."""
+        for sx in (-1, 1):
+            k.box((.2, 1.0, .62), (sx * w * .47, .16, -.5), shade, rot=(0, sx * -8, 0), rough=.8, bevel=.05)
+        k.box((w, 1.25, .34), (0, .3, -.72), shade, rough=.8, bevel=.08)
+        k.box((w * .82, 1.32, h + .2), (0, .42, -.76 - h / 2), shade, rough=.8, bevel=.1)
+        k.box((.07, .06, h * .6), (0, 1.09, -.86 - h * .5), line, bevel=0)
+    return fn
+
+
+chin_insp, chin_blaze = _chin("#F5CDB0", "#9c8478", "#54433c", 1.5, .5), _chin("#F5CDB0", "#e3a983", "#9a5f3e", 1.34, .2)
+_SPUD, _SPOT = "#cf9f5c", "#80582c"
+
+
+def _spud(k, x, y, z, s=1.0):
+    k.sphere(.62 * s, (x, y, z), _SPUD, scale=(1.16, .8, .62), rough=.9)
+    k.sphere(.4 * s, (x + .36 * s, y + .06 * s, z - .1 * s), _SPUD, scale=(1, .9, .8), rough=.9)
+    k.sphere(.36 * s, (x - .4 * s, y, z + .04 * s), _SPUD, scale=(1, .9, .85), rough=.9)
+    for a, b, r in ((-.38, -.1, .06), (.16, -.2, .07), (.46, .02, .05), (-.08, .08, .045), (-.55, .08, .04)):
+        k.sphere(r * s, (x + a * s, y + .49 * s * (1 - .45 * abs(a)), z + b * s), _SPOT, scale=(1.3, .5, .8), rough=1)
+
+
+def potato_jaw(k):
+    """Finn's jaw (worn, origin = head centre): the mouth stays visible above it."""
+    _spud(k, 0, .3, -.72)
+
+
+def loose_jaw(k):
+    """The jaw after it fell off, with its bottom teeth."""
+    _spud(k, 0, 0, .42, 1.15)
+    for i in range(6):
+        k.box((.17, .16, .22), (-.45 + i * .18, .12, .86), "#ffffff", rough=.2, bevel=.04)
+
+
+def potato(k):
+    _spud(k, 0, 0, .5, 1.1)
+
+
+def _whistle(k, x, y, z, s=1.0):
+    k.cyl(.3 * s, .3 * s, (x, y, z), "#f2c21a", rot=(0, 90, 0), rough=.2, bevel=.03)
+    k.box((.3 * s, .55 * s, .2 * s), (x, y - .3 * s, z + .18 * s), "#f2c21a", rough=.2, bevel=.03)
+    k.box((.2 * s, .12 * s, .06 * s), (x, y - .1 * s, z + .29 * s), "#3a2c05", bevel=0)
+    k.torus(.12 * s, .035 * s, (x, y + .34 * s, z), "#c4cbd8", rot=(0, 90, 0), rough=.2)
+
+
+def whistle(k): _whistle(k, 0, 0, .45, 1.35)
+def whistle_mouth(k): _whistle(k, 0, .98, -.5, .8)
+
+
+def mouth_ring(k):
+    """A red circle round somebody's mouth, with an arrow (worn on the head)."""
+    k.torus(.4, .06, (0, .72, -.34), "#ff2e2e", rot=(90, 0, 0), emit=1.0)
+    k.box((.95, .1, .17), (1.2, .72, -.34), "#ff2e2e", emit=1.0, bevel=.02)
+    for a in (-1, 1): k.box((.5, .1, .17), (.72, .72, -.34 + a * .15), "#ff2e2e", rot=(0, -a * 40, 0), emit=1.0, bevel=.02)
+
+
+def ruler(k):
+    k.box((.62, .1, 3.0), (0, 0, 1.5), "#ffcf33", rough=.4, bevel=.02)
+    for i in range(13):
+        k.box((.32 if i % 3 == 0 else .18, .03, .05), (.14 if i % 3 == 0 else .21, .06, .2 + i * .216), "#1f2937", bevel=0)
+
+
+def _card(n, color):
+    def fn(k):
+        k.box((2.3, .14, 2.3), (0, 0, 1.75), "#ffffff", rough=.5, bevel=.08)
+        k.box((2.05, .05, 2.05), (0, .07, 1.75), color, rough=.5, bevel=.05)
+        k.box((.22, .16, .9), (0, -.02, .4), "#b98a55", bevel=.03)
+        _txt(k, n, (0, .12, 1.8), 1.75, "#ffffff", emit=.5)
+    return fn
+
+
+card_10, card_2 = _card("10", "#16a34a"), _card("2", "#dc2626")
+
+
+def _cheese(sx):
+    def fn(k):
+        """Half a block of cheese (the cut face is at x = 0)."""
+        k.box((1.1, 1.3, 1.1), (sx * .56, 0, .55), "#ffc933", rough=.45, bevel=.05)
+        for x, z, r in ((.3, .75, .17), (.75, .4, .21), (.85, .85, .11), (.35, .28, .1)):
+            k.cyl(r, .06, (sx * x, .64, z), "#d99a0e", rot=(90, 0, 0), bevel=0)
+    return fn
+
+
+cheese_l, cheese_r = _cheese(-1), _cheese(1)
+
+
+def balloon(k):
+    k.sphere(.85, (0, 0, 2.6), "#ef4444", scale=(1, 1, 1.18), rough=.2)
+    k.cyl(.16, .2, (0, 0, 1.55), "#c92a2a", r2=.04, bevel=0)
+    k.cyl(.025, 1.5, (0, 0, .75), "#ffffff", sides=6, bevel=0)
+
+
+def balloon_bits(k):
+    rnd = random.Random(4)
+    for i in range(16):
+        a, r = i * .3927, rnd.uniform(.7, 1.5)
+        k.box((.34, .06, .2), (r * math.cos(a), rnd.uniform(-.1, .3), 2.6 + r * math.sin(a)), "#ef4444", rot=(0, -math.degrees(a), 0), bevel=.02)
+
+
+def cat(k):
+    """A ginger cat that walks along +x (seen from +y), head turned to us, with a very sharp jaw."""
+    o, dk, w = "#f2994a", "#c96f24", "#fff4e2"
+    k.box((2.1, .95, .95), (-.2, 0, 1.25), o, rough=.8, bevel=.2)
+    for x in (-.9, -.35, .2): k.box((.2, 1.0, .5), (x, 0, 1.55), dk, rough=.8, bevel=.05)
+    for x in (-1.0, .6):
+        for y in (-.3, .3): k.box((.3, .3, .9), (x + (.12 if y > 0 else -.12), y, .45), w if y > 0 else o, rough=.8, bevel=.07)
+    for i in range(6): k.sphere(.17, (-1.3 - .13 * i, 0, 1.5 + .3 * i), dk if i % 2 else o, rough=.8)
+    k.box((1.25, 1.05, 1.0), (1.15, .25, 2.2), o, rough=.8, bevel=.2)
+    for sx in (-1, 1):
+        k.cyl(.3, .5, (1.15 + sx * .38, .2, 2.85), o, r2=.02, sides=4, bevel=0)
+        k.sphere(.2, (1.15 + sx * .3, .74, 2.32), "#ffffff", rough=.2)
+        k.box((.44, .12, .16), (1.15 + sx * .3, .9, 2.47), o, bevel=.02)
+        k.sphere(.1, (1.15 + sx * .28, .91, 2.28), "#16161a", rough=.2)
+        for z in (-8, 10): k.box((.55, .03, .03), (1.15 + sx * .72, .75, 2.0 + z * .006), "#ffffff", rot=(0, z, 0), bevel=0)
+    k.box((.7, .5, .3), (1.15, .6, 1.95), w, rough=.8, bevel=.08)
+    k.cyl(.14, .5, (1.15, .55, 1.6), w, r2=.5, rot=(0, 0, 45), sides=4, rough=.8, bevel=.02)
+    k.sphere(.09, (1.15, .87, 2.1), "#ff7a8a")
+    k.box((.32, .05, .05), (1.15, .87, 1.9), "#16161a", bevel=0)
+
+
+def eject_chair(k):
+    """A pupil's chair on a big spring, with warning stripes. Seat top 1.6, front +y."""
+    k.box((1.9, 1.9, .3), (0, 0, 1.45), "#e63946", rough=.4, bevel=.06)
+    k.box((1.9, .28, 2.6), (0, -1.0, 2.9), "#e63946", rough=.4, bevel=.08)
+    for i in range(5): k.box((.38, .06, .3), (-.76 + i * .38, .96, 1.45), "#facc15" if i % 2 else "#1b1b22", bevel=0)
+    for i in range(4): k.torus(.5, .09, (0, 0, .22 + i * .3), "#cbd5e1", rough=.25)
+    k.box((2.1, 2.1, .12), (0, 0, .06), "#55627a", bevel=.03)
+
+
+def eject_spring(k):
+    """What is left after the launch: a long spring with a smoking plate."""
+    for i in range(11): k.torus(.5, .09, (.07 * math.sin(i * .9), 0, .22 + i * .32), "#cbd5e1", rough=.25)
+    k.box((2.1, 2.1, .12), (0, 0, .06), "#55627a", bevel=.03)
+    k.box((1.3, 1.3, .14), (.05, 0, 3.8), "#94a3b8", rot=(0, 9, 0), bevel=.03)
+
+
+def roof_hatch(k):
+    """The hole in the school roof: a frame with stripes, a dark shaft, two red lamps."""
+    k.box((5.2, 5.2, .1), (0, 0, .06), "#12141c", rough=1, bevel=0)
+    for sx in (-1, 1):
+        k.box((.6, 6.4, .9), (sx * 2.9, 0, .45), "#facc15", bevel=.05)
+        k.box((6.4, .6, .9), (0, sx * 2.9, .45), "#facc15", bevel=.05)
+        for i in range(5): k.box((.55, .06, .92), (-2.4 + i * 1.2, sx * 3.2, .45), "#1b1b22", bevel=0)
+        k.cyl(.4, .7, (sx * 3.0, 3.0, 1.2), "#ff2e2e", emit=1.6, rough=.2)
+
+
+def hatch_lid(k):
+    """Lid, hinged at y = 0 (the back edge), reaching +y."""
+    k.box((5.4, 5.6, .35), (0, 2.8, 0), "#94a3b8", rough=.35, bevel=.05)
+    for y in (1.2, 2.8, 4.4): k.box((4.8, .4, .12), (0, y, .22), "#64748b", bevel=.03)
+
+
+def light_shaft(k):
+    """Daylight falling in through the open roof: a bright patch on the wall and floor behind the chair."""
+    k.box((5.6, .1, 14), (0, 0, 7), "#ffe08a", emit=.45, bevel=0)
+    for sx in (-1, 1): k.box((.5, .12, 14), (sx * 3.1, 0, 7), "#fff3c4", emit=.8, bevel=0)
+
+
+def mew_board(k):
+    k.box((7.4, .3, 5.0), (0, 0, 4.4), "#8a5a33", bevel=.08)
+    k.box((6.9, .1, 4.5), (0, .16, 4.4), "#fffaf0", bevel=.03)
+    for sx in (-1, 1): k.box((.35, .35, 2.2), (sx * 2.6, 0, 1.1), "#8a5a33", bevel=.03)
+    _txt(k, "MEWING", (0, .24, 5.35), 1.15, "#dc2626")
+    _txt(k, "RULE 2:", (0, .24, 4.3), .8, "#23263a")
+    _txt(k, "EVERYBODY", (0, .24, 3.05), .98, "#23263a")
+
+
+def nest_hat(k):
+    """Toby has been up there a while: a nest with a bird (worn on the head)."""
+    for i in range(16):
+        a = i * .3927
+        k.box((.75, .12, .12), (.6 * math.cos(a), .6 * math.sin(a), .78 + .09 * (i % 3)), ("#8a6238", "#a9793f", "#6f4c28")[i % 3], rot=(0, 12 * (i % 3 - 1), math.degrees(a) + 90), rough=1, bevel=.02)
+    k.sphere(.36, (0, .05, 1.12), "#4cc3ff", rough=.7); k.sphere(.26, (.05, .2, 1.5), "#4cc3ff", rough=.7)
+    k.cyl(.09, .26, (.05, .52, 1.48), "#ffb020", r2=.01, rot=(-90, 0, 0), bevel=0)
+    for sx in (-1, 1): k.sphere(.055, (.05 + sx * .12, .42, 1.58), "#111111")
+
+
+BUILDERS.update({n: globals()[n] for n in (
+    "chin_insp chin_blaze potato_jaw loose_jaw potato whistle whistle_mouth mouth_ring ruler card_10 card_2 cheese_l cheese_r balloon balloon_bits cat "
+    "eject_chair eject_spring roof_hatch hatch_lid light_shaft mew_board nest_hat").split()})

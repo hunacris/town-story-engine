@@ -144,6 +144,10 @@ OUTFITS = {
         bottom=dict(color="#2F5D62", length="longskirt", pattern=pat("pinstripe", "#5C8D92", size=.2), socks="#EBD9C6",
                     shoes="#2B2B2F", sole="#15151A")),
     # school
+    "jaw_inspector": dict(                                     # "Keep Mewing"
+        top=dict(color="#1D2333", neck="collar", collar="#F2F4F8", trim="#F2C94C", buttons="#F2C94C", shoulder="#F2C94C",
+                 emblem=logo("star", "#F2C94C", at=(.5, .3), size=.24)),
+        bottom=dict(color="#1D2333", stripe="#F2C94C", shoes="#101216")),
     "mr_pickett": dict(
         top=dict(color="#E9F0F7", neck="collar", collar="#FFFFFF", trim="#B9C8D8", tie="#23406B",
                  vest=dict(color="#8E3B46", pattern=pat("argyle", "#C98A6B", size=.24))),

@@ -269,7 +269,8 @@
    "need": [
     "set:bedroom",
     "prop:desk",
-    "prop:school_desk"
+    "prop:school_desk",
+    "prop:pupil_desk"
    ]
   },
   {
@@ -563,7 +564,9 @@
     "verb:fall",
     "verb:drop",
     "verb:fall_back",
-    "verb:sink"
+    "verb:sink",
+    "prop:whistle",
+    "prop:loose_jaw"
    ]
   },
   {
@@ -594,7 +597,8 @@
    ],
    "need": [
     "bug:antennae",
-    "verb:pop"
+    "verb:pop",
+    "prop:balloon_bits"
    ]
   },
   {
@@ -623,7 +627,8 @@
    ],
    "need": [
     "verb:walk",
-    "verb:run"
+    "verb:run",
+    "prop:cat"
    ]
   },
   {
@@ -1469,7 +1474,8 @@
     "roof"
    ],
    "need": [
-    "set:school_roof"
+    "set:school_roof",
+    "prop:light_shaft"
    ]
   },
   {
@@ -1604,6 +1610,76 @@
    ],
    "need": [
     "prop:class_leaf"
+   ]
+  },
+  {
+   "words": [
+    "whistle"
+   ],
+   "need": [
+    "held:whistle",
+    "held:whistle_mouth",
+    "prop:whistle"
+   ]
+  },
+  {
+   "words": [
+    "potato"
+   ],
+   "need": [
+    "held:potato",
+    "held:potato_jaw"
+   ]
+  },
+  {
+   "words": [
+    "balloon"
+   ],
+   "need": [
+    "prop:balloon"
+   ]
+  },
+  {
+   "words": [
+    "cheese"
+   ],
+   "need": [
+    "prop:cheese_l"
+   ]
+  },
+  {
+   "words": [
+    "cat",
+    "cats"
+   ],
+   "need": [
+    "prop:cat",
+    "held:red_nose"
+   ]
+  },
+  {
+   "words": [
+    "ruler"
+   ],
+   "need": [
+    "held:ruler",
+    "prop:ruler"
+   ]
+  },
+  {
+   "words": [
+    "chair"
+   ],
+   "need": [
+    "prop:eject_chair"
+   ]
+  },
+  {
+   "words": [
+    "yawned"
+   ],
+   "need": [
+    "face:yawn"
    ]
   }
  ]

@@ -218,10 +218,18 @@ PROPS = {
     "padlock": dict(size=(2.3, .8, 2.9)), "pupil_desk": dict(size=(3.0, 1.8, 2.9)),
     "finn_beard": dict(size=(1.5, .8, 2.2)), "red_nose": dict(size=(.4, .4, .4)), "veil": dict(size=(1.8, 1.8, 3.0)), "head_web": dict(size=(3.4, 1.4, 2.0)),
     "chips_bag": dict(size=(1.05, .5, 1.55), hand=True), "cobweb": dict(size=(3.2, .1, 3.2)), "no_pencil": dict(size=(5.0, .6, 5.1)), "tree": dict(size=(4.0, 3.0, 9.5)),
+    # "Keep Mewing" (2026-12-28)
+    "chin_insp": dict(size=(1.4, 1.2, 1.4)), "chin_blaze": dict(size=(1.2, 1.1, .9)), "potato_jaw": dict(size=(1.5, 1.0, .8)), "whistle_mouth": dict(size=(.4, .9, .6)),
+    "mouth_ring": dict(size=(1.2, .2, 1.2)), "nest_hat": dict(size=(1.5, 1.5, 1.2)), "loose_jaw": dict(size=(1.6, 1.1, 1.0)), "potato": dict(size=(1.5, 1.1, .9), hand=True),
+    "whistle": dict(size=(.42, 1.1, .8), hand=True), "ruler": dict(size=(.62, .1, 3.0), hand=True), "card_10": dict(size=(2.3, .2, 2.9), hand=True, grip=(0.0, -.35, -1.7)), "card_2": dict(size=(2.3, .2, 2.9), hand=True, grip=(0.0, -.35, -1.7)),
+    "cheese_l": dict(size=(1.1, 1.3, 1.1)), "cheese_r": dict(size=(1.1, 1.3, 1.1)), "balloon": dict(size=(1.7, 1.7, 3.6)), "balloon_bits": dict(size=(3.0, .4, 4.0)),
+    "cat": dict(size=(4.0, 1.4, 3.2)), "eject_chair": dict(size=(2.1, 2.4, 4.2)), "eject_spring": dict(size=(2.1, 2.1, 4.0)), "roof_hatch": dict(size=(6.4, 6.4, 1.6)),
+    "hatch_lid": dict(size=(5.4, 5.6, .4)), "light_shaft": dict(size=(6.7, .2, 14.0)), "mew_board": dict(size=(7.4, .4, 6.9)),
     **{n: dict(size=(6.0, 1.5, 4.2)) for n in "wait_100 wait_056 wait_010 wait_005 wait_003 wait_002 wait_001 clock_259".split()},
 }
 # items worn on a body part instead of held: {"who", "do": "wear", "item": "cape", "at", "until"}
-WEAR = {"finn_beard": "Head", "red_nose": "Head", "veil": "Head", "head_web": "Torso", "giant_beard": "Head", "guard_cap": "Head", "cape": "Torso", "glasses3d": "Head",
+WEAR = {**{n: "Head" for n in ("chin_insp", "chin_blaze", "potato_jaw", "whistle_mouth", "mouth_ring", "nest_hat")},
+        "finn_beard": "Head", "red_nose": "Head", "veil": "Head", "head_web": "Torso", "giant_beard": "Head", "guard_cap": "Head", "cape": "Torso", "glasses3d": "Head",
         "foam": "Head", "cake_hat": "Head", "nightcap": "Head", "party_hat": "Head", "sock_hat": "Head",
         "blanket": "Torso", "headset": "Head", "pacifier": "Head", "white_beard": "Head", "chef_hat": "Head", "ankle_monitor": "Right Leg",
         "glue_hand_r": "Right Arm", "glue_hand_l": "Left Arm",
