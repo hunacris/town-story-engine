@@ -1,0 +1,7551 @@
+{
+ "title": "Dinga Dinga Dinga",
+ "caption_y": 0.76,
+ "cast": {
+  "me": "finn",
+  "toby": "toby",
+  "luna": "luna",
+  "kid": "cody",
+  "os": "oscar",
+  "maya": "sunny",
+  "mom": "elena",
+  "nana": "nana_bea"
+ },
+ "beats": [
+  {
+   "text": "In this town, if you miss attendance, your teacher walks to your house.",
+   "set": "driveway",
+   "place": {
+    "kid": [
+     -3.5,
+     1.0,
+     -75
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "run",
+     "at": 0,
+     "to": [
+      8.5,
+      1.6
+     ],
+     "stop": false
+    },
+    {
+     "who": "kid",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "scream",
+     "pre": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:chase",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.3
+    },
+    {
+     "at": "w7",
+     "on": "prop:arrive",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w10"
+    }
+   ],
+   "props": [
+    {
+     "prop": "dinga_up",
+     "name": "dinga",
+     "pos": [
+      -9,
+      -0.6,
+      0
+     ],
+     "yaw": -50,
+     "path": [
+      [
+       0.0,
+       -9.5,
+       -0.8,
+       -48,
+       0.0,
+       0
+      ],
+      [
+       0.071,
+       -9.068,
+       -0.786,
+       -53,
+       0.675,
+       0
+      ],
+      [
+       0.142,
+       -8.636,
+       -0.771,
+       -53,
+       0.9,
+       0
+      ],
+      [
+       0.213,
+       -8.204,
+       -0.757,
+       -53,
+       0.675,
+       0
+      ],
+      [
+       0.284,
+       -7.771,
+       -0.743,
+       -48,
+       0.0,
+       0
+      ],
+      [
+       0.355,
+       -7.339,
+       -0.729,
+       -43,
+       0.675,
+       0
+      ],
+      [
+       0.426,
+       -6.907,
+       -0.714,
+       -43,
+       0.9,
+       0
+      ],
+      [
+       0.497,
+       -6.475,
+       -0.7,
+       -43,
+       0.675,
+       0
+      ],
+      [
+       0.569,
+       -6.043,
+       -0.686,
+       -48,
+       0.0,
+       0
+      ],
+      [
+       0.64,
+       -5.611,
+       -0.671,
+       -53,
+       0.675,
+       0
+      ],
+      [
+       0.711,
+       -5.179,
+       -0.657,
+       -53,
+       0.9,
+       0
+      ],
+      [
+       0.782,
+       -4.746,
+       -0.643,
+       -53,
+       0.675,
+       0
+      ],
+      [
+       0.853,
+       -4.314,
+       -0.629,
+       -48,
+       0.0,
+       0
+      ],
+      [
+       0.924,
+       -3.882,
+       -0.614,
+       -43,
+       0.675,
+       0
+      ],
+      [
+       0.995,
+       -3.45,
+       -0.6,
+       -43,
+       0.9,
+       0
+      ],
+      [
+       1.066,
+       -3.018,
+       -0.586,
+       -43,
+       0.675,
+       0
+      ],
+      [
+       1.137,
+       -2.586,
+       -0.571,
+       -48,
+       0.0,
+       0
+      ],
+      [
+       1.208,
+       -2.154,
+       -0.557,
+       -53,
+       0.675,
+       0
+      ],
+      [
+       1.279,
+       -1.721,
+       -0.543,
+       -53,
+       0.9,
+       0
+      ],
+      [
+       1.35,
+       -1.289,
+       -0.529,
+       -53,
+       0.675,
+       0
+      ],
+      [
+       1.421,
+       -0.857,
+       -0.514,
+       -48,
+       0.0,
+       0
+      ],
+      [
+       1.492,
+       -0.425,
+       -0.5,
+       -43,
+       0.675,
+       0
+      ],
+      [
+       1.564,
+       0.007,
+       -0.486,
+       -43,
+       0.9,
+       0
+      ],
+      [
+       1.635,
+       0.439,
+       -0.471,
+       -43,
+       0.675,
+       0
+      ],
+      [
+       1.706,
+       0.871,
+       -0.457,
+       -48,
+       0.0,
+       0
+      ],
+      [
+       1.777,
+       1.304,
+       -0.443,
+       -53,
+       0.675,
+       0
+      ],
+      [
+       1.848,
+       1.736,
+       -0.429,
+       -53,
+       0.9,
+       0
+      ],
+      [
+       1.919,
+       2.168,
+       -0.414,
+       -53,
+       0.675,
+       0
+      ],
+      [
+       1.99,
+       2.6,
+       -0.4,
+       -48,
+       0.0,
+       0
+      ]
+     ],
+     "hide": 1.9899999999999998
+    },
+    {
+     "prop": "dinga_idle",
+     "name": "dinga2",
+     "pos": [
+      -8,
+      -2,
+      0
+     ],
+     "yaw": -40,
+     "show": 1.9899999999999998,
+     "path": [
+      [
+       0,
+       -7.5,
+       -1.2,
+       -38,
+       0,
+       0
+      ],
+      [
+       1.99,
+       -7.5,
+       -1.2,
+       -38,
+       0.0,
+       0
+      ],
+      [
+       2.066,
+       -7.213,
+       -1.192,
+       -43,
+       0.45,
+       0
+      ],
+      [
+       2.142,
+       -6.925,
+       -1.183,
+       -43,
+       0.6,
+       0
+      ],
+      [
+       2.217,
+       -6.638,
+       -1.175,
+       -43,
+       0.45,
+       0
+      ],
+      [
+       2.293,
+       -6.35,
+       -1.167,
+       -38,
+       0.0,
+       0
+      ],
+      [
+       2.369,
+       -6.062,
+       -1.158,
+       -33,
+       0.45,
+       0
+      ],
+      [
+       2.445,
+       -5.775,
+       -1.15,
+       -33,
+       0.6,
+       0
+      ],
+      [
+       2.521,
+       -5.487,
+       -1.142,
+       -33,
+       0.45,
+       0
+      ],
+      [
+       2.597,
+       -5.2,
+       -1.133,
+       -38,
+       0.0,
+       0
+      ],
+      [
+       2.672,
+       -4.912,
+       -1.125,
+       -43,
+       0.45,
+       0
+      ],
+      [
+       2.748,
+       -4.625,
+       -1.117,
+       -43,
+       0.6,
+       0
+      ],
+      [
+       2.824,
+       -4.338,
+       -1.108,
+       -43,
+       0.45,
+       0
+      ],
+      [
+       2.9,
+       -4.05,
+       -1.1,
+       -38,
+       0.0,
+       0
+      ],
+      [
+       2.976,
+       -3.763,
+       -1.092,
+       -33,
+       0.45,
+       0
+      ],
+      [
+       3.052,
+       -3.475,
+       -1.083,
+       -33,
+       0.6,
+       0
+      ],
+      [
+       3.127,
+       -3.188,
+       -1.075,
+       -33,
+       0.45,
+       0
+      ],
+      [
+       3.203,
+       -2.9,
+       -1.067,
+       -38,
+       0.0,
+       0
+      ],
+      [
+       3.279,
+       -2.612,
+       -1.058,
+       -43,
+       0.45,
+       0
+      ],
+      [
+       3.355,
+       -2.325,
+       -1.05,
+       -43,
+       0.6,
+       0
+      ],
+      [
+       3.431,
+       -2.037,
+       -1.042,
+       -43,
+       0.45,
+       0
+      ],
+      [
+       3.507,
+       -1.75,
+       -1.033,
+       -38,
+       0.0,
+       0
+      ],
+      [
+       3.583,
+       -1.462,
+       -1.025,
+       -33,
+       0.45,
+       0
+      ],
+      [
+       3.658,
+       -1.175,
+       -1.017,
+       -33,
+       0.6,
+       0
+      ],
+      [
+       3.734,
+       -0.887,
+       -1.008,
+       -33,
+       0.45,
+       0
+      ],
+      [
+       3.81,
+       -0.6,
+       -1.0,
+       -38,
+       0.0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "door_wall_home",
+     "name": "frame",
+     "pos": [
+      4.4,
+      -4.2,
+      0
+     ],
+     "yaw": 0,
+     "show": 1.9899999999999998
+    },
+    {
+     "prop": "home_leaf",
+     "name": "door",
+     "pos": [
+      2.3,
+      -4.2,
+      0
+     ],
+     "yaw": 0,
+     "show": 1.9899999999999998
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "chase",
+     "pos": [
+      0.6,
+      0,
+      0
+     ],
+     "size": [
+      8.4,
+      2,
+      9.0
+     ]
+    },
+    {
+     "name": "arrive",
+     "pos": [
+      0.8,
+      -2,
+      0
+     ],
+     "size": [
+      9.6,
+      2,
+      9.0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     1.0
+    ],
+    [
+     "punch",
+     0.3,
+     0.6
+    ],
+    [
+     "punch",
+     0.6,
+     0.6
+    ],
+    [
+     "punch",
+     0.9,
+     0.6
+    ],
+    [
+     "punch",
+     1.2,
+     0.6
+    ],
+    [
+     "punch",
+     1.5,
+     0.6
+    ],
+    [
+     "punch",
+     2.3,
+     0.6
+    ],
+    [
+     "punch",
+     2.65,
+     0.6
+    ],
+    [
+     "punch",
+     3.0,
+     0.6
+    ],
+    [
+     "punch",
+     3.3,
+     0.6
+    ],
+    [
+     "bell_toll",
+     0.02,
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "And our teacher is Dinga Dinga Dinga Campanone.",
+   "set": "classroom",
+   "place": {
+    "os": [
+     4.0,
+     1.4,
+     35
+    ],
+    "maya": [
+     -4.0,
+     1.4,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "os",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "os",
+     "do": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "maya",
+     "do": "shock",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "os",
+      "prop:bell",
+      "maya"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w4"
+    },
+    {
+     "at": "w6-0.03",
+     "on": "prop:bell",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "punch": "w7"
+    }
+   ],
+   "props": [
+    {
+     "prop": "dinga_list",
+     "name": "dinga",
+     "pos": [
+      0,
+      -2,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       0,
+       -2,
+       0,
+       0,
+       0
+      ],
+      [
+       0.81,
+       0,
+       -2,
+       0,
+       0.0,
+       0
+      ],
+      [
+       0.875,
+       0,
+       -2,
+       0,
+       0.825,
+       0
+      ],
+      [
+       0.94,
+       0,
+       -2,
+       0,
+       1.1,
+       0
+      ],
+      [
+       1.005,
+       0,
+       -2,
+       0,
+       0.825,
+       0
+      ],
+      [
+       1.07,
+       0,
+       -2,
+       0,
+       0.0,
+       0
+      ],
+      [
+       1.21,
+       0,
+       -2,
+       0,
+       0.0,
+       0
+      ],
+      [
+       1.275,
+       0,
+       -2,
+       0,
+       0.825,
+       0
+      ],
+      [
+       1.34,
+       0,
+       -2,
+       0,
+       1.1,
+       0
+      ],
+      [
+       1.405,
+       0,
+       -2,
+       0,
+       0.825,
+       0
+      ],
+      [
+       1.47,
+       0,
+       -2,
+       0,
+       0.0,
+       0
+      ],
+      [
+       1.54,
+       0,
+       -2,
+       0,
+       0.0,
+       0
+      ],
+      [
+       1.605,
+       0,
+       -2,
+       0,
+       0.825,
+       0
+      ],
+      [
+       1.67,
+       0,
+       -2,
+       0,
+       1.1,
+       0
+      ],
+      [
+       1.735,
+       0,
+       -2,
+       0,
+       0.825,
+       0
+      ],
+      [
+       1.8,
+       0,
+       -2,
+       0,
+       0.0,
+       0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "bell",
+     "pos": [
+      0,
+      -2,
+      0
+     ],
+     "size": [
+      6.4,
+      2,
+      7.8
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "bell_toll",
+     "w4",
+     1.0
+    ],
+    [
+     "bell_toll",
+     "w5",
+     1.0
+    ],
+    [
+     "bell_toll",
+     "w6",
+     1.0
+    ],
+    [
+     "punch",
+     "w4",
+     0.6
+    ],
+    [
+     "punch",
+     "w5",
+     0.6
+    ],
+    [
+     "punch",
+     "w6",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "He's a giant school bell. With a wooden spoon.",
+   "set": "classroom",
+   "place": {
+    "os": [
+     -3.9,
+     -0.6,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "os",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "os",
+     "do": "look",
+     "at": "w1",
+     "turn": 30,
+     "nod": -18
+    },
+    {
+     "who": "os",
+     "do": "face",
+     "at": "w5",
+     "face": "terror"
+    },
+    {
+     "who": "os",
+     "do": "pose",
+     "at": "w7",
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:duo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.3
+    },
+    {
+     "at": "w5-0.03",
+     "on": "prop:raise",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w7"
+    }
+   ],
+   "props": [
+    {
+     "prop": "dinga_idle",
+     "name": "dinga",
+     "pos": [
+      0.6,
+      -2,
+      0
+     ],
+     "yaw": 0,
+     "hide": 1.6899999999999997
+    },
+    {
+     "prop": "dinga_up",
+     "name": "spoon",
+     "pos": [
+      0.6,
+      -2,
+      0
+     ],
+     "yaw": 0,
+     "show": 1.6899999999999997,
+     "path": [
+      [
+       0,
+       0.6,
+       -2,
+       25,
+       0,
+       0
+      ],
+      [
+       1.8000000000000003,
+       0.6,
+       -2,
+       25,
+       0,
+       0
+      ],
+      [
+       1.9500000000000002,
+       0.6,
+       -2,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "duo",
+     "pos": [
+      -0.7,
+      -2,
+      0
+     ],
+     "size": [
+      8.2,
+      2,
+      8.4
+     ]
+    },
+    {
+     "name": "raise",
+     "pos": [
+      0.3,
+      -2,
+      0
+     ],
+     "size": [
+      7.0,
+      2,
+      11.0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w7-0.1",
+     0.9
+    ],
+    [
+     "bell_toll",
+     "w4",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Professoressa Lasagnella teaches maths. She's a lasagna.",
+   "set": "classroom",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:lesson",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2
+    },
+    {
+     "at": "w4-0.03",
+     "on": "prop:prof",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.7,
+     "punch": "w6"
+    }
+   ],
+   "props": [
+    {
+     "prop": "lasagnella",
+     "name": "lasagna",
+     "pos": [
+      1.0,
+      0.3,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       1.0,
+       0.3,
+       -8,
+       0,
+       0
+      ],
+      [
+       0.4,
+       1.0,
+       0.3,
+       -8,
+       0.0,
+       0
+      ],
+      [
+       0.465,
+       1.0,
+       0.3,
+       -8,
+       0.375,
+       0
+      ],
+      [
+       0.53,
+       1.0,
+       0.3,
+       -8,
+       0.5,
+       0
+      ],
+      [
+       0.595,
+       1.0,
+       0.3,
+       -8,
+       0.375,
+       0
+      ],
+      [
+       0.66,
+       1.0,
+       0.3,
+       -8,
+       0.0,
+       0
+      ],
+      [
+       1.47,
+       1.0,
+       0.3,
+       -8,
+       0.0,
+       0
+      ],
+      [
+       1.535,
+       1.0,
+       0.3,
+       -8,
+       0.375,
+       0
+      ],
+      [
+       1.6,
+       1.0,
+       0.3,
+       -8,
+       0.5,
+       0
+      ],
+      [
+       1.665,
+       1.0,
+       0.3,
+       -8,
+       0.375,
+       0
+      ],
+      [
+       1.73,
+       1.0,
+       0.3,
+       -8,
+       0.0,
+       0
+      ],
+      [
+       2.47,
+       1.0,
+       0.3,
+       -8,
+       0.0,
+       0
+      ],
+      [
+       2.535,
+       1.0,
+       0.3,
+       -8,
+       0.375,
+       0
+      ],
+      [
+       2.6,
+       1.0,
+       0.3,
+       -8,
+       0.5,
+       0
+      ],
+      [
+       2.665,
+       1.0,
+       0.3,
+       -8,
+       0.375,
+       0
+      ],
+      [
+       2.73,
+       1.0,
+       0.3,
+       -8,
+       0.0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "maths_board",
+     "name": "maths board",
+     "pos": [
+      -0.6,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "lesson",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "size": [
+      9.4,
+      2,
+      9.2
+     ]
+    },
+    {
+     "name": "prof",
+     "pos": [
+      1.0,
+      0.3,
+      0
+     ],
+     "size": [
+      5.0,
+      2,
+      7.0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "cloth",
+     "w1",
+     0.8
+    ],
+    [
+     "boing",
+     "w6",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Nobody has ever passed.",
+   "set": "classroom",
+   "place": {
+    "toby": [
+     4.0,
+     0.4,
+     15
+    ],
+    "luna": [
+     -4.0,
+     0.4,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "toby",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "luna",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "toby",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "sob"
+    },
+    {
+     "who": "luna",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hands_on_face",
+     "keep": true,
+     "face": "sob"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "toby",
+      "prop:paper",
+      "luna"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2,
+     "punch": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "f_paper",
+     "name": "paper",
+     "pos": [
+      0,
+      -1.0,
+      0.6
+     ],
+     "yaw": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w3",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "The gym teacher is a flamingo on a moped.",
+   "set": "school_front",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:skid",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.1,
+     "kick": "w4"
+    },
+    {
+     "at": "w5-0.03",
+     "on": "prop:rider",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.5,
+     "punch": "w8"
+    }
+   ],
+   "props": [
+    {
+     "prop": "flamingo_moped",
+     "name": "flamingo",
+     "pos": [
+      -14,
+      0,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       -13,
+       -0.6,
+       -90,
+       0,
+       0
+      ],
+      [
+       0.7599999999999998,
+       -2,
+       -0.2,
+       -84,
+       0,
+       0
+      ],
+      [
+       0.8430000000000017,
+       0,
+       0,
+       -48,
+       0,
+       0
+      ],
+      [
+       0.9199999999999999,
+       0.2,
+       0,
+       -30,
+       0.25,
+       -6
+      ],
+      [
+       1.0699999999999998,
+       0.2,
+       0,
+       -30,
+       0,
+       0
+      ],
+      [
+       2.540000000000001,
+       0.2,
+       0,
+       -26,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "frames": [
+    {
+     "name": "skid",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      7.4,
+      2,
+      8.6
+     ]
+    },
+    {
+     "name": "rider",
+     "pos": [
+      0.2,
+      0,
+      0
+     ],
+     "size": [
+      4.4,
+      2,
+      8.2
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     1.0
+    ],
+    [
+     "ui_scratch",
+     "w4",
+     0.8
+    ]
+   ],
+   "not_shown": {
+    "moped": "he rides it"
+   }
+  },
+  {
+   "text": "We're all very fast now.",
+   "set": "school_front",
+   "place": {
+    "me": [
+     -7,
+     1.9,
+     -90
+    ],
+    "toby": [
+     -10,
+     0.5,
+     -90
+    ],
+    "luna": [
+     -12.5,
+     2.2,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "scurry",
+     "at": 0,
+     "to": [
+      16,
+      1.9
+     ],
+     "stop": false
+    },
+    {
+     "who": "toby",
+     "do": "scurry",
+     "at": 0,
+     "to": [
+      13,
+      0.5
+     ],
+     "stop": false
+    },
+    {
+     "who": "luna",
+     "do": "scurry",
+     "at": 0,
+     "to": [
+      10.5,
+      2.2
+     ],
+     "stop": false
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "toby",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "luna",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": -42,
+     "world_az": true,
+     "follow": true,
+     "amount": 0.05
+    }
+   ],
+   "props": [
+    {
+     "prop": "flamingo_moped",
+     "name": "flamingo",
+     "pos": [
+      -19,
+      1.2,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       -18,
+       1.2,
+       -90,
+       0,
+       0
+      ],
+      [
+       1.7399999999999984,
+       4.5,
+       1.2,
+       -90,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "But nobody messes with Dinga Dinga.",
+   "set": "school_hall",
+   "place": {
+    "toby": [
+     4.2,
+     -0.2,
+     40
+    ],
+    "luna": [
+     -4.2,
+     -0.2,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "toby",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "luna",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "toby",
+     "do": "backwards",
+     "at": 0,
+     "dist": 0.8,
+     "dur": 0.6
+    },
+    {
+     "who": "luna",
+     "do": "backwards",
+     "at": 0,
+     "dist": 0.8,
+     "dur": 0.6
+    },
+    {
+     "who": "toby",
+     "do": "pose",
+     "at": "w4",
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "luna",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hands_on_face",
+     "keep": true,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:hallbox",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "punch": "w4"
+    }
+   ],
+   "props": [
+    {
+     "prop": "dinga_idle",
+     "name": "dinga",
+     "pos": [
+      0,
+      -4,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0.0,
+       0.0,
+       -4.8,
+       0,
+       0.0,
+       0
+      ],
+      [
+       0.083,
+       0.0,
+       -4.53,
+       -5,
+       0.45,
+       0
+      ],
+      [
+       0.165,
+       0.0,
+       -4.26,
+       -5,
+       0.6,
+       0
+      ],
+      [
+       0.248,
+       0.0,
+       -3.99,
+       -5,
+       0.45,
+       0
+      ],
+      [
+       0.33,
+       0.0,
+       -3.72,
+       0,
+       0.0,
+       0
+      ],
+      [
+       0.413,
+       0.0,
+       -3.45,
+       5,
+       0.45,
+       0
+      ],
+      [
+       0.495,
+       0.0,
+       -3.18,
+       5,
+       0.6,
+       0
+      ],
+      [
+       0.578,
+       0.0,
+       -2.91,
+       5,
+       0.45,
+       0
+      ],
+      [
+       0.66,
+       0.0,
+       -2.64,
+       0,
+       0.0,
+       0
+      ],
+      [
+       0.743,
+       0.0,
+       -2.37,
+       -5,
+       0.45,
+       0
+      ],
+      [
+       0.825,
+       0.0,
+       -2.1,
+       -5,
+       0.6,
+       0
+      ],
+      [
+       0.908,
+       0.0,
+       -1.83,
+       -5,
+       0.45,
+       0
+      ],
+      [
+       0.99,
+       0.0,
+       -1.56,
+       0,
+       0.0,
+       0
+      ],
+      [
+       1.073,
+       0.0,
+       -1.29,
+       5,
+       0.45,
+       0
+      ],
+      [
+       1.155,
+       0.0,
+       -1.02,
+       5,
+       0.6,
+       0
+      ],
+      [
+       1.238,
+       0.0,
+       -0.75,
+       5,
+       0.45,
+       0
+      ],
+      [
+       1.32,
+       0.0,
+       -0.48,
+       0,
+       0.0,
+       0
+      ],
+      [
+       1.403,
+       0.0,
+       -0.21,
+       -5,
+       0.45,
+       0
+      ],
+      [
+       1.485,
+       0.0,
+       0.06,
+       -5,
+       0.6,
+       0
+      ],
+      [
+       1.568,
+       0.0,
+       0.33,
+       -5,
+       0.45,
+       0
+      ],
+      [
+       1.65,
+       0.0,
+       0.6,
+       0,
+       0.0,
+       0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "hallbox",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "size": [
+      9.8,
+      2,
+      8.8
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "punch",
+     0.32,
+     0.6
+    ],
+    [
+     "punch",
+     0.64,
+     0.6
+    ],
+    [
+     "punch",
+     0.96,
+     0.6
+    ],
+    [
+     "punch",
+     1.28,
+     0.6
+    ],
+    [
+     "bell_toll",
+     "w4",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "He calls your name three times.",
+   "set": "classroom",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:bell",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.4
+    },
+    {
+     "at": "w4-0.03",
+     "on": "prop:bell",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "punch": "w5"
+    }
+   ],
+   "props": [
+    {
+     "prop": "dinga_yell",
+     "name": "dinga",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       0,
+       -1,
+       0,
+       0,
+       0
+      ],
+      [
+       0.01,
+       0,
+       -1,
+       0,
+       0.0,
+       0
+      ],
+      [
+       0.01,
+       0,
+       -1,
+       0,
+       0.375,
+       0
+      ],
+      [
+       0.01,
+       0,
+       -1,
+       0,
+       0.5,
+       0
+      ],
+      [
+       0.035,
+       0,
+       -1,
+       0,
+       0.375,
+       0
+      ],
+      [
+       0.1,
+       0,
+       -1,
+       0,
+       0.0,
+       0
+      ],
+      [
+       0.21,
+       0,
+       -1,
+       0,
+       0.0,
+       0
+      ],
+      [
+       0.275,
+       0,
+       -1,
+       0,
+       0.375,
+       0
+      ],
+      [
+       0.34,
+       0,
+       -1,
+       0,
+       0.5,
+       0
+      ],
+      [
+       0.405,
+       0,
+       -1,
+       0,
+       0.375,
+       0
+      ],
+      [
+       0.47,
+       0,
+       -1,
+       0,
+       0.0,
+       0
+      ],
+      [
+       0.93,
+       0,
+       -1,
+       0,
+       0.0,
+       0
+      ],
+      [
+       0.995,
+       0,
+       -1,
+       0,
+       0.375,
+       0
+      ],
+      [
+       1.06,
+       0,
+       -1,
+       0,
+       0.5,
+       0
+      ],
+      [
+       1.125,
+       0,
+       -1,
+       0,
+       0.375,
+       0
+      ],
+      [
+       1.19,
+       0,
+       -1,
+       0,
+       0.0,
+       0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "bell",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "size": [
+      6.8,
+      2,
+      9.6
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "show": "w1",
+     "color": "#facc15",
+     "sfx": "ding",
+     "hide": "w3",
+     "pos": [
+      2.4,
+      -0.8,
+      8.5
+     ]
+    },
+    {
+     "text": "2",
+     "show": "w3",
+     "color": "#facc15",
+     "sfx": "ding",
+     "hide": "w5",
+     "pos": [
+      0,
+      -0.8,
+      8.8
+     ]
+    },
+    {
+     "text": "3",
+     "show": "w5",
+     "color": "#ef4444",
+     "sfx": "ding",
+     "pos": [
+      -2.4,
+      -0.8,
+      8.5
+     ]
+    }
+   ]
+  },
+  {
+   "text": "If you don't say \"here,\" he picks up the spoon.",
+   "set": "classroom",
+   "place": {
+    "kid": [
+     -3.6,
+     1.3,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "arms.swing": [
+       140,
+       140
+      ],
+      "arms.twist": [
+       34,
+       34
+      ]
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "kid",
+     "do": "face",
+     "at": "w6",
+     "face": "terror"
+    },
+    {
+     "who": "kid",
+     "do": "shock",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kid",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "world_az": true,
+     "amount": 0.4
+    },
+    {
+     "at": "w5-0.03",
+     "on": "prop:raise",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "kick": "w9"
+    }
+   ],
+   "props": [
+    {
+     "prop": "dinga_list",
+     "name": "dinga",
+     "pos": [
+      0.4,
+      -1.6,
+      0
+     ],
+     "yaw": 0,
+     "hide": 1.6099999999999994
+    },
+    {
+     "prop": "dinga_up",
+     "name": "spoon",
+     "pos": [
+      0.4,
+      -1.6,
+      0
+     ],
+     "yaw": 0,
+     "show": 1.6099999999999994
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "raise",
+     "pos": [
+      -0.6,
+      -1,
+      0
+     ],
+     "size": [
+      8.4,
+      2,
+      11.0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w5",
+     0.7
+    ],
+    [
+     "whoosh",
+     "w7",
+     1.0
+    ],
+    [
+     "bell_toll",
+     "w9",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Last week, Toby was in the bathroom.",
+   "set": "bathroom",
+   "place": {
+    "toby": [
+     5.6,
+     -5.9,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "toby",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 5.6,
+      "y": -5.9,
+      "yaw": 0,
+      "h": 1.7
+     },
+     "pre": true
+    },
+    {
+     "who": "toby",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "toby",
+     "do": "look",
+     "at": 0.1,
+     "turn": 14
+    },
+    {
+     "who": "toby",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "toby",
+     "do": "look",
+     "at": "w5",
+     "turn": -24
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "toby",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.3,
+     "punch": "w5"
+    }
+   ],
+   "props": [
+    {
+     "prop": "toilet",
+     "name": "bathroom",
+     "pos": [
+      5.6,
+      -6.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "bell_toll",
+     "w5",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Now Toby only says \"ding.\"",
+   "set": "classroom",
+   "place": {
+    "toby": [
+     1.2,
+     0,
+     0
+    ],
+    "luna": [
+     -3.4,
+     0.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "toby",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    },
+    {
+     "who": "luna",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "toby",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "arms.swing": [
+       60,
+       60
+      ],
+      "head.tilt": 16
+     },
+     "keep": true,
+     "face": "dizzy"
+    },
+    {
+     "who": "toby",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "arms.swing": [
+       60,
+       60
+      ],
+      "head.tilt": -16
+     },
+     "keep": true,
+     "face": "dizzy"
+    },
+    {
+     "who": "toby",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "arms.swing": [
+       168,
+       168
+      ],
+      "head.tilt": 0
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "luna",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "toby",
+      "luna"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2
+    },
+    {
+     "at": "w3-0.03",
+     "on": "toby",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w4"
+    }
+   ],
+   "props": [],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "DING!",
+     "show": "w4",
+     "color": "#facc15",
+     "sfx": "ui_pop",
+     "z": 7.2,
+     "size": 0.8,
+     "over": "toby"
+    }
+   ],
+   "sfx": [
+    [
+     "bell_toll",
+     "w4",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "And one more rule. Attendance counts for everybody.",
+   "set": "classroom",
+   "place": {
+    "maya": [
+     0,
+     0.6,
+     0
+    ],
+    "os": [
+     3.6,
+     -1.6,
+     0
+    ],
+    "kid": [
+     -3.6,
+     -1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "rarm.swing": 165,
+      "rarm.raise": -4
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "os",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "kid",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "at": "w5+0.00",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "os",
+     "do": "pose",
+     "at": "w5+0.10",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "at": "w5+0.20",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "maya",
+     "size": "medium",
+     "height": "chest",
+     "az": 6,
+     "world_az": true,
+     "punch": "w3"
+    },
+    {
+     "at": "w4-0.03",
+     "on": [
+      "maya",
+      "os",
+      "kid"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w6"
+    }
+   ],
+   "props": [],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "RULE 2",
+     "show": "w1",
+     "color": "#facc15",
+     "sfx": "ding",
+     "z": 6.7,
+     "size": 0.6,
+     "hide": "w4-0.05",
+     "over": "maya"
+    },
+    {
+     "text": "HERE!",
+     "show": "w5",
+     "color": "#22c55e",
+     "sfx": "ding",
+     "pos": [
+      0,
+      -1.6,
+      7.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Even teachers.",
+   "set": "school_hall",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:staff",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.15,
+     "punch": "w1"
+    }
+   ],
+   "props": [
+    {
+     "prop": "lasagnella",
+     "name": "lasagna",
+     "pos": [
+      2.7,
+      0,
+      0
+     ],
+     "yaw": 10,
+     "path": [
+      [
+       0,
+       2.7,
+       0,
+       10,
+       0,
+       0
+      ],
+      [
+       0.01,
+       2.7,
+       0,
+       10,
+       0.0,
+       0
+      ],
+      [
+       0.045,
+       2.7,
+       0,
+       10,
+       0.525,
+       0
+      ],
+      [
+       0.11,
+       2.7,
+       0,
+       10,
+       0.7,
+       0
+      ],
+      [
+       0.175,
+       2.7,
+       0,
+       10,
+       0.525,
+       0
+      ],
+      [
+       0.24,
+       2.7,
+       0,
+       10,
+       0.0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "flamingo_moped",
+     "name": "flamingo",
+     "pos": [
+      -2.5,
+      0,
+      0
+     ],
+     "yaw": -28
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "frames": [
+    {
+     "name": "staff",
+     "pos": [
+      0.3,
+      0,
+      0
+     ],
+     "size": [
+      9.6,
+      2,
+      9.0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "HERE!",
+     "show": "w1",
+     "color": "#22c55e",
+     "sfx": "ding",
+     "size": 0.6,
+     "pos": [
+      2.7,
+      0.4,
+      9.0
+     ]
+    },
+    {
+     "text": "HERE!",
+     "show": "w1+0.2",
+     "color": "#22c55e",
+     "sfx": "ding",
+     "size": 0.6,
+     "pos": [
+      -2.5,
+      0.4,
+      9.0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So, Monday. I'm Finn.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     -5.9,
+     -3.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sleep",
+     "at": 0,
+     "on": "bed",
+     "pre": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "high",
+     "az": -55,
+     "world_az": true,
+     "amount": 0.4
+    }
+   ],
+   "props": [],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "8:59",
+     "show": "w1",
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "size": 0.7,
+     "pos": [
+      -7.6,
+      -3,
+      6.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "I wake up late.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     -5.9,
+     -3.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": "bed",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w3+0.15",
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": -80,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ],
+   "props": [],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "fire_alarm",
+     0,
+     0.35
+    ]
+   ]
+  },
+  {
+   "text": "Luna texts me.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     1.5,
+     0,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "at": 0,
+     "item": "phone",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0.1,
+     "nod": 14
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 6,
+     "world_az": true,
+     "amount": 0.4
+    }
+   ],
+   "props": [],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "\"Bro, he's on the F's.\"",
+   "set": "bedroom",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:phone",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.4,
+     "punch": "w4"
+    }
+   ],
+   "props": [
+    {
+     "prop": "luna_text",
+     "name": "phone",
+     "pos": [
+      0,
+      -1,
+      0.3
+     ],
+     "yaw": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0,
+     1.0
+    ],
+    [
+     "ui_pop",
+     "w1",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Then, from very far away, I hear it.",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "rarm.swing": 150,
+      "rarm.raise": -20,
+      "head.tilt": 12
+     },
+     "keep": true,
+     "face": "sus"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w6",
+     "face": "terror"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w1",
+     "turn": 25
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true,
+     "amount": 0.3
+    },
+    {
+     "at": "w5-0.03",
+     "on": "me",
+     "size": "close",
+     "height": "chest",
+     "az": -8,
+     "world_az": true,
+     "amount": 0.6
+    }
+   ],
+   "props": [],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w4",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "\"Finn.\"",
+   "set": "classroom",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:bell",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.05,
+     "amount": 0.6
+    }
+   ],
+   "props": [
+    {
+     "prop": "dinga_yell",
+     "name": "dinga",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       0,
+       -1,
+       0,
+       0,
+       0
+      ],
+      [
+       0.02,
+       0,
+       -1,
+       0,
+       0.0,
+       0
+      ],
+      [
+       0.06,
+       0,
+       -1,
+       0,
+       0.375,
+       0
+      ],
+      [
+       0.1,
+       0,
+       -1,
+       0,
+       0.5,
+       0
+      ],
+      [
+       0.14,
+       0,
+       -1,
+       0,
+       0.375,
+       0
+      ],
+      [
+       0.18,
+       0,
+       -1,
+       0,
+       0.0,
+       0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "bell",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "size": [
+      5.6,
+      2,
+      9.4
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "1/3",
+     "show": 0,
+     "color": "#facc15",
+     "sfx": "ding",
+     "size": 0.8,
+     "pos": [
+      0,
+      -0.8,
+      8.5
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "bell_toll",
+     0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "I scream \"HERE!\"",
+   "set": "bedroom",
+   "place": {
+    "me": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "arms.swing": [
+       140,
+       140
+      ],
+      "arms.twist": [
+       20,
+       20
+      ],
+      "head.nod": -14
+     },
+     "keep": true,
+     "face": "scream"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w1",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.6,
+     "punch": "w2"
+    }
+   ],
+   "props": [],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "HERE!",
+     "show": "w2",
+     "color": "#22c55e",
+     "sfx": "ding",
+     "z": 6.9,
+     "size": 0.9,
+     "over": "me"
+    }
+   ]
+  },
+  {
+   "text": "Wrong building.",
+   "set": "driveway",
+   "place": {
+    "me": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w1",
+     "pose": "facepalm",
+     "keep": true,
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.1,
+     "punch": "w1"
+    }
+   ],
+   "props": [],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "SCHOOL: 2 MILES",
+     "show": "w0",
+     "color": "#f97316",
+     "sfx": "ui_error",
+     "z": 7.2,
+     "size": 0.42,
+     "over": "me"
+    }
+   ]
+  },
+  {
+   "text": "\"Finn.\"",
+   "set": "classroom",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:bell",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.05,
+     "amount": 0.6
+    }
+   ],
+   "props": [
+    {
+     "prop": "dinga_yell",
+     "name": "dinga",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       0,
+       -1,
+       0,
+       0,
+       0
+      ],
+      [
+       0.02,
+       0,
+       -1,
+       0,
+       0.0,
+       0
+      ],
+      [
+       0.06,
+       0,
+       -1,
+       0,
+       0.375,
+       0
+      ],
+      [
+       0.1,
+       0,
+       -1,
+       0,
+       0.5,
+       0
+      ],
+      [
+       0.14,
+       0,
+       -1,
+       0,
+       0.375,
+       0
+      ],
+      [
+       0.18,
+       0,
+       -1,
+       0,
+       0.0,
+       0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "bell",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "size": [
+      5.199999999999999,
+      2,
+      8.6
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "2/3",
+     "show": 0,
+     "color": "#f97316",
+     "sfx": "ding",
+     "size": 0.8,
+     "pos": [
+      0,
+      -0.8,
+      8.34
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "bell_toll",
+     0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "I'm hopping downstairs in one sock.",
+   "set": "living_room",
+   "place": {
+    "me": [
+     3.4,
+     0.6,
+     -70
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "striped_sock"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       120,
+       120
+      ],
+      "arms.raise": [
+       30,
+       30
+      ]
+     },
+     "keep": true,
+     "face": "terror",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "jump",
+     "at": 0.05,
+     "dx": -1.7,
+     "dy": 0,
+     "height": 1.2
+    },
+    {
+     "who": "me",
+     "do": "jump",
+     "at": "w2+0.1",
+     "dx": -1.7,
+     "dy": 0,
+     "height": 1.2
+    },
+    {
+     "who": "me",
+     "do": "jump",
+     "at": "w4",
+     "dx": -1.7,
+     "dy": 0,
+     "height": 1.2
+    },
+    {
+     "who": "me",
+     "do": "turn",
+     "at": "w5",
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:hopbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.1,
+     "punch": "w5"
+    }
+   ],
+   "props": [],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "hopbox",
+     "pos": [
+      1.0,
+      0.6,
+      0
+     ],
+     "size": [
+      8.0,
+      2,
+      7.6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     0.05,
+     0.4
+    ],
+    [
+     "boing",
+     "w2+0.1",
+     0.4
+    ],
+    [
+     "boing",
+     "w4",
+     0.4
+    ]
+   ],
+   "not_shown": {
+    "stairs": "he hops across the living room, straight off the stairs"
+   }
+  },
+  {
+   "text": "\"Finn.\"",
+   "set": "classroom",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:bell",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.05,
+     "amount": 0.6
+    }
+   ],
+   "props": [
+    {
+     "prop": "dinga_yell",
+     "name": "dinga",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       0,
+       -1,
+       0,
+       0,
+       0
+      ],
+      [
+       0.02,
+       0,
+       -1,
+       0,
+       0.0,
+       0
+      ],
+      [
+       0.06,
+       0,
+       -1,
+       0,
+       0.375,
+       0
+      ],
+      [
+       0.1,
+       0,
+       -1,
+       0,
+       0.5,
+       0
+      ],
+      [
+       0.14,
+       0,
+       -1,
+       0,
+       0.375,
+       0
+      ],
+      [
+       0.18,
+       0,
+       -1,
+       0,
+       0.0,
+       0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "bell",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "size": [
+      4.8,
+      2,
+      7.800000000000001
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "3/3",
+     "show": 0,
+     "color": "#ef4444",
+     "sfx": "ding",
+     "size": 0.8,
+     "pos": [
+      0,
+      -0.8,
+      8.18
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "bell_toll",
+     0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Silence. Then...",
+   "set": "living_room",
+   "place": {
+    "me": [
+     -1.5,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "striped_sock"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0.3,
+     "turn": 22
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w1",
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w1",
+     "turn": -20
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.5
+    },
+    {
+     "at": "w1-0.03",
+     "on": "me",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true,
+     "amount": 0.5
+    }
+   ],
+   "props": [],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "ding. Ding. Ding.",
+   "set": "driveway",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:march",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2,
+     "punch": "w2"
+    }
+   ],
+   "props": [
+    {
+     "prop": "street_on",
+     "name": "glow",
+     "pos": [
+      6.2,
+      -4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "street_on",
+     "name": "glow",
+     "pos": [
+      -6.2,
+      -4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "dinga_idle",
+     "name": "dinga",
+     "pos": [
+      0,
+      -9,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0.0,
+       0.0,
+       -9.0,
+       0,
+       0.0,
+       0
+      ],
+      [
+       0.077,
+       0.0,
+       -8.517,
+       -5,
+       0.525,
+       0
+      ],
+      [
+       0.154,
+       0.0,
+       -8.033,
+       -5,
+       0.7,
+       0
+      ],
+      [
+       0.231,
+       0.0,
+       -7.55,
+       -5,
+       0.525,
+       0
+      ],
+      [
+       0.308,
+       0.0,
+       -7.067,
+       0,
+       0.0,
+       0
+      ],
+      [
+       0.385,
+       0.0,
+       -6.583,
+       5,
+       0.525,
+       0
+      ],
+      [
+       0.463,
+       0.0,
+       -6.1,
+       5,
+       0.7,
+       0
+      ],
+      [
+       0.54,
+       0.0,
+       -5.617,
+       5,
+       0.525,
+       0
+      ],
+      [
+       0.617,
+       0.0,
+       -5.133,
+       0,
+       0.0,
+       0
+      ],
+      [
+       0.694,
+       0.0,
+       -4.65,
+       -5,
+       0.525,
+       0
+      ],
+      [
+       0.771,
+       0.0,
+       -4.167,
+       -5,
+       0.7,
+       0
+      ],
+      [
+       0.848,
+       0.0,
+       -3.683,
+       -5,
+       0.525,
+       0
+      ],
+      [
+       0.925,
+       0.0,
+       -3.2,
+       0,
+       0.0,
+       0
+      ],
+      [
+       1.002,
+       0.0,
+       -2.717,
+       5,
+       0.525,
+       0
+      ],
+      [
+       1.079,
+       0.0,
+       -2.233,
+       5,
+       0.7,
+       0
+      ],
+      [
+       1.156,
+       0.0,
+       -1.75,
+       5,
+       0.525,
+       0
+      ],
+      [
+       1.233,
+       0.0,
+       -1.267,
+       0,
+       0.0,
+       0
+      ],
+      [
+       1.31,
+       0.0,
+       -0.783,
+       -5,
+       0.525,
+       0
+      ],
+      [
+       1.388,
+       0.0,
+       -0.3,
+       -5,
+       0.7,
+       0
+      ],
+      [
+       1.465,
+       0.0,
+       0.183,
+       -5,
+       0.525,
+       0
+      ],
+      [
+       1.542,
+       0.0,
+       0.667,
+       0,
+       0.0,
+       0
+      ],
+      [
+       1.619,
+       0.0,
+       1.15,
+       5,
+       0.525,
+       0
+      ],
+      [
+       1.696,
+       0.0,
+       1.633,
+       5,
+       0.7,
+       0
+      ],
+      [
+       1.773,
+       0.0,
+       2.117,
+       5,
+       0.525,
+       0
+      ],
+      [
+       1.85,
+       0.0,
+       2.6,
+       0,
+       0.0,
+       0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "march",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "size": [
+      8.8,
+      2,
+      9.0
+     ]
+    }
+   ],
+   "look": "dusk",
+   "sfx": [
+    [
+     "bell_toll",
+     0,
+     1.0
+    ],
+    [
+     "bell_toll",
+     "w1",
+     1.0
+    ],
+    [
+     "bell_toll",
+     "w2",
+     1.0
+    ],
+    [
+     "punch",
+     0,
+     0.6
+    ],
+    [
+     "punch",
+     "w1",
+     0.6
+    ],
+    [
+     "punch",
+     "w2",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "I lock the door.",
+   "set": "living_room",
+   "place": {
+    "me": [
+     1.9,
+     -3.6,
+     -160
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "striped_sock"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "me",
+     "do": "turn",
+     "at": "w3",
+     "yaw": -20
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       90,
+       90
+      ]
+     },
+     "keep": true,
+     "face": "terror",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w3+0.1",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:doorbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w1"
+    }
+   ],
+   "props": [
+    {
+     "prop": "home_leaf",
+     "name": "door",
+     "pos": [
+      2.9,
+      -6.9,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       2.9,
+       -6.9,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "padlock",
+     "name": "lock",
+     "pos": [
+      5.9,
+      -6.2,
+      2.6
+     ],
+     "yaw": 0,
+     "scale": 0.6,
+     "show": -0.08999999999999772,
+     "path": [
+      [
+       -0.08999999999999772,
+       5.9,
+       -5.6000000000000005,
+       0,
+       7,
+       0,
+       0.8
+      ],
+      [
+       0.060000000000002274,
+       5.9,
+       -6.2,
+       0,
+       2.6,
+       0,
+       0.6
+      ],
+      [
+       0.1400000000000023,
+       5.9,
+       -6.2,
+       0,
+       2.9,
+       6,
+       0.6
+      ],
+      [
+       0.22000000000000228,
+       5.9,
+       -6.2,
+       0,
+       2.6,
+       0,
+       0.6
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "doorbox",
+     "pos": [
+      4.6,
+      -5,
+      0
+     ],
+     "size": [
+      9.4,
+      2,
+      9.0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "metal_heavy",
+     "w1",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "I push the couch against it.",
+   "set": "living_room",
+   "place": {
+    "me": [
+     -3.6,
+     -2.6,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "striped_sock"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       88,
+       88
+      ],
+      "torso.pitch": 14
+     },
+     "keep": true,
+     "face": "pain",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -0.9,
+      -2.6
+     ],
+     "stop": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:doorbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.15,
+     "kick": "w4"
+    }
+   ],
+   "props": [
+    {
+     "prop": "home_leaf",
+     "name": "door",
+     "pos": [
+      2.9,
+      -6.9,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       2.9,
+       -6.9,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "padlock",
+     "name": "lock",
+     "pos": [
+      5.9,
+      -6.2,
+      2.6
+     ],
+     "yaw": 0,
+     "scale": 0.6
+    },
+    {
+     "prop": "big_couch",
+     "name": "couch",
+     "pos": [
+      1.6,
+      -4.7,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       1.8,
+       -4.3,
+       0,
+       0,
+       0
+      ],
+      [
+       0.730000000000004,
+       5.0,
+       -4.7,
+       0,
+       0,
+       0
+      ],
+      [
+       0.830000000000004,
+       4.9,
+       -4.7,
+       3,
+       0.15,
+       0
+      ],
+      [
+       0.9300000000000039,
+       5.0,
+       -4.7,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "doorbox",
+     "pos": [
+      3.6,
+      -4,
+      0
+     ],
+     "size": [
+      10.6,
+      2,
+      9.2
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_scratch",
+     0.1,
+     0.8
+    ],
+    [
+     "ui_scratch",
+     0.6,
+     0.8
+    ],
+    [
+     "punch",
+     "w4",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Then the fridge.",
+   "set": "living_room",
+   "place": {
+    "me": [
+     -0.2,
+     -0.8,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "striped_sock"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hips",
+     "keep": true,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:doorbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w2"
+    }
+   ],
+   "props": [
+    {
+     "prop": "home_leaf",
+     "name": "door",
+     "pos": [
+      2.9,
+      -6.9,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       2.9,
+       -6.9,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "big_couch",
+     "name": "couch",
+     "pos": [
+      5.0,
+      -4.7,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "big_fridge",
+     "name": "fridge",
+     "pos": [
+      6.4,
+      -2.2,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       5.2,
+       -2.2,
+       14,
+       6.5,
+       0
+      ],
+      [
+       0.27999999999999403,
+       5.2,
+       -2.2,
+       -4,
+       0,
+       0
+      ],
+      [
+       0.35999999999999405,
+       5.2,
+       -2.2,
+       -8,
+       0.4,
+       0
+      ],
+      [
+       0.459999999999994,
+       5.2,
+       -2.2,
+       -4,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "doorbox",
+     "pos": [
+      3.2,
+      -2,
+      0
+     ],
+     "size": [
+      9.8,
+      2,
+      9.0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "punch",
+     "w2",
+     1.0
+    ],
+    [
+     "metal_heavy",
+     "w2",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Then my grandma. She's fine with it.",
+   "set": "living_room",
+   "place": {
+    "nana": [
+     2.6,
+     -1.2,
+     0
+    ],
+    "me": [
+     -1.9,
+     -0.4,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "striped_sock"
+    },
+    {
+     "who": "nana",
+     "do": "drop",
+     "at": "w2",
+     "height": 8
+    },
+    {
+     "who": "nana",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "nana",
+     "do": "face",
+     "at": "w3",
+     "face": "happy"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "nana",
+     "do": "wave",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w2+0.2",
+     "pose": "shrug",
+     "keep": true,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:doorbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w2"
+    },
+    {
+     "at": "w3-0.03",
+     "on": "nana",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.5,
+     "punch": "w4"
+    }
+   ],
+   "props": [
+    {
+     "prop": "home_leaf",
+     "name": "door",
+     "pos": [
+      2.9,
+      -6.9,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       2.9,
+       -6.9,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "big_couch",
+     "name": "couch",
+     "pos": [
+      5.0,
+      -4.7,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "big_fridge",
+     "name": "fridge",
+     "pos": [
+      6.6,
+      -2.4,
+      0
+     ],
+     "yaw": -4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "doorbox",
+     "pos": [
+      3.0,
+      -2,
+      0
+     ],
+     "size": [
+      10.4,
+      2,
+      9.0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "punch",
+     "w2",
+     0.6
+    ],
+    [
+     "boing",
+     "w2",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Ding. The street lights go out.",
+   "set": "driveway",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:march",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2,
+     "kick": "w4"
+    }
+   ],
+   "props": [
+    {
+     "prop": "street_on",
+     "name": "glow",
+     "pos": [
+      5.2,
+      -3,
+      0
+     ],
+     "yaw": 0,
+     "hide": 1.2700000000000031
+    },
+    {
+     "prop": "street_on",
+     "name": "glow",
+     "pos": [
+      -5.2,
+      -3,
+      0
+     ],
+     "yaw": 0,
+     "hide": 1.5200000000000031
+    },
+    {
+     "prop": "street_off",
+     "name": "off",
+     "pos": [
+      5.2,
+      -3,
+      0
+     ],
+     "yaw": 0,
+     "show": 1.2700000000000031
+    },
+    {
+     "prop": "street_off",
+     "name": "off",
+     "pos": [
+      -5.2,
+      -3,
+      0
+     ],
+     "yaw": 0,
+     "show": 1.5200000000000031
+    },
+    {
+     "prop": "dinga_idle",
+     "name": "dinga",
+     "pos": [
+      0,
+      -8,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0.0,
+       0.0,
+       -8.0,
+       0,
+       0.0,
+       0
+      ],
+      [
+       0.106,
+       0.0,
+       -7.292,
+       -5,
+       0.45,
+       0
+      ],
+      [
+       0.212,
+       0.0,
+       -6.583,
+       -5,
+       0.6,
+       0
+      ],
+      [
+       0.318,
+       0.0,
+       -5.875,
+       -5,
+       0.45,
+       0
+      ],
+      [
+       0.423,
+       0.0,
+       -5.167,
+       0,
+       0.0,
+       0
+      ],
+      [
+       0.529,
+       0.0,
+       -4.458,
+       5,
+       0.45,
+       0
+      ],
+      [
+       0.635,
+       0.0,
+       -3.75,
+       5,
+       0.6,
+       0
+      ],
+      [
+       0.741,
+       0.0,
+       -3.042,
+       5,
+       0.45,
+       0
+      ],
+      [
+       0.847,
+       0.0,
+       -2.333,
+       0,
+       0.0,
+       0
+      ],
+      [
+       0.953,
+       0.0,
+       -1.625,
+       -5,
+       0.45,
+       0
+      ],
+      [
+       1.058,
+       0.0,
+       -0.917,
+       -5,
+       0.6,
+       0
+      ],
+      [
+       1.164,
+       0.0,
+       -0.208,
+       -5,
+       0.45,
+       0
+      ],
+      [
+       1.27,
+       0.0,
+       0.5,
+       0,
+       0.0,
+       0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "march",
+     "pos": [
+      0,
+      -2,
+      0
+     ],
+     "size": [
+      11.2,
+      2,
+      10.4
+     ]
+    }
+   ],
+   "look": "dusk",
+   "sfx": [
+    [
+     "bell_toll",
+     0,
+     1.0
+    ],
+    [
+     "ui_drop",
+     "w4",
+     1.0
+    ],
+    [
+     "ui_drop",
+     "w4+0.25",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Ding. My dog packs a suitcase.",
+   "set": "living_room",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:dogbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.5,
+     "punch": "w5"
+    }
+   ],
+   "props": [
+    {
+     "prop": "suitcase",
+     "name": "suitcase",
+     "pos": [
+      -5.6,
+      0.3,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       -5.6,
+       0.3,
+       10,
+       0,
+       0
+      ],
+      [
+       0.86,
+       -5.6,
+       0.3,
+       10,
+       0.0,
+       0
+      ],
+      [
+       0.925,
+       -5.6,
+       0.3,
+       10,
+       0.6,
+       0
+      ],
+      [
+       0.99,
+       -5.6,
+       0.3,
+       10,
+       0.8,
+       0
+      ],
+      [
+       1.055,
+       -5.6,
+       0.3,
+       10,
+       0.6,
+       0
+      ],
+      [
+       1.12,
+       -5.6,
+       0.3,
+       10,
+       0.0,
+       0
+      ],
+      [
+       1.16,
+       -5.6,
+       0.3,
+       10,
+       0.0,
+       0
+      ],
+      [
+       1.225,
+       -5.6,
+       0.3,
+       10,
+       0.6,
+       0
+      ],
+      [
+       1.29,
+       -5.6,
+       0.3,
+       10,
+       0.8,
+       0
+      ],
+      [
+       1.355,
+       -5.6,
+       0.3,
+       10,
+       0.6,
+       0
+      ],
+      [
+       1.42,
+       -5.6,
+       0.3,
+       10,
+       0.0,
+       0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "dog",
+     "style": "dog",
+     "scale": 1.0,
+     "at": [
+      -2.6,
+      0.2,
+      35
+     ],
+     "pecks": [
+      "w3",
+      "w4",
+      "w5"
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "dogbox",
+     "pos": [
+      -4.1,
+      0.3,
+      0
+     ],
+     "size": [
+      6.6,
+      2,
+      4.8
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "bell_toll",
+     0,
+     1.0
+    ],
+    [
+     "cloth",
+     "w3",
+     1.0
+    ],
+    [
+     "cloth",
+     "w5",
+     1.0
+    ]
+   ],
+   "not_shown": {
+    "dog": "the dog creature"
+   }
+  },
+  {
+   "text": "Ding. He's on the porch.",
+   "set": "driveway",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:porch",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.7,
+     "punch": "w4"
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_wall_home",
+     "name": "porch wall",
+     "pos": [
+      0,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "home_leaf",
+     "name": "door",
+     "pos": [
+      -2.1,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "dinga_idle",
+     "name": "dinga",
+     "pos": [
+      0,
+      0.3,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       0,
+       0.3,
+       0,
+       0,
+       0
+      ],
+      [
+       0.01,
+       0,
+       0.3,
+       0,
+       0.0,
+       0
+      ],
+      [
+       0.025,
+       0,
+       0.3,
+       0,
+       0.6,
+       0
+      ],
+      [
+       0.05,
+       0,
+       0.3,
+       0,
+       0.8,
+       0
+      ],
+      [
+       0.075,
+       0,
+       0.3,
+       0,
+       0.6,
+       0
+      ],
+      [
+       0.1,
+       0,
+       0.3,
+       0,
+       0.0,
+       0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "porch",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "size": [
+      7.6,
+      2,
+      8.8
+     ]
+    }
+   ],
+   "look": "dusk",
+   "sfx": [
+    [
+     "bell_toll",
+     0,
+     1.0
+    ],
+    [
+     "punch",
+     0.1,
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "And my mom lets him in.",
+   "set": "living_room",
+   "place": {
+    "mom": [
+     0.9,
+     -3.6,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "wave",
+     "at": "w3",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:doorbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3+0.2"
+    }
+   ],
+   "props": [
+    {
+     "prop": "home_leaf",
+     "name": "door",
+     "pos": [
+      2.9,
+      -6.9,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       2.9,
+       -6.9,
+       0,
+       0,
+       0
+      ],
+      [
+       0.1799999999999926,
+       2.9,
+       -6.9,
+       0,
+       0,
+       0
+      ],
+      [
+       0.7499999999999943,
+       2.9,
+       -6.9,
+       -100,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "dinga_idle",
+     "name": "dinga",
+     "pos": [
+      5,
+      -10.5,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       5,
+       -10.6,
+       0,
+       0,
+       0
+      ],
+      [
+       0.6,
+       5.0,
+       -10.6,
+       0,
+       0.0,
+       0
+      ],
+      [
+       0.665,
+       5.0,
+       -10.083,
+       -5,
+       0.3,
+       0
+      ],
+      [
+       0.73,
+       5.0,
+       -9.567,
+       -5,
+       0.4,
+       0
+      ],
+      [
+       0.795,
+       5.0,
+       -9.05,
+       -5,
+       0.3,
+       0
+      ],
+      [
+       0.86,
+       5.0,
+       -8.533,
+       0,
+       0.0,
+       0
+      ],
+      [
+       0.925,
+       5.0,
+       -8.017,
+       5,
+       0.3,
+       0
+      ],
+      [
+       0.99,
+       5.0,
+       -7.5,
+       5,
+       0.4,
+       0
+      ],
+      [
+       1.055,
+       5.0,
+       -6.983,
+       5,
+       0.3,
+       0
+      ],
+      [
+       1.12,
+       5.0,
+       -6.467,
+       0,
+       0.0,
+       0
+      ],
+      [
+       1.185,
+       5.0,
+       -5.95,
+       -5,
+       0.3,
+       0
+      ],
+      [
+       1.25,
+       5.0,
+       -5.433,
+       -5,
+       0.4,
+       0
+      ],
+      [
+       1.315,
+       5.0,
+       -4.917,
+       -5,
+       0.3,
+       0
+      ],
+      [
+       1.38,
+       5.0,
+       -4.4,
+       0,
+       0.0,
+       0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "doorbox",
+     "pos": [
+      3.6,
+      -4.5,
+      0
+     ],
+     "size": [
+      9.4,
+      2,
+      8.8
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "door_open",
+     "w2",
+     1.0
+    ],
+    [
+     "bell_toll",
+     "w5",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "\"Oh! You must be Finn's teacher!\"",
+   "set": "living_room",
+   "place": {
+    "mom": [
+     -1.6,
+     -0.6,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face",
+     "keep": true,
+     "face": "joy",
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -8,
+     "world_az": true,
+     "amount": 0.3
+    },
+    {
+     "at": "w3-0.03",
+     "on": [
+      "mom",
+      "prop:dinga"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w5"
+    }
+   ],
+   "props": [
+    {
+     "prop": "dinga_idle",
+     "name": "dinga",
+     "pos": [
+      3.0,
+      -1.2,
+      0
+     ],
+     "yaw": 25
+    },
+    {
+     "prop": "home_leaf",
+     "name": "door",
+     "pos": [
+      2.9,
+      -6.9,
+      0
+     ],
+     "yaw": -100,
+     "path": [
+      [
+       0,
+       2.9,
+       -6.9,
+       -100,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "MOM.",
+   "set": "living_room",
+   "place": {
+    "me": [
+     -3,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "striped_sock"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream",
+     "pre": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.05,
+     "amount": 0.7
+    }
+   ],
+   "props": [],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Now he's on our couch, crying at my baby photos.",
+   "set": "living_room",
+   "place": {
+    "mom": [
+     -6.3,
+     -2.9,
+     0
+    ],
+    "me": [
+     2.9,
+     0.4,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": -6.2,
+      "y": -2.9,
+      "yaw": 0,
+      "h": 1.9
+     },
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "at": 0.1,
+     "turn": 25
+    },
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "striped_sock"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w5",
+     "pose": "arms_crossed",
+     "keep": true,
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:sofa",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2
+    },
+    {
+     "at": "w5-0.03",
+     "on": "prop:weep",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.4,
+     "punch": "w9"
+    }
+   ],
+   "props": [
+    {
+     "prop": "big_couch",
+     "name": "couch",
+     "pos": [
+      -3.6,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "dinga_cry",
+     "name": "dinga",
+     "pos": [
+      -2.9,
+      -2.9,
+      0.45
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "baby_photo",
+     "name": "baby photos",
+     "pos": [
+      -2.9,
+      -0.05,
+      2.0
+     ],
+     "yaw": 0,
+     "scale": 0.62
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "sofa",
+     "pos": [
+      -2.6,
+      -2,
+      0
+     ],
+     "size": [
+      10.2,
+      2,
+      8.4
+     ]
+    },
+    {
+     "name": "weep",
+     "pos": [
+      -2.9,
+      -1,
+      0
+     ],
+     "size": [
+      5.4,
+      2,
+      7.6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     "w4",
+     0.6
+    ],
+    [
+     "ui_drop",
+     "w5",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Then he stands up. The spoon goes up.",
+   "set": "living_room",
+   "place": {
+    "me": [
+     0.9,
+     1.2,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "striped_sock"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w4",
+     "face": "terror"
+    },
+    {
+     "who": "me",
+     "do": "backwards",
+     "at": "w4",
+     "dist": 0.9,
+     "dur": 0.5
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w7",
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:rise",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2
+    },
+    {
+     "at": "w4-0.03",
+     "on": "prop:rise",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "kick": "w7"
+    }
+   ],
+   "props": [
+    {
+     "prop": "big_couch",
+     "name": "couch",
+     "pos": [
+      -3.6,
+      -3.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "dinga_list",
+     "name": "dinga",
+     "pos": [
+      -3.2,
+      -0.6,
+      0
+     ],
+     "yaw": -12,
+     "path": [
+      [
+       0,
+       -3.2,
+       -2.2,
+       -12,
+       0.4,
+       0
+      ],
+      [
+       0.9399999999999977,
+       -3.2,
+       -0.6,
+       -12,
+       0,
+       0
+      ]
+     ],
+     "hide": 1.7299999999999898
+    },
+    {
+     "prop": "dinga_up",
+     "name": "spoon",
+     "pos": [
+      -3.2,
+      -0.6,
+      0
+     ],
+     "yaw": -12,
+     "show": 1.7299999999999898
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "rise",
+     "pos": [
+      -1.6,
+      -0.4,
+      0
+     ],
+     "size": [
+      8.8,
+      2,
+      11.0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "punch",
+     "w3",
+     0.6
+    ],
+    [
+     "whoosh",
+     "w6",
+     1.0
+    ],
+    [
+     "bell_toll",
+     "w7",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "And that's when I see his clipboard.",
+   "set": "living_room",
+   "place": {
+    "me": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "striped_sock"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "terror",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w3",
+     "face": "sus"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w3",
+     "pose": "neutral",
+     "keep": true,
+     "face": "sus"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w4",
+     "turn": 18,
+     "nod": -8
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.4
+    },
+    {
+     "at": "w5-0.03",
+     "on": "prop:clip",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.5
+    }
+   ],
+   "props": [
+    {
+     "prop": "dinga_list",
+     "name": "dinga",
+     "pos": [
+      -5.6,
+      -2.4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "clip",
+     "pos": [
+      -6.6,
+      -1.4,
+      0.9
+     ],
+     "size": [
+      4.6,
+      2,
+      6.2
+     ]
+    }
+   ],
+   "not_shown": {
+    "clipboard": "it is in Dinga's hand"
+   }
+  },
+  {
+   "text": "The last name on the list... is his.",
+   "set": "living_room",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:list",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2
+    },
+    {
+     "at": "w6-0.03",
+     "on": "prop:zoom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.3,
+     "punch": "w7"
+    }
+   ],
+   "props": [
+    {
+     "prop": "name_list",
+     "name": "list",
+     "pos": [
+      0,
+      -1,
+      0.2
+     ],
+     "yaw": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "zoom",
+     "pos": [
+      0,
+      -0.6,
+      0.3
+     ],
+     "size": [
+      6.4,
+      2,
+      3.6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     "w2",
+     0.6
+    ],
+    [
+     "sparkle",
+     "w6",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "So I grab it.",
+   "set": "living_room",
+   "place": {
+    "me": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "striped_sock"
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "at": "w2",
+     "item": "clipboard"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w2",
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2"
+    }
+   ],
+   "props": [],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "cloth",
+     "w2",
+     1.0
+    ],
+    [
+     "whoosh",
+     "w2-0.1",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "\"Dinga?\" He freezes.",
+   "set": "living_room",
+   "place": {
+    "me": [
+     3.0,
+     0.8,
+     28
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "striped_sock"
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "at": 0,
+     "item": "clipboard",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 14,
+     "world_az": true,
+     "amount": 0.3
+    },
+    {
+     "at": "w1-0.03",
+     "on": "prop:standoff",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w2"
+    }
+   ],
+   "props": [
+    {
+     "prop": "dinga_up",
+     "name": "dinga",
+     "pos": [
+      -2.4,
+      -0.8,
+      0
+     ],
+     "yaw": -14,
+     "hide": 0.7000000000000028
+    },
+    {
+     "prop": "dinga_shock",
+     "name": "dinga2",
+     "pos": [
+      -2.4,
+      -0.8,
+      0
+     ],
+     "yaw": -14,
+     "show": 0.7000000000000028
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "standoff",
+     "pos": [
+      0.2,
+      -0.4,
+      0
+     ],
+     "size": [
+      9.4,
+      2,
+      8.6
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "1/3",
+     "show": 0,
+     "color": "#facc15",
+     "sfx": "ding",
+     "z": 6.6,
+     "size": 0.55,
+     "hide": "w1-0.04",
+     "over": "me"
+    }
+   ],
+   "sfx": [
+    [
+     "bell_toll",
+     "w2",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "\"Dinga?\" His eye twitches.",
+   "set": "living_room",
+   "place": {
+    "me": [
+     3.0,
+     0.8,
+     28
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "striped_sock"
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "at": 0,
+     "item": "clipboard",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 14,
+     "world_az": true,
+     "amount": 0.3
+    },
+    {
+     "at": "w1-0.03",
+     "on": "prop:face",
+     "size": "medium",
+     "height": "shoulder",
+     "az": -6,
+     "world_az": true,
+     "amount": 0.5,
+     "punch": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "dinga_shock",
+     "name": "dinga",
+     "pos": [
+      -2.4,
+      -0.8,
+      0
+     ],
+     "yaw": -8,
+     "hide": 1.0300000000000011
+    },
+    {
+     "prop": "dinga_twitch",
+     "name": "dinga2",
+     "pos": [
+      -2.4,
+      -0.8,
+      0
+     ],
+     "yaw": -8,
+     "show": 1.0300000000000011,
+     "path": [
+      [
+       1.0300000000000011,
+       -2.4699999999999998,
+       -0.8,
+       -8,
+       0,
+       0
+      ],
+      [
+       1.0900000000000012,
+       -2.33,
+       -0.8,
+       -8,
+       0,
+       0
+      ],
+      [
+       1.1500000000000012,
+       -2.4699999999999998,
+       -0.8,
+       -8,
+       0,
+       0
+      ],
+      [
+       1.210000000000001,
+       -2.33,
+       -0.8,
+       -8,
+       0,
+       0
+      ],
+      [
+       1.2700000000000011,
+       -2.4699999999999998,
+       -0.8,
+       -8,
+       0,
+       0
+      ],
+      [
+       1.3300000000000012,
+       -2.33,
+       -0.8,
+       -8,
+       0,
+       0
+      ],
+      [
+       1.390000000000001,
+       -2.4699999999999998,
+       -0.8,
+       -8,
+       0,
+       0
+      ],
+      [
+       1.450000000000001,
+       -2.33,
+       -0.8,
+       -8,
+       0,
+       0
+      ],
+      [
+       1.5100000000000011,
+       -2.4699999999999998,
+       -0.8,
+       -8,
+       0,
+       0
+      ],
+      [
+       1.5700000000000012,
+       -2.33,
+       -0.8,
+       -8,
+       0,
+       0
+      ],
+      [
+       1.6300000000000012,
+       -2.4699999999999998,
+       -0.8,
+       -8,
+       0,
+       0
+      ],
+      [
+       1.690000000000001,
+       -2.33,
+       -0.8,
+       -8,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "face",
+     "pos": [
+      -2.4,
+      -0.8,
+      2.9
+     ],
+     "size": [
+      3.9,
+      2,
+      3.8
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "2/3",
+     "show": 0,
+     "color": "#f97316",
+     "sfx": "ding",
+     "z": 6.6,
+     "size": 0.55,
+     "hide": "w1-0.04",
+     "over": "me"
+    }
+   ],
+   "sfx": [
+    [
+     "metal",
+     "w3",
+     0.7
+    ],
+    [
+     "metal",
+     "w3+0.2",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "\"Dinga?\"",
+   "set": "living_room",
+   "place": {
+    "me": [
+     3.0,
+     0.8,
+     28
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "striped_sock"
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "at": 0,
+     "item": "clipboard",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "torso.pitch": 8
+     },
+     "keep": true,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "world_az": true,
+     "amount": 0.8
+    }
+   ],
+   "props": [],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "3/3",
+     "show": 0,
+     "color": "#ef4444",
+     "sfx": "ding",
+     "z": 6.4,
+     "size": 0.45,
+     "over": "me"
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "He never said \"here.\"",
+   "set": "living_room",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:gone",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.3,
+     "kick": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "dinga_shock",
+     "name": "dinga",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "gone",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "size": [
+      7.2,
+      2,
+      9.4
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "ABSENT",
+     "show": "w3",
+     "color": "#ef4444",
+     "sfx": "thud",
+     "size": 0.95,
+     "pos": [
+      0,
+      0,
+      8.4
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "bell_toll",
+     "w3",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "So now he has to walk to his own house.",
+   "set": "driveway",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:lonely",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.1
+    }
+   ],
+   "props": [
+    {
+     "prop": "dinga_sad",
+     "name": "dinga",
+     "pos": [
+      -4,
+      0,
+      0
+     ],
+     "yaw": -40,
+     "path": [
+      [
+       0.0,
+       -3.6,
+       0.0,
+       -42,
+       0.0,
+       0
+      ],
+      [
+       0.098,
+       -3.317,
+       0.0,
+       -47,
+       0.262,
+       0
+      ],
+      [
+       0.197,
+       -3.033,
+       0.0,
+       -47,
+       0.35,
+       0
+      ],
+      [
+       0.295,
+       -2.75,
+       0.0,
+       -47,
+       0.262,
+       0
+      ],
+      [
+       0.393,
+       -2.467,
+       0.0,
+       -42,
+       0.0,
+       0
+      ],
+      [
+       0.492,
+       -2.183,
+       0.0,
+       -37,
+       0.262,
+       0
+      ],
+      [
+       0.59,
+       -1.9,
+       0.0,
+       -37,
+       0.35,
+       0
+      ],
+      [
+       0.688,
+       -1.617,
+       0.0,
+       -37,
+       0.262,
+       0
+      ],
+      [
+       0.787,
+       -1.333,
+       0.0,
+       -42,
+       0.0,
+       0
+      ],
+      [
+       0.885,
+       -1.05,
+       0.0,
+       -47,
+       0.262,
+       0
+      ],
+      [
+       0.983,
+       -0.767,
+       0.0,
+       -47,
+       0.35,
+       0
+      ],
+      [
+       1.082,
+       -0.483,
+       0.0,
+       -47,
+       0.262,
+       0
+      ],
+      [
+       1.18,
+       -0.2,
+       0.0,
+       -42,
+       0.0,
+       0
+      ],
+      [
+       1.278,
+       0.083,
+       0.0,
+       -37,
+       0.262,
+       0
+      ],
+      [
+       1.377,
+       0.367,
+       0.0,
+       -37,
+       0.35,
+       0
+      ],
+      [
+       1.475,
+       0.65,
+       0.0,
+       -37,
+       0.262,
+       0
+      ],
+      [
+       1.573,
+       0.933,
+       0.0,
+       -42,
+       0.0,
+       0
+      ],
+      [
+       1.672,
+       1.217,
+       0.0,
+       -47,
+       0.262,
+       0
+      ],
+      [
+       1.77,
+       1.5,
+       0.0,
+       -47,
+       0.35,
+       0
+      ],
+      [
+       1.868,
+       1.783,
+       0.0,
+       -47,
+       0.262,
+       0
+      ],
+      [
+       1.967,
+       2.067,
+       0.0,
+       -42,
+       0.0,
+       0
+      ],
+      [
+       2.065,
+       2.35,
+       0.0,
+       -37,
+       0.262,
+       0
+      ],
+      [
+       2.163,
+       2.633,
+       0.0,
+       -37,
+       0.35,
+       0
+      ],
+      [
+       2.262,
+       2.917,
+       0.0,
+       -37,
+       0.262,
+       0
+      ],
+      [
+       2.36,
+       3.2,
+       0.0,
+       -42,
+       0.0,
+       0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "lonely",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      9.4,
+      2,
+      8.6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "punch",
+     0.4,
+     0.6
+    ],
+    [
+     "punch",
+     0.85,
+     0.6
+    ],
+    [
+     "punch",
+     1.25,
+     0.6
+    ],
+    [
+     "punch",
+     1.7,
+     0.6
+    ]
+   ],
+   "not_shown": {
+    "door": ""
+   }
+  },
+  {
+   "text": "He's been knocking for nine days.",
+   "set": "driveway",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:front",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.3,
+     "punch": "w4"
+    }
+   ],
+   "props": [
+    {
+     "prop": "dinga_house",
+     "name": "house",
+     "pos": [
+      0,
+      -3.6,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "dinga_sad",
+     "name": "dinga",
+     "pos": [
+      -1.4,
+      -0.6,
+      0
+     ],
+     "yaw": 32,
+     "path": [
+      [
+       0.0,
+       -1.4,
+       -0.6,
+       32,
+       0,
+       0
+      ],
+      [
+       0.14,
+       -1.4,
+       -0.6,
+       41,
+       0,
+       0
+      ],
+      [
+       0.33,
+       -1.4,
+       -0.6,
+       32,
+       0,
+       0
+      ],
+      [
+       0.47000000000000003,
+       -1.4,
+       -0.6,
+       41,
+       0,
+       0
+      ],
+      [
+       0.66,
+       -1.4,
+       -0.6,
+       32,
+       0,
+       0
+      ],
+      [
+       0.8,
+       -1.4,
+       -0.6,
+       41,
+       0,
+       0
+      ],
+      [
+       0.99,
+       -1.4,
+       -0.6,
+       32,
+       0,
+       0
+      ],
+      [
+       1.13,
+       -1.4,
+       -0.6,
+       41,
+       0,
+       0
+      ],
+      [
+       1.32,
+       -1.4,
+       -0.6,
+       32,
+       0,
+       0
+      ],
+      [
+       1.46,
+       -1.4,
+       -0.6,
+       41,
+       0,
+       0
+      ],
+      [
+       1.6500000000000001,
+       -1.4,
+       -0.6,
+       32,
+       0,
+       0
+      ],
+      [
+       1.79,
+       -1.4,
+       -0.6,
+       41,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "front",
+     "pos": [
+      -0.3,
+      -2,
+      0
+     ],
+     "size": [
+      8.4,
+      2,
+      9.8
+     ]
+    }
+   ],
+   "look": "dusk",
+   "signs": [
+    {
+     "text": "DAY 9",
+     "show": "w4",
+     "color": "#f97316",
+     "sfx": "ding",
+     "size": 0.55,
+     "pos": [
+      1.9,
+      0,
+      7.4
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     0.14,
+     1.0
+    ],
+    [
+     "wood_knock",
+     0.47000000000000003,
+     1.0
+    ],
+    [
+     "wood_knock",
+     0.8,
+     1.0
+    ],
+    [
+     "wood_knock",
+     1.13,
+     1.0
+    ],
+    [
+     "wood_knock",
+     1.46,
+     1.0
+    ],
+    [
+     "wood_knock",
+     1.79,
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Nobody's home.",
+   "set": "driveway",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:front",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.6
+    }
+   ],
+   "props": [
+    {
+     "prop": "dinga_house",
+     "name": "house",
+     "pos": [
+      0,
+      -3.6,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "dinga_sad",
+     "name": "dinga",
+     "pos": [
+      -1.4,
+      -0.6,
+      0
+     ],
+     "yaw": 32
+    },
+    {
+     "prop": "cobweb",
+     "name": "web",
+     "pos": [
+      -2.2,
+      -3.0,
+      7.2
+     ],
+     "yaw": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "front",
+     "pos": [
+      -1.0,
+      -1.4,
+      0
+     ],
+     "size": [
+      6.0,
+      2,
+      8.0
+     ]
+    }
+   ],
+   "look": "dusk",
+   "sfx": [
+    [
+     "ui_drop",
+     "w1",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "Today we got a substitute.",
+   "set": "classroom",
+   "place": {
+    "toby": [
+     3.9,
+     0.8,
+     35
+    ],
+    "luna": [
+     -3.9,
+     0.8,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "toby",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "luna",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "toby",
+     "do": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "luna",
+     "do": "shock",
+     "at": "w4+0.1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "toby",
+      "prop:substitute",
+      "luna"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w4"
+    }
+   ],
+   "props": [
+    {
+     "prop": "sub_teacher",
+     "name": "substitute",
+     "pos": [
+      0,
+      -2,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       0,
+       -2,
+       0,
+       0,
+       0
+      ],
+      [
+       0.22,
+       0,
+       -2,
+       0,
+       0.0,
+       0
+      ],
+      [
+       0.285,
+       0,
+       -2,
+       0,
+       0.675,
+       0
+      ],
+      [
+       0.35,
+       0,
+       -2,
+       0,
+       0.9,
+       0
+      ],
+      [
+       0.415,
+       0,
+       -2,
+       0,
+       0.675,
+       0
+      ],
+      [
+       0.48,
+       0,
+       -2,
+       0,
+       0.0,
+       0
+      ],
+      [
+       0.42,
+       0,
+       -2,
+       0,
+       0.0,
+       0
+      ],
+      [
+       0.485,
+       0,
+       -2,
+       0,
+       0.675,
+       0
+      ],
+      [
+       0.55,
+       0,
+       -2,
+       0,
+       0.9,
+       0
+      ],
+      [
+       0.615,
+       0,
+       -2,
+       0,
+       0.675,
+       0
+      ],
+      [
+       0.68,
+       0,
+       -2,
+       0,
+       0.0,
+       0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "punch",
+     "w2",
+     0.6
+    ],
+    [
+     "punch",
+     "w4",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "He's starting attendance right now.",
+   "set": "classroom",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:substitute",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.5,
+     "punch": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "sub_teacher",
+     "name": "substitute",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       0,
+       -1,
+       0,
+       0,
+       0
+      ],
+      [
+       0.22,
+       0,
+       -1,
+       0,
+       0.0,
+       0
+      ],
+      [
+       0.285,
+       0,
+       -1,
+       0,
+       0.375,
+       0
+      ],
+      [
+       0.35,
+       0,
+       -1,
+       0,
+       0.5,
+       0
+      ],
+      [
+       0.415,
+       0,
+       -1,
+       0,
+       0.375,
+       0
+      ],
+      [
+       0.48,
+       0,
+       -1,
+       0,
+       0.0,
+       0
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "FINN?",
+     "show": "w2",
+     "color": "#ef4444",
+     "sfx": "ding",
+     "size": 0.8,
+     "pos": [
+      0,
+      -0.6,
+      7.8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "And I'm in the bathroom.",
+   "set": "bathroom",
+   "place": {
+    "me": [
+     5.6,
+     -5.9,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 5.6,
+      "y": -5.9,
+      "yaw": 0,
+      "h": 1.7
+     },
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w4",
+     "face": "terror"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0.1,
+     "turn": 16
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w4",
+     "turn": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "arms.swing": [
+       140,
+       140
+      ],
+      "arms.twist": [
+       34,
+       34
+      ]
+     },
+     "keep": true,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.8,
+     "punch": "w4"
+    }
+   ],
+   "props": [
+    {
+     "prop": "toilet",
+     "name": "bathroom",
+     "pos": [
+      5.6,
+      -6.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "bell_toll",
+     "w4",
+     1.0
+    ]
+   ]
+  }
+ ]
+}

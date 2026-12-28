@@ -218,10 +218,16 @@ PROPS = {
     "padlock": dict(size=(2.3, .8, 2.9)), "pupil_desk": dict(size=(3.0, 1.8, 2.9)),
     "finn_beard": dict(size=(1.5, .8, 2.2)), "red_nose": dict(size=(.4, .4, .4)), "veil": dict(size=(1.8, 1.8, 3.0)), "head_web": dict(size=(3.4, 1.4, 2.0)),
     "chips_bag": dict(size=(1.05, .5, 1.55), hand=True), "cobweb": dict(size=(3.2, .1, 3.2)), "no_pencil": dict(size=(5.0, .6, 5.1)), "tree": dict(size=(4.0, 3.0, 9.5)),
+    # "Dinga Dinga Dinga" (2026-12-28)
+    **{"dinga_" + n: dict(size=(5.4, 3.2, 7.2)) for n in "idle yell list cry shock twitch sad".split()}, "dinga_up": dict(size=(5.4, 3.2, 9.6)),
+    "lasagnella": dict(size=(5.6, 2.6, 7.4)), "flamingo_moped": dict(size=(2.4, 5.4, 7.9)), "sub_teacher": dict(size=(4.8, 2.8, 7.0)),
+    "big_couch": dict(size=(9.8, 3.8, 4.2)), "big_fridge": dict(size=(3.4, 3.2, 7.6)), "street_on": dict(size=(1.4, 1.4, 10.0)), "street_off": dict(size=(1.4, 1.4, 10.0)),
+    "name_list": dict(size=(6.6, .6, 8.8)), "luna_text": dict(size=(5.0, .7, 9.0)), "baby_photo": dict(size=(2.5, .4, 2.7)), "dinga_house": dict(size=(13.0, .7, 10.0)),
+    "striped_sock": dict(size=(1.1, 1.1, 1.2)), "maths_board": dict(size=(9.0, .8, 7.7)), "f_paper": dict(size=(5.0, .4, 6.3)),
     **{n: dict(size=(6.0, 1.5, 4.2)) for n in "wait_100 wait_056 wait_010 wait_005 wait_003 wait_002 wait_001 clock_259".split()},
 }
 # items worn on a body part instead of held: {"who", "do": "wear", "item": "cape", "at", "until"}
-WEAR = {"finn_beard": "Head", "red_nose": "Head", "veil": "Head", "head_web": "Torso", "giant_beard": "Head", "guard_cap": "Head", "cape": "Torso", "glasses3d": "Head",
+WEAR = {"striped_sock": "Left Leg", "finn_beard": "Head", "red_nose": "Head", "veil": "Head", "head_web": "Torso", "giant_beard": "Head", "guard_cap": "Head", "cape": "Torso", "glasses3d": "Head",
         "foam": "Head", "cake_hat": "Head", "nightcap": "Head", "party_hat": "Head", "sock_hat": "Head",
         "blanket": "Torso", "headset": "Head", "pacifier": "Head", "white_beard": "Head", "chef_hat": "Head", "ankle_monitor": "Right Leg",
         "glue_hand_r": "Right Arm", "glue_hand_l": "Left Arm",

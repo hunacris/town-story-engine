@@ -2553,3 +2553,248 @@ clock_259 = _timer("2:59", "#ffb43a")
 BUILDERS.update({n: globals()[n] for n in (
     "door_wall door_wall_hall door_wall_home class_leaf room12_leaf home_leaf padlock pupil_desk finn_beard red_nose veil chips_bag cobweb head_web "
     "no_pencil tree wait_100 wait_056 wait_010 wait_005 wait_003 wait_002 wait_001 clock_259").split()})
+
+
+# ------------------------------------------------------------------ "Dinga Dinga Dinga" (2026-12-28): our own brainrot teachers
+BRZ, BRZ2, BRZ3 = "#f0a92c", "#c97a14", "#ffd36b"
+
+
+def _limb(k, a, b, r, c, r2=None, rough=0.5):
+    """A round limb from point a to point b."""
+    d = [b[i] - a[i] for i in range(3)]
+    L = math.sqrt(sum(v * v for v in d))
+    k.cyl(r, L, tuple((a[i] + b[i]) / 2 for i in range(3)), c, r2=r2, rough=rough, bevel=0,
+          rot=(0, math.degrees(math.acos(max(-1, min(1, d[2] / L)))), math.degrees(math.atan2(d[1], d[0]))))
+
+
+def _arm(k, sh, el, ha, c, r=.2, glove="#ffffff"):
+    _limb(k, sh, el, r, c); _limb(k, el, ha, r, c)
+    k.sphere(r * 1.05, el, c); k.sphere(.42, ha, glove, rough=.7)
+
+
+def _spoon(k, ha, up=(0, 0, 1), L=4.6):
+    """A giant wooden spoon held at `ha`, bowl toward `up`."""
+    n = math.sqrt(sum(v * v for v in up)); u = [v / n for v in up]
+    p = lambda t: tuple(ha[i] + u[i] * t for i in range(3))
+    _limb(k, p(-1.0), p(L - 1.5), .17, "#b9793f", rough=.8)
+    k.sphere(.85, p(L - .9), "#c98a4b", scale=(1, .45, 1.25), rough=.8)
+    q = p(L - .85); k.sphere(.6, (q[0], q[1] + .2, q[2]), "#94592a", scale=(1, .4, 1.25), rough=.9)
+
+
+def _dinga(pose="idle", face="angry", sit=False):
+    def fn(k):
+        """Dinga Dinga Dinga Campanone: a school bell with a moustache, a bow tie, loafers and a wooden spoon."""
+        prof = [(1.4, 2.3), (1.62, 2.32), (1.95, 2.05), (2.5, 1.82), (3.3, 1.66), (4.2, 1.56), (5.0, 1.42), (5.6, 1.15), (6.0, .75), (6.2, .3)]
+        for (z0, r0), (z1, r1) in zip(prof, prof[1:]):
+            k.cyl(r0, z1 - z0, (0, 0, (z0 + z1) / 2), BRZ, r2=r1, sides=36, rough=.22, bevel=0)
+        k.torus(2.27, .17, (0, 0, 1.5), BRZ2, rough=.25, seg=36); k.torus(1.92, .07, (0, 0, 2.25), BRZ3, rough=.2, seg=36); k.torus(1.36, .08, (0, 0, 5.2), BRZ2, rough=.25, seg=36)
+        k.torus(.45, .16, (0, 0, 6.6), BRZ2, rot=(90, 0, 0), rough=.25)
+        k.cyl(2.1, .06, (0, 0, 1.42), "#4a2a08", bevel=0)
+        for sx in (-1, 1):                                                               # legs + loafers
+            if sit:
+                _limb(k, (sx * .85, .6, 1.5), (sx * .85, 2.5, 1.55), .24, "#23324f"); _limb(k, (sx * .85, 2.5, 1.55), (sx * .85, 2.6, .3), .24, "#23324f")
+                k.box((.72, 1.25, .5), (sx * .85, 2.9, .2), "#6b2d16", rough=.3, bevel=.16)
+            else:
+                _limb(k, (sx * .85, 0, 1.6), (sx * .85, 0, .3), .24, "#23324f")
+                k.box((.72, 1.35, .5), (sx * .85, .25, .25), "#6b2d16", rough=.3, bevel=.16)
+        R = 1.52                                                                         # the face, on the front of the bell
+        big = {"shock": 1.35, "cry": 1.05}.get(face, 1.0)
+        for sx in (-1, 1):
+            rr = .42 * big * (.62 if face == "twitch" and sx > 0 else 1)
+            k.sphere(rr, (sx * .5, R - .12, 4.5), "#ffffff", scale=(1, .5, 1.15), rough=.25)
+            pu = .17 if face == "shock" else .22
+            k.sphere(pu * (.7 if face == "twitch" else 1), (sx * .45, R + .1, 4.45), "#17110a", scale=(1, .6, 1.1), rough=.15)
+            k.sphere(.06, (sx * .45 - .07, R + .23, 4.56), "#ffffff", emit=.6)
+            tilt = {"angry": 22, "yell": 26, "evil": 30, "cry": -24, "shock": -10, "twitch": 14}.get(face, 18)
+            k.box((.95, .22, .24), (sx * .52, R + .02, 5.08 + (.2 if face == "shock" else 0)), "#2a1a10", rot=(0, sx * -tilt, 0), rough=.9, bevel=.08)
+            for i in range(7):                                                           # a curled moustache
+                u = i / 6
+                k.sphere(.27 * (1 - .62 * u), (sx * (.12 + 1.15 * u), R + .24 - .3 * u * u, 3.72 - .2 * math.sin(u * 3.1) + .5 * u ** 3), "#2a1a10", scale=(1.25, .8, 1), rough=.9)
+            if face == "cry":
+                for i in range(5):
+                    k.sphere(.15 - .012 * i, (sx * (.55 + .05 * i), R + .22 + .03 * i, 4.12 - i * .34), "#6fd3ff", scale=(.9, .6, 1.4), rough=.1, emit=.4)
+        k.sphere(.26, (0, R + .25, 4.08), "#ff8b5a", rough=.4)
+        mz, mw, mh = {"yell": (3.1, .5, .42), "shock": (3.1, .33, .42), "cry": (3.12, .42, .2)}.get(face, (3.18, .38, .1))
+        k.sphere(1.0, (0, R + .14, mz), "#5a0f14", scale=(mw, .1, mh), rough=.6)
+        for sx in (-1, 1):                                                               # bow tie
+            k.cyl(.32, .62, (sx * .36, 1.98, 2.52), "#1f9d55", r2=.06, rot=(0, -sx * 90, 0), sides=4, bevel=0)
+        k.sphere(.17, (0, 2.04, 2.52), "#ffffff")
+        S1, S2 = (1.5, .25, 3.75), (-1.5, .25, 3.75)                                      # +x arm = spoon arm
+        if pose == "idle":
+            _arm(k, S1, (2.5, .5, 2.7), (2.65, 1.1, 2.9), BRZ2); _spoon(k, (2.65, 1.1, 2.9), (.12, 0, 1))
+            _arm(k, S2, (-2.6, .2, 2.9), (-1.95, 1.15, 2.3), BRZ2)
+        elif pose == "up":
+            _arm(k, S1, (2.6, .4, 4.6), (2.5, .7, 5.9), BRZ2); _spoon(k, (2.5, .7, 5.9), (-.28, .1, 1), 4.4)
+            _arm(k, S2, (-2.6, .4, 3.0), (-2.7, 1.2, 3.7), BRZ2)
+        elif pose == "list":
+            _arm(k, S1, (2.5, .5, 2.7), (2.65, 1.1, 2.9), BRZ2); _spoon(k, (2.65, 1.1, 2.9), (.12, 0, 1))
+            _arm(k, S2, (-2.5, .8, 2.7), (-1.95, 1.95, 2.9), BRZ2)
+            k.box((1.6, .1, 2.0), (-2.0, 2.05, 3.7), "#a8703a", rot=(-14, 0, 12), bevel=.05); k.box((1.35, .12, 1.7), (-2.0, 2.0, 3.68), "#ffffff", rot=(-14, 0, 12), bevel=0)
+        elif pose == "photo":
+            for a, s in ((S1, 1), (S2, -1)): _arm(k, a, (s * 2.2, 1.2, 2.5), (s * 1.0, 2.55, 2.45), BRZ2)
+        elif pose == "wide":
+            _arm(k, S1, (2.7, .3, 4.3), (3.2, .5, 5.4), BRZ2); _arm(k, S2, (-2.7, .3, 4.3), (-3.2, .5, 5.4), BRZ2)
+        elif pose == "knock":
+            _arm(k, S1, (2.4, 1.0, 3.4), (1.9, 2.3, 4.2), BRZ2); _arm(k, S2, (-2.5, .2, 2.8), (-2.4, .7, 1.9), BRZ2)
+    return fn
+
+
+dinga_idle, dinga_yell, dinga_up, dinga_list = _dinga("idle", "angry"), _dinga("list", "yell"), _dinga("up", "evil"), _dinga("list", "angry")
+dinga_cry, dinga_shock, dinga_twitch, dinga_sad = _dinga("photo", "cry", True), _dinga("wide", "shock"), _dinga("wide", "twitch"), _dinga("knock", "cry")
+
+
+def lasagnella(k):
+    """Professoressa Lasagnella: a slab of lasagna with glasses, red lipstick, heels and a fork for a pointer."""
+    w, d = 3.6, 1.9
+    for sx in (-1, 1):
+        _limb(k, (sx * .7, 0, 1.5), (sx * .7, 0, .35), .2, "#f7cf8a"); k.box((.5, 1.0, .3), (sx * .7, .2, .28), "#d6205f", rough=.25, bevel=.1); k.box((.2, .2, .4), (sx * .7, -.25, .2), "#d6205f", bevel=0)
+    z = 1.4
+    for i in range(5):
+        k.box((w, d, .34), (0, 0, z + .17), "#ffd66e", rough=.5, bevel=.1)
+        for j in range(9):
+            k.sphere(.24, (-w / 2 + .2 + j * .4, d / 2, z + .17 + (.07 if j % 2 else -.07)), "#ffe08a", scale=(1, .6, .8), rough=.5)
+        z += .34
+        if i < 4:
+            k.box((w - .12, d - .06, .56), (0, 0, z + .28), "#c22a18" if i % 2 == 0 else "#fff1d2", rough=.55, bevel=.12); z += .56
+    k.box((w + .1, d + .1, .25), (0, 0, z + .08), "#fff0b8", rough=.45, bevel=.12)
+    for x, L in ((-1.5, .9), (-.75, .45), (.2, .35), (1.0, .55), (1.55, 1.0)):              # melted cheese + sauce drips
+        k.sphere(.24, (x, d / 2 + .05, z - L * .55), "#fff0b8", scale=(.9, .6, L * 2.4), rough=.4)
+    r = random.Random(3)
+    for i in range(12): k.sphere(r.uniform(.12, .22), (r.uniform(-1.5, 1.5), r.uniform(-.7, .7), z + .24), r.choice(("#e8a33a", "#c22a18", "#fff6da")), scale=(1.3, 1.1, .5))
+    k.sphere(.62, (0, -.1, z + .62), "#3f9a3a", rough=.8); k.sphere(.32, (.1, -.1, z + 1.2), "#57bf4f", rough=.8)      # a basil bun
+    f = d / 2 + .2
+    for sx in (-1, 1):
+        k.sphere(.46, (sx * .66, f, 4.1), "#ffffff", scale=(1, .45, 1), rough=.2); k.sphere(.2, (sx * .6, f + .22, 4.0), "#20140c", scale=(1, .5, 1))
+        k.torus(.58, .09, (sx * .66, f + .22, 4.1), "#1d2a5e", rot=(90, 0, 0), rough=.2)
+        k.box((.8, .16, .16), (sx * .7, f + .12, 4.86), "#5a2a10", rot=(0, sx * -16, 0), bevel=.05)
+    k.box((.3, .1, .1), (0, f + .24, 4.15), "#1d2a5e", bevel=0)
+    k.sphere(1, (0, f + .02, 2.95), "#e01b4c", scale=(.52, .16, .22), rough=.2); k.box((.8, .06, .06), (0, f + .18, 2.95), "#7a0a24", bevel=0)
+    _arm(k, (-1.8, .2, 3.4), (-2.6, .5, 2.7), (-1.9, 1.3, 2.4), "#f7cf8a", r=.17)
+    _arm(k, (1.8, .2, 3.4), (2.6, .6, 3.6), (2.8, .9, 4.6), "#f7cf8a", r=.17)
+    _limb(k, (2.7, .9, 3.6), (3.1, .9, 6.6), .1, "#cfd6e2", rough=.2); k.box((.8, .12, .2), (3.13, .9, 6.7), "#cfd6e2", rot=(0, 7, 0), rough=.2, bevel=.03)
+    for i in range(4): k.box((.1, .12, .9), (2.86 + i * .22, .9, 7.2 - i * .02), "#cfd6e2", rot=(0, 7, 0), rough=.2, bevel=.02)
+
+
+def flamingo_moped(k):
+    """Flamingo Mopedino: a gym teacher on a teal moped (drives toward +y)."""
+    T, T2 = "#19b8a6", "#0d8577"
+    for y in (-1.9, 1.9):
+        k.cyl(.75, .42, (0, y, .75), "#1b1b22", rot=(0, 90, 0), rough=.8); k.cyl(.4, .46, (0, y, .75), "#f4f6fa", rot=(0, 90, 0), rough=.25)
+    k.box((.95, 2.1, .35), (0, .1, .85), T, rough=.2, bevel=.12)
+    k.box((1.1, 1.9, 1.0), (0, -1.5, 1.65), T, rough=.2, bevel=.35); k.box((1.0, 1.7, .32), (0, -1.35, 2.28), "#5b2d16", rough=.5, bevel=.14)
+    k.box((1.35, .28, 2.1), (0, 1.35, 1.85), T, rot=(14, 0, 0), rough=.2, bevel=.12); k.box((.7, 1.1, .28), (0, 1.95, 1.55), T2, rough=.2, bevel=.12)
+    _limb(k, (0, 1.75, .9), (0, 1.15, 3.2), .12, "#d5dbe6", rough=.2); k.box((2.3, .2, .2), (0, 1.12, 3.25), "#2b2f3a", bevel=.05)
+    k.sphere(.36, (0, 1.5, 3.05), "#fff3b0", emit=1.6)
+    k.box((.5, .06, .4), (0, -2.5, 1.7), "#ffffff", bevel=.02)
+    pk, pk2 = "#ff6fae", "#ff97c6"
+    k.sphere(1.0, (0, -1.0, 3.35), pk, scale=(.9, 1.25, .95), rough=.7)
+    for i in range(4): k.sphere(.42, (0, -2.05 - .22 * i, 3.6 + .24 * i), pk2 if i % 2 else pk, scale=(1, .8, .7), rough=.8)
+    N = [(0, -.15, 3.9), (0, .25, 4.5), (0, .3, 5.2), (0, .02, 5.8), (0, -.05, 6.4), (0, .2, 6.95)]
+    for a, b in zip(N, N[1:]): _limb(k, a, b, .3, pk, rough=.7); k.sphere(.3, b, pk, rough=.7)
+    k.sphere(.62, (0, .38, 7.15), pk, scale=(.95, 1.05, 1), rough=.7)
+    _limb(k, (0, .85, 7.1), (0, 1.5, 6.95), .3, "#ffe9d6", r2=.24); _limb(k, (0, 1.45, 7.0), (0, 1.75, 6.45), .24, "#1b1b22", r2=.06)
+    k.torus(.6, .12, (0, .34, 7.42), "#2f6bff", rough=.9); k.torus(.61, .05, (0, .34, 7.42), "#ffffff", rough=.9)          # sweatband
+    for sx in (-1, 1):
+        k.sphere(.25, (sx * .46, .72, 7.28), "#ffffff", scale=(.6, .8, 1), rough=.2); k.sphere(.12, (sx * .56, .86, 7.26), "#17110a")
+        k.box((.1, .5, .13), (sx * .6, .78, 7.56), "#7a1f4a", rot=(-25, 0, 0), bevel=.03)
+        _limb(k, (sx * .75, -.7, 3.7), (sx * 1.1, .3, 3.3), .22, pk2); _limb(k, (sx * 1.1, .3, 3.3), (sx * .95, 1.1, 3.35), .18, pk2)
+        _limb(k, (sx * .5, -.7, 2.7), (sx * .72, .2, 2.1), .12, "#ff4f86"); _limb(k, (sx * .72, .2, 2.1), (sx * .45, .5, 1.1), .12, "#ff4f86")
+    k.torus(.36, .05, (0, .28, 4.75), "#ffffff", rot=(20, 0, 0)); k.box((.24, .5, .3), (0, .68, 4.45), "#ffd23f", rough=.2, bevel=.08)    # whistle
+
+
+def sub_teacher(k):
+    """The substitute: a meatball sub. Two halves of bread, angry meatballs, a tie and a clipboard."""
+    for sx in (-1, 1):
+        k.sphere(1.0, (sx * .95, -.25, 4.0), "#d99a4e", scale=(.75, .95, 2.9), rough=.8); k.sphere(1.0, (sx * .78, .1, 4.0), "#ffe7bd", scale=(.55, .75, 2.7), rough=.9)
+        _limb(k, (sx * .6, 0, 1.6), (sx * .6, 0, .3), .22, "#3a3f55"); k.box((.62, 1.2, .45), (sx * .6, .25, .22), "#1b1b22", rough=.3, bevel=.14)
+    for i, z in enumerate((2.0, 3.35, 4.75, 6.05)): k.sphere(.86, (0, .35, z), "#7a3b1d", rough=.85); k.sphere(.5, (.25 - .5 * (i % 2), .85, z + .35), "#d1301c", scale=(1.3, .6, .7), rough=.3)
+    for sx in (-1, 1):
+        k.sphere(.36, (sx * .42, 1.15, 4.95), "#ffffff", scale=(1, .5, 1.1), rough=.2); k.sphere(.17, (sx * .38, 1.36, 4.9), "#17110a"); k.box((.75, .18, .2), (sx * .45, 1.3, 5.42), "#2a1206", rot=(0, sx * -20, 0), bevel=.06)
+    k.sphere(1, (0, 1.22, 4.15), "#4a0c0c", scale=(.38, .1, .14)); k.box((.42, .1, 1.5), (0, 1.35, 2.75), "#2f6bff", rough=.5, bevel=.05); k.box((.5, .16, .4), (0, 1.3, 3.55), "#1d49c0", bevel=.08)
+    _arm(k, (1.5, .2, 3.9), (2.3, .5, 3.0), (1.6, 1.7, 3.0), "#d99a4e", r=.17); _arm(k, (-1.5, .2, 3.9), (-2.4, .4, 4.4), (-2.3, .8, 5.6), "#d99a4e", r=.17)
+    k.box((1.6, .1, 2.0), (1.6, 1.85, 3.9), "#a8703a", rot=(-14, 0, -12), bevel=.05); k.box((1.35, .12, 1.7), (1.6, 1.8, 3.88), "#ffffff", rot=(-14, 0, -12), bevel=0)
+
+
+def big_couch(k):
+    c, c2 = "#7c5cff", "#9a80ff"
+    k.box((9.0, 3.4, 1.2), (0, 0, .9), c, rough=.9, bevel=.25); k.box((9.0, 1.1, 3.6), (0, -1.5, 2.4), c, rough=.9, bevel=.35)
+    for sx in (-1, 1): k.box((1.1, 3.6, 2.6), (sx * 4.3, .05, 1.5), c, rough=.9, bevel=.35); k.box((3.7, 2.6, .55), (sx * 1.9, .35, 1.6), c2, rough=.9, bevel=.2)
+    for x in (-4, 4):
+        for y in (-1.3, 1.3): k.cyl(.18, .4, (x, y, .2), "#5b3a1e")
+
+
+def big_fridge(k):
+    k.box((3.4, 3.0, 7.4), (0, 0, 3.8), "#ff7b6b", rough=.25, bevel=.25); k.box((3.42, .08, .12), (0, 1.5, 5.0), "#7a2a22", bevel=0)
+    for z, h in ((6.0, 1.3), (3.9, 1.6)): k.box((.22, .3, h), (-1.2, 1.65, z), "#e6ebf2", rough=.2, bevel=.06)
+    for x, z, c in ((.4, 6.2, "#ffd23f"), (.9, 5.8, "#38bdf8"), (.3, 3.9, "#ffffff")): k.box((.6, .06, .6), (x, 1.53, z), c, rot=(0, 10, 0), bevel=.02)
+
+
+def _lamp_post(on):
+    def fn(k):
+        k.cyl(.3, .6, (0, 0, .3), "#2d3646"); k.cyl(.14, 8.6, (0, 0, 4.3), "#2d3646"); k.box((1.3, 1.3, .25), (0, 0, 9.9), "#2d3646", bevel=.06)
+        k.box((1.0, 1.0, 1.2), (0, 0, 9.2), "#ffe08a" if on else "#39424f", emit=9.0 if on else 0.0, rough=.4, bevel=.08)
+    return fn
+
+
+street_on, street_off = _lamp_post(True), _lamp_post(False)
+
+
+def name_list(k):
+    """Dinga's clipboard, giant: the class list with his own name at the bottom."""
+    k.box((6.6, .3, 8.6), (0, 0, 4.3), "#a8703a", bevel=.15); k.box((5.9, .1, 7.5), (0, .2, 4.05), "#ffffff", bevel=0); k.box((2.4, .4, .8), (0, .2, 8.3), "#cfd6e2", rough=.2, bevel=.12)
+    for i, n in enumerate(("TOBY", "LUNA", "BLAZE", "FINN")):
+        z = 7.0 - i * 1.15
+        _txt(k, n, (.5, .28, z), .85, "#23324f"); ok = n != "FINN"
+        c = "#22a84f" if ok else "#e01b24"
+        if ok: k.box((.18, .08, .45), (-2.05, .3, z - .08), c, rot=(0, 40, 0), bevel=0); k.box((.18, .08, .85), (-2.4, .3, z + .06), c, rot=(0, -30, 0), bevel=0)
+        else:
+            for a in (45, -45): k.box((.18, .08, .9), (-2.2, .3, z), c, rot=(0, a, 0), bevel=0)
+    k.box((5.7, .06, 1.35), (0, .25, 1.6), "#ffe14d", bevel=0, emit=.3); _txt(k, "DINGA", (.5, .32, 1.55), 1.15, "#c0151f")
+    k.torus(.42, .09, (-2.2, .33, 1.6), "#c0151f", rot=(90, 0, 0))
+
+
+def luna_text(k):
+    """A phone the size of a door with Luna's message."""
+    k.box((5.0, .5, 9.0), (0, 0, 4.5), "#1b1f2b", rough=.25, bevel=.3); k.box((4.5, .1, 8.2), (0, .25, 4.5), "#eaf3ff", emit=.35, bevel=0)
+    k.box((4.5, .12, 1.1), (0, .27, 8.0), "#7c5cff", emit=.3, bevel=0); _txt(k, "LUNA", (0, .36, 8.0), .7, "#ffffff", emit=.6)
+    k.box((3.9, .14, 1.3), (.1, .3, 6.2), "#ffffff", bevel=.05); _txt(k, "BRO", (0, .4, 6.2), .85, "#23324f")
+    k.box((4.0, .14, 2.3), (.1, .3, 4.0), "#ffffff", bevel=.05); _txt(k, "HE'S ON", (0, .4, 4.5), .75, "#23324f"); _txt(k, "THE F'S", (0, .4, 3.55), .75, "#e01b24")
+
+
+def baby_photo(k):
+    """A framed baby photo of Finn (origin = bottom middle), his face drawn from blocks."""
+    k.box((2.5, .2, 2.7), (0, 0, 1.35), "#d9a531", rough=.3, bevel=.08); k.box((2.1, .1, 2.3), (0, .1, 1.35), "#bfe6ff", bevel=0)
+    k.box((1.1, .1, 1.0), (0, .16, 1.55), "#C68A5E", bevel=.04); k.box((1.2, .1, .32), (0, .18, 2.05), "#3A2A22", bevel=.06); k.box((1.3, .1, .6), (0, .16, .6), "#E8772E", bevel=.04)
+    for sx in (-1, 1): k.sphere(.1, (sx * .25, .24, 1.65), "#17110a", scale=(1, .5, 1.3))
+    k.cyl(.2, .1, (0, .25, 1.28), "#4fc3ff", rot=(90, 0, 0), bevel=0)
+
+
+def dinga_house(k):
+    """Dinga's own tiny front: a door wall with his name plate and a bell-shaped knocker."""
+    _door_wall("#e9b45c", "#b9762a", "#d99f45")(k)
+    k.box((4.3, .5, 7.3), (0, 0, 3.65), "#8a3f1d", rough=.6, bevel=.05)
+    for z in (1.9, 5.2): k.box((3.0, .1, 2.2), (0, .28, z), "#a65428", rough=.6, bevel=.06)
+    k.sphere(.2, (-1.6, .45, 3.5), "#ffd23f", rough=.2)
+    k.box((4.6, .3, 1.3), (0, .4, 8.35), "#ffffff", bevel=.08); _txt(k, "DINGA", (0, .6, 8.3), 1.05, "#b0121e")
+
+
+def striped_sock(k):
+    for i in range(4): k.box((1.1, 1.1, .3), (0, 0, -.98 + .15 + i * .3), "#ff3b5c" if i % 2 else "#ffffff", rough=.95, bevel=.03)
+
+
+def maths_board(k):
+    """Blackboard on wheels: 2 + 2 = LASAGNA."""
+    k.box((9.0, .3, 5.4), (0, 0, 5.0), "#8a5a33", bevel=.08); k.box((8.5, .1, 4.9), (0, .16, 5.0), "#1f5b45", rough=.9, bevel=0)
+    _txt(k, "2 + 2 =", (0, .26, 5.9), 1.35, "#ffffff"); _txt(k, "LASAGNA", (0, .26, 4.0), 1.35, "#ffe14d")
+    for x in (-3.8, 3.8): k.box((.25, .8, 2.4), (x, -.1, 1.2), "#5b3a1e", bevel=.04)
+
+
+def f_paper(k):
+    k.box((5.0, .2, 6.2), (0, 0, 3.1), "#ffffff", bevel=.06)
+    for i in range(6): k.box((4.3, .05, .06), (0, .11, .8 + i * .8), "#9cc2ff", bevel=0)
+    _txt(k, "F", (0, .2, 3.2), 4.2, "#e01b24", tilt=-6); k.sphere(.7, (1.4, .1, 1.0), "#c22a18", scale=(1.2, .15, 1), rough=.3)
+
+
+BUILDERS.update({n: globals()[n] for n in (
+    "dinga_idle dinga_yell dinga_up dinga_list dinga_cry dinga_shock dinga_twitch dinga_sad lasagnella flamingo_moped sub_teacher big_couch big_fridge "
+    "street_on street_off name_list luna_text baby_photo dinga_house striped_sock maths_board f_paper").split()})
