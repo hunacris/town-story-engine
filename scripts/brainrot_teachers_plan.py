@@ -44,8 +44,8 @@ THUD = lambda *ts: [["punch", t, .6] for t in ts]
 def leaf(x, y, keys): return pr("home_leaf", x, y, 0, "door", yaw=keys[0][1], path=[[t, x, y, a, 0, 0] for t, a in keys])
 
 # ---- the rule
-beat("In this town, if you miss attendance,", OUT, {"kid": [-13, 1.0, -90]}, [D("kid", "run", 0, to=[18, 1.0], stop=False), F("kid", "scream")],
-     [S(0, "kid", -38, size="wide", follow=True, amount=.05, kick=.3)], lambda w: [din("up", -17.4, .4, -66, path=stomp(-16.6, .2, 11.4, .2, 0, w(None), -62, .3, .8))], sfx=[["whoosh", 0, 1.0]] + THUD(.3, .6, .9, 1.2, 1.5) + TOLL(.02))
+beat("In this town, if you miss attendance,", OUT, {"kid": [-21, 1.4, -90]}, [D("kid", "run", 0, to=[12, 1.4], stop=False), F("kid", "scream")],
+     [S(0, "kid", -38, size="wide", follow=True, amount=.05, kick=.3)], lambda w: [din("up", -26, -.2, -60, path=stomp(-26.0, -.4, 3.0, -.4, 0, w(None), -62, .3, .8))], sfx=[["whoosh", 0, 1.0]] + THUD(.3, .6, .9, 1.2, 1.5) + TOLL(.02))
 beat("your teacher walks to your house.", HOME, {}, [], [S(0, "prop:arrive", 0, punch="w3")],
      lambda w: [din("idle", -4, -1.4, -40, path=stomp(-3.6, -1.4, -.2, -1.0, 0, w(None), -36, .32, .6)), pr("door_wall_home", 4.4, -4.2, 0, "frame"), pr("home_leaf", 2.3, -4.2, 0, "door")],
      frames=[fr("arrive", .6, -2, 9.6, 9.0)], sfx=THUD(.32, .64, .96, 1.28, 1.6), not_shown={"walks": "Dinga prop walks along a path"})
@@ -64,8 +64,8 @@ beat("Nobody has ever passed.", CL, {"toby": [4.0, .4, 15], "luna": [-4.0, .4, -
 beat("The gym teacher is a flamingo on a moped.", OUT, {}, [], [S(0, "prop:skid", 0, amount=.1, kick="w4"), S("w5-0.03", "prop:rider", 0, amount=.5, punch="w8")],
      lambda w: [pr("flamingo_moped", -14, 0, 0, "flamingo", path=[[0, -4.6, -.6, -84, 0, 0], [w(3), -1.4, -.2, -80, 0, 0], [w(4), 0, 0, -48, 0, 0], [w(5), .2, 0, -30, .25, -6], [w(5) + .15, .2, 0, -30, 0, 0], [w(None), .2, 0, -26, 0, 0]])],
      frames=[fr("skid", 0, 0, 7.4, 8.6), fr("rider", .2, 0, 4.4, 8.2)], life=(0, 0), sfx=[["whoosh", 0, 1.0], ["ui_scratch", "w4", .8]], not_shown={"moped": "he rides it"})
-beat("We're all very fast now.", OUT, {"me": [-7, 2.2, -90], "toby": [-8.8, .2, -90], "luna": [-10.6, 2.4, -90]}, [D(w, "scurry", 0, to=[x, y], stop=False) for w, x, y in (("me", 16, 1.9), ("toby", 13, .5), ("luna", 10.5, 2.2))] + [F(w, "terror") for w in ("me", "toby", "luna")],
-     [S(0, "toby", -40, size="wide", follow=True, amount=.05)], lambda w: [pr("flamingo_moped", -19, 1.2, 0, "flamingo", path=[[0, -15.4, 1.0, -84, 0, 0], [.18, -14.6, 1.0, -84, 0, 0], [w(None), -14.6 + 14.3 * (w(None) - .18), 1.0, -84, 0, 0]])], life=(0, 0), sfx=[["whoosh", 0, 1.0]])
+beat("We're all very fast now.", OUT, {"me": [-8.2, 1.8, -90], "toby": [-6.0, .8, -90], "luna": [-10.6, 2.4, -90]}, [D(w, "scurry", 0, to=[x, y], stop=False) for w, x, y in (("me", 14, 1.8), ("toby", 16.2, .8), ("luna", 10.5, 2.2))] + [F(w, "terror") for w in ("me", "toby", "luna")],
+     [S(0, "me", -40, size="wide", follow=True, amount=.05)], lambda w: [pr("flamingo_moped", -19, 1.2, 0, "flamingo", path=[[0, -15.4, 1.0, -84, 0, 0], [.18, -14.6, 1.0, -84, 0, 0], [w(None), -14.6 + 14.3 * (w(None) - .18), 1.0, -84, 0, 0]])], life=(0, 0), sfx=[["whoosh", 0, 1.0]])
 # ---- how it works
 beat("But nobody messes with Dinga Dinga.", HALL, {"toby": [4.2, -.2, 40], "luna": [-4.2, -.2, -40]}, [F("toby", "terror"), F("luna", "terror"), D("toby", "backwards", 0, dist=.8, dur=.6), D("luna", "backwards", 0, dist=.8, dur=.6), PO("toby", "hands_on_head", "w4", "terror"), PO("luna", "hands_on_face", "w5", "terror")],
      [S(0, "prop:hallbox", 0, height="ground", punch="w4")], lambda w: [din("idle", 0, -4, 0, path=stomp(0, -4.8, 0, -.7, 0, w(5) + .1, 0, .32, .6))], frames=[fr("hallbox", 0, -.6, 9.8, 8.8)], sfx=THUD(.32, .64, .96, 1.28) + TOLL("w4"))
@@ -113,8 +113,9 @@ beat("I push the couch against it.", LIV, {"me": [-3.6, -2.6, -90]}, [wear("me",
 beat("Then the fridge.", LIV, {"me": [-.2, -.8, -40]}, [wear("me", "striped_sock"), F("me", "grin"), PO("me", "hips", "w2", "grin")], [S(0, "prop:doorbox", 0, kick="w2")],
      lambda w: [SHUT, COU, pr("big_fridge", 6.4, -2.2, 0, "fridge", path=[[0, 5.2, -2.2, 14, 6.5, 0], [w(2), 5.2, -2.2, -4, 0, 0], [w(2) + .08, 5.2, -2.2, -8, .4, 0], [w(2) + .18, 5.2, -2.2, -4, 0, 0]])], frames=[fr("doorbox", 3.2, -2, 9.8, 9.0)], sfx=[["punch", "w2", 1.0], ["metal_heavy", "w2", 1.0]])
 FR2 = pr("big_fridge", 6.6, -2.4, 0, "fridge", yaw=-4)
-beat("Then my grandma. She's fine with it.", LIV, {"nana": [-3.2, -.6, -90], "me": [-5.4, -.6, -90]}, [wear("me", "striped_sock"), D("nana", "slide", .1, dist=5.6, dur=1.0), F("nana", "blank"), F("me", "pain"), PO("me", {"arms.swing": (88, 88), "torso.pitch": 14}, 0, "pain", pre=True), D("me", "walk", .05, to=[-.2, -.6], stop=True), D("nana", "turn", "w3-0.1", yaw=0), F("nana", "happy", "w3"), D("nana", "wave", "w4", face="joy")],
-     [S(0, "prop:doorbox", 0, amount=.1, punch="w2"), S("w3-0.03", "nana", 0, amount=.5, punch="w4")], [SHUT, COU, FR2], frames=[fr("doorbox", 1.4, -2, 12.6, 9.0)], sfx=[["ui_scratch", .1, .8], ["ui_scratch", .5, .8]] + THUD("w2"))
+beat("Then my grandma.", LIV, {"nana": [-3.0, -.6, -90], "me": [-5.2, -.6, -90]}, [wear("me", "striped_sock"), D("nana", "slide", .05, dist=5.2, dur=.9), F("nana", "blank"), F("me", "pain"), PO("me", {"arms.swing": (88, 88), "torso.pitch": 14}, 0, "pain", pre=True), D("me", "walk", .05, to=[-.2, -.6], stop=True)],
+     [S(0, "prop:doorbox", 0, amount=.1, punch="w2")], [SHUT, COU, FR2], frames=[fr("doorbox", 1.2, -2, 12.6, 9.0)], sfx=[["ui_scratch", .1, .8], ["ui_scratch", .5, .8]] + THUD("w2"))
+beat("She's fine with it.", LIV, {"nana": [2.4, -.6, 0]}, [F("nana", "happy"), D("nana", "wave", "w1", face="joy")], [S(0, "nana", 0, amount=.4, punch="w1")], [SHUT, COU, FR2])
 # ---- he comes
 beat("Ding. The street lights go out.", HOME, {}, [], [S(0, "prop:march", 0, amount=.2, kick="w4")],
      lambda w: [pr("street_on", x, y, 0, "glow", hide=w(4) + d) for x, y, d in ((5.2, -3, 0), (-5.2, -3, .25))] + [pr("street_off", x, y, 0, "off", show=w(4) + d) for x, y, d in ((5.2, -3, 0), (-5.2, -3, .25))] + [din("idle", 0, -8, 0, path=stomp(0, -8, 0, .5, 0, w(4), 0, .4, .6))],
@@ -136,7 +137,7 @@ beat("Then he stands up. The spoon goes up.", LIV, {"me": [.9, 1.2, 25]}, [wear(
      lambda w: [C2, din("list", -3.2, -.6, -12, path=[[0, -3.2, -2.2, -12, .4, 0], [w(3), -3.2, -.6, -12, 0, 0]], hide=w(6)), din("up", -3.2, -.6, -12, name="spoon", show=w(6))], frames=[fr("rise", -1.6, -.4, 8.8, 11.0)], sfx=THUD("w3") + [["whoosh", "w6", 1.0]] + TOLL("w7"))
 beat("And that's when I see his clipboard.", LIV, {"me": [0, 0, 0]}, [wear("me", "striped_sock"), F("me", "terror"), PO("me", "hands_on_head", 0, "terror", pre=True), F("me", "sus", "w3"), PO("me", "neutral", "w3", "sus"), D("me", "look", "w4", turn=18, nod=-8), F("me", "shock", "w6")], [S(0, "me", 0, amount=.4), S("w5-0.03", "prop:clip", 0, height="shoulder", amount=.5)],
      [din("list", -5.6, -2.4, 0)], frames=[fr("clip", -6.6, -1.4, 4.6, 6.2, .9)], not_shown={"clipboard": "it is in Dinga's hand"})
-beat("The last name on the list... is his.", LIV, {}, [], [S(0, "prop:list", 0, amount=.2), S("w6-0.03", "prop:zoom", 0, amount=.1)], [pr("name_list", 0, -1, .2, "list")], frames=[fr("zoom", 0, -.6, 8.4, 3.6, .3)], sfx=[["ui_question", "w2", .6], ["sparkle", "w6", 1.0]])
+beat("The last name on the list... is his.", LIV, {}, [], [S(0, "prop:list", 0, amount=.2), S("w6-0.03", "prop:zoom", 0, amount=.1)], [pr("name_list", 0, -1, .2, "list")], frames=[fr("zoom", 0, -1, 7.4, 7.0, .2)], sfx=[["ui_question", "w2", .6], ["sparkle", "w6", 1.0]])
 beat("So I grab it.", LIV, {"me": [0, 0, 0]}, [wear("me", "striped_sock"), D("me", "hold", "w2", item="clipboard"), F("me", "smug"), F("me", "evil", "w2")], [S(0, "me", 0, punch="w2")], sfx=[["cloth", "w2", 1.0], ["whoosh", "w2-0.1", .7]])
 MEQ = {"me": [3.0, .8, 28]}; HM = [wear("me", "striped_sock"), D("me", "hold", 0, item="clipboard")]
 DUO = fr("standoff", .2, -.4, 9.4, 8.6)
