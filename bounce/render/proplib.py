@@ -2645,17 +2645,17 @@ dinga_cry, dinga_shock, dinga_twitch, dinga_sad = _dinga("photo", "cry", True), 
 
 def lasagnella(k):
     """Professoressa Lasagnella: a slab of lasagna with glasses, red lipstick, heels and a fork for a pointer."""
-    w, d = 3.6, 1.9
+    w, d = 4.0, 1.9
     for sx in (-1, 1):
-        _limb(k, (sx * .7, 0, 1.5), (sx * .7, 0, .35), .2, "#f7cf8a"); k.box((.5, 1.0, .3), (sx * .7, .2, .28), "#d6205f", rough=.25, bevel=.1); k.box((.2, .2, .4), (sx * .7, -.25, .2), "#d6205f", bevel=0)
+        _limb(k, (sx * .7, 0, 1.5), (sx * .7, 0, .35), .2, "#f7cf8a"); k.box((.5, 1.0, .3), (sx * .7, .2, .28), "#3b2a8c", rough=.25, bevel=.1); k.box((.2, .2, .4), (sx * .7, -.25, .2), "#3b2a8c", bevel=0)
     z = 1.4
     for i in range(5):
-        k.box((w, d, .34), (0, 0, z + .17), "#ffd66e", rough=.5, bevel=.1)
-        for j in range(9):
-            k.sphere(.24, (-w / 2 + .2 + j * .4, d / 2, z + .17 + (.07 if j % 2 else -.07)), "#ffe08a", scale=(1, .6, .8), rough=.5)
+        k.box((w, d, .34), (0, 0, z + .17), "#f0b25a", rough=.5, bevel=.1)
+        for j in range(10):
+            k.sphere(.24, (-w / 2 + .2 + j * .4, d / 2, z + .17 + (.07 if j % 2 else -.07)), "#f6c274", scale=(1, .6, .8), rough=.5)
         z += .34
         if i < 4:
-            k.box((w - .12, d - .06, .56), (0, 0, z + .28), "#c22a18" if i % 2 == 0 else "#fff1d2", rough=.55, bevel=.12); z += .56
+            k.box((w - .12, d - .06, .56), (0, 0, z + .28), "#c22a18" if i % 2 == 0 else "#a3200f", rough=.55, bevel=.12); z += .56
     k.box((w + .1, d + .1, .25), (0, 0, z + .08), "#fff0b8", rough=.45, bevel=.12)
     for x, L in ((-1.5, .9), (-.75, .45), (.2, .35), (1.0, .55), (1.55, 1.0)):              # melted cheese + sauce drips
         k.sphere(.24, (x, d / 2 + .05, z - L * .55), "#fff0b8", scale=(.9, .6, L * 2.4), rough=.4)
