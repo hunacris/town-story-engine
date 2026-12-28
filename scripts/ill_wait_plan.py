@@ -175,6 +175,20 @@ cast = dict(me="finn", toby="toby", luna="luna", blaze="blaze", hazel="hazel", t
 p = os.path.join(R, "bounce", "clips", "ill_wait")
 want = open(os.path.join(p, "script.txt"), encoding="utf8").read().split(); got = " ".join(b["text"] for b in B).split()
 assert want == got, next(((i, a, b) for i, (a, b) in enumerate(zip(want, got)) if a != b), (len(want), len(got)))
+# captions sit low, off the faces; higher over the big clocks and in the Room 12 window
+LOW = .74
+def cap(b):
+    """Clock shots put the caption above the digits (the shot times are "wN-0.03" or 0)."""
+    out = []
+    for s in b["shots"]:
+        f = s["on"]
+        t = s["at"]; w = int(str(t).split("w")[1].split("-")[0].split("+")[0]) if "w" in str(t) else 0
+        out.append(["w%d" % w, .61 if "prop:clock" in json.dumps(f) else LOW])
+    return out
+for b in B:
+    if "prop:clock" in json.dumps(b["shots"]): b["caption_y"] = cap(b)
+B[4]["caption_y"] = B[5]["caption_y"] = .58
+B[47]["caption_y"] = .8
 for q in (os.path.join(p, "plan.json"), os.path.join(R, "scripts", "ill_wait_plan.json")):
-    json.dump(dict(title="I'll Wait", cast=cast, beats=B), open(q, "w"), indent=1)
+    json.dump(dict(title="I'll Wait", caption_y=LOW, cast=cast, beats=B), open(q, "w"), indent=1)
 print(len(B), "beats")

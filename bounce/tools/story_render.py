@@ -109,12 +109,24 @@ if os.path.exists(cp):                         # show the spoken language
     c = json.load(open(cp, encoding="utf8"))
     words, times = c["words"], c["times"]
 caps = []
+# plan.json may move the captions off the faces: "caption_y" (share of the height, default 0.61) for the whole video,
+# or on one beat; on one shot, "caption_y" [["w3", 0.61], ...] changes it from that word on. Not used for dubs.
+cap_y = {}
+pp = os.path.join(clip, "plan.json")
+if os.path.exists(pp) and not os.path.exists(cp):
+    plan, k = json.load(open(pp, encoding="utf8")), 0
+    for b in plan["beats"]:
+        n, y = len(b["text"].split()), b.get("caption_y", plan.get("caption_y"))
+        steps = y if isinstance(y, list) else [["w0", y]]
+        for i in range(n):
+            cap_y[k + i] = [v for at, v in steps if int(at[1:]) <= i][-1]
+        k += n
 for k, w in enumerate(words):
     t0 = times[k][0]
     t1 = times[k + 1][0] if k + 1 < len(words) else tm["duration"]
     text = w.strip('".,!?;:¿¡').lower()
     if text:
-        caps.append([t0, t1, text, "word"])
+        caps.append([t0, t1, text, "word", cap_y.get(k)])
 data = dict(fps=FPS, captions=caps, effects=[])
 post.captions(fdir, data)
 
