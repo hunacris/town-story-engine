@@ -844,6 +844,9 @@
      ]
     }
    ],
+   "not_shown": {
+    "room": "it is the ROOM 12 door"
+   },
    "signs": [
     {
      "text": "SINCE 1987",
@@ -6286,7 +6289,7 @@
      "height": "chest",
      "az": 0,
      "world_az": true,
-     "punch": "w5"
+     "amount": 0.08
     }
    ],
    "life": [

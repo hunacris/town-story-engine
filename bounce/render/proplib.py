@@ -2477,7 +2477,7 @@ def finn_beard(k):
 
 
 def red_nose(k):
-    k.sphere(.17, (0, .66, .02), "#ff5a4d", rough=.35)
+    k.sphere(.14, (0, .66, -.1), "#ff5a4d", rough=.35)
 
 
 def veil(k):
