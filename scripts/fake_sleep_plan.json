@@ -9724,6 +9724,17 @@
     },
     {
      "who": "dad",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 34,
+      "rarm.raise": 16
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "dad",
      "do": "face",
      "at": 0,
      "face": "joy"
