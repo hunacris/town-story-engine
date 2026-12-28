@@ -2384,3 +2384,172 @@ timer_4, timer_10 = _timer("4:00", "#35f06a"), _timer("10:00", "#ff4040")
 BUILDERS.update({n: globals()[n] for n in (
     "vault_frame vault_door vault_door_green steel_wall cell_wall study_desk desk_mess pencil_army shavings history_book book_hand book_page_1 book_page_6 "
     "book_page_12 study_plan exam_calendar tax_pile gym_kit home_sign ceiling_shine sponge giant_beard guard_cap timer_4 timer_10").split()})
+
+
+# ------------------------------------------------------------------ "I'll Wait" (2026-12-28)
+
+def _door_wall(wall, low, back, brick=False):
+    def fn(k):
+        """A piece of wall with a doorway in it (opening x +-2.15, z 0..7.3); the leaf is a separate prop."""
+        for sx in (-1, 1):
+            k.box((4.4, .4, 7.0), (sx * 4.35, 0, 6.5), wall, rough=.8, bevel=0)
+            k.box((4.4, .44, 3.0), (sx * 4.35, 0, 1.5), low, rough=.8, bevel=.02)
+            k.box((.35, .7, 7.5), (sx * 2.32, 0, 3.75), "#ffffff", bevel=.05)
+        k.box((4.4, .4, 2.6), (0, 0, 8.7), wall, rough=.8, bevel=0)
+        k.box((5.0, .7, .35), (0, 0, 7.48), "#ffffff", bevel=.05)
+        k.box((9.0, .1, 9.6), (0, -5.2, 4.8), back, emit=.75, bevel=0)
+        for sx in (-1, 1):
+            k.box((.1, 5.0, 9.6), (sx * 4.3, -2.7, 4.8), back, emit=.55, bevel=0)
+        if brick:
+            for i in range(9):
+                for j in range(4):
+                    for sx in (-1, 1):
+                        k.box((.92, .08, .5), (sx * (2.95 + j * 1.05 + (.3 if i % 2 else 0) * (j < 3)), .24, .6 + i * 1.05), "#c96a4a" if (i + j) % 3 else "#b55a3c", rough=.9, bevel=.02)
+            k.box((14.0, 1.6, .5), (0, .3, 10.1), "#7a3b2e", bevel=.08)
+            k.box((3.6, 1.8, .12), (0, 1.4, .06), "#8a6a3a", rough=1, bevel=.03)
+            _txt(k, "FINN'S HOUSE", (0, .22, 8.65), .72, "#23263a")
+    return fn
+
+
+door_wall = _door_wall("#ffeec2", "#f2a65a", "#fff3b8")
+door_wall_hall = _door_wall("#cfe6f5", "#5b9bd5", "#fff0c0")
+door_wall_home = _door_wall("#d97b58", "#c96a4a", "#ffe2ad", brick=True)
+
+
+def _leaf(color, dark, label=None, rust=False):
+    def fn(k):
+        """Door leaf with a real window hole (x 1.05..3.15, z 3.6..5.9); hinged at x = 0, gap at the floor."""
+        k.box((4.2, .34, 3.05), (2.1, 0, 2.08), color, rough=.5, bevel=.05)
+        k.box((4.2, .34, 1.3), (2.1, 0, 6.55), color, rough=.5, bevel=.05)
+        for x in (.5, 3.7):
+            k.box((1.05, .34, 2.4), (x, 0, 4.75), color, rough=.5, bevel=.02)
+        for z in (3.6, 5.9):
+            k.box((2.4, .46, .18), (2.1, 0, z), dark, bevel=.03)
+        for x in (1.0, 3.2):
+            k.box((.18, .46, 2.4), (x, 0, 4.75), dark, bevel=.03)
+        k.box((3.2, .4, .16), (2.1, 0, 1.0), dark, bevel=.03)
+        k.sphere(.24, (3.75, .32, 3.1), "#facc15", rough=.3)
+        if label:
+            k.box((3.5, .08, .95), (2.1, .2, 6.55), "#ffffff", bevel=.03)
+            _txt(k, label, (2.1, .27, 6.55), .68, "#1f2937")
+        if rust:
+            for i in range(17):                          # tally marks: decades of waiting
+                x = .45 + (i % 9) * .42
+                k.box((.08, .05, .5), (x, .19, 2.9 - (i // 9) * .75), "#fff7d6", rot=(0, 4 * ((i % 3) - 1), 0), bevel=0)
+    return fn
+
+
+class_leaf = _leaf("#2f80d0", "#1b4f8a")
+room12_leaf = _leaf("#9a5b34", "#5f3519", "ROOM 12", rust=True)
+home_leaf = _leaf("#2a9d6f", "#176348")
+
+
+def padlock(k):
+    """An enormous padlock (hangs on the door)."""
+    k.torus(.72, .19, (0, 0, 1.95), "#d5dbe6", rot=(90, 0, 0), rough=.25)
+    k.box((2.3, .75, 1.75), (0, 0, .9), "#f6b81a", rough=.3, bevel=.16)
+    k.box((2.36, .5, .28), (0, .16, .32), "#c98a08", rough=.4, bevel=.05)
+    k.cyl(.27, .1, (0, .4, 1.1), "#23180a", rot=(90, 0, 0), bevel=0)
+    k.box((.2, .1, .6), (0, .4, .8), "#23180a", bevel=0)
+
+
+def pupil_desk(k):
+    k.box((3.0, 1.8, .25), (0, 0, 2.75), "#e0a868", bevel=.06)
+    k.box((2.8, 1.5, .5), (0, -.05, 2.4), "#3a86ff", bevel=.05)
+    for x in (-1.3, 1.3):
+        for y in (-.7, .7):
+            k.box((.18, .18, 2.3), (x, y, 1.15), "#55627a", bevel=.03)
+
+
+def finn_beard(k):
+    """Twenty-five years of beard: long, brown, down to the belly; the mouth stays visible (worn, origin = head centre)."""
+    c = ("#5a3d28", "#634530", "#523722")
+    for i in range(30):
+        u = i / 29
+        z = -.62 - 1.75 * u
+        w = .5 * (1 - u) ** .6 + .05
+        for j in range(5):
+            q = (j - 2) / 2
+            k.sphere(.19, (q * w, .5 + .14 * (1 - q * q), z - .1 * (1 - q * q)), c[j % 3], scale=(1, .8, 1.4), rough=1.0)
+    for sx in (-1, 1):
+        for q in range(5):
+            k.sphere(.13, (sx * .6, .36, -.6 + q * .13), c[q % 3], scale=(.5, 1, 1.1), rough=1.0)
+
+
+def red_nose(k):
+    k.sphere(.17, (0, .66, .02), "#ff5a4d", rough=.35)
+
+
+def veil(k):
+    """Bridal veil and flower crown (worn on the head)."""
+    for i in range(12):
+        a = math.pi * 2 * i / 12
+        k.sphere(.15, (.66 * math.cos(a), .66 * math.sin(a), .55), ("#ffffff", "#ffb3cf", "#fff3b8")[i % 3], rough=.8)
+    k.box((1.5, .12, 2.9), (0, -.82, -.8), "#ffffff", rough=.9, bevel=.05)
+    for sx in (-1, 1):
+        k.box((.1, 1.0, 2.4), (sx * .82, -.35, -.6), "#fbfbff", rough=.9, bevel=.04)
+
+
+def chips_bag(k):
+    k.box((1.05, .5, 1.33), (0, 0, .67), "#e63946", rough=.3, bevel=.2)
+    k.box((1.1, .36, .12), (0, 0, 1.34), "#ffd23f", rough=.3, bevel=.03)
+    import sets_school
+    for y, rz in ((.26, 180), (-.26, 0)):
+        k.cyl(.39, .04, (0, y, .66), "#ffd23f", rot=(90, 0, 0), bevel=0)
+        o = sets_school.text("CHIPS", (0, y * 1.12, .66), .27, "#b0121e", rot=(math.radians(90), 0, math.radians(rz)), extrude=.02)
+        o.parent = k.root
+    for x, z, r in ((-.28, 1.47, 20), (.07, 1.54, -15), (.3, 1.47, 40)):
+        k.cyl(.2, .05, (x, 0, z), "#ffc94d", rot=(70, r, 0), bevel=0)
+
+
+def cobweb(k):
+    """A big corner web: corner at the origin, spreading to +x and -z (a thin sheet facing +y)."""
+    R = 3.2
+    for i in range(6):
+        a = math.radians(18 * i)
+        k.box((R, .05, .05), (R / 2 * math.cos(a), 0, -R / 2 * math.sin(a)), "#ffffff", rot=(0, math.degrees(a), 0), rough=1, emit=.3, bevel=0)
+    for q in (.9, 1.6, 2.3, 3.0):
+        for i in range(5):
+            a = math.radians(18 * i + 9)
+            k.box((.045, .05, q * .32), (q * .97 * math.cos(a), 0, -q * .97 * math.sin(a)), "#ffffff", rot=(0, math.degrees(a), 0), rough=1, emit=.3, bevel=0)
+
+
+def head_web(k):
+    """Cobwebs grown over somebody who has not moved in years (worn on the torso, origin = its centre)."""
+    for sx in (-1, 1):
+        for i in range(5):
+            a = math.radians(20 + 22 * i)
+            k.box((1.5, .04, .04), (sx * (1.0 - .75 * math.cos(a)) + sx * .5, .62, 1.0 - .75 * math.sin(a) + .55), "#ffffff", rot=(0, sx * math.degrees(a), 0), rough=1, emit=.3, bevel=0)
+        for q in (.5, .9, 1.3):
+            for i in range(4):
+                a = math.radians(31 + 22 * i)
+                k.box((.04, .04, q * .42), (sx * 1.5 - sx * q * math.cos(a), .62, 1.55 - q * math.sin(a)), "#ffffff", rot=(0, sx * math.degrees(a), 0), rough=1, emit=.3, bevel=0)
+    k.sphere(.16, (.95, .7, .2), "#1b1b22", rough=.5)
+    for i in range(4):
+        for sx in (-1, 1):
+            k.box((.34, .04, .04), (.95 + sx * .22, .7, .3 - i * .07), "#1b1b22", rot=(0, sx * (30 - i * 20), 0), bevel=0)
+
+
+def no_pencil(k):
+    """A board: one pencil, crossed out."""
+    k.box((5.0, .3, 5.0), (0, 0, 2.6), "#ffffff", bevel=.15)
+    k.box((.75, .3, 2.6), (0, .2, 2.8), "#ffc52e", rot=(0, 35, 0), bevel=.05)
+    k.box((.75, .3, .5), (.88, .2, 4.05), "#ff8fab", rot=(0, 35, 0), bevel=.05)
+    k.cyl(.42, .9, (-1.0, .2, 1.38), "#f0cfa0", r2=.05, rot=(0, 215, 0), sides=4, bevel=0)
+    k.torus(1.95, .2, (0, .42, 2.6), "#e0242c", rot=(90, 0, 0))
+    k.box((3.8, .2, .4), (0, .5, 2.6), "#e0242c", rot=(0, 45, 0), bevel=.05)
+
+
+def tree(k):
+    k.cyl(.75, 6.0, (0, 0, 3.0), "#8a5a33", r2=.6, rough=.9)
+    for x, y, z, r in ((0, 0, 8.0, 2.6), (-1.9, .3, 7.0, 1.7), (1.9, .2, 7.1, 1.8), (.2, -.8, 9.6, 1.8), (0, 1.2, 7.0, 1.5)):
+        k.sphere(r, (x, y, z), "#3fa34d" if r > 1.75 else "#57bf63", rough=.9)
+
+
+wait_100, wait_056, wait_010, wait_005, wait_003, wait_002, wait_001 = (_timer(t, c) for t, c in (
+    ("1:00", "#ff4040"), ("0:56", "#35f06a"), ("0:10", "#35f06a"), ("0:05", "#35f06a"), ("0:03", "#35f06a"), ("0:02", "#35f06a"), ("0:01", "#35f06a")))
+clock_259 = _timer("2:59", "#ffb43a")
+
+BUILDERS.update({n: globals()[n] for n in (
+    "door_wall door_wall_hall door_wall_home class_leaf room12_leaf home_leaf padlock pupil_desk finn_beard red_nose veil chips_bag cobweb head_web "
+    "no_pencil tree wait_100 wait_056 wait_010 wait_005 wait_003 wait_002 wait_001 clock_259").split()})

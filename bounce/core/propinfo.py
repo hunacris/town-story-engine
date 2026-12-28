@@ -212,9 +212,16 @@ PROPS = {
     "gym_kit":      dict(size=(11.0, 3.4, .25)), "home_sign": dict(size=(7.4, .4, 3.0)), "ceiling_shine": dict(size=(6.8, 6.8, .2)),
     "sponge":       dict(size=(1.5, .8, 1.3), hand=True), "giant_beard": dict(size=(1.8, 1.0, 4.2)), "guard_cap": dict(size=(1.8, 2.2, 1.0)),
     "timer_4":      dict(size=(6.0, 1.5, 4.2)), "timer_10": dict(size=(6.0, 1.5, 4.2)),
+    # "I'll Wait" (2026-12-28)
+    "door_wall": dict(size=(13.0, .7, 10.0)), "door_wall_hall": dict(size=(13.0, .7, 10.0)), "door_wall_home": dict(size=(13.0, .7, 10.0)),
+    "class_leaf": dict(size=(4.2, .5, 7.2)), "room12_leaf": dict(size=(4.2, .5, 7.2)), "home_leaf": dict(size=(4.2, .5, 7.2)),
+    "padlock": dict(size=(2.3, .8, 2.9)), "pupil_desk": dict(size=(3.0, 1.8, 2.9)),
+    "finn_beard": dict(size=(1.5, .8, 2.2)), "red_nose": dict(size=(.4, .4, .4)), "veil": dict(size=(1.8, 1.8, 3.0)), "head_web": dict(size=(3.4, 1.4, 2.0)),
+    "chips_bag": dict(size=(1.05, .5, 1.55), hand=True), "cobweb": dict(size=(3.2, .1, 3.2)), "no_pencil": dict(size=(5.0, .6, 5.1)), "tree": dict(size=(4.0, 3.0, 9.5)),
+    **{n: dict(size=(6.0, 1.5, 4.2)) for n in "wait_100 wait_056 wait_010 wait_005 wait_003 wait_002 wait_001 clock_259".split()},
 }
 # items worn on a body part instead of held: {"who", "do": "wear", "item": "cape", "at", "until"}
-WEAR = {"giant_beard": "Head", "guard_cap": "Head", "cape": "Torso", "glasses3d": "Head",
+WEAR = {"finn_beard": "Head", "red_nose": "Head", "veil": "Head", "head_web": "Torso", "giant_beard": "Head", "guard_cap": "Head", "cape": "Torso", "glasses3d": "Head",
         "foam": "Head", "cake_hat": "Head", "nightcap": "Head", "party_hat": "Head", "sock_hat": "Head",
         "blanket": "Torso", "headset": "Head", "pacifier": "Head", "white_beard": "Head", "chef_hat": "Head", "ankle_monitor": "Right Leg",
         "glue_hand_r": "Right Arm", "glue_hand_l": "Left Arm",

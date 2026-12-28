@@ -209,7 +209,10 @@
     "prop:doorway",
     "prop:vault door",
     "prop:vault_door",
-    "prop:vault_door_green"
+    "prop:vault_door_green",
+    "prop:class_leaf",
+    "prop:room12_leaf",
+    "prop:home_leaf"
    ]
   },
   {
@@ -1539,7 +1542,8 @@
     "pencils"
    ],
    "need": [
-    "prop:pencil_army"
+    "prop:pencil_army",
+    "prop:no_pencil"
    ]
   },
   {
@@ -1548,7 +1552,8 @@
    ],
    "need": [
     "held:giant_beard",
-    "held:white_beard"
+    "held:white_beard",
+    "held:finn_beard"
    ]
   },
   {
@@ -1575,6 +1580,30 @@
    "need": [
     "prop:sandwich",
     "held:sandwich"
+   ]
+  },
+  {
+   "words": [
+    "chips"
+   ],
+   "need": [
+    "held:chips_bag"
+   ]
+  },
+  {
+   "words": [
+    "tree"
+   ],
+   "need": [
+    "prop:tree"
+   ]
+  },
+  {
+   "words": [
+    "doors"
+   ],
+   "need": [
+    "prop:class_leaf"
    ]
   }
  ]
