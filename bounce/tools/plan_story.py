@@ -1007,6 +1007,11 @@ def build_beat(plan, i):
                 for k_ in range(len(lp["path"])):    # pad z with the prop's own height so 4-value keys keep it
                     if len(lp["path"][k_]) == 4:
                         lp["path"][k_] = lp["path"][k_] + (pz,)
+            if pr.get("with"):          # carried along: {"with": ["blaze", dx, dy, dz]} = stays at that offset from the person
+                ca, (cx, cy, cz) = actors[pr["with"][0]], pr["with"][1:4]
+                lp["path"] = [(k_ / FPS, ca.value("root.x", k_ / FPS) + cx, ca.value("root.y", k_ / FPS) + cy, pr.get("yaw", 0),
+                               cz + .14 * abs(math.sin(k_ / FPS * 9.0)), 2.0 * math.sin(k_ / FPS * 9.0)) for k_ in range(0, int(dur * FPS) + 2, 2)]
+                lp["pos"] = lp["path"][0][1:3] + (cz,)
             if pr.get("show") is not None or pr.get("hide") is not None:      # {"show": "w3", "hide": "w9"}
                 sh = at(pr["show"]) if pr.get("show") is not None else 0.0
                 lp["vis"] = [[0.0, sh <= 0.0]] + ([[sh, True]] if sh > 0 else [])

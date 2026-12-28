@@ -427,7 +427,8 @@
    ],
    "need": [
     "set:school_front",
-    "set:driveway"
+    "set:driveway",
+    "set:street"
    ]
   },
   {
@@ -1294,7 +1295,8 @@
     "window"
    ],
    "need": [
-    "set:vince_room"
+    "set:vince_room",
+    "set:living_room"
    ]
   },
   {

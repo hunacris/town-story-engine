@@ -2553,3 +2553,373 @@ clock_259 = _timer("2:59", "#ffb43a")
 BUILDERS.update({n: globals()[n] for n in (
     "door_wall door_wall_hall door_wall_home class_leaf room12_leaf home_leaf padlock pupil_desk finn_beard red_nose veil chips_bag cobweb head_web "
     "no_pencil tree wait_100 wait_056 wait_010 wait_005 wait_003 wait_002 wait_001 clock_259").split()})
+
+
+# ------------------------------------------------------------------ "Steal a Brainrot" (2026-12-28)
+CROC, CROC2, TOAST_RED, CHROME = "#4fbf4a", "#2f8f3a", "#ff5247", "#dfe6ee"
+
+
+def _sub(k, fn, loc=(0, 0, 0), yaw=0.0, scale=1.0, *a, **kw):
+    """Build another prop inside this one, moved / turned / scaled."""
+    q = Kit(k.name + "_sub")
+    fn(q, *a, **kw)
+    q.root.parent = k.root
+    q.root.location, q.root.rotation_euler, q.root.scale = loc, (0, 0, math.radians(yaw)), (scale,) * 3
+    return q
+
+
+def _toast(k, loc=(0, 0, 0), rot=(0, 0, 0), s=1.0):
+    """A slice of toast standing up, broad side facing +y; loc = its bottom middle."""
+    q = Kit(k.name + "_toast")
+    q.box((1.5, .34, 1.35), (0, 0, .7), "#b06a2c", rough=.9, bevel=.1)
+    q.box((1.66, .34, .55), (0, 0, 1.32), "#b06a2c", rough=.9, bevel=.16)
+    q.box((1.24, .4, 1.1), (0, 0, .72), "#f4c777", rough=.95, bevel=.08)
+    q.box((1.36, .4, .36), (0, 0, 1.32), "#f4c777", rough=.95, bevel=.1)
+    q.root.parent = k.root
+    q.root.location, q.root.rotation_euler, q.root.scale = loc, tuple(math.radians(v) for v in rot), (s,) * 3
+
+
+def _kevin(k, toast=False, shut=False, tag=False):
+    """Toasterino Crocodino: half crocodile, half toaster. Snout toward +y, tail toward -y."""
+    for sx in (-1, 1):
+        for y in (-.85, 1.0):
+            k.box((.7, .8, .8), (sx * .82, y, .4), CROC, rough=.6, bevel=.14)
+            for i in (-1, 0, 1):
+                k.box((.16, .22, .16), (sx * .82 + i * .22, y + .46, .1), "#fffdf2", bevel=.04)
+    k.box((2.2, 3.1, 1.75), (0, 0, 1.62), TOAST_RED, rough=.18, bevel=.38)              # the toaster
+    k.box((2.26, 3.16, .3), (0, 0, .98), CHROME, rough=.15, bevel=.08)
+    k.box((1.75, 2.5, .12), (0, 0, 2.5), CHROME, rough=.15, bevel=.05)
+    for x in (-.42, .42):
+        k.box((.42, 2.0, .06), (x, 0, 2.57), "#17181d", rough=.9, bevel=0)
+    for sx in (-1, 1):                                                                    # lever and dial on both sides
+        k.box((.06, .22, 1.0), (sx * 1.12, -.75, 1.75), "#17181d", bevel=0)
+        k.box((.34, .5, .26), (sx * 1.26, -.75, 1.45 if not toast else 2.1), CHROME, rough=.15, bevel=.07)
+        k.cyl(.34, .16, (sx * 1.14, .55, 1.7), CHROME, rot=(0, 90, 0), rough=.15)
+        k.box((.1, .09, .34), (sx * 1.24, .55, 1.78), "#17181d", bevel=.01)
+    if toast:
+        for x in (-.42, .42):
+            _toast(k, (x, 0, 2.4), (0, 0, 90), .95)
+    k.box((1.75, 1.0, 1.35), (0, 1.75, 2.15), CROC, rough=.6, bevel=.3)                   # head
+    k.box((1.45, 2.0, .55), (0, 3.0, 2.05), CROC, rough=.6, bevel=.2)
+    k.box((1.3, 1.85, .32), (0, 2.95, 1.55), CROC2, rough=.6, bevel=.12)
+    k.box((1.2, 1.7, .12), (0, 2.95, 1.74), "#ff8fa3", rough=.6, bevel=0)
+    for sx in (-1, 1):
+        for i in range(5):
+            k.cyl(.12, .26, (sx * .64, 2.35 + i * .36, 1.72), "#ffffff", r2=.02, rot=(180, 0, 0), sides=4, bevel=0)
+        k.sphere(.17, (sx * .36, 3.85, 2.33), CROC2, scale=(1, 1, .7))
+        k.sphere(.07, (sx * .36, 3.98, 2.38), "#14301a")
+        if shut:
+            k.sphere(.47, (sx * .5, 1.95, 2.95), CROC, rough=.6)
+            k.box((.66, .1, .1), (sx * .5, 2.4, 2.85), "#14301a", bevel=.03)
+        else:
+            k.sphere(.5, (sx * .5, 1.9, 3.0), "#ffffff", rough=.1)
+            k.sphere(.23, (sx * .44, 2.26, 3.05), "#111217", rough=.05)
+            k.sphere(.075, (sx * .44 + .09, 2.46, 3.15), "#ffffff", emit=1)
+            k.box((.72, .2, .17), (sx * .54, 2.12, 3.56), CROC2, rot=(0, sx * 16, 0), bevel=.05)    # worried brows
+    for i in (-.42, .42):
+        k.box((.28, .05, .3), (i * .42, 4.02, 1.72), "#ffffff", bevel=.03)
+    for i in range(5):                                                                     # tail, getting thinner, lifted
+        w = 1.3 - .23 * i
+        k.box((w, .82, w * .72), (0, -1.75 - i * .66, 1.3 + .1 * i * i), CROC, rough=.6, bevel=.14, rot=(-6 * i, 0, 0))
+        k.cyl(.2, .4, (0, -1.75 - i * .66, 1.3 + .1 * i * i + w * .36 + .16), CROC2, r2=.02, sides=4, bevel=0)
+    if tag:
+        k.torus(.98, .1, (0, 1.42, 1.95), "#3a86ff", rot=(90, 0, 0))
+        for sx, rz in ((1, -90), (-1, 90)):
+            k.box((.12, 1.9, .8), (sx * 1.42, 0, 1.72), "#fff7d6", bevel=.04)
+            _side_txt(k, "KEVIN", (sx * 1.5, 0, 1.72), .56, "#d62839", rz)
+
+
+def _side_txt(k, body, loc, size, color, rz):
+    """Text on a side wall: rz -90 reads from +x, 90 from -x."""
+    import sets_school
+    o = sets_school.text(body, loc, size, color, rot=(math.radians(90), 0, math.radians(180 + rz)), extrude=.02)
+    o.parent = k.root
+
+
+def kevin(k): _kevin(k)
+def kevin_toast(k): _kevin(k, toast=True)
+def kevin_tag(k): _kevin(k, tag=True)
+def kevin_tag_toast(k): _kevin(k, tag=True, toast=True)
+def kevin_sleep(k): _kevin(k, shut=True, tag=True)
+def kevin_arms(k): _sub(k, _kevin, (.1, 1.75, -1.15), -90, .6)          # worn on the torso: carried across the chest, snout to +x
+def kevin_arms_toast(k): _sub(k, _kevin, (.1, 1.75, -1.15), -90, .6, toast=True)
+def kevin_up(k): _sub(k, _kevin, (0, .25, 3.15), -90, .6)              # worn on the torso: held high over the head
+
+
+def banana_bro(k):
+    """Another brainrot: a banana in sneakers and shades."""
+    Y, W = "#ffd93b", "#ffffff"
+    for i, (x, z, r) in enumerate(((0, 1.35, .62), (-.06, 1.9, .74), (-.1, 2.5, .78), (-.06, 3.1, .72), (.08, 3.65, .58), (.3, 4.1, .38))):
+        k.sphere(r, (x, 0, z), Y, scale=(1, .9, 1), rough=.45)
+    k.cyl(.17, .5, (.48, 0, 4.5), "#7a5a22", rot=(0, 25, 0), sides=8)
+    for sx in (-1, 1):
+        k.cyl(.12, .8, (sx * .35, 0, .6), "#23263a", sides=8, bevel=0)
+        k.box((.5, .85, .35), (sx * .38, .14, .18), "#3a86ff", bevel=.1)
+        k.box((.52, .87, .1), (sx * .38, .14, .05), W, bevel=.02)
+        k.cyl(.1, 1.0, (sx * .95, .1, 2.2), "#23263a", rot=(0, sx * -35, 0), sides=8, bevel=0)
+        k.sphere(.2, (sx * 1.25, .1, 1.82), W)
+        k.box((.56, .14, .4), (-.06 + sx * .33, .68, 3.05), "#101116", rough=.05, bevel=.08)
+    k.box((.3, .1, .08), (-.06, .7, 3.12), "#101116", bevel=0)
+    k.box((.55, .08, .1), (-.06, .68, 2.42), "#7a3b1d", rot=(0, -10, 0), bevel=.03)
+
+
+def _gerald(k, shut=False):
+    """Gerald the raccoon, sitting up."""
+    g, d, l = "#8d95a3", "#2c2f38", "#eef1f5"
+    k.sphere(.95, (0, 0, .95), g, scale=(1, .9, 1.02), rough=.95)
+    k.sphere(.7, (0, .38, .9), l, scale=(.9, .75, 1), rough=.95)
+    k.sphere(.86, (0, .12, 2.3), g, scale=(1.12, .92, .9), rough=.95)
+    k.sphere(.42, (0, .78, 2.1), l, scale=(1.05, .8, .75), rough=.95)
+    k.sphere(.14, (0, 1.12, 2.22), "#15161a", rough=.1)
+    for sx in (-1, 1):
+        k.sphere(.3, (sx * .62, .05, 3.0), g, scale=(1, .5, 1.1), rough=.95)
+        k.sphere(.17, (sx * .62, .17, 3.0), "#ffb3c1", scale=(1, .5, 1.1), rough=.95)
+        k.sphere(.36, (sx * .4, .68, 2.42), d, scale=(1.2, .55, .85), rough=.95)
+        if shut:
+            k.box((.4, .08, .07), (sx * .38, .9, 2.42), "#ffffff", bevel=.02)
+        else:
+            k.sphere(.17, (sx * .37, .86, 2.45), "#ffffff", rough=.05)
+            k.sphere(.1, (sx * .35, .97, 2.46), "#0c0d11", rough=.05)
+        k.sphere(.27, (sx * .85, .42, 1.25), g, scale=(.8, .9, 1.4), rough=.95)
+        k.sphere(.2, (sx * .72, .78, .95), d, rough=.95)
+        k.sphere(.32, (sx * .55, .75, .22), d, scale=(.9, 1.3, .7), rough=.95)
+    for i in range(6):
+        k.sphere(.42 - .03 * i, (.75 + .3 * i, -.45, .5 + .3 * i), g if i % 2 == 0 else d, rough=.95)
+
+
+def gerald(k): _gerald(k)
+def gerald_sleep(k): _gerald(k, True)
+
+
+def couch(k):
+    c, c2 = "#2ea8a0", "#46c7be"
+    k.box((7.6, 2.9, 1.2), (0, 0, .95), c, rough=.9, bevel=.15)
+    k.box((7.6, .9, 3.0), (0, -1.2, 2.2), c, rough=.9, bevel=.3)
+    for sx in (-1, 1):
+        k.box((.95, 2.9, 2.3), (sx * 3.6, 0, 1.55), c, rough=.9, bevel=.3)
+        k.box((2.95, 2.0, .6), (sx * 1.52, .35, 1.75), c2, rough=.9, bevel=.2)
+        k.box((2.8, .5, 1.5), (sx * 1.5, -.62, 2.75), c2, rough=.9, bevel=.2)
+        for y in (-1, 1):
+            k.box((.35, .35, .45), (sx * 3.4, y * 1.05, .2), "#7a4a2c")
+    k.box((1.3, .5, 1.3), (-2.3, .1, 2.6), "#ffd23f", rot=(14, 12, 0), rough=.9, bevel=.18)
+
+
+def fridge(k):
+    c, s = "#ff7b6b", "#e8edf3"
+    k.box((3.4, 2.8, 7.2), (0, 0, 3.8), c, rough=.25, bevel=.2)
+    k.box((3.44, .1, .12), (0, 1.38, 5.1), "#22252c", bevel=0)
+    for z in (4.2, 6.1):
+        k.box((.22, .3, 1.3), (1.25, 1.52, z), s, rough=.2, bevel=.06)
+    for x, z, cc in ((-.7, 6.2, "#ffd23f"), (-.3, 3.6, "#7bdff2"), (-1.0, 2.6, "#ffffff")):
+        k.box((.9, .06, .9), (x, 1.43, z), cc, rot=(0, 6, 0), bevel=0)
+        k.sphere(.12, (x, 1.5, z + .4), "#d62839")
+    for sx in (-1, 1):
+        k.box((.5, 2.4, .3), (sx * 1.3, 0, .15), "#22252c")
+
+
+def big_stairs(k):
+    """A whole wooden staircase, going up toward +x: 7 steps, 7 studs high, 8.4 long."""
+    for i in range(7):
+        k.box((1.24, 3.0, .28), (-3.6 + 1.2 * i, 0, 1.0 * (i + 1) - .14), "#e0a868", rough=.6, bevel=.05)
+        k.box((.2, 2.9, .86), (-4.12 + 1.2 * i, 0, 1.0 * i + .43), "#ffffff", bevel=.02)
+        k.box((1.26, 1.5, .06), (-3.6 + 1.2 * i, 0, 1.0 * (i + 1) + .02), "#d62839", rough=1, bevel=.01)
+        k.box((.16, .16, 2.4), (-3.6 + 1.2 * i, -1.35, 1.0 * (i + 1) + 1.2), "#ffffff", bevel=.03)
+    a = math.degrees(math.atan2(6.0, 7.2))
+    k.box((9.8, .3, .3), (0, -1.35, 6.3), "#a86a34", rot=(0, -a, 0), bevel=.08)
+    for y in (-1.4, 1.4):
+        k.box((10.6, .25, .9), (-.1, y, 3.1), "#c98f58", rot=(0, -a, 0), bevel=.03)
+
+
+def landing(k):
+    """The upstairs floor, cut open: a ledge at z 7 with a door behind it. Someone can sit on its edge (y 1.6)."""
+    k.box((9.0, 3.4, .7), (0, 0, 6.65), "#c98f58", rough=.7, bevel=.05)
+    k.box((9.06, .2, .8), (0, 1.7, 6.65), "#ffffff", bevel=.03)
+    k.box((9.0, .3, 6.6), (0, -1.65, 10.3), "#bfe6dc", rough=.8, bevel=0)
+    k.box((3.0, .2, 5.4), (2.2, -1.45, 9.7), "#ffffff", bevel=.03)
+    k.box((2.4, .24, 5.0), (2.2, -1.42, 9.5), "#2f80d0", bevel=.03)
+    k.sphere(.16, (1.3, -1.2, 9.3), "#facc15")
+    k.box((1.8, .12, 1.8), (-2.4, -1.44, 10.6), "#ffd23f", bevel=.03)
+    k.box((1.4, .16, 1.4), (-2.4, -1.42, 10.6), "#ff6f59", bevel=.02)
+    k.box((9.0, .3, 6.4), (0, -1.65, 3.2), "#ffdca8", rough=.8, bevel=0)
+
+
+def _mail_leaf(k):
+    """Front door (hinge x = 0, 4.2 wide) with a big mail slot, z 3.0..3.75."""
+    c, dk = "#d62839", "#8f1626"
+    k.box((4.2, .34, 2.65), (2.1, 0, 1.6), c, bevel=.03)
+    k.box((4.2, .34, 3.35), (2.1, 0, 5.5), c, bevel=.03)
+    for x in (.12, 4.08):
+        k.box((.24, .34, .95), (x, 0, 3.4), c, bevel=0)
+    for z in (2.95, 3.85):
+        k.box((4.0, .5, .16), (2.1, 0, z), "#f2b632", rough=.25, bevel=.04)
+    k.box((2.6, .42, 1.7), (2.1, 0, 5.7), dk, bevel=.04)
+    k.sphere(.24, (3.75, .34, 2.2), "#f2b632", rough=.25)
+    _txt(k, "MAIL", (2.1, .3, 4.35), .55, "#fff3c4")
+
+
+mail_leaf = _mail_leaf
+
+
+def closet(k):
+    """Inside a big closet, open toward +y: 8 wide, 3.4 deep, 9 high."""
+    w, d = "#8a5a33", "#6e4526"
+    k.box((8.4, .3, 9.0), (0, -1.8, 4.5), w, rough=.8, bevel=0)
+    for i in range(7):
+        k.box((.08, .06, 8.9), (-3.6 + i * 1.2, -1.63, 4.5), d, bevel=0)
+    for sx in (-1, 1):
+        k.box((.35, 3.7, 9.0), (sx * 4.1, 0, 4.5), w, rough=.8, bevel=.03)
+    k.box((8.6, 3.8, .35), (0, 0, 9.0), w, bevel=.05)
+    k.box((8.4, 3.6, .2), (0, 0, .1), d, bevel=0)
+    k.cyl(.1, 7.9, (0, -.9, 8.1), CHROME, rot=(0, 90, 0), bevel=0)
+    for i, c in enumerate(("#ff6f59", "#3a86ff", "#ffd23f", "#06d6a0", "#ff8fc0", "#ffffff", "#7b2cbf", "#ff9f1c")):
+        x = -3.4 + i * .97
+        k.box((.62, 1.3, 2.9), (x, -.95, 6.35), c, rough=.95, bevel=.12)
+        k.torus(.16, .035, (x, -.9, 8.05), CHROME, rot=(90, 0, 0), seg=12, ring=5)
+    for x, c in ((-3.1, "#ffffff"), (3.0, "#ff5247")):
+        k.box((.75, 1.3, .55), (x, .7, .48), c, bevel=.12)
+
+
+def closet_door(k):
+    """One closet door, hinge at x = 0, 4.1 wide (scale x -1 is not needed: turn it by 180 for the other side)."""
+    k.box((4.1, .3, 8.7), (2.05, 0, 4.5), "#a8703f", rough=.6, bevel=.05)
+    for z in (2.6, 6.5):
+        k.box((3.1, .4, 3.1), (2.05, 0, z), "#8a5a33", rough=.6, bevel=.08)
+    for y in (-.32, .32):
+        k.sphere(.2, (3.7, y, 4.4), "#f2b632", rough=.25)
+
+
+def closet_gap(k):
+    """Two nearly shut closet doors, seen from outside."""
+    _sub(k, closet_door, (-4.2, 0, 0), 0)
+    _sub(k, closet_door, (4.2, 0, 0), 180)
+
+
+def bathtub(k):
+    """A white tub on gold feet, long side along x; sit in it at h .75."""
+    w, i = "#ffffff", "#dff1f8"
+    for y in (-1.55, 1.55):
+        k.box((6.6, .4, 2.1), (0, y, 1.55), w, rough=.12, bevel=.15)
+        k.cyl(.24, 6.9, (0, y, 2.62), w, rot=(0, 90, 0), rough=.12)
+    for x in (-3.3, 3.3):
+        k.box((.4, 3.3, 2.1), (x, 0, 1.55), w, rough=.12, bevel=.15)
+        k.cyl(.24, 3.5, (x, 0, 2.62), w, rot=(90, 0, 0), rough=.12)
+        for y in (-1.2, 1.2):
+            k.sphere(.32, (x * .85, y, .3), "#f2b632", rough=.2)
+    k.box((6.3, 3.0, .3), (0, 0, .7), i, bevel=0)
+    k.cyl(.13, 1.5, (3.3, 0, 3.2), "#f2b632", rough=.2)
+    k.cyl(.13, .9, (2.95, 0, 3.9), "#f2b632", rot=(0, 90, 0), rough=.2)
+
+
+def bathtub_foam(k):
+    bathtub(k)
+    r = random.Random(5)
+    for i in range(34):
+        k.sphere(r.uniform(.35, .62), (r.uniform(-2.8, 2.8), r.uniform(-1.1, 1.2), 2.45 + r.uniform(0, .25)), "#ffffff" if i % 3 else "#e4f5ff", rough=.9)
+
+
+def toast_slice(k):
+    """In the hand: a slice with a bite out of it."""
+    _toast(k, (0, 0, 0), (0, 0, 0), .62)
+
+
+def toast_fly(k):
+    _toast(k, (0, 0, -.8), (0, 0, 0), 1.0)
+
+
+def toast_plate(k):
+    k.cyl(1.15, .14, (0, 0, .07), "#ffffff", r2=1.3, rough=.2)
+    for i in range(4):
+        k.box((1.4 - .05 * i, 1.4, .3), (.06 * (i % 2), 0, .3 + .32 * i), "#e2a552", rot=(0, 0, 14 * i), rough=.95, bevel=.12)
+    k.box((.5, .5, .2), (0, 0, 1.6), "#fff176", rough=.3, bevel=.06)
+
+
+def house_key(k):
+    _sub(k, _house_key, (0, 0, 0), 0, .62)
+
+
+def _house_key(k):
+    g = "#f2b632"
+    k.torus(.42, .13, (0, 0, 1.75), g, rot=(90, 0, 0), rough=.2)
+    k.box((.2, .16, 1.4), (0, 0, .65), g, rough=.2, bevel=.03)
+    for z in (.1, .42):
+        k.box((.42, .16, .18), (.24, 0, z), g, rough=.2, bevel=.03)
+    k.box((.5, .1, .6), (0, 0, 2.5), "#ff8fc0", rot=(0, 20, 0), bevel=.05)
+
+
+def rare_stand(k):
+    """A gold podium with a velvet top and a LEGENDARY plate."""
+    k.box((5.4, 4.6, .5), (0, 0, .25), "#f2b632", rough=.2, bevel=.1)
+    k.box((4.8, 4.0, 1.5), (0, 0, 1.2), "#7b2cbf", rough=.5, bevel=.08)
+    k.box((5.2, 4.4, .35), (0, 0, 2.05), "#f2b632", rough=.2, bevel=.1)
+    k.box((4.6, 3.8, .1), (0, 0, 2.25), "#d62839", rough=1, bevel=.02)
+    _txt(k, "LEGENDARY", (0, 2.08, 1.2), .72, "#ffe169", emit=1.0)
+
+
+def _house(k, wall, roof, lit):
+    win = ("#ffe27a", 2.6) if lit else ("#25305a", .15)
+    k.box((10.0, 6.0, 7.0), (0, 0, 3.5), wall, rough=.85, bevel=.05)
+    for sy in (-1, 1):
+        k.box((11.0, 4.6, .5), (0, sy * 1.75, 8.55), roof, rot=(-sy * 38, 0, 0), rough=.8, bevel=.05)
+    for sx in (-1, 1):
+        k.box((.6, 3.6, 1.6), (sx * 4.6, 0, 7.6), wall, bevel=.03)
+        k.box((2.7, .3, 2.7), (sx * 3.0, 3.0, 4.3), "#ffffff", bevel=.04)
+        k.box((2.2, .3, 2.2), (sx * 3.0, 3.1, 4.3), win[0], emit=win[1], bevel=0)
+        k.box((2.2, .36, .16), (sx * 3.0, 3.12, 4.3), "#ffffff", bevel=0)
+        k.box((.16, .36, 2.2), (sx * 3.0, 3.12, 4.3), "#ffffff", bevel=0)
+        k.sphere(1.0, (sx * 3.4, 3.8, .7), "#3f9a46", scale=(1.6, .8, .9), rough=1)
+    k.box((2.3, .3, 4.3), (0, 3.0, 2.15), "#ffffff", bevel=.04)
+    k.box((1.8, .3, 3.9), (0, 3.1, 1.95), roof, bevel=.04)
+    k.sphere(.13, (.6, 3.32, 1.9), "#f2b632")
+    k.box((1.4, 1.4, 3.0), (3.2, -1.0, 9.6), "#a34a35", rough=.9, bevel=.03)
+    k.sphere(.28, (0, 3.35, 4.8), "#fff3c4", emit=5.0 if lit else .1)
+
+
+_HOUSES = dict(a=("#f7c59f", "#b5432f"), b=("#a9d6f5", "#3d5a98"), c=("#f6e27f", "#4b8b5a"))
+
+
+def _mk_house(c, lit):
+    return lambda k: _house(k, _HOUSES[c][0], _HOUSES[c][1], lit)
+
+
+for _c in "abc":
+    globals()["house_%s_dark" % _c] = _mk_house(_c, False)
+    globals()["house_%s_lit" % _c] = _mk_house(_c, True)
+
+
+def empty_lot(k):
+    """Where a house was: dirt, a broken outline of the walls and a welcome mat."""
+    k.box((13.0, 9.0, .08), (0, 0, .05), "#a77b50", rough=1, bevel=0)
+    for x, y, sx, sy in ((-6, 0, .5, 8.5), (6, 0, .5, 8.5), (0, -4.2, 12.4, .5), (-4, 4.2, 4.5, .5), (4, 4.2, 4.5, .5)):
+        k.box((sx, sy, .5), (x, y, .25), "#d7cdbd", rough=.9, bevel=.05)
+    k.box((2.6, 1.5, .1), (0, 5.0, .1), "#c98f4e", rough=1)
+
+
+def big_sun(k):
+    """A cheerful rising sun (origin = its bottom)."""
+    k.cyl(4.0, .3, (0, 0, 4.0), "#ffd23f", rot=(90, 0, 0), sides=40, emit=1.6)
+    for i in range(12):
+        a = math.radians(30 * i)
+        k.box((.9, .25, 1.7), (5.4 * math.sin(a), -.1, 4 + 5.4 * math.cos(a)), "#ff9f1c", rot=(0, 30 * i, 0), emit=1.3, bevel=.1)
+
+
+def family_photo(k):
+    """An empty gold picture frame big enough to stand behind (opening 13 x 8.6)."""
+    g = "#f2b632"
+    for sx in (-1, 1):
+        k.box((.8, .5, 10.2), (sx * 6.9, 0, 5.1), g, rough=.2, bevel=.12)
+    for z in (.4, 9.8):
+        k.box((14.6, .5, .8), (0, 0, z), g, rough=.2, bevel=.12)
+
+
+def soot(k):
+    """Worn on the head: chimney soot."""
+    for x, y, z, r in ((-.45, .3, .62, .42), (.4, .1, .72, .45), (0, -.3, .7, .5), (.1, .45, .66, .33)):
+        k.sphere(r, (x, y, z), "#23242b", rough=1, scale=(1, 1, .6))
+    for x, z in ((-.42, -.18), (.45, .05)):
+        k.sphere(.13, (x, .6, z), "#23242b", rough=1, scale=(1.3, .4, .8))
+
+
+BUILDERS.update({n: globals()[n] for n in (
+    "kevin kevin_toast kevin_tag kevin_tag_toast kevin_sleep kevin_arms kevin_arms_toast kevin_up banana_bro gerald gerald_sleep couch fridge big_stairs landing "
+    "mail_leaf closet closet_door closet_gap bathtub bathtub_foam toast_slice toast_fly toast_plate house_key rare_stand house_a_dark house_a_lit house_b_dark "
+    "house_b_lit house_c_dark house_c_lit empty_lot big_sun family_photo soot").split()})

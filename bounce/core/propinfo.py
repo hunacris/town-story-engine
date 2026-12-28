@@ -219,9 +219,20 @@ PROPS = {
     "finn_beard": dict(size=(1.5, .8, 2.2)), "red_nose": dict(size=(.4, .4, .4)), "veil": dict(size=(1.8, 1.8, 3.0)), "head_web": dict(size=(3.4, 1.4, 2.0)),
     "chips_bag": dict(size=(1.05, .5, 1.55), hand=True), "cobweb": dict(size=(3.2, .1, 3.2)), "no_pencil": dict(size=(5.0, .6, 5.1)), "tree": dict(size=(4.0, 3.0, 9.5)),
     **{n: dict(size=(6.0, 1.5, 4.2)) for n in "wait_100 wait_056 wait_010 wait_005 wait_003 wait_002 wait_001 clock_259".split()},
+    # "Steal a Brainrot" (2026-12-28); kevin_arms*, kevin_up and soot are worn
+    **{n: dict(size=(2.6, 8.6, 3.7)) for n in "kevin kevin_toast kevin_tag kevin_tag_toast kevin_sleep".split()},
+    **{n: dict(size=(5.0, 1.6, 2.2)) for n in "kevin_arms kevin_arms_toast kevin_up".split()},
+    "banana_bro": dict(size=(2.8, 1.6, 4.8)), "gerald": dict(size=(2.6, 2.4, 3.3)), "gerald_sleep": dict(size=(2.6, 2.4, 3.3)),
+    "couch": dict(size=(8.2, 3.0, 3.7)), "fridge": dict(size=(3.4, 3.0, 7.4)), "big_stairs": dict(size=(9.2, 3.0, 9.4)), "landing": dict(size=(9.0, 3.4, 13.6)),
+    "mail_leaf": dict(size=(4.2, .5, 7.2)), "closet": dict(size=(8.6, 3.8, 9.2)), "closet_door": dict(size=(4.1, .5, 8.9)), "closet_gap": dict(size=(8.4, .5, 8.9)),
+    "bathtub": dict(size=(7.0, 3.6, 4.0)), "bathtub_foam": dict(size=(7.0, 3.6, 4.0)),
+    "toast_slice": dict(size=(1.0, .3, 1.0), hand=True), "toast_fly": dict(size=(1.6, .4, 1.6)), "toast_plate": dict(size=(2.6, 2.6, 1.7), hand=True, grip=(0.0, .1, -2.6)),
+    "house_key": dict(size=(.6, .2, 1.75), hand=True), "rare_stand": dict(size=(5.4, 4.6, 2.3)),
+    **{"house_%s_%s" % (c, l): dict(size=(11.0, 6.4, 11.0)) for c in "abc" for l in ("dark", "lit")},
+    "empty_lot": dict(size=(13.0, 9.0, .5)), "big_sun": dict(size=(13.0, .6, 10.0)), "family_photo": dict(size=(14.6, .5, 10.2)), "soot": dict(size=(1.8, 1.6, .8)),
 }
 # items worn on a body part instead of held: {"who", "do": "wear", "item": "cape", "at", "until"}
-WEAR = {"finn_beard": "Head", "red_nose": "Head", "veil": "Head", "head_web": "Torso", "giant_beard": "Head", "guard_cap": "Head", "cape": "Torso", "glasses3d": "Head",
+WEAR = {"kevin_arms": "Torso", "kevin_arms_toast": "Torso", "kevin_up": "Torso", "soot": "Head", "finn_beard": "Head", "red_nose": "Head", "veil": "Head", "head_web": "Torso", "giant_beard": "Head", "guard_cap": "Head", "cape": "Torso", "glasses3d": "Head",
         "foam": "Head", "cake_hat": "Head", "nightcap": "Head", "party_hat": "Head", "sock_hat": "Head",
         "blanket": "Torso", "headset": "Head", "pacifier": "Head", "white_beard": "Head", "chef_hat": "Head", "ankle_monitor": "Right Leg",
         "glue_hand_r": "Right Arm", "glue_hand_l": "Left Arm",
