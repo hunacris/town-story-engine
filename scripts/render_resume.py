@@ -5,7 +5,7 @@
 Same settings as `make_video.py preview`. Scenes already drawn are skipped; after --minutes no new scene is started.
 Exit 0 = every scene is drawn (then run `make_video.py post <name>`), 3 = more left, run it again, 1 = a scene failed.
 """
-import argparse, glob, importlib.util, os, subprocess, sys, time
+import argparse, glob, importlib.util, os, shutil, subprocess, sys, time
 from concurrent.futures import ThreadPoolExecutor
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser()
@@ -33,5 +33,13 @@ def draw(i):
     print("scene", i, "FAILED", n, "of", f1 - f0, r.stdout[-1500:], r.stderr[-1500:], flush=True); return "failed"
 
 with ThreadPoolExecutor(a.jobs) as ex: res = list(ex.map(draw, range(len(story.SEGMENTS))))
+# A scene whose first frame falls just before its start time still shows the default face there: hold frame 2 instead.
+if set(res) == {"ok"}:
+    held = []
+    for i, seg in enumerate(story.SEGMENTS):
+        f0, f1 = story.frames_of(seg[1], seg[2]); fr = os.path.join(clip, "segs", str(i), "frames")
+        if f0 / story.FPS < seg[1] - 1e-6 and f1 - f0 > 2:
+            shutil.copyfile(os.path.join(fr, "0002.png"), os.path.join(fr, "0001.png")); held.append(i)
+    print("first frame replaced in scenes", held, flush=True)
 print({k: res.count(k) for k in set(res)}, flush=True)
 sys.exit(1 if "failed" in res else 3 if "later" in res else 0)
