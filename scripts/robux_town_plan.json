@@ -46,9 +46,9 @@
     {
      "at": 0,
      "on": "blaze",
-     "size": "medium",
+     "size": "wide",
      "height": "chest",
-     "az": -55,
+     "az": -40,
      "world_az": true,
      "follow": true,
      "amount": 0

@@ -51,7 +51,7 @@ yel = lambda who="mom", at=0: [wear(who, "noob_hand_r", at), wear(who, "noob_han
 
 # ---------------------------------------------------------------- the rule
 beat("In this town, you can only pay in Robux.", ST, {"blaze": [-9, .4, -90]}, [D("blaze", "run", 0, to=[12, .4], stop=False), F("blaze", "scream")],
-     [S(0, "blaze", "medium", -55, follow=True, amount=0), S("w5", "blaze", "medium", -30, "shoulder", follow=True, amount=.05)], props=houses() +
+     [S(0, "blaze", "wide", -40, follow=True, amount=0), S("w5", "blaze", "medium", -30, "shoulder", follow=True, amount=.05)], props=houses() +
      [pr("robux_coin", 0, 0, 0, "coin%d" % i, scale=.8, **{"with": ["blaze", -1.6 - .85 * i, .5 * (i % 3 - 1), 1.2 + .9 * ((i * 2) % 5)]}) for i in range(8)],
      signs=[sign("9", 0, over="blaze", z=7.6, size=.8, color=GRN, follow=True, hide="w2"), sign("6", "w2", over="blaze", z=7.6, size=.8, color=GRN, follow=True, hide="w4"), sign("3", "w4", over="blaze", z=7.6, size=.8, color=ORG, follow=True, hide="w7"), sign("2", "w7", over="blaze", z=7.6, size=.8, color=ORG, follow=True)],
      sfx=[["whoosh", 0, 1.0], ["metal", .05, .9], ["metal", "w5", .8]], **DAY)
