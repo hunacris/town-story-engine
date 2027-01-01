@@ -1117,7 +1117,8 @@
     "screen"
    ],
    "need": [
-    "set:cinema_stage"
+    "set:cinema_stage",
+    "prop:big screen"
    ]
   },
   {
@@ -1680,6 +1681,41 @@
    ],
    "need": [
     "face:yawn"
+   ]
+  },
+  {
+   "words": [
+    "microwave"
+   ],
+   "need": [
+    "prop:microwave",
+    "prop:bar_fork"
+   ]
+  },
+  {
+   "words": [
+    "fork"
+   ],
+   "need": [
+    "held:fork",
+    "prop:bar_fork"
+   ]
+  },
+  {
+   "words": [
+    "computer"
+   ],
+   "need": [
+    "prop:computer"
+   ]
+  },
+  {
+   "words": [
+    "eyebrows"
+   ],
+   "need": [
+    "face:nb_shock",
+    "face:nb_blank"
    ]
   }
  ]

@@ -1,0 +1,37 @@
+{
+  "name": "finn_groom",
+  "role": "finn, groom",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#C68A5E",
+    "torso": "#C68A5E",
+    "left_arm": "#C68A5E",
+    "right_arm": "#C68A5E",
+    "left_leg": "#C68A5E",
+    "right_leg": "#C68A5E"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    139952763739095
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#20232D",
+      "trim": "#F7F4EC",
+      "inner": "#FFFFFF",
+      "lapel": "#343947"
+    },
+    "bottom": {
+      "color": "#20232D",
+      "shoes": "#0F1116",
+      "sole": "#0F1116"
+    }
+  },
+  "recolor": {
+    "139952763739095": {
+      "tint": "#3A2A22"
+    }
+  }
+}

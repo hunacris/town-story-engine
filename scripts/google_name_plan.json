@@ -1,0 +1,6330 @@
+{
+ "title": "Can You Microwave A Fork?",
+ "caption_y": 0.74,
+ "cast": {
+  "me": "finn",
+  "me2": "finn_fork",
+  "mb": "finn_fork",
+  "groom": "finn_groom",
+  "bride": "luna_bride",
+  "toby": "toby",
+  "luna": "luna",
+  "blaze": "blaze",
+  "hazel": "hazel",
+  "os": "oscar",
+  "maya": "sunny",
+  "kid": "cody",
+  "cz": "vince",
+  "ghost": "grey",
+  "nana": "nana_bea",
+  "mom": "elena",
+  "mom2": "elena",
+  "teacher": "mr_pickett",
+  "mayor": "mayor_plum"
+ },
+ "beats": [
+  {
+   "text": "In this town, your last Google search is your name.",
+   "set": "school_hall",
+   "place": {
+    "kid": [
+     0,
+     0,
+     0
+    ],
+    "hazel": [
+     -4.3,
+     -1.6,
+     -25
+    ],
+    "os": [
+     4.3,
+     -1.6,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy",
+     "pre": true
+    },
+    {
+     "who": "kid",
+     "do": "face",
+     "at": 0.2,
+     "face": "shock"
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "at": 0.22,
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "shock"
+    },
+    {
+     "who": "kid",
+     "do": "look",
+     "at": "w4",
+     "nod": -22
+    },
+    {
+     "who": "kid",
+     "do": "face",
+     "at": "w6",
+     "face": "terror"
+    },
+    {
+     "who": "hazel",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "os",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "hazel",
+     "do": "face",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "os",
+     "do": "face",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "hazel",
+     "do": "pose",
+     "at": "w5",
+     "pose": "point",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "os",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hands_on_face",
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:drop",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.2,
+     "amount": 0.3
+    },
+    {
+     "at": "w4-0.05",
+     "on": "prop:trio",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w8"
+    }
+   ],
+   "life": [
+    1,
+    2
+   ],
+   "props": [
+    {
+     "prop": "bar_feet",
+     "name": "bar",
+     "pos": [
+      0,
+      0.2,
+      5.9
+     ],
+     "yaw": 0,
+     "scale": 0.9,
+     "show": 0.04,
+     "path": [
+      [
+       0.04,
+       0,
+       0.2,
+       0,
+       12.9,
+       0,
+       0.9
+      ],
+      [
+       0.2,
+       0,
+       0.2,
+       0,
+       5.550000000000001,
+       0,
+       0.9
+      ],
+      [
+       0.29,
+       0,
+       0.2,
+       0,
+       6.25,
+       5,
+       0.9
+      ],
+      [
+       0.38,
+       0,
+       0.2,
+       0,
+       5.9,
+       0,
+       0.9
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "drop",
+     "pos": [
+      0,
+      0,
+      0.9
+     ],
+     "size": [
+      6.8,
+      2,
+      8.0
+     ]
+    },
+    {
+     "name": "trio",
+     "pos": [
+      0,
+      0,
+      0.2
+     ],
+     "size": [
+      10.6,
+      2,
+      8.6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "punch",
+     0.2,
+     1.0
+    ],
+    [
+     "wood_knock",
+     0.2,
+     0.7
+    ],
+    [
+     "boing",
+     0.3,
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "And when you turn sixteen, it's forever.",
+   "set": "school_hall",
+   "place": {
+    "maya": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "maya",
+     "do": "wear",
+     "at": 0,
+     "item": "party_hat"
+    },
+    {
+     "who": "maya",
+     "do": "hold",
+     "at": 0,
+     "item": "small_cake",
+     "pre": true
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": "w6-0.02",
+     "face": "shock"
+    },
+    {
+     "who": "maya",
+     "do": "look",
+     "at": "w6",
+     "nod": -18
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "at": "w6+0.45",
+     "face": "sob"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "maya",
+     "size": "medium",
+     "height": "chest",
+     "az": 6,
+     "world_az": true,
+     "punch": "w4",
+     "amount": 0.3
+    },
+    {
+     "at": "w5-0.05",
+     "on": "prop:drop",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w6"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "props": [
+    {
+     "prop": "bar_fish",
+     "name": "bar",
+     "pos": [
+      0,
+      0.2,
+      6.5
+     ],
+     "yaw": 0,
+     "scale": 0.85
+    },
+    {
+     "prop": "padlock",
+     "name": "lock",
+     "pos": [
+      2.6,
+      0.7,
+      6.0
+     ],
+     "yaw": 0,
+     "show": "w6-0.150",
+     "path": [
+      [
+       "w6-0.150",
+       2.6,
+       0.7,
+       0,
+       12.0,
+       0,
+       1.2000000000000002
+      ],
+      [
+       "w6",
+       2.6,
+       0.7,
+       0,
+       6.0,
+       0,
+       0.8
+      ],
+      [
+       "w6+0.070",
+       2.6,
+       0.7,
+       0,
+       6.4,
+       8,
+       0.8
+      ],
+      [
+       "w6+0.150",
+       2.6,
+       0.7,
+       0,
+       6.0,
+       0,
+       0.8
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "drop",
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "size": [
+      7.0,
+      2,
+      8.2
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "16!",
+     "show": "w4",
+     "color": "#f97316",
+     "sfx": "ding",
+     "size": 0.8,
+     "hide": "w5-0.05",
+     "pos": [
+      0,
+      0.9,
+      1.5
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "metal_heavy",
+     "w6",
+     1.0
+    ],
+    [
+     "punch",
+     "w6",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "My best friend is Is Cereal A Soup.",
+   "set": "kitchen",
+   "place": {
+    "toby": [
+     0,
+     -1.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "toby",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "toby",
+     "do": "wave",
+     "at": 0.1,
+     "face": "happy"
+    },
+    {
+     "who": "toby",
+     "do": "face",
+     "at": "w6",
+     "face": "sus"
+    },
+    {
+     "who": "toby",
+     "do": "pose",
+     "at": "w5",
+     "pose": "think",
+     "keep": true,
+     "face": "sus"
+    },
+    {
+     "who": "toby",
+     "do": "look",
+     "at": "w6",
+     "nod": 16
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "toby",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 6,
+     "world_az": true,
+     "punch": "w2"
+    },
+    {
+     "at": "w4-0.1",
+     "on": "prop:drop",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w5-0.1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "bar_soup",
+     "name": "bar",
+     "pos": [
+      0,
+      -1.0,
+      6.3
+     ],
+     "yaw": 0,
+     "scale": 0.85,
+     "show": "w5-0.260",
+     "path": [
+      [
+       "w5-0.260",
+       0,
+       -1.0,
+       0,
+       13.3,
+       0,
+       0.85
+      ],
+      [
+       "w5-0.1",
+       0,
+       -1.0,
+       0,
+       5.95,
+       0,
+       0.85
+      ],
+      [
+       "w5-0.010",
+       0,
+       -1.0,
+       0,
+       6.6499999999999995,
+       5,
+       0.85
+      ],
+      [
+       "w5+0.080",
+       0,
+       -1.0,
+       0,
+       6.3,
+       0,
+       0.85
+      ]
+     ]
+    },
+    {
+     "prop": "study_desk",
+     "name": "table",
+     "pos": [
+      0,
+      1.3,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "cereal_bowl",
+     "name": "cereal",
+     "pos": [
+      0,
+      1.5,
+      3.05
+     ],
+     "yaw": 0,
+     "scale": 1.0
+    }
+   ],
+   "frames": [
+    {
+     "name": "drop",
+     "pos": [
+      0,
+      0,
+      0.9
+     ],
+     "size": [
+      6.8,
+      2,
+      8.0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "punch",
+     "w5-0.1",
+     0.8
+    ],
+    [
+     "wood_knock",
+     "w5-0.1",
+     0.5599999999999999
+    ]
+   ]
+  },
+  {
+   "text": "My grandma is HOW TO TURN OFF CAPS LOCK.",
+   "set": "kitchen",
+   "place": {
+    "nana": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nana",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "nana",
+     "do": "wave",
+     "at": 0.05,
+     "face": "happy"
+    },
+    {
+     "who": "nana",
+     "do": "face",
+     "at": "w3",
+     "face": "scream"
+    },
+    {
+     "who": "nana",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "arms.swing": [
+       30,
+       30
+      ],
+      "arms.raise": [
+       40,
+       40
+      ],
+      "torso.pitch": -6,
+      "head.nod": -8
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nana",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 6,
+     "world_az": true
+    },
+    {
+     "at": "w3-0.05",
+     "on": "prop:drop",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w3+0.05",
+     "punch": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "bar_caps",
+     "name": "bar",
+     "pos": [
+      0,
+      0.2,
+      6.0
+     ],
+     "yaw": 0,
+     "scale": 0.9,
+     "show": "w3-0.110",
+     "path": [
+      [
+       "w3-0.110",
+       0,
+       0.2,
+       0,
+       13.0,
+       0,
+       0.9
+      ],
+      [
+       "w3+0.05",
+       0,
+       0.2,
+       0,
+       5.65,
+       0,
+       0.9
+      ],
+      [
+       "w3+0.140",
+       0,
+       0.2,
+       0,
+       6.35,
+       5,
+       0.9
+      ],
+      [
+       "w3+0.230",
+       0,
+       0.2,
+       0,
+       6.0,
+       0,
+       0.9
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "drop",
+     "pos": [
+      0,
+      0,
+      0.9
+     ],
+     "size": [
+      6.9,
+      2,
+      7.8
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "punch",
+     "w3+0.05",
+     1.0
+    ],
+    [
+     "wood_knock",
+     "w3+0.05",
+     0.7
+    ],
+    [
+     "ui_error",
+     "w7",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "She can only yell it.",
+   "set": "kitchen",
+   "place": {
+    "nana": [
+     -2.3,
+     0.2,
+     -42
+    ],
+    "me": [
+     2.5,
+     0,
+     24
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "beanie"
+    },
+    {
+     "who": "nana",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face",
+     "keep": true,
+     "face": "pain",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "torso.pitch": -14,
+      "head.nod": -6
+     },
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "nana",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       40,
+       40
+      ],
+      "arms.raise": [
+       30,
+       30
+      ],
+      "torso.pitch": 14
+     },
+     "keep": true,
+     "face": "scream",
+     "pre": true
+    },
+    {
+     "who": "nana",
+     "do": "hop",
+     "at": 0.15
+    },
+    {
+     "who": "nana",
+     "do": "hop",
+     "at": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nana",
+      "me"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "GOOD MORNING!!!",
+     "show": "w2",
+     "color": "#ef4444",
+     "sfx": "punch",
+     "size": 0.5,
+     "pos": [
+      0,
+      -0.4,
+      7.2
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Never use incognito. Then you have no name, and everybody forgets you.",
+   "set": "school_hall",
+   "place": {
+    "cz": [
+     0,
+     0,
+     0
+    ],
+    "ghost": [
+     0,
+     0,
+     0
+    ],
+    "hazel": [
+     -4.2,
+     0.4,
+     -25
+    ],
+    "os": [
+     4.2,
+     0.4,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "cz",
+     "do": "hold",
+     "at": 0,
+     "item": "phone",
+     "until": "w3",
+     "pre": true
+    },
+    {
+     "who": "cz",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 82,
+      "rarm.twist": 20,
+      "head.nod": 12
+     },
+     "keep": true,
+     "face": "sus",
+     "pre": true
+    },
+    {
+     "who": "cz",
+     "do": "face",
+     "at": "w1",
+     "face": "smug"
+    },
+    {
+     "who": "cz",
+     "do": "become",
+     "at": "w6",
+     "to": "ghost"
+    },
+    {
+     "who": "ghost",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "ghost",
+     "do": "pose",
+     "at": "w7",
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "shock"
+    },
+    {
+     "who": "hazel",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "hazel",
+     "do": "show",
+     "at": "w8-0.05"
+    },
+    {
+     "who": "os",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "os",
+     "do": "show",
+     "at": "w8-0.05"
+    },
+    {
+     "who": "hazel",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "os",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "hazel",
+     "do": "pose",
+     "at": "w9",
+     "pose": "shrug",
+     "keep": true,
+     "face": "sus"
+    },
+    {
+     "who": "os",
+     "do": "pose",
+     "at": "w9+0.15",
+     "pose": "shrug",
+     "keep": true,
+     "face": "sus"
+    },
+    {
+     "who": "ghost",
+     "do": "pose",
+     "at": "w9",
+     "pose": {
+      "arms.swing": [
+       150,
+       150
+      ],
+      "arms.raise": [
+       -20,
+       -20
+      ]
+     },
+     "keep": true,
+     "face": "cry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "cz",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 6,
+     "world_az": true,
+     "punch": "w2"
+    },
+    {
+     "at": "w3-0.05",
+     "on": "prop:drop",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w6"
+    },
+    {
+     "at": "w8-0.05",
+     "on": [
+      "hazel",
+      "ghost",
+      "os"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w9"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "bar_none",
+     "name": "bar",
+     "pos": [
+      0,
+      0.2,
+      6.0
+     ],
+     "yaw": 0,
+     "scale": 0.85,
+     "show": "w6-0.160",
+     "path": [
+      [
+       "w6-0.160",
+       0,
+       0.2,
+       0,
+       13.0,
+       0,
+       0.85
+      ],
+      [
+       "w6",
+       0,
+       0.2,
+       0,
+       5.65,
+       0,
+       0.85
+      ],
+      [
+       "w6+0.090",
+       0,
+       0.2,
+       0,
+       6.35,
+       5,
+       0.85
+      ],
+      [
+       "w6+0.180",
+       0,
+       0.2,
+       0,
+       6.0,
+       0,
+       0.85
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "drop",
+     "pos": [
+      0,
+      0,
+      0.9
+     ],
+     "size": [
+      6.8,
+      2,
+      8.0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "WHO?",
+     "show": "w9",
+     "color": "#facc15",
+     "sfx": "ui_question",
+     "z": 6.6,
+     "size": 0.6,
+     "over": "hazel"
+    },
+    {
+     "text": "WHO?",
+     "show": "w10",
+     "color": "#facc15",
+     "sfx": "ui_question",
+     "z": 6.6,
+     "size": 0.6,
+     "over": "os"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_glitch",
+     "w6",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Somebody used to sit there. I think.",
+   "set": "classroom",
+   "place": {
+    "luna": [
+     -4.4,
+     -1.9,
+     0
+    ],
+    "blaze": [
+     4.4,
+     -1.9,
+     0
+    ],
+    "ghost": [
+     0,
+     -1.9,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "luna",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": -4.4,
+      "y": -1.9,
+      "yaw": 0,
+      "h": 1.6
+     },
+     "pre": true
+    },
+    {
+     "who": "luna",
+     "do": "pose",
+     "at": 0,
+     "pre": true,
+     "keep": true,
+     "pose": {
+      "arms.raise": [
+       5,
+       5
+      ],
+      "arms.swing": [
+       48,
+       48
+      ]
+     }
+    },
+    {
+     "who": "blaze",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 4.4,
+      "y": -1.9,
+      "yaw": 0,
+      "h": 1.6
+     },
+     "pre": true
+    },
+    {
+     "who": "blaze",
+     "do": "pose",
+     "at": 0,
+     "pre": true,
+     "keep": true,
+     "pose": {
+      "arms.raise": [
+       5,
+       5
+      ],
+      "arms.swing": [
+       48,
+       48
+      ]
+     }
+    },
+    {
+     "who": "ghost",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -1.9,
+      "yaw": 0,
+      "h": 1.6
+     },
+     "pre": true
+    },
+    {
+     "who": "ghost",
+     "do": "pose",
+     "at": 0,
+     "pre": true,
+     "keep": true,
+     "pose": {
+      "arms.raise": [
+       5,
+       5
+      ],
+      "arms.swing": [
+       48,
+       48
+      ]
+     }
+    },
+    {
+     "who": "ghost",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "luna",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "blaze",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "luna",
+     "do": "look",
+     "at": 0,
+     "turn": -42
+    },
+    {
+     "who": "blaze",
+     "do": "look",
+     "at": 0,
+     "turn": 42
+    },
+    {
+     "who": "ghost",
+     "do": "wave",
+     "at": "w3",
+     "face": "happy"
+    },
+    {
+     "who": "luna",
+     "do": "face",
+     "at": "w5",
+     "face": "blank"
+    },
+    {
+     "who": "blaze",
+     "do": "face",
+     "at": "w5",
+     "face": "blank"
+    },
+    {
+     "who": "luna",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "larm.raise": 40,
+      "rarm.raise": 40,
+      "larm.swing": 10,
+      "rarm.swing": 10,
+      "head.tilt": 12
+     },
+     "keep": true,
+     "face": "blank"
+    },
+    {
+     "who": "ghost",
+     "do": "look",
+     "at": "w5",
+     "nod": 20
+    },
+    {
+     "who": "ghost",
+     "do": "face",
+     "at": "w5",
+     "face": "cry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:row",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.3,
+     "punch": "w4"
+    },
+    {
+     "at": "w5-0.15",
+     "on": "ghost",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "punch": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "pupil_desk",
+     "name": "desk0",
+     "pos": [
+      -4.4,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pupil_desk",
+     "name": "desk1",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pupil_desk",
+     "name": "desk2",
+     "pos": [
+      4.4,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "bar_none",
+     "name": "bar",
+     "pos": [
+      0,
+      -1.6,
+      6.3
+     ],
+     "yaw": 0,
+     "scale": 0.7
+    }
+   ],
+   "frames": [
+    {
+     "name": "row",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "size": [
+      13.6,
+      2,
+      7.4
+     ]
+    }
+   ]
+  },
+  {
+   "text": "I'm Finn. For now.",
+   "set": "school_hall",
+   "place": {
+    "me": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "beanie"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "me",
+     "do": "wave",
+     "at": 0.05,
+     "face": "happy"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w2",
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w2+0.1",
+     "nod": -18
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:drop",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.35
+    },
+    {
+     "at": "w2-0.05",
+     "on": "me",
+     "size": "close",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "props": [
+    {
+     "prop": "bar_finn",
+     "name": "bar",
+     "pos": [
+      0,
+      0.2,
+      6.1
+     ],
+     "yaw": 0,
+     "scale": 0.8,
+     "path": [
+      [
+       0,
+       0,
+       0.2,
+       0,
+       6.1,
+       0,
+       0.8
+      ],
+      [
+       "w2",
+       0,
+       0.2,
+       0,
+       6.1,
+       0,
+       0.8
+      ],
+      [
+       "w2+0.1",
+       0,
+       0.2,
+       7,
+       6.0,
+       7,
+       0.8
+      ],
+      [
+       "w3",
+       0,
+       0.2,
+       -6,
+       6.1,
+       -6,
+       0.8
+      ],
+      [
+       "w3+0.15",
+       0,
+       0.2,
+       5,
+       6.0,
+       5,
+       0.8
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "drop",
+     "pos": [
+      0,
+      0,
+      1.1
+     ],
+     "size": [
+      6.4,
+      2,
+      7.6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "metal",
+     "w2+0.1",
+     0.7
+    ],
+    [
+     "metal",
+     "w3",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Today I turn sixteen. My name locks at the bell. I just had to search \"Finn.\"",
+   "set": "classroom",
+   "place": {
+    "me": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "beanie"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w4",
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "at": "w10-0.1",
+     "item": "phone"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w10-0.1",
+     "pose": {
+      "rarm.swing": 84,
+      "rarm.twist": 20,
+      "larm.swing": 74,
+      "larm.twist": 20,
+      "head.nod": 12
+     },
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w14",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 6,
+     "world_az": true,
+     "punch": "w3"
+    },
+    {
+     "at": "w4-0.1",
+     "on": "prop:bell",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "kick": "w6"
+    },
+    {
+     "at": "w10-0.1",
+     "on": "prop:drop",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w14"
+    },
+    {
+     "at": "w14-0.1",
+     "on": "me",
+     "size": "close",
+     "height": "chest",
+     "az": -8,
+     "world_az": true,
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "balloons",
+     "name": "party",
+     "pos": [
+      -4.2,
+      -3,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "school_bell",
+     "name": "bell",
+     "pos": [
+      6.4,
+      -7.0,
+      3.6
+     ],
+     "yaw": 0,
+     "scale": 1.15
+    },
+    {
+     "prop": "padlock",
+     "name": "lock",
+     "pos": [
+      6.4,
+      -5.9,
+      3.1
+     ],
+     "yaw": 0,
+     "show": "w6-0.15",
+     "path": [
+      [
+       "w6-0.15",
+       6.4,
+       -5.9,
+       0,
+       8,
+       0,
+       1
+      ],
+      [
+       "w6",
+       6.4,
+       -5.9,
+       0,
+       3.1,
+       0,
+       0.8
+      ],
+      [
+       "w6+0.08",
+       6.4,
+       -5.9,
+       0,
+       3.5,
+       8,
+       0.8
+      ],
+      [
+       "w6+0.16",
+       6.4,
+       -5.9,
+       0,
+       3.1,
+       0,
+       0.8
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "drop",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "size": [
+      6.2,
+      2,
+      6.6
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "16 TODAY",
+     "show": "w3",
+     "color": "#f97316",
+     "sfx": "ding",
+     "z": 7.0,
+     "size": 0.7,
+     "hide": "w4-0.1",
+     "over": "me"
+    }
+   ],
+   "sfx": [
+    [
+     "metal_heavy",
+     "w6",
+     1.0
+    ],
+    [
+     "sparkle",
+     "w3",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "But last night, I got hungry.",
+   "set": "kitchen",
+   "place": {
+    "me": [
+     -2.2,
+     0.3,
+     -28
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "at": 0,
+     "item": "fork",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w3",
+     "face": "grin"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w2",
+     "turn": -14
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w5+0.18",
+     "face": "scream"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w5+0.18",
+     "pose": {
+      "arms.swing": [
+       150,
+       150
+      ],
+      "arms.raise": [
+       30,
+       30
+      ],
+      "torso.pitch": -14
+     },
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 14,
+     "world_az": true
+    },
+    {
+     "at": "w2-0.05",
+     "on": "prop:cook",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w5+0.18"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "study_desk",
+     "name": "table",
+     "pos": [
+      2.5,
+      -1.2,
+      0
+     ],
+     "yaw": 0,
+     "scale": 0.9
+    },
+    {
+     "prop": "microwave",
+     "name": "microwave",
+     "pos": [
+      2.5,
+      -1.1,
+      2.75
+     ],
+     "yaw": 0,
+     "hide": "w5+0.18"
+    },
+    {
+     "prop": "microwave_zap",
+     "name": "zap",
+     "pos": [
+      2.5,
+      -1.1,
+      2.75
+     ],
+     "yaw": 0,
+     "show": "w5+0.18"
+    }
+   ],
+   "frames": [
+    {
+     "name": "cook",
+     "pos": [
+      0,
+      0,
+      0.4
+     ],
+     "size": [
+      10.2,
+      2,
+      7.0
+     ]
+    }
+   ],
+   "look": "room_night",
+   "flash_at": "w5+0.18",
+   "sfx": [
+    [
+     "ui_glitch",
+     "w5+0.18",
+     1.0
+    ],
+    [
+     "punch",
+     "w5+0.2",
+     1.0
+    ],
+    [
+     "ding",
+     "w3",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Mr. Peterson took attendance.",
+   "set": "classroom",
+   "place": {
+    "teacher": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "at": 0,
+     "item": "clipboard",
+     "pre": true
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "teacher",
+     "do": "nod",
+     "at": "w2"
+    },
+    {
+     "who": "teacher",
+     "do": "look",
+     "at": "w3",
+     "nod": 14
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": -6,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Pizza Near Me?\" \"Here,\" said Blaze.",
+   "set": "classroom",
+   "place": {
+    "blaze": [
+     4.4,
+     -1.9,
+     0
+    ],
+    "toby": [
+     2.6,
+     -6.9,
+     0
+    ],
+    "teacher": [
+     -7.5,
+     -4,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "blaze",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 4.4,
+      "y": -1.9,
+      "yaw": 0,
+      "h": 1.6
+     },
+     "pre": true
+    },
+    {
+     "who": "blaze",
+     "do": "pose",
+     "at": 0,
+     "pre": true,
+     "keep": true,
+     "pose": {
+      "arms.raise": [
+       5,
+       5
+      ],
+      "arms.swing": [
+       48,
+       48
+      ]
+     }
+    },
+    {
+     "who": "toby",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 2.6,
+      "y": -6.9,
+      "yaw": 0,
+      "h": 1.6
+     },
+     "pre": true
+    },
+    {
+     "who": "toby",
+     "do": "pose",
+     "at": 0,
+     "pre": true,
+     "keep": true,
+     "pose": {
+      "arms.raise": [
+       5,
+       5
+      ],
+      "arms.swing": [
+       48,
+       48
+      ]
+     }
+    },
+    {
+     "who": "blaze",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "blaze",
+     "do": "face",
+     "at": "w3-0.1",
+     "face": "joy"
+    },
+    {
+     "who": "blaze",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice",
+     "pre": true
+    },
+    {
+     "who": "blaze",
+     "do": "pose",
+     "at": "w3-0.1",
+     "pose": {
+      "larm.swing": 172,
+      "larm.raise": 6,
+      "head.nod": -4
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "toby",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:drop",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w0+0.1"
+    },
+    {
+     "at": "w4-0.1",
+     "on": "blaze",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 8,
+     "world_az": true,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "pupil_desk",
+     "name": "desk0",
+     "pos": [
+      4.4,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pupil_desk",
+     "name": "desk1",
+     "pos": [
+      2.6,
+      -5.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "bar_pizza",
+     "name": "bar",
+     "pos": [
+      4.4,
+      -1.6,
+      6.5
+     ],
+     "yaw": 0,
+     "scale": 0.85,
+     "show": null,
+     "path": [
+      [
+       0,
+       4.4,
+       -1.6,
+       0,
+       13.5,
+       0,
+       0.85
+      ],
+      [
+       0.12,
+       4.4,
+       -1.6,
+       0,
+       6.15,
+       0,
+       0.85
+      ],
+      [
+       0.21,
+       4.4,
+       -1.6,
+       0,
+       6.85,
+       5,
+       0.85
+      ],
+      [
+       0.3,
+       4.4,
+       -1.6,
+       0,
+       6.5,
+       0,
+       0.85
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "drop",
+     "pos": [
+      4.4,
+      -1,
+      1.4
+     ],
+     "size": [
+      6.8,
+      2,
+      7.8
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "punch",
+     0.12,
+     0.8
+    ],
+    [
+     "wood_knock",
+     0.12,
+     0.5599999999999999
+    ]
+   ]
+  },
+  {
+   "text": "\"Am I The Pretty Friend?\" \"Here,\" said Luna.",
+   "set": "classroom",
+   "place": {
+    "luna": [
+     -4.4,
+     -1.9,
+     0
+    ],
+    "hazel": [
+     -2.6,
+     -6.9,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "luna",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": -4.4,
+      "y": -1.9,
+      "yaw": 0,
+      "h": 1.6
+     },
+     "pre": true
+    },
+    {
+     "who": "luna",
+     "do": "pose",
+     "at": 0,
+     "pre": true,
+     "keep": true,
+     "pose": {
+      "arms.raise": [
+       5,
+       5
+      ],
+      "arms.swing": [
+       48,
+       48
+      ]
+     }
+    },
+    {
+     "who": "hazel",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": -2.6,
+      "y": -6.9,
+      "yaw": 0,
+      "h": 1.6
+     },
+     "pre": true
+    },
+    {
+     "who": "hazel",
+     "do": "pose",
+     "at": 0,
+     "pre": true,
+     "keep": true,
+     "pose": {
+      "arms.raise": [
+       5,
+       5
+      ],
+      "arms.swing": [
+       48,
+       48
+      ]
+     }
+    },
+    {
+     "who": "luna",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "luna",
+     "do": "face",
+     "at": "w3",
+     "face": "smug"
+    },
+    {
+     "who": "luna",
+     "do": "pose",
+     "at": "w5-0.1",
+     "pose": {
+      "rarm.swing": 172,
+      "rarm.raise": 6,
+      "head.nod": -4
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "hazel",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "luna",
+     "do": "look",
+     "at": "w6",
+     "turn": 18
+    },
+    {
+     "who": "luna",
+     "do": "face",
+     "at": "w7",
+     "face": "wink"
+    },
+    {
+     "who": "hazel",
+     "do": "face",
+     "at": "w5",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:drop",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.12
+    },
+    {
+     "at": "w5-0.1",
+     "on": "luna",
+     "size": "medium",
+     "height": "shoulder",
+     "az": -8,
+     "world_az": true,
+     "punch": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "pupil_desk",
+     "name": "desk0",
+     "pos": [
+      -4.4,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pupil_desk",
+     "name": "desk1",
+     "pos": [
+      -2.6,
+      -5.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "bar_pretty",
+     "name": "bar",
+     "pos": [
+      -4.4,
+      -1.6,
+      6.5
+     ],
+     "yaw": 0,
+     "scale": 0.85,
+     "show": null,
+     "path": [
+      [
+       0,
+       -4.4,
+       -1.6,
+       0,
+       13.5,
+       0,
+       0.85
+      ],
+      [
+       0.12,
+       -4.4,
+       -1.6,
+       0,
+       6.15,
+       0,
+       0.85
+      ],
+      [
+       0.21,
+       -4.4,
+       -1.6,
+       0,
+       6.85,
+       5,
+       0.85
+      ],
+      [
+       0.3,
+       -4.4,
+       -1.6,
+       0,
+       6.5,
+       0,
+       0.85
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "drop",
+     "pos": [
+      -4.4,
+      -1,
+      1.4
+     ],
+     "size": [
+      6.8,
+      2,
+      7.8
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "punch",
+     0.12,
+     0.8
+    ],
+    [
+     "wood_knock",
+     0.12,
+     0.5599999999999999
+    ],
+    [
+     "sparkle",
+     "w7",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Then he squinted at the list.",
+   "set": "classroom",
+   "place": {
+    "teacher": [
+     0,
+     -0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "at": 0,
+     "item": "clipboard",
+     "pre": true
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "torso.pitch": 12,
+      "head.nod": 14,
+      "rarm.swing": 96
+     },
+     "keep": true,
+     "face": "sus"
+    },
+    {
+     "who": "teacher",
+     "do": "look",
+     "at": "w4",
+     "turn": 8,
+     "nod": 22
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 4,
+     "world_az": true,
+     "amount": 0.5,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     "w2",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "\"Can You Microwave A Fork?\"",
+   "set": "classroom",
+   "place": {
+    "teacher": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "at": 0,
+     "item": "clipboard",
+     "pre": true
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "head.nod": -6,
+      "torso.pitch": -4
+     },
+     "keep": true,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.4
+    },
+    {
+     "at": "w2-0.1",
+     "on": "prop:drop",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "bar_fork",
+     "name": "bar",
+     "pos": [
+      0,
+      -0.4,
+      6.1
+     ],
+     "yaw": 0,
+     "scale": 0.9,
+     "show": "w2-0.160",
+     "path": [
+      [
+       "w2-0.160",
+       0,
+       -0.4,
+       0,
+       13.1,
+       0,
+       0.9
+      ],
+      [
+       "w2",
+       0,
+       -0.4,
+       0,
+       5.75,
+       0,
+       0.9
+      ],
+      [
+       "w2+0.090",
+       0,
+       -0.4,
+       0,
+       6.449999999999999,
+       5,
+       0.9
+      ],
+      [
+       "w2+0.180",
+       0,
+       -0.4,
+       0,
+       6.1,
+       0,
+       0.9
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "drop",
+     "pos": [
+      0,
+      0,
+      0.9
+     ],
+     "size": [
+      6.9,
+      2,
+      8.0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "punch",
+     "w2",
+     1.0
+    ],
+    [
+     "wood_knock",
+     "w2",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Nobody moved.",
+   "set": "classroom",
+   "place": {
+    "luna": [
+     -4.4,
+     -1.9,
+     0
+    ],
+    "me": [
+     0,
+     -1.9,
+     0
+    ],
+    "blaze": [
+     4.4,
+     -1.9,
+     0
+    ],
+    "hazel": [
+     -2.6,
+     -6.9,
+     0
+    ],
+    "toby": [
+     2.6,
+     -6.9,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "luna",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": -4.4,
+      "y": -1.9,
+      "yaw": 0,
+      "h": 1.6
+     },
+     "pre": true
+    },
+    {
+     "who": "luna",
+     "do": "pose",
+     "at": 0,
+     "pre": true,
+     "keep": true,
+     "pose": {
+      "arms.raise": [
+       5,
+       5
+      ],
+      "arms.swing": [
+       48,
+       48
+      ]
+     }
+    },
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -1.9,
+      "yaw": 0,
+      "h": 1.6
+     },
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pre": true,
+     "keep": true,
+     "pose": {
+      "arms.raise": [
+       5,
+       5
+      ],
+      "arms.swing": [
+       48,
+       48
+      ]
+     }
+    },
+    {
+     "who": "blaze",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 4.4,
+      "y": -1.9,
+      "yaw": 0,
+      "h": 1.6
+     },
+     "pre": true
+    },
+    {
+     "who": "blaze",
+     "do": "pose",
+     "at": 0,
+     "pre": true,
+     "keep": true,
+     "pose": {
+      "arms.raise": [
+       5,
+       5
+      ],
+      "arms.swing": [
+       48,
+       48
+      ]
+     }
+    },
+    {
+     "who": "hazel",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": -2.6,
+      "y": -6.9,
+      "yaw": 0,
+      "h": 1.6
+     },
+     "pre": true
+    },
+    {
+     "who": "hazel",
+     "do": "pose",
+     "at": 0,
+     "pre": true,
+     "keep": true,
+     "pose": {
+      "arms.raise": [
+       5,
+       5
+      ],
+      "arms.swing": [
+       48,
+       48
+      ]
+     }
+    },
+    {
+     "who": "toby",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 2.6,
+      "y": -6.9,
+      "yaw": 0,
+      "h": 1.6
+     },
+     "pre": true
+    },
+    {
+     "who": "toby",
+     "do": "pose",
+     "at": 0,
+     "pre": true,
+     "keep": true,
+     "pose": {
+      "arms.raise": [
+       5,
+       5
+      ],
+      "arms.swing": [
+       48,
+       48
+      ]
+     }
+    },
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "beanie"
+    },
+    {
+     "who": "luna",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "blaze",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "hazel",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "toby",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0.05,
+     "turn": 24
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w1",
+     "turn": -24
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w1+0.45",
+     "nod": 18
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:row",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "pupil_desk",
+     "name": "desk0",
+     "pos": [
+      -4.4,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pupil_desk",
+     "name": "desk1",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pupil_desk",
+     "name": "desk2",
+     "pos": [
+      4.4,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pupil_desk",
+     "name": "desk3",
+     "pos": [
+      -2.6,
+      -5.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pupil_desk",
+     "name": "desk4",
+     "pos": [
+      2.6,
+      -5.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "frames": [
+    {
+     "name": "row",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "size": [
+      12.0,
+      2,
+      6.8
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     0.1,
+     0.4
+    ],
+    [
+     "wood_knock",
+     0.6,
+     0.4
+    ],
+    [
+     "wood_knock",
+     1.1,
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "\"Here.\"",
+   "set": "classroom",
+   "place": {
+    "me": [
+     0,
+     -1.9,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -1.9,
+      "yaw": 0,
+      "h": 1.6
+     },
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pre": true,
+     "keep": true,
+     "pose": {
+      "arms.raise": [
+       5,
+       5
+      ],
+      "arms.swing": [
+       48,
+       48
+      ]
+     }
+    },
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "beanie"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "rarm.swing": 150,
+      "rarm.raise": 6,
+      "head.nod": 12
+     },
+     "keep": true,
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:drop",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.42
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "pupil_desk",
+     "name": "desk0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "bar_fork",
+     "name": "bar",
+     "pos": [
+      0,
+      -1.5,
+      6.5
+     ],
+     "yaw": 0,
+     "scale": 0.9,
+     "show": 0.26,
+     "path": [
+      [
+       0.26,
+       0,
+       -1.5,
+       0,
+       13.5,
+       0,
+       0.9
+      ],
+      [
+       0.42,
+       0,
+       -1.5,
+       0,
+       6.15,
+       0,
+       0.9
+      ],
+      [
+       0.51,
+       0,
+       -1.5,
+       0,
+       6.85,
+       5,
+       0.9
+      ],
+      [
+       0.6,
+       0,
+       -1.5,
+       0,
+       6.5,
+       0,
+       0.9
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "drop",
+     "pos": [
+      0,
+      -1,
+      1.5
+     ],
+     "size": [
+      7.0,
+      2,
+      7.8
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "punch",
+     0.42,
+     1.0
+    ],
+    [
+     "wood_knock",
+     0.42,
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Everybody turned around. I had no eyebrows.",
+   "set": "classroom",
+   "place": {
+    "luna": [
+     -4.4,
+     -1.9,
+     0
+    ],
+    "me": [
+     0,
+     -1.9,
+     0
+    ],
+    "blaze": [
+     4.4,
+     -1.9,
+     0
+    ],
+    "hazel": [
+     -2.6,
+     -6.9,
+     0
+    ],
+    "toby": [
+     2.6,
+     -6.9,
+     0
+    ],
+    "mb": [
+     0,
+     -1.9,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "luna",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": -4.4,
+      "y": -1.9,
+      "yaw": 0,
+      "h": 1.6
+     },
+     "pre": true
+    },
+    {
+     "who": "luna",
+     "do": "pose",
+     "at": 0,
+     "pre": true,
+     "keep": true,
+     "pose": {
+      "arms.raise": [
+       5,
+       5
+      ],
+      "arms.swing": [
+       48,
+       48
+      ]
+     }
+    },
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -1.9,
+      "yaw": 0,
+      "h": 1.6
+     },
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pre": true,
+     "keep": true,
+     "pose": {
+      "arms.raise": [
+       5,
+       5
+      ],
+      "arms.swing": [
+       48,
+       48
+      ]
+     }
+    },
+    {
+     "who": "blaze",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 4.4,
+      "y": -1.9,
+      "yaw": 0,
+      "h": 1.6
+     },
+     "pre": true
+    },
+    {
+     "who": "blaze",
+     "do": "pose",
+     "at": 0,
+     "pre": true,
+     "keep": true,
+     "pose": {
+      "arms.raise": [
+       5,
+       5
+      ],
+      "arms.swing": [
+       48,
+       48
+      ]
+     }
+    },
+    {
+     "who": "hazel",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": -2.6,
+      "y": -6.9,
+      "yaw": 0,
+      "h": 1.6
+     },
+     "pre": true
+    },
+    {
+     "who": "hazel",
+     "do": "pose",
+     "at": 0,
+     "pre": true,
+     "keep": true,
+     "pose": {
+      "arms.raise": [
+       5,
+       5
+      ],
+      "arms.swing": [
+       48,
+       48
+      ]
+     }
+    },
+    {
+     "who": "toby",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 2.6,
+      "y": -6.9,
+      "yaw": 0,
+      "h": 1.6
+     },
+     "pre": true
+    },
+    {
+     "who": "toby",
+     "do": "pose",
+     "at": 0,
+     "pre": true,
+     "keep": true,
+     "pose": {
+      "arms.raise": [
+       5,
+       5
+      ],
+      "arms.swing": [
+       48,
+       48
+      ]
+     }
+    },
+    {
+     "who": "me",
+     "do": "wear",
+     "at": 0,
+     "item": "beanie"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "hide",
+     "at": "w5"
+    },
+    {
+     "who": "mb",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -1.9,
+      "yaw": 0,
+      "h": 1.6
+     },
+     "pre": true
+    },
+    {
+     "who": "mb",
+     "do": "pose",
+     "at": 0,
+     "pre": true,
+     "keep": true,
+     "pose": {
+      "arms.raise": [
+       5,
+       5
+      ],
+      "arms.swing": [
+       48,
+       48
+      ]
+     }
+    },
+    {
+     "who": "mb",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "mb",
+     "do": "show",
+     "at": "w5"
+    },
+    {
+     "who": "mb",
+     "do": "face",
+     "at": 0,
+     "face": "nb_shock"
+    },
+    {
+     "who": "mb",
+     "do": "face",
+     "at": "w6",
+     "face": "nb_blank"
+    },
+    {
+     "who": "mb",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "larm.swing": 48,
+      "rarm.swing": 48
+     },
+     "keep": true,
+     "face": "nb_shock"
+    },
+    {
+     "who": "luna",
+     "do": "face",
+     "at": 0.1,
+     "face": "shock"
+    },
+    {
+     "who": "blaze",
+     "do": "face",
+     "at": 0.1,
+     "face": "shock"
+    },
+    {
+     "who": "hazel",
+     "do": "face",
+     "at": 0.1,
+     "face": "shock"
+    },
+    {
+     "who": "toby",
+     "do": "face",
+     "at": 0.1,
+     "face": "shock"
+    },
+    {
+     "who": "luna",
+     "do": "look",
+     "at": 0.1,
+     "turn": -48
+    },
+    {
+     "who": "blaze",
+     "do": "look",
+     "at": 0.15,
+     "turn": 48
+    },
+    {
+     "who": "hazel",
+     "do": "look",
+     "at": 0.2,
+     "turn": -25
+    },
+    {
+     "who": "toby",
+     "do": "look",
+     "at": 0.2,
+     "turn": 25
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:row",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "punch": "w1"
+    },
+    {
+     "at": "w3-0.05",
+     "on": "me",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "punch": "w4"
+    },
+    {
+     "at": "w5",
+     "on": "mb",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "kick": "w5+0.02"
+    },
+    {
+     "at": "w6-0.05",
+     "on": "mb",
+     "size": "close",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.5,
+     "punch": "w6+0.1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "pupil_desk",
+     "name": "desk0",
+     "pos": [
+      -4.4,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pupil_desk",
+     "name": "desk1",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pupil_desk",
+     "name": "desk2",
+     "pos": [
+      4.4,
+      0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pupil_desk",
+     "name": "desk3",
+     "pos": [
+      -2.6,
+      -5.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pupil_desk",
+     "name": "desk4",
+     "pos": [
+      2.6,
+      -5.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "beanie_loose",
+     "name": "hat",
+     "pos": [
+      0,
+      -1.9,
+      4.9
+     ],
+     "yaw": 0,
+     "show": "w5",
+     "hide": "w5+0.6",
+     "path": [
+      [
+       "w5",
+       0,
+       -1.9,
+       0,
+       4.9,
+       0
+      ],
+      [
+       "w5+0.2",
+       0.6,
+       -1.6,
+       90,
+       7.2,
+       60
+      ],
+      [
+       "w5+0.6",
+       2.2,
+       -1.2,
+       200,
+       9.5,
+       200
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "row",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "size": [
+      12.0,
+      2,
+      6.8
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w5",
+     1.0
+    ],
+    [
+     "boing",
+     "w5+0.05",
+     0.9
+    ],
+    [
+     "ui_scratch",
+     "w6",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "\"So,\" said Luna. \"Can you?\"",
+   "set": "classroom",
+   "place": {
+    "luna": [
+     -2.3,
+     -1.2,
+     -35
+    ],
+    "mb": [
+     2.1,
+     -1.9,
+     8
+    ]
+   },
+   "do": [
+    {
+     "who": "mb",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 2.1,
+      "y": -1.9,
+      "yaw": 8,
+      "h": 1.6
+     },
+     "pre": true
+    },
+    {
+     "who": "mb",
+     "do": "pose",
+     "at": 0,
+     "pre": true,
+     "keep": true,
+     "pose": {
+      "arms.raise": [
+       5,
+       5
+      ],
+      "arms.swing": [
+       48,
+       48
+      ]
+     }
+    },
+    {
+     "who": "mb",
+     "do": "face",
+     "at": 0,
+     "face": "nb_blank"
+    },
+    {
+     "who": "luna",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "luna",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "torso.pitch": 14,
+      "head.tilt": 8
+     },
+     "keep": true,
+     "face": "sus"
+    },
+    {
+     "who": "luna",
+     "do": "pose",
+     "at": "w3",
+     "pose": "think",
+     "keep": true,
+     "face": "grin"
+    },
+    {
+     "who": "mb",
+     "do": "look",
+     "at": "w4",
+     "turn": 14
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "luna",
+     "size": "medium",
+     "height": "shoulder",
+     "az": -14,
+     "world_az": true
+    },
+    {
+     "at": "w3-0.1",
+     "on": [
+      "luna",
+      "mb"
+     ],
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "pupil_desk",
+     "name": "desk",
+     "pos": [
+      2.1,
+      0,
+      0
+     ],
+     "yaw": 0
+    }
+   ]
+  },
+  {
+   "text": "\"No.\"",
+   "set": "classroom",
+   "place": {
+    "mb": [
+     0,
+     -1.9,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mb",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -1.9,
+      "yaw": 0,
+      "h": 1.6
+     },
+     "pre": true
+    },
+    {
+     "who": "mb",
+     "do": "pose",
+     "at": 0,
+     "pre": true,
+     "keep": true,
+     "pose": {
+      "arms.raise": [
+       5,
+       5
+      ],
+      "arms.swing": [
+       48,
+       48
+      ]
+     }
+    },
+    {
+     "who": "mb",
+     "do": "face",
+     "at": 0,
+     "face": "nb_blank"
+    },
+    {
+     "who": "mb",
+     "do": "look",
+     "at": 0.1,
+     "nod": 5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mb",
+     "size": "close",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "pupil_desk",
+     "name": "desk0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0
+    }
+   ]
+  },
+  {
+   "text": "One minute left. I grabbed my phone. One percent.",
+   "set": "classroom",
+   "place": {
+    "mb": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mb",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "mb",
+     "do": "show",
+     "at": "w3-0.05"
+    },
+    {
+     "who": "mb",
+     "do": "face",
+     "at": 0,
+     "face": "nb_terror"
+    },
+    {
+     "who": "mb",
+     "do": "hold",
+     "at": "w4",
+     "item": "phone"
+    },
+    {
+     "who": "mb",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "rarm.swing": 86,
+      "rarm.twist": 20,
+      "larm.swing": 76,
+      "larm.twist": 20,
+      "head.nod": 12
+     },
+     "keep": true,
+     "face": "nb_grin"
+    },
+    {
+     "who": "mb",
+     "do": "face",
+     "at": "w7-0.1",
+     "face": "nb_shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:clock",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "punch": "w1",
+     "amount": 0.4
+    },
+    {
+     "at": "w3-0.05",
+     "on": "mb",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 6,
+     "world_az": true,
+     "punch": "w4"
+    },
+    {
+     "at": "w7-0.1",
+     "on": "prop:screen of phone",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "kick": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "timer_1",
+     "name": "clock",
+     "pos": [
+      0,
+      -4.0,
+      2.4
+     ],
+     "yaw": 0,
+     "hide": "w3-0.05"
+    },
+    {
+     "prop": "phone_one",
+     "name": "screen of phone",
+     "pos": [
+      0,
+      2.4,
+      0.6
+     ],
+     "yaw": 0,
+     "show": "w7-0.1"
+    }
+   ],
+   "not_shown": {
+    "percent": "the phone screen shows 1%"
+   },
+   "signs": [],
+   "sfx": [
+    [
+     "wood_knock",
+     0,
+     0.8
+    ],
+    [
+     "wood_knock",
+     0.4,
+     0.8
+    ],
+    [
+     "cloth",
+     "w4",
+     0.8
+    ],
+    [
+     "ui_error",
+     "w7",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "I typed F. I typed I. It died.",
+   "set": "classroom",
+   "place": {
+    "mb": [
+     0,
+     -3.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mb",
+     "do": "face",
+     "at": 0,
+     "face": "nb_grin"
+    },
+    {
+     "who": "mb",
+     "do": "face",
+     "at": "w7",
+     "face": "nb_scream"
+    },
+    {
+     "who": "mb",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "mb",
+     "do": "show",
+     "at": "w7+0.15"
+    },
+    {
+     "who": "mb",
+     "do": "pose",
+     "at": "w7+0.15",
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "nb_scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:big phone",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2"
+    },
+    {
+     "at": "w3-0.05",
+     "on": "prop:big phone",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 8,
+     "world_az": true,
+     "punch": "w5",
+     "amount": 0.4
+    },
+    {
+     "at": "w7+0.15",
+     "on": "mb",
+     "size": "close",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "kick": "w7+0.2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "phone_one",
+     "name": "big phone",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "yaw": 0,
+     "hide": "w2"
+    },
+    {
+     "prop": "phone_f",
+     "name": "p2",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "yaw": 0,
+     "show": "w2",
+     "hide": "w5"
+    },
+    {
+     "prop": "phone_fi",
+     "name": "p3",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "yaw": 0,
+     "show": "w5",
+     "hide": "w7-0.1"
+    },
+    {
+     "prop": "phone_dead",
+     "name": "p4",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "yaw": 0,
+     "show": "w7-0.1",
+     "hide": "w7+0.15"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w2",
+     1.0
+    ],
+    [
+     "ui_pop",
+     "w5",
+     1.0
+    ],
+    [
+     "ui_drop",
+     "w7-0.1",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "So I ran to the teacher's computer.",
+   "set": "classroom",
+   "place": {
+    "mb": [
+     -5.0,
+     0.4,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "mb",
+     "do": "face",
+     "at": 0,
+     "face": "nb_terror"
+    },
+    {
+     "who": "mb",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -0.6,
+      0.2
+     ],
+     "stop": true
+    },
+    {
+     "who": "mb",
+     "do": "turn",
+     "at": "w4+0.25",
+     "yaw": -30
+    },
+    {
+     "who": "mb",
+     "do": "face",
+     "at": "w6",
+     "face": "nb_grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:dash",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.3
+    },
+    {
+     "at": "w6-0.12",
+     "on": [
+      "mb",
+      "prop:computer"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "study_desk",
+     "name": "table",
+     "pos": [
+      3.6,
+      -1.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "computer",
+     "name": "computer",
+     "pos": [
+      3.6,
+      -1.4,
+      3.05
+     ],
+     "yaw": 0
+    }
+   ],
+   "frames": [
+    {
+     "name": "dash",
+     "pos": [
+      -0.4,
+      0,
+      0.2
+     ],
+     "size": [
+      10.6,
+      2,
+      6.4
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.05,
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "The whole class saw his last search.",
+   "set": "classroom",
+   "place": {
+    "luna": [
+     -4.2,
+     0.6,
+     -22
+    ],
+    "blaze": [
+     4.2,
+     0.6,
+     22
+    ],
+    "toby": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "luna",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "blaze",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "toby",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "luna",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "blaze",
+     "do": "face",
+     "at": "w3+0.08",
+     "face": "shock"
+    },
+    {
+     "who": "toby",
+     "do": "face",
+     "at": "w3+0.04",
+     "face": "shock"
+    },
+    {
+     "who": "toby",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "luna",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hands_on_face",
+     "keep": true,
+     "face": "shock"
+    },
+    {
+     "who": "blaze",
+     "do": "pose",
+     "at": "w5",
+     "pose": "point",
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "luna",
+     "do": "face",
+     "at": "w6",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "luna",
+      "toby",
+      "blaze"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w3",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "\"How To Be A Teacher.\"",
+   "set": "classroom",
+   "place": {
+    "teacher": [
+     0,
+     1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "show",
+     "at": "w4+0.2"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "arms.swing": [
+       100,
+       100
+      ],
+      "arms.raise": [
+       30,
+       30
+      ]
+     },
+     "keep": true,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:big screen",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.06,
+     "amount": 0.4
+    },
+    {
+     "at": "w4+0.2",
+     "on": "teacher",
+     "size": "close",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "page_teacher",
+     "name": "big screen",
+     "pos": [
+      0,
+      -4.4,
+      1.0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.05,
+     1.0
+    ],
+    [
+     "ui_error",
+     "w4",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "He's been here for nineteen years.",
+   "set": "classroom",
+   "place": {
+    "teacher": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "at": 0,
+     "item": "mug",
+     "pre": true
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "teacher",
+     "do": "look",
+     "at": "w1",
+     "turn": -18
+    },
+    {
+     "who": "teacher",
+     "do": "look",
+     "at": "w3",
+     "turn": 18
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": "w4",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.6,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "19 YEARS",
+     "show": "w4",
+     "color": "#facc15",
+     "sfx": "ding",
+     "z": 7.0,
+     "size": 0.65,
+     "over": "teacher"
+    }
+   ]
+  },
+  {
+   "text": "He chased me around the desk. I couldn't type. So I hit the microphone.",
+   "set": "classroom",
+   "place": {
+    "teacher": [
+     9.2,
+     0.6,
+     90
+    ],
+    "mb": [
+     3.4,
+     0.9,
+     90
+    ],
+    "me2": [
+     -1.6,
+     0.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mb",
+     "do": "face",
+     "at": 0,
+     "face": "nb_scream"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "mb",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -5.2,
+      0.9
+     ],
+     "stop": true
+    },
+    {
+     "who": "teacher",
+     "do": "run",
+     "at": 0,
+     "to": [
+      1.5,
+      0.6
+     ],
+     "stop": true
+    },
+    {
+     "who": "teacher",
+     "do": "hide",
+     "at": "w6-0.05"
+    },
+    {
+     "who": "mb",
+     "do": "hide",
+     "at": "w6-0.05"
+    },
+    {
+     "who": "me2",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "me2",
+     "do": "show",
+     "at": "w6-0.05"
+    },
+    {
+     "who": "me2",
+     "do": "face",
+     "at": 0,
+     "face": "nb_terror"
+    },
+    {
+     "who": "me2",
+     "do": "loop",
+     "at": "w6",
+     "kind": "tantrum",
+     "until": "w9-0.1"
+    },
+    {
+     "who": "me2",
+     "do": "turn",
+     "at": "w9-0.1",
+     "yaw": -62
+    },
+    {
+     "who": "me2",
+     "do": "pose",
+     "at": "w11",
+     "pose": {
+      "rarm.swing": 96,
+      "torso.pitch": 10
+     },
+     "keep": true,
+     "face": "nb_scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:dash",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2,
+     "punch": "w3"
+    },
+    {
+     "at": "w6-0.05",
+     "on": "me2",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 10,
+     "world_az": true,
+     "punch": "w8"
+    },
+    {
+     "at": "w9-0.1",
+     "on": "prop:press",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w13"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "study_desk",
+     "name": "desk",
+     "pos": [
+      0,
+      -2.6,
+      0
+     ],
+     "yaw": 0,
+     "hide": "w6-0.05"
+    },
+    {
+     "prop": "computer",
+     "name": "computer",
+     "pos": [
+      0,
+      -2.6,
+      3.05
+     ],
+     "yaw": 0,
+     "hide": "w6-0.05"
+    },
+    {
+     "prop": "mic_button",
+     "name": "microphone",
+     "pos": [
+      2.6,
+      -0.8,
+      0
+     ],
+     "yaw": 10,
+     "show": "w9-0.1"
+    }
+   ],
+   "frames": [
+    {
+     "name": "dash",
+     "pos": [
+      -0.2,
+      0,
+      0.2
+     ],
+     "size": [
+      12.6,
+      2,
+      6.6
+     ]
+    },
+    {
+     "name": "press",
+     "pos": [
+      0.5,
+      0,
+      0.2
+     ],
+     "size": [
+      9.6,
+      2,
+      6.4
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.05,
+     0.9
+    ],
+    [
+     "punch",
+     "w13",
+     1.0
+    ],
+    [
+     "ding",
+     "w13+0.1",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "\"Search!\" I yelled. \"Finn!\"",
+   "set": "classroom",
+   "place": {
+    "mb": [
+     0,
+     -1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mb",
+     "do": "face",
+     "at": 0,
+     "face": "nb_scream"
+    },
+    {
+     "who": "mb",
+     "do": "pose",
+     "at": 0.02,
+     "pose": {
+      "arms.swing": [
+       30,
+       30
+      ],
+      "arms.raise": [
+       45,
+       45
+      ],
+      "torso.pitch": -8,
+      "head.nod": -8
+     },
+     "keep": true,
+     "face": "nb_scream"
+    },
+    {
+     "who": "mb",
+     "do": "hop",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mb",
+     "size": "close",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.08
+    },
+    {
+     "at": "w1+0.1",
+     "on": "prop:both",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "page_mic",
+     "name": "listening",
+     "pos": [
+      0,
+      -4.4,
+      3.7
+     ],
+     "yaw": 0,
+     "scale": 0.72
+    }
+   ],
+   "frames": [
+    {
+     "name": "both",
+     "pos": [
+      0,
+      -2,
+      0.2
+     ],
+     "size": [
+      9.6,
+      2,
+      11.0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "punch",
+     0.05,
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "But the door flew open. It was Mom, with a cake.",
+   "set": "classroom",
+   "place": {
+    "mom": [
+     0,
+     -5.9,
+     0
+    ],
+    "mom2": [
+     0,
+     0.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hide",
+     "at": "w7-0.1"
+    },
+    {
+     "who": "mom2",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "mom2",
+     "do": "show",
+     "at": "w7-0.1"
+    },
+    {
+     "who": "mom2",
+     "do": "hold",
+     "at": 0,
+     "item": "small_cake",
+     "pre": true
+    },
+    {
+     "who": "mom2",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": 0,
+     "item": "small_cake",
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:way out",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w3+0.14"
+    },
+    {
+     "at": "w7-0.1",
+     "on": "mom2",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 6,
+     "world_az": true,
+     "punch": "w10"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_wall",
+     "name": "frame",
+     "pos": [
+      0,
+      -4.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "class_leaf",
+     "name": "door",
+     "pos": [
+      -2.1,
+      -4.0,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       -2.1,
+       -4.0,
+       0,
+       0,
+       0
+      ],
+      [
+       "w3",
+       -2.1,
+       -4.0,
+       0,
+       0,
+       0
+      ],
+      [
+       "w3+0.16",
+       -2.1,
+       -4.0,
+       -106,
+       0,
+       0
+      ],
+      [
+       "w3+0.3",
+       -2.1,
+       -4.0,
+       -94,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "not_shown": {
+    "flew": "the door bursts open"
+   },
+   "frames": [
+    {
+     "name": "way out",
+     "pos": [
+      0,
+      -4.0,
+      0
+     ],
+     "size": [
+      7.4,
+      2,
+      8.8
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "metal_heavy",
+     "w3+0.1",
+     0.9
+    ],
+    [
+     "wood_knock",
+     "w3+0.14",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "\"HAPPY BIRTHDAY, MY LITTLE STINKY BABY!\"",
+   "set": "classroom",
+   "place": {
+    "mom": [
+     -2.9,
+     0.2,
+     -14
+    ],
+    "mb": [
+     3.0,
+     0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": 0,
+     "item": "small_cake",
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mb",
+     "do": "face",
+     "at": 0,
+     "face": "nb_shock"
+    },
+    {
+     "who": "mb",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "arms.swing": [
+       88,
+       88
+      ],
+      "arms.raise": [
+       16,
+       16
+      ],
+      "torso.pitch": -8
+     },
+     "keep": true,
+     "face": "nb_terror"
+    },
+    {
+     "who": "mb",
+     "do": "face",
+     "at": "w4",
+     "face": "nb_scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.06
+    },
+    {
+     "at": "w2-0.05",
+     "on": [
+      "mom",
+      "mb"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w4",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "NOOO",
+     "show": "w4",
+     "color": "#ef4444",
+     "sfx": "ui_error",
+     "z": 6.7,
+     "size": 0.7,
+     "over": "mb"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.05,
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Ding.",
+   "set": "classroom",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:big screen",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.06,
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "page_baby",
+     "name": "big screen",
+     "pos": [
+      0,
+      -4.4,
+      1.0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.03,
+     1.2
+    ]
+   ]
+  },
+  {
+   "text": "The bell rang.",
+   "set": "classroom",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:bell",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "kick": 0.05,
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "school_bell",
+     "name": "bell",
+     "pos": [
+      0,
+      -4.6,
+      2.6
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0.0,
+       0.12,
+       -4.6,
+       5,
+       2.6,
+       0
+      ],
+      [
+       0.05,
+       -0.12,
+       -4.6,
+       -5,
+       2.6,
+       0
+      ],
+      [
+       0.1,
+       0.12,
+       -4.6,
+       5,
+       2.6,
+       0
+      ],
+      [
+       0.15000000000000002,
+       -0.12,
+       -4.6,
+       -5,
+       2.6,
+       0
+      ],
+      [
+       0.2,
+       0.12,
+       -4.6,
+       5,
+       2.6,
+       0
+      ],
+      [
+       0.25,
+       -0.12,
+       -4.6,
+       -5,
+       2.6,
+       0
+      ],
+      [
+       0.30000000000000004,
+       0.12,
+       -4.6,
+       5,
+       2.6,
+       0
+      ],
+      [
+       0.35000000000000003,
+       -0.12,
+       -4.6,
+       -5,
+       2.6,
+       0
+      ],
+      [
+       0.4,
+       0.12,
+       -4.6,
+       5,
+       2.6,
+       0
+      ],
+      [
+       0.45,
+       -0.12,
+       -4.6,
+       -5,
+       2.6,
+       0
+      ],
+      [
+       0.5,
+       0.12,
+       -4.6,
+       5,
+       2.6,
+       0
+      ],
+      [
+       0.55,
+       -0.12,
+       -4.6,
+       -5,
+       2.6,
+       0
+      ],
+      [
+       0.6000000000000001,
+       0.12,
+       -4.6,
+       5,
+       2.6,
+       0
+      ],
+      [
+       0.65,
+       -0.12,
+       -4.6,
+       -5,
+       2.6,
+       0
+      ],
+      [
+       0.7000000000000001,
+       0.12,
+       -4.6,
+       5,
+       2.6,
+       0
+      ],
+      [
+       0.75,
+       -0.12,
+       -4.6,
+       -5,
+       2.6,
+       0
+      ],
+      [
+       0.8,
+       0.12,
+       -4.6,
+       5,
+       2.6,
+       0
+      ],
+      [
+       0.8500000000000001,
+       -0.12,
+       -4.6,
+       -5,
+       2.6,
+       0
+      ],
+      [
+       0.9,
+       0.12,
+       -4.6,
+       5,
+       2.6,
+       0
+      ],
+      [
+       0.9500000000000001,
+       -0.12,
+       -4.6,
+       -5,
+       2.6,
+       0
+      ],
+      [
+       1.0,
+       0.12,
+       -4.6,
+       5,
+       2.6,
+       0
+      ],
+      [
+       1.05,
+       -0.12,
+       -4.6,
+       -5,
+       2.6,
+       0
+      ],
+      [
+       1.1,
+       0.12,
+       -4.6,
+       5,
+       2.6,
+       0
+      ],
+      [
+       1.1500000000000001,
+       -0.12,
+       -4.6,
+       -5,
+       2.6,
+       0
+      ],
+      [
+       1.2000000000000002,
+       0.12,
+       -4.6,
+       5,
+       2.6,
+       0
+      ],
+      [
+       1.25,
+       -0.12,
+       -4.6,
+       -5,
+       2.6,
+       0
+      ],
+      [
+       1.3,
+       0.12,
+       -4.6,
+       5,
+       2.6,
+       0
+      ],
+      [
+       1.35,
+       -0.12,
+       -4.6,
+       -5,
+       2.6,
+       0
+      ],
+      [
+       1.4000000000000001,
+       0.12,
+       -4.6,
+       5,
+       2.6,
+       0
+      ],
+      [
+       1.4500000000000002,
+       -0.12,
+       -4.6,
+       -5,
+       2.6,
+       0
+      ],
+      [
+       1.5,
+       0.12,
+       -4.6,
+       5,
+       2.6,
+       0
+      ],
+      [
+       1.55,
+       -0.12,
+       -4.6,
+       -5,
+       2.6,
+       0
+      ],
+      [
+       1.6,
+       0.12,
+       -4.6,
+       5,
+       2.6,
+       0
+      ],
+      [
+       1.6500000000000001,
+       -0.12,
+       -4.6,
+       -5,
+       2.6,
+       0
+      ],
+      [
+       1.7000000000000002,
+       0.12,
+       -4.6,
+       5,
+       2.6,
+       0
+      ],
+      [
+       1.75,
+       -0.12,
+       -4.6,
+       -5,
+       2.6,
+       0
+      ],
+      [
+       1.8,
+       0.12,
+       -4.6,
+       5,
+       2.6,
+       0
+      ],
+      [
+       1.85,
+       -0.12,
+       -4.6,
+       -5,
+       2.6,
+       0
+      ],
+      [
+       1.9000000000000001,
+       0.12,
+       -4.6,
+       5,
+       2.6,
+       0
+      ],
+      [
+       1.9500000000000002,
+       -0.12,
+       -4.6,
+       -5,
+       2.6,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "fire_alarm",
+     0,
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "I looked at the big screen. \"Oh no.\"",
+   "set": "classroom",
+   "place": {
+    "mb": [
+     0,
+     -1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mb",
+     "do": "face",
+     "at": 0,
+     "face": "nb_shock"
+    },
+    {
+     "who": "mb",
+     "do": "look",
+     "at": "w1",
+     "turn": 30,
+     "nod": -10
+    },
+    {
+     "who": "mb",
+     "do": "look",
+     "at": "w4",
+     "turn": 0,
+     "nod": 0
+    },
+    {
+     "who": "mb",
+     "do": "face",
+     "at": "w5",
+     "face": "nb_blank"
+    },
+    {
+     "who": "mb",
+     "do": "face",
+     "at": "w6",
+     "face": "nb_worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:both",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w5",
+     "amount": 0.25
+    },
+    {
+     "at": "w6-0.1",
+     "on": "mb",
+     "size": "close",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.6,
+     "punch": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "page_baby",
+     "name": "big screen",
+     "pos": [
+      0,
+      -4.4,
+      3.7
+     ],
+     "yaw": 0,
+     "scale": 0.72
+    },
+    {
+     "prop": "padlock",
+     "name": "lock",
+     "pos": [
+      3.1,
+      -3.6,
+      5.0
+     ],
+     "yaw": 0,
+     "show": "w5-0.150",
+     "path": [
+      [
+       "w5-0.150",
+       3.1,
+       -3.6,
+       0,
+       11.0,
+       0,
+       1.35
+      ],
+      [
+       "w5",
+       3.1,
+       -3.6,
+       0,
+       5.0,
+       0,
+       0.9
+      ],
+      [
+       "w5+0.070",
+       3.1,
+       -3.6,
+       0,
+       5.4,
+       8,
+       0.9
+      ],
+      [
+       "w5+0.150",
+       3.1,
+       -3.6,
+       0,
+       5.0,
+       0,
+       0.9
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "both",
+     "pos": [
+      0,
+      -2,
+      0.2
+     ],
+     "size": [
+      9.6,
+      2,
+      11.0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "metal_heavy",
+     "w5",
+     1.0
+    ],
+    [
+     "punch",
+     "w5",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "That was ten years ago. Yesterday, I got married.",
+   "set": "park",
+   "place": {
+    "groom": [
+     2.3,
+     -1.0,
+     26
+    ],
+    "bride": [
+     -2.3,
+     -1.0,
+     -26
+    ]
+   },
+   "do": [
+    {
+     "who": "groom",
+     "do": "wear",
+     "at": 0,
+     "item": "tux"
+    },
+    {
+     "who": "bride",
+     "do": "wear",
+     "at": 0,
+     "item": "veil"
+    },
+    {
+     "who": "groom",
+     "do": "face",
+     "at": 0,
+     "face": "nb_blank"
+    },
+    {
+     "who": "bride",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "bride",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "bride",
+     "do": "show",
+     "at": "w5-0.1"
+    },
+    {
+     "who": "groom",
+     "do": "face",
+     "at": "w5",
+     "face": "nb_love"
+    },
+    {
+     "who": "groom",
+     "do": "pose",
+     "at": "w6",
+     "pose": {
+      "arms.swing": [
+       62,
+       62
+      ]
+     },
+     "keep": true,
+     "face": "nb_love"
+    },
+    {
+     "who": "bride",
+     "do": "pose",
+     "at": "w6",
+     "pose": {
+      "arms.swing": [
+       62,
+       62
+      ]
+     },
+     "keep": true,
+     "face": "love"
+    },
+    {
+     "who": "bride",
+     "do": "hold",
+     "at": "w5",
+     "item": "bouquet"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "groom",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 14,
+     "world_az": true,
+     "punch": "w2"
+    },
+    {
+     "at": "w5-0.1",
+     "on": "prop:arch box",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "wedding_arch",
+     "name": "arch",
+     "pos": [
+      0,
+      -3.6,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.15
+    }
+   ],
+   "frames": [
+    {
+     "name": "arch box",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "size": [
+      9.0,
+      2,
+      9.0
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "10 YEARS LATER",
+     "show": "w2",
+     "color": "#facc15",
+     "sfx": "ding",
+     "size": 0.5,
+     "hide": "w5-0.1",
+     "pos": [
+      2.3,
+      -1.6,
+      6.9
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.8
+    ],
+    [
+     "ding",
+     "w5",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Mom was crying. She'd just found the microwave.",
+   "set": "park",
+   "place": {
+    "mom": [
+     0,
+     -0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0.02,
+     "pose": "hands_on_face",
+     "keep": true,
+     "face": "cry"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w4",
+     "face": "furious"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w3-0.1",
+     "pose": {
+      "arms.swing": [
+       78,
+       78
+      ],
+      "arms.raise": [
+       4,
+       4
+      ]
+     },
+     "keep": true,
+     "face": "sob"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "at": "w5",
+     "nod": 8
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w7+0.2",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 4,
+     "world_az": true,
+     "amount": 0.4
+    },
+    {
+     "at": "w3-0.1",
+     "on": "prop:found",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "microwave_burnt",
+     "name": "microwave",
+     "pos": [
+      0,
+      1.9,
+      1.35
+     ],
+     "yaw": 0,
+     "show": "w3-0.1",
+     "scale": 0.85
+    }
+   ],
+   "frames": [
+    {
+     "name": "found",
+     "pos": [
+      0,
+      0,
+      0.3
+     ],
+     "size": [
+      6.2,
+      2,
+      6.6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w7",
+     1.0
+    ],
+    [
+     "punch",
+     "w7",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "\"Do you, My Little Stinky Baby, take Am I The Pretty Friend?\"",
+   "set": "park",
+   "place": {
+    "mayor": [
+     0,
+     -3.2,
+     0
+    ],
+    "groom": [
+     3.3,
+     -0.6,
+     24
+    ],
+    "bride": [
+     -3.3,
+     -0.6,
+     -24
+    ]
+   },
+   "do": [
+    {
+     "who": "groom",
+     "do": "wear",
+     "at": 0,
+     "item": "tux"
+    },
+    {
+     "who": "bride",
+     "do": "wear",
+     "at": 0,
+     "item": "veil"
+    },
+    {
+     "who": "mayor",
+     "do": "hold",
+     "at": 0,
+     "item": "rule_book",
+     "pre": true
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "groom",
+     "do": "face",
+     "at": 0,
+     "face": "nb_blank"
+    },
+    {
+     "who": "bride",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "mayor",
+     "do": "hide",
+     "at": "w2-0.05"
+    },
+    {
+     "who": "groom",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "groom",
+     "do": "show",
+     "at": "w2-0.05"
+    },
+    {
+     "who": "bride",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "bride",
+     "do": "show",
+     "at": "w2-0.05"
+    },
+    {
+     "who": "bride",
+     "do": "face",
+     "at": "w10",
+     "face": "wink"
+    },
+    {
+     "who": "groom",
+     "do": "face",
+     "at": "w4",
+     "face": "nb_worried"
+    },
+    {
+     "who": "bride",
+     "do": "hold",
+     "at": 0,
+     "item": "bouquet",
+     "pre": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "punch": "w1"
+    },
+    {
+     "at": "w2-0.05",
+     "on": "prop:groom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w2"
+    },
+    {
+     "at": "w7-0.1",
+     "on": "prop:bride",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w10"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "wedding_arch",
+     "name": "arch",
+     "pos": [
+      0,
+      -5.6,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.15
+    },
+    {
+     "prop": "bar_baby",
+     "name": "bar_b",
+     "pos": [
+      3.3,
+      -0.8,
+      6.6
+     ],
+     "yaw": 0,
+     "scale": 0.8,
+     "show": "w2-0.05",
+     "hide": "w7-0.1"
+    },
+    {
+     "prop": "bar_pretty",
+     "name": "bar_p",
+     "pos": [
+      -3.3,
+      -0.8,
+      6.6
+     ],
+     "yaw": 0,
+     "scale": 0.8,
+     "show": "w7-0.1"
+    }
+   ],
+   "frames": [
+    {
+     "name": "groom",
+     "pos": [
+      3.3,
+      -0.6,
+      0.9
+     ],
+     "size": [
+      6.3,
+      2,
+      7.8
+     ]
+    },
+    {
+     "name": "bride",
+     "pos": [
+      -3.3,
+      -0.6,
+      0.9
+     ],
+     "size": [
+      6.3,
+      2,
+      7.8
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "punch",
+     "w2",
+     0.5
+    ],
+    [
+     "wood_knock",
+     "w2",
+     0.35
+    ],
+    [
+     "punch",
+     "w7",
+     0.5
+    ],
+    [
+     "wood_knock",
+     "w7",
+     0.35
+    ]
+   ]
+  },
+  {
+   "text": "\"Here.\"",
+   "set": "park",
+   "place": {
+    "groom": [
+     0,
+     -0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "groom",
+     "do": "wear",
+     "at": 0,
+     "item": "tux"
+    },
+    {
+     "who": "groom",
+     "do": "face",
+     "at": 0,
+     "face": "nb_blank"
+    },
+    {
+     "who": "groom",
+     "do": "pose",
+     "at": 0.03,
+     "pose": {
+      "rarm.swing": 150,
+      "rarm.raise": 6,
+      "head.nod": -4
+     },
+     "keep": true,
+     "face": "nb_blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:drop",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.4,
+     "punch": 0.1
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "bar_baby",
+     "name": "bar",
+     "pos": [
+      0,
+      -0.4,
+      6.0
+     ],
+     "yaw": 0,
+     "scale": 0.85
+    },
+    {
+     "prop": "wedding_arch",
+     "name": "arch",
+     "pos": [
+      0,
+      -3.6,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.15
+    }
+   ],
+   "frames": [
+    {
+     "name": "drop",
+     "pos": [
+      0,
+      0,
+      0.9
+     ],
+     "size": [
+      6.4,
+      2,
+      8.0
+     ]
+    }
+   ]
+  }
+ ]
+}

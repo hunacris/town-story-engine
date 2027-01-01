@@ -1,0 +1,49 @@
+{
+  "name": "luna_bride",
+  "role": "luna, bride",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#EDBE98",
+    "torso": "#EDBE98",
+    "left_arm": "#EDBE98",
+    "right_arm": "#EDBE98",
+    "left_leg": "#EDBE98",
+    "right_leg": "#EDBE98"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    10154313766
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#FFFFFF",
+      "neck": "v",
+      "trim": "#E9D9F7",
+      "belt": "#CDB4F0",
+      "pattern": {
+        "type": "dots",
+        "color": "#F1E8FA",
+        "size": 0.3
+      }
+    },
+    "bottom": {
+      "color": "#FFFFFF",
+      "length": "longskirt",
+      "cuff": "#E9D9F7",
+      "pattern": {
+        "type": "dots",
+        "color": "#F1E8FA",
+        "size": 0.3
+      },
+      "shoes": "#CDB4F0",
+      "sole": "#FFFFFF"
+    }
+  },
+  "recolor": {
+    "10154313766": {
+      "tint": "#7B4A32"
+    }
+  }
+}

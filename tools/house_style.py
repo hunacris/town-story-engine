@@ -232,6 +232,17 @@ OUTFITS = {
         top=dict(color="#A9C6E8", trim="#4A6C9B", inner="#FFFFFF", pocket="#8FB0D8", pattern=pat("flowers", "#FFFFFF", size=.34)),
         bottom=dict(color="#4A6C9B", length="longskirt", socks="#F3DFC0", shoes="#D9607A"),
         hair={112754742554681: ("elena", dict(tint="#E9E6EC")), 82104552249669: ("mr_pickett", None)}),
+    # "Can You Microwave A Fork?": first copied by tools/make_fork_cast.py
+    "finn_fork": dict(
+        top=dict(color="#E8772E", neck="hood", sleeve_color="#F3DFC0", trim="#8A3B12", pocket="#D0611D",
+                 emblem=logo("mountain", "#FFF3DC", at=(0, 0), size=.3)),
+        bottom=dict(color="#3B3F4A", patch="#E8772E", shoes="#F3DFC0", sole="#E8772E")),
+    "finn_groom": dict(
+        top=dict(color="#20232D", trim="#F7F4EC", inner="#FFFFFF", lapel="#343947"),
+        bottom=dict(color="#20232D", shoes="#0F1116", sole="#0F1116")),
+    "luna_bride": dict(
+        top=dict(color="#FFFFFF", neck="v", trim="#E9D9F7", belt="#CDB4F0", pattern=pat("dots", "#F1E8FA", size=.3)),
+        bottom=dict(color="#FFFFFF", length="longskirt", cuff="#E9D9F7", pattern=pat("dots", "#F1E8FA", size=.3), shoes="#CDB4F0", sole="#FFFFFF")),
     # Christmas
     "st_nick": dict(
         top=dict(color="#B9202B", fur="#FFFDF7", neck="fur", belt="#23472F", buttons="#23472F", gloves="#23472F"),

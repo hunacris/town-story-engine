@@ -225,10 +225,15 @@ PROPS = {
     "cheese_l": dict(size=(1.1, 1.3, 1.1)), "cheese_r": dict(size=(1.1, 1.3, 1.1)), "balloon": dict(size=(1.7, 1.7, 3.6)), "balloon_bits": dict(size=(3.0, .4, 4.0)),
     "cat": dict(size=(4.0, 1.4, 3.2)), "eject_chair": dict(size=(2.1, 2.4, 4.2)), "eject_spring": dict(size=(2.1, 2.1, 4.0)), "roof_hatch": dict(size=(6.4, 6.4, 1.6)),
     "hatch_lid": dict(size=(5.4, 5.6, .4)), "light_shaft": dict(size=(6.7, .2, 14.0)), "mew_board": dict(size=(7.4, .4, 6.9)),
+    # "Can You Microwave A Fork?" (2027-01-01)
+    **{"bar_" + n: dict(size=(7.4, .4, 2.8)) for n in "feet fish soup caps none finn pizza pretty fork baby".split()},
+    **{"page_" + n: dict(size=(10.0, .5, 8.6)) for n in "teacher mic baby".split()}, **{"phone_" + n: dict(size=(4.3, .5, 7.5)) for n in "one f fi dead".split()},
+    "beanie": dict(size=(2.4, 2.4, 2.2)), "beanie_loose": dict(size=(2.4, 2.4, 2.1)), "tux": dict(size=(2.1, .4, .8)), "fork": dict(size=(.62, .12, 2.3), hand=True),
+    **{n: dict(size=(3.6, 2.2, 2.4)) for n in ("microwave", "microwave_zap", "microwave_burnt")}, "computer": dict(size=(2.9, .8, 2.5)), "mic_button": dict(size=(3.8, 1.4, 4.9)),
     **{n: dict(size=(6.0, 1.5, 4.2)) for n in "wait_100 wait_056 wait_010 wait_005 wait_003 wait_002 wait_001 clock_259".split()},
 }
 # items worn on a body part instead of held: {"who", "do": "wear", "item": "cape", "at", "until"}
-WEAR = {**{n: "Head" for n in ("chin_insp", "chin_blaze", "potato_jaw", "whistle_mouth", "mouth_ring", "nest_hat")},
+WEAR = {"beanie": "Head", "tux": "Torso", **{n: "Head" for n in ("chin_insp", "chin_blaze", "potato_jaw", "whistle_mouth", "mouth_ring", "nest_hat")},
         "finn_beard": "Head", "red_nose": "Head", "veil": "Head", "head_web": "Torso", "giant_beard": "Head", "guard_cap": "Head", "cape": "Torso", "glasses3d": "Head",
         "foam": "Head", "cake_hat": "Head", "nightcap": "Head", "party_hat": "Head", "sock_hat": "Head",
         "blanket": "Torso", "headset": "Head", "pacifier": "Head", "white_beard": "Head", "chef_hat": "Head", "ankle_monitor": "Right Leg",

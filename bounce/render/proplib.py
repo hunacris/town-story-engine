@@ -2738,3 +2738,97 @@ def nest_hat(k):
 BUILDERS.update({n: globals()[n] for n in (
     "chin_insp chin_blaze potato_jaw loose_jaw potato whistle whistle_mouth mouth_ring ruler card_10 card_2 cheese_l cheese_r balloon balloon_bits cat "
     "eject_chair eject_spring roof_hatch hatch_lid light_shaft mew_board nest_hat").split()})
+
+
+# ------------------------------------------------------------------ "Can You Microwave A Fork?" kit (2027-01-01)
+
+def _bar(n, edge="#2563eb"):
+    def fn(k):
+        """Somebody's name: a search bar that hangs over their head."""
+        k.box((7.4, .4, 2.8), (0, 0, 1.4), edge, rough=.35, bevel=.12)
+        k.pic(7.0, 2.4, (0, .22, 1.4), "fork_bar_%s.png" % n, glow=.95)
+    return fn
+
+
+def _page(n):
+    def fn(k):
+        """The big classroom screen, showing a search page."""
+        k.box((10.0, .4, 6.4), (0, 0, 5.4), "#23263a", rough=.3, bevel=.15)
+        k.pic(9.6, 6.0, (0, .22, 5.4), "fork_page_%s.png" % n, glow=.95)
+        for x in (-3.4, 3.4): k.box((.5, .4, 2.4), (x, -.1, 1.2), "#55627a")
+    return fn
+
+
+def _big_phone(n):
+    def fn(k):
+        k.box((4.3, .5, 7.5), (0, 0, 3.75), "#16181f", rough=.25, bevel=.3)
+        k.pic(3.9, 6.9, (0, .27, 3.75), "fork_phone_%s.png" % n, glow=.95)
+    return fn
+
+
+def _beanie(k, z):
+    k.cyl(1.22, .46, (0, .1, z + .23), "#1d4ed8", rough=.95, bevel=.1)
+    for i in range(8):                                         # a knitted dome, ring by ring (open below: the face stays free)
+        k.cyl(1.2 * math.cos(math.radians(i * 11)), .2, (0, .1, z + .5 + 1.15 * math.sin(math.radians(i * 11))), "#2f6bff" if i % 2 else "#3b76ff", rough=.95, bevel=.07)
+    k.sphere(.32, (0, .1, z + 1.85), "#ffffff", rough=1)
+
+
+def beanie(k): _beanie(k, .2)
+def beanie_loose(k): _beanie(k, 0)
+
+
+def fork(k):
+    c = "#cfd6e2"
+    k.box((.2, .12, 1.5), (0, 0, .75), c, rough=.2, bevel=.03); k.box((.62, .12, .22), (0, 0, 1.55), c, rough=.2, bevel=.03)
+    for x in (-.25, -.083, .083, .25): k.box((.09, .12, .75), (x, 0, 1.98), c, rough=.2, bevel=.02)
+
+
+def _microwave(k, state):
+    burnt = state == "burnt"
+    body = "#4a4547" if burnt else "#f1f5f9"
+    k.box((3.6, 2.0, 2.3), (0, 0, 1.25), body, rough=.9 if burnt else .35, bevel=.1)
+    k.box((2.35, .1, 1.7), (-.45, 1.0, 1.25), "#1b1b22", rough=.3, bevel=.05)
+    k.box((2.0, .1, 1.35), (-.45, 1.04, 1.25), {"new": "#ffd76a", "zap": "#9be7ff", "burnt": "#0d0d10"}[state], emit={"new": .8, "zap": 3.0, "burnt": 0}[state], bevel=0)
+    for z, c in ((1.9, "#22c55e"), (1.4, "#94a3b8"), (.9, "#94a3b8")): k.box((.6, .1, .3), (1.25, 1.02, z), "#2a2629" if burnt else c, bevel=.03)
+    f = "#1a1718" if burnt else "#5b6577"                      # the fork, seen through the door
+    k.box((1.0, .06, .12), (-.85, 1.11, 1.25), f, bevel=0)
+    k.box((.1, .06, .5), (-.3, 1.11, 1.25), f, bevel=0)
+    for z in (-.2, -.067, .067, .2): k.box((.5, .06, .07), (-.03, 1.11, 1.25 + z), f, bevel=0)
+    rnd = random.Random(2)
+    if state == "zap":
+        for i in range(14):
+            a, r = i * .449, rnd.uniform(1.5, 2.6)
+            k.box((.16, .12, rnd.uniform(.6, 1.2)), (-.3 + r * math.cos(a), 1.2, 1.3 + r * .8 * math.sin(a)), "#fff27a" if i % 2 else "#8be9ff", rot=(0, 90 - math.degrees(a) + 25 * (-1) ** i, 0), emit=4.0, bevel=0)
+    if burnt:
+        for x, z, r in ((-1.5, 2.6, .28), (-1.75, 3.15, .36), (-1.5, 3.8, .44)): k.sphere(r, (x, -.2, z), "#8b878b", rough=1)
+
+
+def microwave(k): _microwave(k, "new")
+def microwave_zap(k): _microwave(k, "zap")
+def microwave_burnt(k): _microwave(k, "burnt")
+
+
+def computer(k):
+    """The teacher's computer, seen from behind (he sits facing us)."""
+    k.box((2.9, .25, 1.9), (0, 0, 1.55), "#2b3040", rough=.35, bevel=.08); k.cyl(.3, .06, (0, .14, 1.6), "#8be9ff", rot=(90, 0, 0), emit=1.0, bevel=0)
+    k.box((.35, .2, .7), (0, 0, .4), "#55627a"); k.box((1.3, .8, .12), (0, 0, .06), "#55627a", bevel=.03)
+
+
+def mic_button(k):
+    """A giant red microphone button on a stand."""
+    k.cyl(1.9, .5, (0, 0, 3.0), "#e5e9f2", rot=(90, 0, 0), sides=40, bevel=.08); k.cyl(1.6, .6, (0, .12, 3.0), "#dc2626", rot=(90, 0, 0), sides=40, rough=.25, bevel=.08, emit=.3)
+    k.box((.55, .2, 1.1), (0, .5, 3.3), "#ffffff", bevel=.1); k.torus(.55, .09, (0, .48, 3.05), "#ffffff", rot=(90, 0, 0)); k.box((1.3, .22, .62), (0, .47, 3.45), "#dc2626", bevel=0, emit=.3); k.box((.55, .24, 1.1), (0, .52, 3.35), "#ffffff", bevel=.1)
+    k.box((.16, .2, .5), (0, .5, 2.3), "#ffffff", bevel=0); k.box((.8, .2, .14), (0, .5, 2.05), "#ffffff", bevel=0)
+    k.box((.4, .4, 1.3), (0, -.1, .65), "#55627a"); k.box((2.2, 1.4, .2), (0, 0, .1), "#55627a", bevel=.04)
+
+
+def tux(k):
+    """Bow tie and a flower (worn on the torso, over finn_groom's suit)."""
+    for s in (-1, 1): k.box((.36, .16, .32), (s * .22, .58, .74), "#dc2626", rot=(0, s * 14, 0), bevel=.05)
+    k.box((.15, .18, .17), (0, .6, .74), "#991b1b", bevel=.03); k.sphere(.17, (.72, .56, .4), "#ffffff", rough=.8); k.sphere(.07, (.72, .7, .4), "#f2c94c")
+
+
+BUILDERS.update({"bar_" + n: _bar(n, "#55586a" if n == "none" else "#2563eb") for n in "feet fish soup caps none finn pizza pretty fork baby".split()})
+BUILDERS.update({"page_" + n: _page(n) for n in "teacher mic baby".split()})
+BUILDERS.update({"phone_" + n: _big_phone(n) for n in "one f fi dead".split()})
+BUILDERS.update({n: globals()[n] for n in "beanie beanie_loose fork microwave microwave_zap microwave_burnt computer mic_button tux".split()})
