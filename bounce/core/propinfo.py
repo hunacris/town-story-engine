@@ -230,9 +230,19 @@ PROPS = {
     "house_key": dict(size=(.6, .2, 1.75), hand=True), "rare_stand": dict(size=(5.4, 4.6, 2.3)),
     **{"house_%s_%s" % (c, l): dict(size=(11.0, 6.4, 11.0)) for c in "abc" for l in ("dark", "lit")},
     "empty_lot": dict(size=(13.0, 9.0, .5)), "big_sun": dict(size=(13.0, .6, 10.0)), "family_photo": dict(size=(14.6, .5, 10.2)), "soot": dict(size=(1.8, 1.6, .8)),
+    # "Never Skip DEREK" (2027-01-01)
+    "kitchen_table": dict(size=(7.0, 2.8, 3.05)), "door_wall_derek": dict(size=(13.0, .7, 10.0)), "phone_stand": dict(size=(1.5, .7, 2.4)), "spoon": dict(size=(.5, .3, 2.0), hand=True), "fridge_open": dict(size=(6.0, 3.6, 8.8)), "phone_fish": dict(size=(5.4, 1.0, 8.8)),
+    "red_arrow": dict(size=(5.7, .7, 4.5)), "red_arrow_right": dict(size=(5.7, .7, 4.5)), "red_arrow_down": dict(size=(4.5, .7, 5.7)),
+    "red_arrow_you": dict(size=(4.5, 6.3, 4.5)), "arrow_bed": dict(size=(5.7, .7, 4.5)),
+    "ring_light": dict(size=(3.6, 1.6, 8.4)), "video_camera": dict(size=(1.3, 2.6, 1.6), hand=True), "video_camera_face": dict(size=(1.3, 2.6, 1.6)),
+    "fishing_rod": dict(size=(.5, .5, 6.4), hand=True), "fish_line": dict(size=(1.3, .8, 6.9)), "slipper": dict(size=(1.1, 2.1, 1.1), hand=True),
+    "soup_can": dict(size=(2.1, 2.1, 2.6)), "soup_hand": dict(size=(1.3, 1.3, 1.6), hand=True), "soup_banner": dict(size=(7.6, .3, 1.7)),
+    "video_screen": dict(size=(10.2, .8, 10.4)), "like_button": dict(size=(3.6, .6, 1.5)), "sub_button": dict(size=(6.4, .6, 1.7)), "sub_done": dict(size=(7.0, .6, 1.7)),
+    "sub_bell": dict(size=(1.3, 1.3, 1.6)), "phone_toast": dict(size=(5.4, 1.0, 8.8)), "phone_next": dict(size=(5.4, 1.0, 8.8)), "confetti": dict(size=(10.0, 3.0, 9.0)),
+    "part_two": dict(size=(8.0, .5, 4.4)),
 }
 # items worn on a body part instead of held: {"who", "do": "wear", "item": "cape", "at", "until"}
-WEAR = {"kevin_arms": "Torso", "kevin_arms_toast": "Torso", "kevin_up": "Torso", "soot": "Head", "finn_beard": "Head", "red_nose": "Head", "veil": "Head", "head_web": "Torso", "giant_beard": "Head", "guard_cap": "Head", "cape": "Torso", "glasses3d": "Head",
+WEAR = {"video_camera_face": "Head", "kevin_arms": "Torso", "kevin_arms_toast": "Torso", "kevin_up": "Torso", "soot": "Head", "finn_beard": "Head", "red_nose": "Head", "veil": "Head", "head_web": "Torso", "giant_beard": "Head", "guard_cap": "Head", "cape": "Torso", "glasses3d": "Head",
         "foam": "Head", "cake_hat": "Head", "nightcap": "Head", "party_hat": "Head", "sock_hat": "Head",
         "blanket": "Torso", "headset": "Head", "pacifier": "Head", "white_beard": "Head", "chef_hat": "Head", "ankle_monitor": "Right Leg",
         "glue_hand_r": "Right Arm", "glue_hand_l": "Left Arm",

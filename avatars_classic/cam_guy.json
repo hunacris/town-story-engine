@@ -1,0 +1,48 @@
+{
+  "name": "cam_guy",
+  "role": "cam, guy",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#E0AC86",
+    "torso": "#E0AC86",
+    "left_arm": "#E0AC86",
+    "right_arm": "#E0AC86",
+    "left_leg": "#E0AC86",
+    "right_leg": "#E0AC86"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    119537025570923
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#23262E",
+      "sleeves": "short",
+      "trim": "#0E1014",
+      "neck": "crew",
+      "emblem": {
+        "kind": "star",
+        "color": "#FFFFFF",
+        "at": [
+          0,
+          0.1
+        ],
+        "size": 0.2
+      }
+    },
+    "bottom": {
+      "color": "#5B6472",
+      "length": "shorts",
+      "socks": "#FFFFFF",
+      "sock_band": "#23262E",
+      "shoes": "#23262E"
+    }
+  },
+  "recolor": {
+    "119537025570923": {
+      "tint": "#B5612B"
+    }
+  }
+}

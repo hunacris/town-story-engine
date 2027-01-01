@@ -228,6 +228,16 @@ OUTFITS = {
         top=dict(color="#A9C6E8", trim="#4A6C9B", inner="#FFFFFF", pocket="#8FB0D8", pattern=pat("flowers", "#FFFFFF", size=.34)),
         bottom=dict(color="#4A6C9B", length="longskirt", socks="#F3DFC0", shoes="#D9607A"),
         hair={112754742554681: ("elena", dict(tint="#E9E6EC")), 82104552249669: ("mr_pickett", None)}),
+    # "Never Skip DEREK": base characters first copied by tools/make_derek.py
+    "derek": dict(
+        top=dict(color="#39E75F", neck="hood", trim="#111318", sleeve_color="#111318", pocket="#2CC44E",
+                 emblem=logo("bolt", "#FF2D3F", at=(0, .05), size=.34)),
+        bottom=dict(color="#111318", stripe="#39E75F", shoes="#FF2D3F", sole="#FFFFFF"),
+        hair={14603381296: ("blaze", dict(tint="#FF4FB8"))}),
+    "cam_guy": dict(
+        top=dict(color="#23262E", sleeves="short", trim="#0E1014", neck="crew", emblem=logo("star", "#FFFFFF", at=(0, .1), size=.2)),
+        bottom=dict(color="#5B6472", length="shorts", socks="#FFFFFF", sock_band="#23262E", shoes="#23262E"),
+        hair={119537025570923: ("toby", dict(tint="#B5612B"))}),
     # Christmas
     "st_nick": dict(
         top=dict(color="#B9202B", fur="#FFFDF7", neck="fur", belt="#23472F", buttons="#23472F", gloves="#23472F"),

@@ -2923,3 +2923,268 @@ BUILDERS.update({n: globals()[n] for n in (
     "kevin kevin_toast kevin_tag kevin_tag_toast kevin_sleep kevin_arms kevin_arms_toast kevin_up banana_bro gerald gerald_sleep couch fridge big_stairs landing "
     "mail_leaf closet closet_door closet_gap bathtub bathtub_foam toast_slice toast_fly toast_plate house_key rare_stand house_a_dark house_a_lit house_b_dark "
     "house_b_lit house_c_dark house_c_lit empty_lot big_sun family_photo soot").split()})
+
+
+# ------------------------------------------------------------------ "Never Skip DEREK" kit (2027-01-01)
+RED_A = "#ff1f2e"
+
+
+def _slab(k, pts, d, color, y=0.0, emit=0.0, rough=.35, bevel=.08):
+    """A flat shape cut from a slab: pts = (x, z) outline, d = thickness along y."""
+    bm = bmesh.new()
+    f = [bm.verts.new((x, y + d / 2, z)) for x, z in pts]
+    b = [bm.verts.new((x, y - d / 2, z)) for x, z in pts]
+    n = len(pts)
+    bm.faces.new(f)
+    bm.faces.new(b[::-1])
+    for i in range(n):
+        bm.faces.new((f[i], b[i], b[(i + 1) % n], f[(i + 1) % n]))
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    return k._ob(bm, color, (0, 0, 0), (0, 0, 0), rough, emit, bevel, False)
+
+
+def _arrow(k, turn=0.0, face=None):
+    """The red thumbnail arrow, 5 long. turn 0 points to -x, 90 points down, 180 points to +x; origin = its middle."""
+    a = math.radians(turn)
+    R = lambda q: (q[0] * math.cos(a) - q[1] * math.sin(a), q[0] * math.sin(a) + q[1] * math.cos(a))
+    for s, d, c, e in ((1.0, .7, RED_A, .55), (1.13, .5, "#ffffff", .5)):
+        o = .0 if s == 1 else -.0
+        pts = [(-2.5, 0), (-.5, 1.7), (-.5, .75), (2.5, .75), (2.5, -.75), (-.5, -.75), (-.5, -1.7)]
+        if s > 1:
+            pts = [(-2.95, 0), (-.25, 2.25), (-.25, 1.0), (2.75, 1.0), (2.75, -1.0), (-.25, -1.0), (-.25, -2.25)]
+        _slab(k, [R(q) for q in pts], d, c, emit=e)
+    return k
+
+
+def red_arrow(k): _arrow(k, 0)
+def red_arrow_right(k): _arrow(k, 180)
+def red_arrow_down(k): _arrow(k, 90)
+
+
+def red_arrow_you(k):
+    """The same arrow tipped forward: its point comes straight out of the screen at the viewer."""
+    q = Kit(k.name + "_arrow")
+    _arrow(q, 90)
+    q.root.parent = k.root
+    q.root.rotation_euler = (math.radians(52), 0, 0)
+
+
+def arrow_bed(k):
+    """The arrow lying in bed: on its side under a blanket, with a nightcap."""
+    q = Kit(k.name + "_arrow")
+    _arrow(q, 0)
+    q.root.parent = k.root
+    q.root.location = (0, 0, 0)
+    k.sphere(.62, (2.2, .1, .95), "#7cc6f2", scale=(1.1, .9, .9), rough=.9)       # a nightcap on its tail end
+    k.cyl(.55, 1.5, (2.75, .1, 1.5), "#7cc6f2", rot=(0, 58, 0), r2=.08, rough=.9)
+    k.sphere(.26, (3.45, .1, 1.95), "#ffffff", rough=1)
+
+
+def ring_light(k):
+    for a in (0, 120, 240):
+        k.box((.16, 1.5, .16), (.6 * math.sin(math.radians(a)), .6 * math.cos(math.radians(a)), .25), "#20232e", rot=(-18, 0, -a), bevel=0)
+    k.cyl(.1, 5.0, (0, 0, 2.7), "#20232e")
+    k.torus(1.5, .24, (0, .05, 6.6), "#ffffff", rot=(90, 0, 0), seg=36, emit=3.2)
+    k.torus(1.5, .28, (0, -.1, 6.6), "#20232e", rot=(90, 0, 0), seg=36)
+
+
+def video_camera(k):
+    """In the hand / on the floor: a chunky video camera with a red REC light, lens to +y. Base at z 0."""
+    k.box((1.1, 1.7, 1.15), (0, 0, .62), "#20232e", bevel=.1)
+    k.cyl(.44, .8, (0, 1.15, .62), "#3a3f4d", rot=(90, 0, 0))
+    k.cyl(.34, .1, (0, 1.57, .62), "#7bdff2", rot=(90, 0, 0), rough=.1, emit=.5)
+    k.box((.2, 1.3, .2), (0, 0, 1.5), "#3a3f4d")
+    for y in (-.5, .5):
+        k.box((.2, .2, .35), (0, y, 1.3), "#3a3f4d", bevel=0)
+    k.sphere(.14, (.38, .88, 1.05), RED_A, emit=3.0)
+    k.box((.12, .9, .7), (-.75, -.2, .75), "#7bdff2", emit=.4)
+
+
+def video_camera_face(k):
+    """Worn on the head: the camera held up to one eye."""
+    _sub(k, video_camera, (.35, 1.45, -.55), 0, .95)
+
+
+def fishing_rod(k):
+    k.cyl(.11, 1.3, (0, 0, .3), "#7a4a2c")
+    k.cyl(.07, 5.6, (0, 0, 3.6), "#e8b04a", r2=.03)
+    k.cyl(.28, .3, (.0, .22, .9), "#3a86ff", rot=(90, 0, 0))
+
+
+def fish_line(k):
+    """A line with a big orange fish on it (origin = the fish's middle; the line goes up 5)."""
+    k.cyl(.03, 5.0, (0, 0, 3.0), "#ffffff", bevel=0, sides=8, emit=.4)
+    k.sphere(.8, (0, 0, 0), "#ff8a1f", scale=(.55, .45, 1.1), rough=.25)
+    _slab(k, [(0, -.6), (-.65, -1.5), (.65, -1.5)], .2, "#ff6a00")
+    for sy in (-1, 1):
+        k.sphere(.13, (.16, .3 * sy, .45), "#ffffff", rough=.1)
+        k.sphere(.07, (.18, .4 * sy, .47), "#111111", rough=.1)
+
+
+def slipper(k):
+    k.box((.95, 2.1, .25), (0, 0, .13), "#ff8fc0", bevel=.1)
+    k.box((1.05, .95, .55), (0, .45, .48), "#ff5fa8", bevel=.2)
+    k.sphere(.26, (0, .5, .82), "#ffffff", rough=1)
+
+
+def soup_can(k):
+    k.cyl(1.0, 2.6, (0, 0, 1.3), "#e0243c", sides=32)
+    k.cyl(1.03, 1.1, (0, 0, 1.75), "#ffffff", sides=32)
+    for z in (.06, 2.56):
+        k.cyl(1.07, .14, (0, 0, z), "#cfd6dd", rough=.2, sides=32)
+    _txt(k, "SOUP", (0, 1.07, 1.72), .72, "#e0243c")
+
+
+def soup_hand(k): _sub(k, soup_can, (0, 0, 0), 0, .62)
+
+
+def soup_banner(k):
+    k.box((7.6, .2, 1.7), (0, 0, .85), "#e0243c", bevel=.1)
+    k.box((7.2, .24, 1.35), (0, 0, .85), "#ffd23f", bevel=.06)
+    _txt(k, "SPONSORED BY SOUP", (0, .16, .85), .62, "#b0122a")
+
+
+def video_screen(k):
+    """An empty video player to stand behind: opening x +-4.6, z 1.9..9.6; red progress bar and buttons underneath."""
+    d = "#14161d"
+    for sx in (-1, 1):
+        k.box((.5, .6, 10.4), (sx * 4.85, 0, 5.2), d, bevel=.1)
+    k.box((10.2, .6, .6), (0, 0, 10.1), d, bevel=.1)
+    k.box((10.2, .6, 2.0), (0, 0, 1.0), d, bevel=.1)
+    k.box((9.0, .1, .2), (0, .33, 1.7), "#59606e", bevel=0)
+    k.box((5.6, .14, .22), (1.7, .33, 1.7), RED_A, emit=.8, bevel=0)
+    k.sphere(.24, (-1.1, .36, 1.7), RED_A, emit=.8)
+    _slab(k, [(4.2, .5), (4.2, 1.3), (3.5, .9)], .1, "#ffffff", y=.36, emit=.5, bevel=0)
+    k.box((40.0, .2, 40.0), (0, -4.6, 5.2), "#7b2cff", emit=.3, bevel=0)
+    for i in range(7):
+        k.box((40.0, .1, 1.3), (0, -4.4, -8 + i * 5.2), "#9a5cff", rot=(0, 24, 0), emit=.35, bevel=0)
+
+
+def like_button(k):
+    """A big red LIKE button with a thumb; base at z 0."""
+    k.box((3.6, .5, 1.5), (0, 0, .75), RED_A, emit=.35, bevel=.25)
+    k.box((.5, .2, .62), (1.2, .3, .68), "#ffffff", bevel=.06, emit=.4)
+    k.box((.55, .2, .24), (.85, .3, .9), "#ffffff", bevel=.06, emit=.4)
+    k.box((.22, .2, .5), (.95, .3, 1.08), "#ffffff", rot=(0, -14, 0), bevel=.05, emit=.4)
+    _txt(k, "LIKE", (-.45, .29, .75), .82, "#ffffff")
+
+
+def _sub_btn(k, label, color, fg, w=6.4):
+    k.box((w, .5, 1.7), (0, 0, .85), color, emit=.3, bevel=.25)
+    _txt(k, label, (0, .29, .85), .88, fg)
+
+
+def sub_button(k): _sub_btn(k, "SUBSCRIBE", RED_A, "#ffffff")
+def sub_done(k): _sub_btn(k, "SUBSCRIBED", "#c9ced8", "#3a3f4d", 7.0)
+
+
+def sub_bell(k):
+    k.cyl(.62, .95, (0, 0, .75), "#ffd23f", r2=.34, rough=.2)
+    k.sphere(.36, (0, 0, 1.2), "#ffd23f", rough=.2)
+    k.sphere(.18, (0, 0, .18), "#f2a51a", rough=.2)
+
+
+def phone_toast(k):
+    """A phone as big as a person: Finn's video, a slice of toast, 0:04."""
+    k.box((5.4, .5, 8.8), (0, 0, 4.4), "#14161d", bevel=.3)
+    k.box((4.9, .1, 7.8), (0, .24, 4.4), "#8fdcff", emit=.5, bevel=0)
+    _toast(k, (0, .55, 3.3), (0, 0, 0), 1.5)
+    k.box((4.9, .12, 1.0), (0, .27, 7.7), "#ffffff", emit=.4, bevel=0)
+    _txt(k, "MY TOAST", (0, .36, 7.7), .75, "#14161d")
+    k.box((1.5, .12, .7), (-1.5, .3, 1.9), "#14161d", bevel=0)
+    _txt(k, "0:04", (-1.5, .39, 1.9), .52, "#ffffff")
+    k.box((4.4, .12, .16), (0, .3, 1.15), RED_A, emit=.8, bevel=0)
+
+
+def phone_next(k):
+    """The next video: a cat in sunglasses."""
+    k.box((5.4, .5, 8.8), (0, 0, 4.4), "#14161d", bevel=.3)
+    k.box((4.9, .1, 7.8), (0, .24, 4.4), "#ffb3d9", emit=.5, bevel=0)
+    k.sphere(1.45, (0, .2, 4.3), "#ff9f43", scale=(1.1, .35, 1), rough=.8)
+    for sx in (-1, 1):
+        _slab(k, [(sx * .45, 5.4), (sx * 1.45, 5.0), (sx * 1.35, 6.5)], .3, "#ff9f43", y=.4)
+        k.box((1.0, .16, .6), (sx * .62, .8, 4.6), "#0b0c10", rough=.1, bevel=.08)
+    k.box((.5, .16, .14), (0, .8, 4.75), "#0b0c10", bevel=0)
+    k.sphere(.16, (0, .82, 3.95), "#ff5f8f")
+
+
+def confetti(k):
+    r = random.Random(3)
+    for i in range(46):
+        k.box((.26, .05, .34), (r.uniform(-5, 5), r.uniform(-2, 1), r.uniform(0, 9)), ("#ffd23f", "#ff4fb8", "#39e75f", "#38bdf8")[i % 4], rot=(r.uniform(0, 90), r.uniform(0, 90), r.uniform(0, 90)), bevel=0, emit=.3)
+
+
+def part_two(k):
+    """An end screen slammed in front of the cake."""
+    k.box((8.0, .4, 4.4), (0, 0, 2.2), "#14161d", bevel=.15)
+    k.box((7.5, .44, 3.9), (0, 0, 2.2), RED_A, emit=.35, bevel=.1)
+    _txt(k, "PART 2", (0, .28, 2.85), 1.45, "#ffffff")
+    _txt(k, "TOMORROW", (0, .28, 1.3), .95, "#ffd23f")
+
+
+BUILDERS.update({n: globals()[n] for n in (
+    "red_arrow red_arrow_right red_arrow_down red_arrow_you arrow_bed ring_light video_camera video_camera_face fishing_rod fish_line slipper soup_can soup_hand "
+    "soup_banner video_screen like_button sub_button sub_done sub_bell phone_toast phone_next confetti part_two").split()})
+
+
+def kitchen_table(k):
+    k.box((7.0, 2.8, .3), (0, 0, 2.9), "#ffffff", rough=.3, bevel=.1)
+    k.box((6.5, 2.4, .3), (0, 0, 2.62), "#ff9f43", bevel=.05)
+    for x in (-3.0, 3.0):
+        for y in (-1.0, 1.0):
+            k.box((.4, .4, 2.6), (x, y, 1.3), "#ff9f43", bevel=.06)
+
+
+def spoon(k):
+    k.box((.14, .1, 1.5), (0, 0, .5), "#dfe5ee", rough=.15, bevel=.03)
+    k.sphere(.26, (0, .02, 1.4), "#dfe5ee", scale=(.9, .4, 1.3), rough=.15)
+
+
+def fridge_open(k):
+    """A fridge without its door shut: somebody can stand inside (opening x +-2.5, z .5..7.6, floor at .5)."""
+    c, i = "#ff7b6b", "#eaf7ff"
+    k.box((6.0, .3, 8.6), (0, -3.2, 4.3), c, bevel=.05)
+    k.box((5.4, .1, 8.0), (0, -3.0, 4.3), i, emit=.9, bevel=0)
+    for sx in (-1, 1):
+        k.box((.4, 3.4, 8.6), (sx * 2.8, -1.5, 4.3), c, bevel=.1)
+        k.box((.06, 3.2, 7.8), (sx * 2.57, -1.5, 4.3), i, emit=.55, bevel=0)
+    k.box((6.0, 3.4, .5), (0, -1.5, 8.5), c, bevel=.1)
+    k.box((6.0, 3.4, .5), (0, -1.5, .25), c, bevel=.1)
+    k.box((.4, 5.2, 8.4), (3.05, 2.5, 4.3), c, rot=(0, 0, -22), bevel=.12)
+    for z in (2.2, 4.6, 6.6):
+        k.box((.9, 4.0, .9), (2.45, 2.4, z), "#ffffff", rot=(0, 0, -22), bevel=.06)
+    for y, z, col in ((1.4, 5.5, "#2f9e44"), (2.6, 5.5, "#ffd23f"), (3.6, 5.5, "#ff8fab"), (1.6, 3.1, "#3a86ff"), (3.0, 3.1, "#ff9f1c")):
+        k.cyl(.3, .95, (2.42 + (y - 2.4) * .4, y, z), col, rough=.2)
+
+
+def phone_fish(k):
+    k.box((5.4, .5, 8.8), (0, 0, 4.4), "#14161d", bevel=.3)
+    k.box((4.9, .1, 7.8), (0, .24, 4.4), "#3aa8ff", emit=.5, bevel=0)
+    k.sphere(1.5, (-.2, .3, 4.4), "#ff8a1f", scale=(1.15, .3, .75), rough=.3)
+    _slab(k, [(1.1, 4.4), (2.1, 5.4), (2.1, 3.4)], .3, "#ff6a00", y=.35)
+    k.sphere(.28, (-1.0, .72, 4.75), "#ffffff", rough=.1)
+    k.sphere(.15, (-1.05, .95, 4.76), "#111111", rough=.1)
+    _txt(k, "FISHING", (0, .36, 7.4), .85, "#ffffff")
+    k.box((4.4, .12, .16), (0, .3, 1.15), RED_A, emit=.8, bevel=0)
+
+
+BUILDERS.update({n: globals()[n] for n in "kitchen_table spoon fridge_open phone_fish".split()})
+
+
+def phone_stand(k):
+    """A phone propped up on the table, playing Derek (pink hair, green hoodie)."""
+    k.box((1.5, .16, 2.3), (0, 0, 1.2), "#14161d", rot=(8, 0, 0), bevel=.06)
+    k.box((1.3, .05, 2.0), (0, -.1, 1.2), "#7b2cff", emit=.8, bevel=0)
+    k.box((.5, .5, .2), (0, .2, .1), "#59606e")
+
+
+BUILDERS["phone_stand"] = phone_stand
+
+
+def door_wall_derek(k):
+    _door_wall("#7b2cff", "#39e75f", "#3d2f5e")(k)
+    k.box((7.4, .1, 1.1), (0, .28, 8.72), "#14161d", bevel=.05)
+    _txt(k, "DEREK'S ROOM", (0, .36, 8.72), .78, "#39e75f", emit=.8)
+
+
+BUILDERS["door_wall_derek"] = door_wall_derek
