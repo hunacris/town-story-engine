@@ -229,10 +229,18 @@ PROPS = {
     "toast_slice": dict(size=(1.0, .3, 1.0), hand=True), "toast_fly": dict(size=(1.6, .4, 1.6)), "toast_plate": dict(size=(2.6, 2.6, 1.7), hand=True, grip=(0.0, .1, -2.6)),
     "house_key": dict(size=(.6, .2, 1.75), hand=True), "rare_stand": dict(size=(5.4, 4.6, 2.3)),
     **{"house_%s_%s" % (c, l): dict(size=(11.0, 6.4, 11.0)) for c in "abc" for l in ("dark", "lit")},
+    # "No Refunds" (2027-01-01); noob_hand_* are worn
+    "robux_coin": dict(size=(1.8, .4, 1.8)), "money_bag": dict(size=(1.4, 1.1, 1.6), hand=True, grip=(0.0, -1.45, -1.75)),
+    "money_pile": dict(size=(7.0, 4.6, 3.6)), "bank_front": dict(size=(13.0, 5.0, 13.0)),
+    "big_hat": dict(size=(12.0, 12.0, 8.4)), "hat_house": dict(size=(12.0, 12.0, 15.6)), "hat_tag": dict(size=(4.2, .4, 3.6)), "shoe_tag": dict(size=(4.2, .4, 3.6)),
+    "shoe_left": dict(size=(6.4, 11.0, 8.6)), "shoe_right": dict(size=(6.4, 11.0, 8.6)),
+    "food_stand": dict(size=(8.0, 3.0, 9.0)), "norefund_board": dict(size=(9.1, .8, 8.2)), "plain_leaf": dict(size=(4.2, .5, 7.2)),
+    "street_sign_old": dict(size=(5.0, .5, 8.6)), "street_sign_new": dict(size=(5.0, .5, 8.6)), "deck_chair": dict(size=(3.0, 4.6, 3.0)),
+    "noob_hand_r": dict(size=(1.1, 1.1, .6)), "noob_hand_l": dict(size=(1.1, 1.1, .6)),
     "empty_lot": dict(size=(13.0, 9.0, .5)), "big_sun": dict(size=(13.0, .6, 10.0)), "family_photo": dict(size=(14.6, .5, 10.2)), "soot": dict(size=(1.8, 1.6, .8)),
 }
 # items worn on a body part instead of held: {"who", "do": "wear", "item": "cape", "at", "until"}
-WEAR = {"kevin_arms": "Torso", "kevin_arms_toast": "Torso", "kevin_up": "Torso", "soot": "Head", "finn_beard": "Head", "red_nose": "Head", "veil": "Head", "head_web": "Torso", "giant_beard": "Head", "guard_cap": "Head", "cape": "Torso", "glasses3d": "Head",
+WEAR = {"noob_hand_r": "Right Arm", "noob_hand_l": "Left Arm", "kevin_arms": "Torso", "kevin_arms_toast": "Torso", "kevin_up": "Torso", "soot": "Head", "finn_beard": "Head", "red_nose": "Head", "veil": "Head", "head_web": "Torso", "giant_beard": "Head", "guard_cap": "Head", "cape": "Torso", "glasses3d": "Head",
         "foam": "Head", "cake_hat": "Head", "nightcap": "Head", "party_hat": "Head", "sock_hat": "Head",
         "blanket": "Torso", "headset": "Head", "pacifier": "Head", "white_beard": "Head", "chef_hat": "Head", "ankle_monitor": "Right Leg",
         "glue_hand_r": "Right Arm", "glue_hand_l": "Left Arm",

@@ -1,0 +1,36 @@
+{
+  "name": "noob_banker",
+  "role": "noob banker",
+  "height": 1.2,
+  "body_colors": {
+    "head": "#F5CD30",
+    "torso": "#F5CD30",
+    "left_arm": "#F5CD30",
+    "right_arm": "#F5CD30",
+    "left_leg": "#F5CD30",
+    "right_leg": "#F5CD30"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    90827338006970
+  ],
+  "shirt": null,
+  "pants": null,
+  "wardrobe": {
+    "top": {
+      "color": "#0D69AC",
+      "neck": "crew",
+      "trim": "#0A5488"
+    },
+    "bottom": {
+      "color": "#4B974B",
+      "shoes": "#4B974B",
+      "sole": "#3B7A3B"
+    }
+  },
+  "recolor": {
+    "90827338006970": {
+      "sethue": 45
+    }
+  }
+}

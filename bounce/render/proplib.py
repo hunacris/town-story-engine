@@ -2923,3 +2923,211 @@ BUILDERS.update({n: globals()[n] for n in (
     "kevin kevin_toast kevin_tag kevin_tag_toast kevin_sleep kevin_arms kevin_arms_toast kevin_up banana_bro gerald gerald_sleep couch fridge big_stairs landing "
     "mail_leaf closet closet_door closet_gap bathtub bathtub_foam toast_slice toast_fly toast_plate house_key rare_stand house_a_dark house_a_lit house_b_dark "
     "house_b_lit house_c_dark house_c_lit empty_lot big_sun family_photo soot").split()})
+
+
+# ------------------------------------------------------------------ "No Refunds" (2027-01-01)
+RGRN, RDK, HATC, HATB = "#22c55e", "#0f7a3a", "#e0263c", "#ffd23f"
+
+
+def robux_coin(k, y=0):
+    """A green six-sided coin facing +y (origin = its bottom)."""
+    k.cyl(.95, .26, (0, 0, .95), RGRN, rot=(90, 30, 0), sides=6, rough=.2, emit=.25, bevel=.06)
+    k.cyl(.7, .34, (0, 0, .95), RDK, rot=(90, 30, 0), sides=6, rough=.3, bevel=.02)
+    for yy in (.2, -.2):
+        k.box((.5, .1, .5), (0, yy, .95), "#eafff0", rot=(0, 14, 0), rough=.3, emit=.3, bevel=.03)
+        k.box((.22, .14, .22), (0, yy * 1.05, .95), RDK, rot=(0, 14, 0), bevel=0)
+
+
+def money_bag(k):
+    """A fat green bag of money, hanging from the fist (held upside up by its knot)."""
+    _sub(k, _money_bag, (0, 0, 0), 0, .68)
+
+
+def _money_bag(k):
+    """A fat green bag of money, in the hand."""
+    k.sphere(.95, (0, 0, .9), RGRN, scale=(1, .8, .95), rough=.9)
+    k.cyl(.3, .4, (0, 0, 1.85), RGRN, r2=.55, rough=.9)
+    k.torus(.33, .09, (0, 0, 1.72), HATB, rough=.5)
+    k.box((.55, .1, .55), (0, .76, .95), "#eafff0", rot=(0, 14, 0), emit=.3, bevel=.03)
+    k.box((.24, .14, .24), (0, .78, .95), RDK, rot=(0, 14, 0), bevel=0)
+
+
+def money_pile(k):
+    """A heap of coins to stand behind or next to."""
+    r = random.Random(4)
+    k.cyl(3.3, 2.6, (0, 0, 1.3), RDK, r2=.5, sides=18, rough=.5, bevel=0)
+    for i in range(120):
+        a, u = r.uniform(0, 6.283), r.uniform(0, 1) ** .6
+        R_ = 3.5 * u
+        k.cyl(.52, .17, (R_ * math.cos(a), R_ * math.sin(a) * .8, .2 + 2.7 * (1 - u) + r.uniform(0, .2)), RGRN if i % 4 else "#86efac",
+              rot=(r.uniform(-50, 50), r.uniform(-50, 50), 0), sides=6, rough=.2, emit=.15, bevel=.03)
+
+
+def bank_front(k):
+    w, g = "#f3eee2", "#cfc6b4"
+    k.box((13.0, 3.4, 9.0), (0, -.8, 4.9), w, rough=.8)
+    for i, d in enumerate((5.0, 4.4, 3.8)):
+        k.box((13.0 - i * .6, d, .35), (0, 0, .18 + .35 * i), g, rough=.9)
+    for x in (-5.3, -2.7, 2.7, 5.3):
+        k.cyl(.55, 7.2, (x, 1.3, 4.7), "#ffffff", r2=.47, rough=.5)
+        k.box((1.4, 1.4, .35), (x, 1.3, 1.2), g)
+        k.box((1.4, 1.4, .4), (x, 1.3, 8.35), g)
+    k.box((13.2, 3.6, 1.9), (0, .2, 9.4), w, rough=.7)
+    _txt(k, "BANK", (0, 2.05, 9.42), 1.6, "#0f7a3a")
+    import bmesh as _b
+    bm = _b.new()
+    v = [bm.verts.new(p) for p in ((-6.8, 2.0, 0), (6.8, 2.0, 0), (0, 2.0, 2.7), (-6.8, -1.6, 0), (6.8, -1.6, 0), (0, -1.6, 2.7))]
+    for f in ((0, 2, 1), (3, 4, 5), (0, 1, 4, 3), (1, 2, 5, 4), (2, 0, 3, 5)): bm.faces.new([v[i] for i in f])
+    k._ob(bm, w, (0, 0, 10.35), (0, 0, 0), .7, 0, 0, False)
+    _sub(k, robux_coin, (0, 2.1, 10.5), 0, .85)
+    k.box((3.4, .3, 5.6), (0, 1.0, 3.8), "#7a4a2c", bevel=.05)
+    for sx in (-1, 1):
+        k.box((1.45, .2, 5.0), (sx * .8, 1.15, 3.7), "#9a6238", bevel=.05)
+        k.sphere(.17, (sx * .25, 1.35, 3.7), HATB, rough=.2)
+        k.box((1.5, .2, 2.6), (sx * 4.0, .95, 4.9), "#8fd3ff", rough=.1, bevel=.03)
+
+
+def _hat(k, z, lining=False):
+    """The really big hat. z = underside of its brim."""
+    k.cyl(5.7, .5, (0, 0, z + .3), HATC, sides=48, rough=.85, bevel=.1)
+    k.torus(5.7, .34, (0, 0, z + .42), HATC, seg=48, rough=.85)
+    k.cyl(3.5, 7.2, (0, 0, z + 4.0), HATC, r2=4.0, sides=40, rough=.85, bevel=.12)
+    k.cyl(3.68, 1.5, (0, 0, z + 1.45), HATB, r2=3.74, sides=40, rough=.5)
+    k.box((1.9, .3, 1.9), (0, 3.72, z + 1.45), "#ffffff", bevel=.08)
+    k.box((1.2, .36, 1.2), (0, 3.74, z + 1.45), HATB, bevel=.04)
+    for i in range(6):
+        k.box((.95 - .1 * i, .16, 1.0), (-3.1 - .26 * i, 2.3, z + 2.2 + .78 * i), RGRN if i % 2 else "#86efac", rot=(0, -18 - 3 * i, 0), bevel=.06)
+    if lining:
+        k.cyl(5.55, .08, (0, 0, z), "#ffb3bd", sides=48, rough=1, bevel=0)
+
+
+def big_hat(k): _hat(k, 0.0)
+
+
+def hat_house(k):
+    """The hat as a home: propped up on four poles, with a rug, a doormat and a mailbox."""
+    _hat(k, 7.3, True)
+    for x, y in ((-4.7, 2.2), (4.7, 2.2), (-4.3, -3.2), (4.3, -3.2)):
+        k.cyl(.2, 7.4, (x, y, 3.7), "#a8703f", sides=10)
+    k.cyl(4.6, .1, (0, -.3, .06), "#7c5cd6", sides=40, rough=1, bevel=0)
+    k.cyl(3.7, .12, (0, -.3, .07), "#b79ff5", sides=40, rough=1, bevel=0)
+    k.box((9.0, .12, 7.1), (0, -3.5, 3.7), "#ffe3a8", rough=1, bevel=0)                        # a bedsheet as the back wall
+    for i in range(4):
+        k.box((.9, .16, 7.1), (-3.4 + i * 2.27, -3.48, 3.7), "#ffc86b", rough=1, bevel=0)
+    k.box((2.0, .2, 1.6), (2.4, -3.36, 4.0), "#ffffff", bevel=.04)                              # a picture of the old house
+    k.box((1.6, .24, 1.2), (2.4, -3.34, 4.0), "#a9d6f5", bevel=.02)
+    k.box((.7, .28, .5), (2.4, -3.32, 3.8), "#f7c59f", bevel=.02)
+    k.box((.9, .28, .22), (2.4, -3.32, 4.15), "#b5432f", bevel=.02)
+    k.cyl(.04, 1.2, (0, .6, 6.7), "#334155", sides=8, bevel=0)                                   # a lantern hangs from the brim
+    k.sphere(.42, (0, .6, 6.1), "#fff3c4", emit=3.0)
+    for x, y, z, e in ((0, 3.4, 5.6, 420), (0, 1.0, 4.6, 160)):
+        L = bpy.data.lights.new("hat_light", "POINT")
+        L.energy, L.color, L.shadow_soft_size, L.use_shadow = e, (1.0, .93, .82), 2.5, False
+        o = bpy.data.objects.new("hat_light", L)
+        bpy.context.scene.collection.objects.link(o)
+        o.parent, o.location = k.root, (x, y, z)
+
+
+def _tag(label, sub):
+    def fn(k):
+        k.box((4.2, .25, 2.3), (0, 0, 2.3), "#fffdf2", bevel=.1)
+        k.cyl(.12, 1.2, (0, -.05, .6), "#334155", sides=10)
+        _txt(k, label, (0, .15, 2.68), .86, "#0f7a3a")
+        _txt(k, sub, (0, .15, 1.75), .56, "#e0263c")
+    return fn
+
+
+hat_tag = _tag("80,000", "1 OF 1")
+shoe_tag = _tag("80,000", "2 OF 2")
+
+
+def _shoe(k, side, body, trim):
+    """A giant sneaker, toe toward +y, open at the top; someone stands inside at (0, -2.2), raised 3.3 (rim at z 6.2)."""
+    w = "#ffffff"
+    k.box((5.2, 9.2, 1.1), (0, 0, .55), w, rough=.5, bevel=.3)
+    k.cyl(2.6, 1.1, (side * .25, 3.6, .55), w, sides=32, rough=.5, bevel=.1)
+    k.box((5.26, 9.0, .22), (0, 0, .95), trim, bevel=.02)
+    k.box((4.9, 5.0, 2.6), (0, .8, 2.3), body, rough=.8, bevel=.5)
+    k.sphere(2.45, (side * .25, 3.2, 1.5), w, scale=(1, 1.05, .82), rough=.5)                    # toe cap
+    for i in range(4):                                                                            # the slope with laces
+        k.box((4.3 - .1 * i, 1.5, 1.6), (0, 2.1 - .95 * i, 3.1 + .72 * i), body, rot=(-34, 0, 0), rough=.8, bevel=.35)
+        k.box((2.9, .34, .3), (0, 2.75 - .95 * i, 3.75 + .74 * i), w, rot=(-34, 0, 0), bevel=.1)
+    for sx in (-1, 1):
+        k.box((.6, 4.6, 5.4), (sx * 2.15, -2.3, 3.5), body, rough=.8, bevel=.25)
+        k.box((.66, 1.0, 2.6), (sx * 2.16, -1.0, 3.4), trim, rot=(28, 0, 0), bevel=.05)
+    k.box((4.6, .6, 6.2), (0, -4.3, 3.9), body, rough=.8, bevel=.25)
+    k.box((4.6, .7, 4.6), (0, -.3, 3.6), body, rough=.8, bevel=.25)
+    k.box((3.8, 3.6, .2), (0, -2.3, 3.1), "#3a2a30", bevel=0)
+    for y in (-4.3, -.25):
+        k.cyl(.36, 4.6, (0, y, 6.2), trim, rot=(0, 90, 0), rough=1)
+    for sx in (-1, 1):
+        k.cyl(.36, 4.2, (sx * 2.2, -2.3, 6.2), trim, rot=(90, 0, 0), rough=1)
+    k.box((1.7, .5, 2.5), (side * .25, 5.55, 1.35), "#7a4a2c", rot=(0, 0, 0), bevel=.08)          # a front door in the toe
+    k.sphere(.13, (side * .25 + .55, 5.86, 1.3), HATB)
+    k.box((2.1, .44, .25), (side * .25, 5.55, 2.7), w, bevel=.05)
+
+
+def shoe_left(k): _shoe(k, 1, "#2f6fe0", "#ffd23f")
+def shoe_right(k): _shoe(k, -1, "#2f6fe0", "#ffd23f")
+
+
+def food_stand(k):
+    """A snack counter with a striped awning; the seller stands behind it, things go on top at z 3.2."""
+    k.box((7.6, 2.2, 3.0), (0, 0, 1.5), "#ff8a3d", bevel=.08)
+    k.box((8.0, 2.7, .25), (0, 0, 3.1), "#fff3dc", bevel=.06)
+    for sx in (-1, 1):
+        k.cyl(.14, 5.0, (sx * 3.7, -.9, 5.5), "#ffffff", sides=10)
+    for i in range(8):
+        k.box((1.0, 3.2, .22), (-3.5 + i, .1, 8.1), "#e0263c" if i % 2 else "#ffffff", rot=(-16, 0, 0), bevel=.02)
+    _txt(k, "SNACKS", (0, 1.14, 1.55), 1.0, "#ffffff")
+
+
+def norefund_board(k):
+    k.box((8.6, .4, 5.2), (0, 0, 5.2), "#e0263c", bevel=.1)
+    k.box((8.0, .5, 4.6), (0, 0, 5.2), "#fffdf2", bevel=.05)
+    for sx in (-1, 1):
+        k.box((.35, .35, 3.0), (sx * 3.2, 0, 1.5), "#7a4a2c")
+    _txt(k, "NO", (0, .3, 6.25), 2.0, "#e0263c")
+    _txt(k, "REFUNDS", (0, .3, 4.35), 1.5, "#e0263c")
+
+
+def plain_leaf(k):
+    """Just a front door, hinge at x = 0."""
+    k.box((4.2, .34, 7.0), (2.1, 0, 3.6), "#3d7be0", bevel=.05)
+    for z in (2.0, 5.3):
+        k.box((3.1, .44, 2.5), (2.1, 0, z), "#2a5cb3", bevel=.05)
+    for y in (-.32, .32):
+        k.sphere(.24, (3.75, y, 3.6), HATB, rough=.25)
+
+
+def _street(label, c):
+    def fn(k):
+        k.cyl(.16, 8.0, (0, 0, 4.0), "#64748b", sides=10)
+        k.box((5.0, .25, 1.4), (0, .1, 7.6), c, bevel=.06)
+        _txt(k, label, (0, .26, 7.6), .74, "#ffffff")
+    return fn
+
+
+street_sign_old = _street("OUR ST", "#15803d")
+street_sign_new = _street("WHERE ST", "#b91c1c")
+
+
+def deck_chair(k):
+    """Grandma's sun lounger: sit at h 1.3."""
+    for i in range(5):
+        k.box((2.6, .62, .16), (0, 1.7 - .68 * i, 1.15), "#38bdf8" if i % 2 else "#ffffff", bevel=.03)
+    for i in range(4):
+        k.box((2.6, .62, .16), (0, -1.75 - .24 * i, 1.5 + .56 * i), "#38bdf8" if i % 2 else "#ffffff", rot=(-66, 0, 0), bevel=.03)
+    for sx in (-1, 1):
+        for y in (-1.3, 1.6):
+            k.box((.18, .18, 1.1), (sx * 1.2, y, .55), "#a8703f")
+
+
+def _noob_hand(k): k.box((1.1, 1.1, .78), (0, 0, -.68), "#F5CD30", rough=.5, bevel=.05)
+def noob_hand_r(k): _noob_hand(k)
+def noob_hand_l(k): _noob_hand(k)
+
+
+BUILDERS.update({n: globals()[n] for n in (
+    "robux_coin money_bag money_pile bank_front big_hat hat_house hat_tag shoe_tag shoe_left shoe_right food_stand norefund_board plain_leaf "
+    "street_sign_old street_sign_new deck_chair noob_hand_r noob_hand_l").split()})

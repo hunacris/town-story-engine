@@ -1,0 +1,9031 @@
+{
+ "title": "No Refunds",
+ "caption_y": 0.74,
+ "cast": {
+  "me": "finn",
+  "mom": "elena",
+  "nana": "nana_bea",
+  "bank": "banker",
+  "nb": "noob_banker",
+  "noob": "noob",
+  "blaze": "blaze",
+  "toby": "rocco",
+  "sal": "big_sal",
+  "luna": "luna"
+ },
+ "beats": [
+  {
+   "text": "In this town, you can only pay in Robux.",
+   "set": "street",
+   "place": {
+    "blaze": [
+     -9,
+     0.4,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "blaze",
+     "do": "run",
+     "at": 0,
+     "to": [
+      12,
+      0.4
+     ],
+     "stop": false
+    },
+    {
+     "who": "blaze",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "blaze",
+     "size": "medium",
+     "height": "chest",
+     "az": -55,
+     "world_az": true,
+     "follow": true,
+     "amount": 0
+    },
+    {
+     "at": "w5",
+     "on": "blaze",
+     "size": "medium",
+     "height": "shoulder",
+     "az": -30,
+     "world_az": true,
+     "follow": true,
+     "amount": 0.05
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_b_dark",
+     "name": "homeb",
+     "pos": [
+      0,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "robux_coin",
+     "name": "coin0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 0.8,
+     "with": [
+      "blaze",
+      -1.6,
+      -0.5,
+      1.2
+     ]
+    },
+    {
+     "prop": "robux_coin",
+     "name": "coin1",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 0.8,
+     "with": [
+      "blaze",
+      -2.45,
+      0.0,
+      3.0
+     ]
+    },
+    {
+     "prop": "robux_coin",
+     "name": "coin2",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 0.8,
+     "with": [
+      "blaze",
+      -3.3,
+      0.5,
+      4.8
+     ]
+    },
+    {
+     "prop": "robux_coin",
+     "name": "coin3",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 0.8,
+     "with": [
+      "blaze",
+      -4.15,
+      -0.5,
+      2.1
+     ]
+    },
+    {
+     "prop": "robux_coin",
+     "name": "coin4",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 0.8,
+     "with": [
+      "blaze",
+      -5.0,
+      0.0,
+      3.9000000000000004
+     ]
+    },
+    {
+     "prop": "robux_coin",
+     "name": "coin5",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 0.8,
+     "with": [
+      "blaze",
+      -5.85,
+      0.5,
+      1.2
+     ]
+    },
+    {
+     "prop": "robux_coin",
+     "name": "coin6",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 0.8,
+     "with": [
+      "blaze",
+      -6.699999999999999,
+      -0.5,
+      3.0
+     ]
+    },
+    {
+     "prop": "robux_coin",
+     "name": "coin7",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 0.8,
+     "with": [
+      "blaze",
+      -7.550000000000001,
+      0.0,
+      4.8
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "9",
+     "show": 0,
+     "color": "#22c55e",
+     "sfx": "ding",
+     "z": 7.6,
+     "size": 0.8,
+     "follow": true,
+     "hide": "w2",
+     "over": "blaze"
+    },
+    {
+     "text": "6",
+     "show": "w2",
+     "color": "#22c55e",
+     "sfx": "ding",
+     "z": 7.6,
+     "size": 0.8,
+     "follow": true,
+     "hide": "w4",
+     "over": "blaze"
+    },
+    {
+     "text": "3",
+     "show": "w4",
+     "color": "#f97316",
+     "sfx": "ding",
+     "z": 7.6,
+     "size": 0.8,
+     "follow": true,
+     "hide": "w7",
+     "over": "blaze"
+    },
+    {
+     "text": "2",
+     "show": "w7",
+     "color": "#f97316",
+     "sfx": "ding",
+     "z": 7.6,
+     "size": 0.8,
+     "follow": true,
+     "over": "blaze"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     1.0
+    ],
+    [
+     "metal",
+     0.05,
+     0.9
+    ],
+    [
+     "metal",
+     "w5",
+     0.8
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Hit zero, and you turn into a noob.",
+   "set": "street",
+   "place": {
+    "blaze": [
+     0,
+     0,
+     0
+    ],
+    "noob": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "blaze",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "blaze",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "blaze",
+     "do": "become",
+     "at": "w7",
+     "to": "noob"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "blaze",
+     "do": "shock",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "blaze",
+     "size": "medium",
+     "height": "chest",
+     "az": 6,
+     "world_az": true,
+     "amount": 0.3
+    },
+    {
+     "at": "w3",
+     "on": "prop:spot",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w7",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "spot",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      4.4,
+      2,
+      8.2
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_b_dark",
+     "name": "homeb",
+     "pos": [
+      0,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "show": 0,
+     "color": "#f97316",
+     "sfx": "ui_pop",
+     "size": 0.9,
+     "hide": "w1",
+     "pos": [
+      0,
+      0,
+      7.2
+     ]
+    },
+    {
+     "text": "0",
+     "show": "w1",
+     "color": "#ef4444",
+     "sfx": "ui_error",
+     "size": 1.1,
+     "pos": [
+      0,
+      0,
+      7.2
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w7",
+     0.9
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Forever.",
+   "set": "street",
+   "place": {
+    "noob": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "noob",
+     "do": "face",
+     "at": 0.15,
+     "face": "teary"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_b_dark",
+     "name": "homeb",
+     "pos": [
+      0,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Yellow head.",
+   "set": "street",
+   "place": {
+    "noob": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "noob",
+     "do": "look",
+     "at": 0,
+     "turn": 28,
+     "nod": 0
+    },
+    {
+     "who": "noob",
+     "do": "look",
+     "at": "w1",
+     "turn": -28,
+     "nod": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.3,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_b_dark",
+     "name": "homeb",
+     "pos": [
+      0,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0,
+     0.8
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Blue shirt.",
+   "set": "street",
+   "place": {
+    "noob": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "noob",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug",
+     "keep": true,
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "noob",
+     "size": "medium",
+     "height": "chest",
+     "az": 14,
+     "world_az": true,
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_b_dark",
+     "name": "homeb",
+     "pos": [
+      0,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0,
+     0.8
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "No knees.",
+   "set": "street",
+   "place": {
+    "noob": [
+     0,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "noob",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "noob",
+     "do": "fall",
+     "at": "w1+0.15",
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "world_az": true,
+     "kick": "w1+0.15"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "spot",
+     "pos": [
+      0,
+      1,
+      0
+     ],
+     "size": [
+      7.4,
+      5,
+      6.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_b_dark",
+     "name": "homeb",
+     "pos": [
+      0,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "A sandwich is forty Robux.",
+   "set": "street",
+   "place": {
+    "toby": [
+     3.1,
+     1.0,
+     24
+    ],
+    "sal": [
+     -2.5,
+     -3.6,
+     -6
+    ]
+   },
+   "do": [
+    {
+     "who": "sal",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "toby",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "toby",
+     "do": "pose",
+     "at": 0,
+     "pose": "neutral",
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "toby",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "toby",
+     "do": "look",
+     "at": 0.05,
+     "turn": 20,
+     "nod": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:shop",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "shop",
+     "pos": [
+      0,
+      -1.6,
+      0
+     ],
+     "size": [
+      8.6,
+      3,
+      9.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_b_dark",
+     "name": "homeb",
+     "pos": [
+      0,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "food_stand",
+     "name": "stand",
+     "pos": [
+      0,
+      -2.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "sandwich",
+     "name": "sandwich",
+     "pos": [
+      0.5,
+      -2.2,
+      3.25
+     ],
+     "yaw": 0,
+     "scale": 1.6
+    }
+   ],
+   "signs": [
+    {
+     "text": "40",
+     "show": "w3",
+     "color": "#22c55e",
+     "sfx": "ding",
+     "size": 0.6,
+     "pos": [
+      0.5,
+      -1.6,
+      6.0
+     ]
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Smelling the sandwich is five.",
+   "set": "street",
+   "place": {
+    "toby": [
+     2.4,
+     0.3,
+     34
+    ],
+    "sal": [
+     -2.5,
+     -3.6,
+     -14
+    ]
+   },
+   "do": [
+    {
+     "who": "toby",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "toby",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "torso.pitch": 20,
+      "head.nod": 4
+     },
+     "keep": true,
+     "face": "love"
+    },
+    {
+     "who": "sal",
+     "do": "face",
+     "at": "w3",
+     "face": "evil"
+    },
+    {
+     "who": "toby",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    },
+    {
+     "who": "toby",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "torso.pitch": -8
+     },
+     "keep": true,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:nose",
+     "size": "medium",
+     "height": "chest",
+     "az": -16,
+     "world_az": true,
+     "amount": 0.3,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "nose",
+     "pos": [
+      0.3,
+      -1,
+      1.4
+     ],
+     "size": [
+      6.6,
+      3,
+      6.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_b_dark",
+     "name": "homeb",
+     "pos": [
+      0,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "food_stand",
+     "name": "stand",
+     "pos": [
+      0,
+      -2.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "sandwich",
+     "name": "sandwich",
+     "pos": [
+      0.5,
+      -2.2,
+      3.25
+     ],
+     "yaw": 0,
+     "scale": 1.6
+    }
+   ],
+   "signs": [
+    {
+     "text": "-5",
+     "show": "w4",
+     "color": "#ef4444",
+     "sfx": "ui_error",
+     "dx": -1.7,
+     "z": 7.0,
+     "size": 0.8,
+     "over": "toby"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_scratch",
+     0,
+     0.5
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "And if you step inside somebody's house, you pay them.",
+   "set": "living_room",
+   "place": {
+    "luna": [
+     0,
+     -12.4,
+     0
+    ],
+    "nana": [
+     -3.4,
+     -4.4,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "luna",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      0.9,
+      -5.0
+     ],
+     "stop": true
+    },
+    {
+     "who": "luna",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "nana",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "nana",
+     "do": "pose",
+     "at": "w6",
+     "pose": {
+      "rarm.swing": 84,
+      "rarm.raise": -4
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "luna",
+     "do": "face",
+     "at": "w7",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:doorbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2
+    },
+    {
+     "at": "w6-0.05",
+     "on": "prop:pay",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "doorbox",
+     "pos": [
+      0,
+      -8,
+      0
+     ],
+     "size": [
+      7.2,
+      3,
+      8.2
+     ]
+    },
+    {
+     "name": "pay",
+     "pos": [
+      -1.2,
+      -4.6,
+      0
+     ],
+     "size": [
+      8.0,
+      2,
+      7.6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "plain_leaf",
+     "name": "door",
+     "pos": [
+      -2.1,
+      -10,
+      0
+     ],
+     "yaw": 100
+    }
+   ],
+   "signs": [
+    {
+     "text": "PAY",
+     "show": "w7",
+     "color": "#22c55e",
+     "sfx": "ding",
+     "size": 0.7,
+     "pos": [
+      -1.3,
+      -4.4,
+      6.6
+     ]
+    }
+   ],
+   "look": "room",
+   "not_shown": {
+    "house": "the living room"
+   }
+  },
+  {
+   "text": "Any price they want.",
+   "set": "living_room",
+   "place": {
+    "nana": [
+     0,
+     -3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nana",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "nana",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "nana",
+     "do": "face",
+     "at": "w2",
+     "face": "evil"
+    },
+    {
+     "who": "nana",
+     "do": "face",
+     "at": "w3",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nana",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "50",
+     "show": 0,
+     "color": "#22c55e",
+     "sfx": "ui_pop",
+     "z": 7.0,
+     "size": 0.6,
+     "hide": "w1",
+     "over": "nana"
+    },
+    {
+     "text": "5,000",
+     "show": "w1",
+     "color": "#22c55e",
+     "sfx": "ui_pop",
+     "z": 7.0,
+     "size": 0.6,
+     "hide": "w3",
+     "over": "nana"
+    },
+    {
+     "text": "999,999",
+     "show": "w3",
+     "color": "#22c55e",
+     "sfx": "ding",
+     "z": 7.0,
+     "size": 0.6,
+     "over": "nana"
+    }
+   ],
+   "look": "room"
+  },
+  {
+   "text": "I hugged my grandma once.",
+   "set": "living_room",
+   "place": {
+    "me": [
+     1.5,
+     -2,
+     55
+    ],
+    "nana": [
+     -1.5,
+     -2,
+     -55
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hug",
+     "at": "w1",
+     "to": "nana",
+     "until": 9
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "nana",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "nana",
+     "do": "face",
+     "at": "w4",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "nana"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "room",
+   "not_shown": {
+    "grandma": "Grandma"
+   }
+  },
+  {
+   "text": "I still owe her six hundred.",
+   "set": "living_room",
+   "place": {
+    "me": [
+     2.4,
+     -2,
+     20
+    ],
+    "nana": [
+     -2.4,
+     -2,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "nana",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 84,
+      "rarm.raise": -4
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w4",
+     "face": "teary"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w4",
+     "pose": "shrug",
+     "keep": true,
+     "face": "teary"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "nana"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "-600",
+     "show": "w4",
+     "color": "#ef4444",
+     "sfx": "ui_error",
+     "z": 6.9,
+     "size": 0.65,
+     "over": "me"
+    }
+   ],
+   "look": "room"
+  },
+  {
+   "text": "I'm Finn.",
+   "set": "street",
+   "place": {
+    "me": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wave",
+     "at": 0.02,
+     "face": "happy"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 6,
+     "world_az": true,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_b_dark",
+     "name": "homeb",
+     "pos": [
+      0,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "And on Monday, Mom gave me the house money.",
+   "set": "street",
+   "place": {
+    "mom": [
+     -2.0,
+     -1,
+     -45
+    ],
+    "me": [
+     2.0,
+     -1,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": 0,
+     "item": "money_bag",
+     "until": "w4"
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "at": "w4",
+     "item": "money_bag"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w5",
+     "pose": "neutral",
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w4",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:both",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.3,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "both",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "size": [
+      8.0,
+      3,
+      7.6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_b_dark",
+     "name": "homeb",
+     "pos": [
+      0,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "metal",
+     "w4",
+     0.9
+    ]
+   ],
+   "look": "day",
+   "not_shown": {
+    "gave": "the money bag moves from her hand to his",
+    "house": "the house behind them"
+   }
+  },
+  {
+   "text": "Eighty thousand Robux.",
+   "set": "street",
+   "place": {
+    "me": [
+     0,
+     -3.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:pile",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.4,
+     "kick": 0.05
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "pile",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "size": [
+      7.6,
+      3,
+      9.0
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_b_dark",
+     "name": "homeb",
+     "pos": [
+      0,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "money_pile",
+     "name": "robux",
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "80,000",
+     "show": 0,
+     "color": "#22c55e",
+     "sfx": "ding",
+     "size": 0.7,
+     "pos": [
+      0,
+      -1.6,
+      7.6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "metal",
+     0,
+     1.0
+    ],
+    [
+     "sparkle",
+     "w1",
+     0.7
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "\"Go straight to the bank,\" she said.",
+   "set": "street",
+   "place": {
+    "mom": [
+     0,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 92,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "face": "sus"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hips",
+     "keep": true,
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 8,
+     "world_az": true,
+     "amount": 0.6,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_b_dark",
+     "name": "homeb",
+     "pos": [
+      0,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "I went straight to the bank.",
+   "set": "street",
+   "place": {
+    "me": [
+     8,
+     -3.4,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -4,
+      -3.4
+     ],
+     "stop": false
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "at": 0,
+     "item": "money_bag"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:bankbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.1
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "bankbox",
+     "pos": [
+      -1.5,
+      -9,
+      0
+     ],
+     "size": [
+      12.0,
+      3,
+      13.2
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "bank_front",
+     "name": "bank",
+     "pos": [
+      -1.5,
+      -14,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "left home",
+     "pos": [
+      -15.5,
+      -16,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "right home",
+     "pos": [
+      14.5,
+      -16,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "But next to the bank, there was a hat.",
+   "set": "street",
+   "place": {
+    "me": [
+     -3.2,
+     -2.6,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "at": 0,
+     "item": "money_bag"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w3",
+     "turn": -40,
+     "nod": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w3",
+     "face": "sus"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w7",
+     "face": "love"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2
+    },
+    {
+     "at": "w5",
+     "on": "prop:pairbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.25,
+     "kick": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "pairbox",
+     "pos": [
+      1.6,
+      -6,
+      0
+     ],
+     "size": [
+      14.6,
+      3,
+      13.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "bank_front",
+     "name": "bank",
+     "pos": [
+      -1.5,
+      -14,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "left home",
+     "pos": [
+      -15.5,
+      -16,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "right home",
+     "pos": [
+      14.5,
+      -16,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "big_hat",
+     "name": "hat",
+     "pos": [
+      5.4,
+      -6.4,
+      0
+     ],
+     "yaw": 0,
+     "scale": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w5",
+     0.6
+    ],
+    [
+     "sparkle",
+     "w8",
+     1.0
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "It was a really big hat.",
+   "set": "street",
+   "place": {
+    "me": [
+     0,
+     0.6,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "turn",
+     "at": "w3",
+     "yaw": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w3",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:huge",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.3,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "huge",
+     "pos": [
+      0,
+      -4,
+      0
+     ],
+     "size": [
+      11.6,
+      3,
+      9.6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "big_hat",
+     "name": "hat",
+     "pos": [
+      0,
+      -6.2,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "The only one in the world.",
+   "set": "street",
+   "place": {
+    "me": [
+     2.6,
+     -1.2,
+     24
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "me",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -1.6,
+      0
+     ],
+     "face": "love"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:tagbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.1
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "tagbox",
+     "pos": [
+      0.1,
+      -1,
+      0
+     ],
+     "size": [
+      9.8,
+      3,
+      6.8
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "big_hat",
+     "name": "hat",
+     "pos": [
+      0,
+      -6.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_tag",
+     "name": "one",
+     "pos": [
+      -1.3,
+      0.2,
+      0
+     ],
+     "yaw": 0,
+     "scale": 0.92
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w1",
+     0.8
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Mom would understand.",
+   "set": "street",
+   "place": {
+    "me": [
+     0,
+     -0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": "think",
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w2",
+     "face": "grin"
+    },
+    {
+     "who": "me",
+     "do": "nod",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "big_hat",
+     "name": "hat",
+     "pos": [
+      0,
+      -6.2,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Mom did not understand.",
+   "set": "street",
+   "place": {
+    "mom": [
+     -2.2,
+     0.2,
+     -40
+    ],
+    "me": [
+     2.4,
+     0.2,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w2",
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug",
+     "keep": true,
+     "pre": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:fight",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.3,
+     "kick": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "fight",
+     "pos": [
+      0,
+      -2,
+      0
+     ],
+     "size": [
+      10.6,
+      3,
+      9.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "big_hat",
+     "name": "hat",
+     "pos": [
+      0,
+      -6.2,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     1.0
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "\"Get a refund!\"",
+   "set": "street",
+   "place": {
+    "mom": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.7,
+     "kick": 0.05
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "big_hat",
+     "name": "hat",
+     "pos": [
+      0,
+      -6.2,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "There are no refunds.",
+   "set": "street",
+   "place": {
+    "me": [
+     2.6,
+     0.6,
+     18
+    ],
+    "mom": [
+     -2.6,
+     0.6,
+     -18
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w2",
+     "pose": "shrug",
+     "keep": true,
+     "face": "sad"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w3",
+     "pose": "facepalm",
+     "keep": true,
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:board",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.3,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "board",
+     "pos": [
+      0,
+      -0.5,
+      0
+     ],
+     "size": [
+      9.6,
+      3,
+      11.0
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_b_dark",
+     "name": "homeb",
+     "pos": [
+      0,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "norefund_board",
+     "name": "sign",
+     "pos": [
+      0,
+      -2.4,
+      3.0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w2",
+     0.9
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "At noon, the banker came.",
+   "set": "street",
+   "place": {
+    "bank": [
+     0,
+     -6.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bank",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      0,
+      0.5
+     ],
+     "stop": true
+    },
+    {
+     "who": "bank",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:arrive",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.3,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "arrive",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "size": [
+      6.4,
+      3,
+      9.2
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_b_dark",
+     "name": "homeb",
+     "pos": [
+      0,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "12:00",
+     "show": 0,
+     "color": "#facc15",
+     "sfx": "ding",
+     "size": 0.6,
+     "pos": [
+      0,
+      -3,
+      9.4
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w3",
+     0.6
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "He took our house.",
+   "set": "street",
+   "place": {
+    "bank": [
+     -2.6,
+     -2.4,
+     -90
+    ],
+    "me": [
+     3.4,
+     2.4,
+     150
+    ],
+    "mom": [
+     -4.6,
+     2.4,
+     -150
+    ]
+   },
+   "do": [
+    {
+     "who": "bank",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       176,
+       176
+      ],
+      "arms.raise": [
+       2,
+       2
+      ]
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "bank",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "bank",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      9,
+      -2.4
+     ],
+     "stop": false
+    },
+    {
+     "who": "me",
+     "do": "turn",
+     "at": 0,
+     "yaw": 30
+    },
+    {
+     "who": "mom",
+     "do": "turn",
+     "at": 0,
+     "yaw": -30
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "keep": true,
+     "pre": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:lift",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.1,
+     "kick": 0.05
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "lift",
+     "pos": [
+      0,
+      -2,
+      0
+     ],
+     "size": [
+      12.0,
+      3,
+      16.0
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_b_dark",
+     "name": "house",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 0.8,
+     "with": [
+      "bank",
+      0,
+      -0.4,
+      7.3
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     0,
+     1.0
+    ],
+    [
+     "thud",
+     0.1,
+     1.0
+    ],
+    [
+     "thud",
+     "w2",
+     0.8
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "The whole house.",
+   "set": "street",
+   "place": {
+    "me": [
+     1.7,
+     -4.6,
+     0
+    ],
+    "mom": [
+     -1.7,
+     -4.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w1",
+     "turn": 30,
+     "nod": 0
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "at": "w1",
+     "turn": -30,
+     "nod": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:lotbox",
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "lotbox",
+     "pos": [
+      0,
+      -8,
+      0
+     ],
+     "size": [
+      12.0,
+      6,
+      7.0
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     0,
+     0.6
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "He even took the door I was holding.",
+   "set": "street",
+   "place": {
+    "me": [
+     3.3,
+     -1.6,
+     0
+    ],
+    "bank": [
+     -9,
+     -0.9,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 70,
+      "larm.swing": 0
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "bank",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "bank",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -4.6,
+      -0.9
+     ],
+     "stop": true
+    },
+    {
+     "who": "bank",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       0,
+       0
+      ]
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "bank",
+     "do": "turn",
+     "at": "w4-0.1",
+     "yaw": 90
+    },
+    {
+     "who": "bank",
+     "do": "walk",
+     "at": "w5",
+     "to": [
+      -14,
+      -0.9
+     ],
+     "stop": false
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w4",
+     "pose": {
+      "arms.swing": [
+       84,
+       84
+      ],
+      "arms.raise": [
+       0,
+       0
+      ]
+     },
+     "keep": true,
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w6",
+     "face": "blank"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w7",
+     "pose": "shrug",
+     "keep": true,
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:doorbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.15,
+     "kick": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "doorbox",
+     "pos": [
+      0.6,
+      -1,
+      0
+     ],
+     "size": [
+      11.4,
+      3,
+      8.6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "plain_leaf",
+     "name": "door",
+     "pos": [
+      -2.6,
+      -1.2,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       -2.6,
+       -1.2,
+       0,
+       0,
+       0
+      ],
+      [
+       "w4",
+       -2.6,
+       -1.2,
+       0,
+       0,
+       0
+      ],
+      [
+       "w4+0.15",
+       -3.2,
+       -1.2,
+       0,
+       0.8,
+       0
+      ],
+      [
+       "w5",
+       -3.6,
+       -1.2,
+       0,
+       0.8,
+       0
+      ],
+      [
+       "w7+0.8",
+       -13.5,
+       -1.2,
+       0,
+       0.8,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     "w4",
+     1.0
+    ],
+    [
+     "whoosh",
+     "w5",
+     0.8
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "So now we live under the hat.",
+   "set": "street",
+   "place": {
+    "me": [
+     2.6,
+     -1.4,
+     8
+    ],
+    "mom": [
+     -2.6,
+     -1.4,
+     -8
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "me",
+     "do": "wave",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "keep": true,
+     "face": "blank",
+     "pre": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:hatbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.35
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "hatbox",
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "size": [
+      12.4,
+      3,
+      15.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     0,
+     0.6
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Grandma got the good side.",
+   "set": "street",
+   "place": {
+    "nana": [
+     -2.7,
+     -2.0,
+     0
+    ],
+    "me": [
+     1.3,
+     -1.2,
+     10
+    ],
+    "mom": [
+     4.0,
+     -3.2,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "nana",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": -2.95,
+      "y": -1.4,
+      "yaw": 0,
+      "h": 1.4
+     },
+     "pre": true
+    },
+    {
+     "who": "nana",
+     "do": "wear",
+     "at": 0,
+     "item": "shades"
+    },
+    {
+     "who": "nana",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "nana",
+     "do": "hold",
+     "at": 0,
+     "item": "soda"
+    },
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 1.75,
+      "y": -0.10000000000000009,
+      "yaw": 0,
+      "h": 0.0
+     },
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 4.1,
+      "y": -2.9,
+      "yaw": 0,
+      "h": 0.0
+     },
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w3",
+     "turn": -35,
+     "nod": 0
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "at": "w3",
+     "turn": -35,
+     "nod": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:under",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.05
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "under",
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "size": [
+      11.0,
+      3,
+      8.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "deck_chair",
+     "name": "chair",
+     "pos": [
+      -2.95,
+      -1.8,
+      0.1
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "lamp",
+     "name": "lamp",
+     "pos": [
+      -4.0,
+      -3.2,
+      0.1
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "GOOD SIDE",
+     "show": "w3",
+     "color": "#22c55e",
+     "sfx": "ding",
+     "size": 0.36,
+     "pos": [
+      -1.3,
+      4.0,
+      7.0
+     ]
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "When it's windy,",
+   "set": "street",
+   "place": {
+    "me": [
+     -7.5,
+     -1.4,
+     -90
+    ],
+    "mom": [
+     -10.4,
+     -2.4,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "run",
+     "at": 0,
+     "to": [
+      10,
+      -1.4
+     ],
+     "stop": false
+    },
+    {
+     "who": "mom",
+     "do": "run",
+     "at": 0,
+     "to": [
+      7.1,
+      -2.4
+     ],
+     "stop": false
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       176,
+       176
+      ],
+      "arms.raise": [
+       2,
+       2
+      ]
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       176,
+       176
+      ],
+      "arms.raise": [
+       2,
+       2
+      ]
+     },
+     "keep": true,
+     "pre": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "wide",
+     "height": "chest",
+     "az": -38,
+     "world_az": true,
+     "follow": true,
+     "amount": 0.05
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "house_a_lit",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_b_dark",
+     "name": "homeb",
+     "pos": [
+      0,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_lit",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0,
+     "with": [
+      "me",
+      -1.4,
+      -0.6,
+      0.5
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     1.0
+    ],
+    [
+     "whoosh",
+     "w1",
+     1.0
+    ],
+    [
+     "whoosh",
+     "w2",
+     0.9
+    ]
+   ],
+   "look": "night",
+   "not_shown": {
+    "windy": "the hat blows away with them"
+   }
+  },
+  {
+   "text": "we wake up on a different street.",
+   "set": "street",
+   "place": {
+    "me": [
+     1.6,
+     -1.0,
+     8
+    ],
+    "mom": [
+     -2.0,
+     -1.0,
+     -8
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 2.3,
+      "y": -0.8,
+      "yaw": 0,
+      "h": 0.0
+     },
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": -2.5,
+      "y": -0.8,
+      "yaw": 0,
+      "h": 0.0
+     },
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w1",
+     "face": "sus"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w1+0.1",
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w2",
+     "turn": 40,
+     "nod": 0
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "at": "w2",
+     "turn": -40,
+     "nod": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w5",
+     "turn": 20,
+     "nod": 0
+    },
+    {
+     "who": "mom",
+     "do": "shock",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:under",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.1
+    },
+    {
+     "at": "w3",
+     "on": "prop:signbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.05
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "under",
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "size": [
+      11.0,
+      3,
+      8.4
+     ]
+    },
+    {
+     "name": "signbox",
+     "pos": [
+      1.5,
+      -1,
+      0
+     ],
+     "size": [
+      13.0,
+      3,
+      11.0
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "house_c_dark",
+     "name": "n1",
+     "pos": [
+      -9,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "n2",
+     "pos": [
+      4.2,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "n3",
+     "pos": [
+      17,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "street_sign_new",
+     "name": "street sign",
+     "pos": [
+      4.3,
+      2.6,
+      0
+     ],
+     "yaw": 0,
+     "scale": 0.9
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     1.0
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "But on Friday, the banker came back.",
+   "set": "street",
+   "place": {
+    "bank": [
+     9,
+     1.0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "bank",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      0.4,
+      1.0
+     ],
+     "stop": true
+    },
+    {
+     "who": "bank",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "bank",
+     "do": "turn",
+     "at": "w5",
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "bank",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "world_az": true,
+     "follow": true,
+     "amount": 0.05
+    },
+    {
+     "at": "w4",
+     "on": "prop:arrive",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "arrive",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      7.0,
+      3,
+      9.2
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -7,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w5",
+     0.8
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "\"Nice hat,\" he said.",
+   "set": "street",
+   "place": {
+    "bank": [
+     0,
+     2.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bank",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "bank",
+     "do": "look",
+     "at": 0,
+     "turn": 0,
+     "nod": -14
+    },
+    {
+     "who": "bank",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "bank",
+     "do": "face",
+     "at": "w2",
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "bank",
+     "size": "medium",
+     "height": "shoulder",
+     "az": -6,
+     "world_az": true,
+     "amount": 0.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -5,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "\"Hat tax.",
+   "set": "street",
+   "place": {
+    "bank": [
+     0,
+     2.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bank",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "bank",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "rarm.swing": 84,
+      "rarm.raise": -4
+     },
+     "keep": true,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "bank",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.5,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -5,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w1",
+     0.9
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "One hundred Robux.\"",
+   "set": "street",
+   "place": {
+    "bank": [
+     -3.3,
+     -0.6,
+     -40
+    ],
+    "mom": [
+     2.0,
+     -0.4,
+     25
+    ],
+    "me": [
+     5.0,
+     -3.0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "bank",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "bank",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 84,
+      "rarm.raise": -4
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hands_on_head",
+     "keep": true,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:taxbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.05
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "taxbox",
+     "pos": [
+      0.7,
+      -1,
+      0
+     ],
+     "size": [
+      13.2,
+      3,
+      9.6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -7,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "100",
+     "show": "w1",
+     "color": "#22c55e",
+     "sfx": "ding",
+     "dx": 1.0,
+     "z": 8.0,
+     "size": 0.7,
+     "over": "bank"
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "We had three.",
+   "set": "street",
+   "place": {
+    "bank": [
+     -3.3,
+     -0.6,
+     -40
+    ],
+    "mom": [
+     2.0,
+     -0.4,
+     25
+    ],
+    "me": [
+     5.0,
+     -3.0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "bank",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "bank",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 84,
+      "rarm.raise": -4
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "at": 0,
+     "turn": 0,
+     "nod": -14
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:taxbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.05
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "taxbox",
+     "pos": [
+      0.7,
+      -1,
+      0
+     ],
+     "size": [
+      13.2,
+      3,
+      9.6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -7,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "robux_coin",
+     "name": "coin0",
+     "pos": [
+      1.0,
+      -0.2,
+      6.0
+     ],
+     "yaw": 0,
+     "scale": 0.8
+    },
+    {
+     "prop": "robux_coin",
+     "name": "coin1",
+     "pos": [
+      2.6,
+      -0.2,
+      6.0
+     ],
+     "yaw": 0,
+     "scale": 0.8
+    },
+    {
+     "prop": "robux_coin",
+     "name": "coin2",
+     "pos": [
+      4.2,
+      -0.2,
+      6.0
+     ],
+     "yaw": 0,
+     "scale": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "metal",
+     0,
+     0.6
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Two.",
+   "set": "street",
+   "place": {
+    "bank": [
+     -3.3,
+     -0.6,
+     -40
+    ],
+    "mom": [
+     2.0,
+     -0.4,
+     25
+    ],
+    "me": [
+     5.0,
+     -3.0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "bank",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "bank",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 84,
+      "rarm.raise": -4
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:taxbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.05,
+     "kick": 0.02
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "taxbox",
+     "pos": [
+      0.7,
+      -1,
+      0
+     ],
+     "size": [
+      13.2,
+      3,
+      9.6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -7,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "robux_coin",
+     "name": "coin0",
+     "pos": [
+      1.0,
+      -0.2,
+      6.0
+     ],
+     "yaw": 0,
+     "scale": 0.8
+    },
+    {
+     "prop": "robux_coin",
+     "name": "coin1",
+     "pos": [
+      2.6,
+      -0.2,
+      6.0
+     ],
+     "yaw": 0,
+     "scale": 0.8
+    },
+    {
+     "prop": "robux_coin",
+     "name": "coin9",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       4.2,
+       -0.2,
+       0,
+       6.0,
+       0
+      ],
+      [
+       0.02,
+       4.2,
+       -0.2,
+       0,
+       6.0,
+       0
+      ],
+      [
+       0.24,
+       -2.0,
+       0.4,
+       200,
+       4.0,
+       60
+      ]
+     ],
+     "hide": 0.26,
+     "scale": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "metal",
+     0.02,
+     0.9
+    ],
+    [
+     "ui_drop",
+     0.05,
+     0.8
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "One.",
+   "set": "street",
+   "place": {
+    "bank": [
+     -3.3,
+     -0.6,
+     -40
+    ],
+    "mom": [
+     2.0,
+     -0.4,
+     25
+    ],
+    "me": [
+     5.0,
+     -3.0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "bank",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "bank",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 84,
+      "rarm.raise": -4
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:taxbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.05,
+     "kick": 0.02
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "taxbox",
+     "pos": [
+      0.7,
+      -1,
+      0
+     ],
+     "size": [
+      13.2,
+      3,
+      9.6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -7,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "robux_coin",
+     "name": "coin0",
+     "pos": [
+      1.0,
+      -0.2,
+      6.0
+     ],
+     "yaw": 0,
+     "scale": 0.8
+    },
+    {
+     "prop": "robux_coin",
+     "name": "coin9",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       2.6,
+       -0.2,
+       0,
+       6.0,
+       0
+      ],
+      [
+       0.02,
+       2.6,
+       -0.2,
+       0,
+       6.0,
+       0
+      ],
+      [
+       0.24,
+       -2.0,
+       0.4,
+       200,
+       4.0,
+       60
+      ]
+     ],
+     "hide": 0.26,
+     "scale": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "metal",
+     0.02,
+     0.9
+    ],
+    [
+     "ui_drop",
+     0.05,
+     0.9
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Mom's hands turned yellow.",
+   "set": "street",
+   "place": {
+    "mom": [
+     0,
+     -0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       96,
+       96
+      ],
+      "arms.raise": [
+       16,
+       16
+      ],
+      "head.nod": 8
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": "w2",
+     "item": "noob_hand_r"
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": "w2",
+     "item": "noob_hand_l"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w2",
+     "face": "terror"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "arms.swing": [
+       150,
+       150
+      ],
+      "arms.raise": [
+       26,
+       26
+      ]
+     },
+     "keep": true,
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.4,
+     "kick": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -7,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w2",
+     1.0
+    ],
+    [
+     "ui_glitch",
+     "w2",
+     0.7
+    ]
+   ],
+   "look": "day",
+   "not_shown": {
+    "hands": "her own hands turn yellow"
+   }
+  },
+  {
+   "text": "\"Finn. I can't feel my knees.\"",
+   "set": "street",
+   "place": {
+    "mom": [
+     -2.5,
+     -0.6,
+     -14
+    ],
+    "me": [
+     2.6,
+     -0.6,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 0,
+     "item": "noob_hand_r"
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 0,
+     "item": "noob_hand_l"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "torso.roll": 0
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "torso.roll": 9,
+      "arms.raise": [
+       40,
+       40
+      ]
+     },
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w5",
+     "pose": {
+      "torso.roll": -9,
+      "arms.raise": [
+       40,
+       40
+      ]
+     },
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w3",
+     "face": "scream"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "shock",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.3
+    },
+    {
+     "at": "w3",
+     "on": "prop:duo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "duo",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "size": [
+      9.4,
+      2,
+      7.0
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -7,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "The banker laughed.",
+   "set": "street",
+   "place": {
+    "bank": [
+     0,
+     1.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bank",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "bank",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "torso.pitch": -12,
+      "head.nod": -14,
+      "arms.raise": [
+       20,
+       20
+      ]
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "bank",
+     "do": "pose",
+     "at": "w1",
+     "pose": {
+      "torso.pitch": 4,
+      "head.nod": 4
+     },
+     "keep": true,
+     "face": "joy"
+    },
+    {
+     "who": "bank",
+     "do": "pose",
+     "at": "w2",
+     "pose": {
+      "torso.pitch": -12,
+      "head.nod": -14
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "bank",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -7,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "He walked right in to take our hat.",
+   "set": "street",
+   "place": {
+    "bank": [
+     -7.5,
+     -0.8,
+     -90
+    ],
+    "nana": [
+     2.0,
+     -2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bank",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -2.4,
+      -0.8
+     ],
+     "stop": true
+    },
+    {
+     "who": "bank",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "bank",
+     "do": "turn",
+     "at": "w5",
+     "yaw": -10
+    },
+    {
+     "who": "bank",
+     "do": "pose",
+     "at": "w6",
+     "pose": {
+      "arms.swing": [
+       176,
+       176
+      ],
+      "arms.raise": [
+       2,
+       2
+      ]
+     },
+     "keep": true,
+     "face": "grin"
+    },
+    {
+     "who": "nana",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 2.7,
+      "y": -1.4,
+      "yaw": 0,
+      "h": 1.4
+     },
+     "pre": true
+    },
+    {
+     "who": "nana",
+     "do": "wear",
+     "at": 0,
+     "item": "shades"
+    },
+    {
+     "who": "nana",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:hatbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.1
+    },
+    {
+     "at": "w4",
+     "on": "prop:under",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "hatbox",
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "size": [
+      12.4,
+      3,
+      15.4
+     ]
+    },
+    {
+     "name": "under",
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "size": [
+      11.0,
+      3,
+      8.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "deck_chair",
+     "name": "chair",
+     "pos": [
+      2.7,
+      -1.8,
+      0.1
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "That's when I realized.",
+   "set": "street",
+   "place": {
+    "me": [
+     0,
+     1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": 0,
+     "turn": -30,
+     "nod": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w3",
+     "turn": 0,
+     "nod": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": "w3",
+     "pose": {
+      "rarm.swing": 165,
+      "rarm.raise": -4
+     },
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.6,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -7,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "!",
+     "show": "w3",
+     "color": "#ef4444",
+     "sfx": "ding",
+     "z": 6.3,
+     "size": 0.7,
+     "over": "me"
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "He walked right in.",
+   "set": "street",
+   "place": {
+    "bank": [
+     -4.0,
+     -0.8,
+     -60
+    ],
+    "nana": [
+     2.2,
+     -2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nana",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 2.7,
+      "y": -1.4,
+      "yaw": 0,
+      "h": 1.4
+     },
+     "pre": true
+    },
+    {
+     "who": "nana",
+     "do": "wear",
+     "at": 0,
+     "item": "shades"
+    },
+    {
+     "who": "nana",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    },
+    {
+     "who": "bank",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "bank",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -2.5,
+      -0.8
+     ],
+     "stop": true
+    },
+    {
+     "who": "bank",
+     "do": "turn",
+     "at": "w3",
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:under",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.1
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "under",
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "size": [
+      11.0,
+      3,
+      8.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "deck_chair",
+     "name": "chair",
+     "pos": [
+      2.7,
+      -1.8,
+      0.1
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "INSIDE",
+     "show": "w3",
+     "color": "#ef4444",
+     "sfx": "ui_error",
+     "size": 0.5,
+     "pos": [
+      -1.2,
+      4.0,
+      7.7
+     ]
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Grandma opened one eye.",
+   "set": "street",
+   "place": {
+    "bank": [
+     -2.5,
+     -0.8,
+     -10
+    ],
+    "nana": [
+     2.7,
+     -2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nana",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 2.7,
+      "y": -1.4,
+      "yaw": 0,
+      "h": 1.4
+     },
+     "pre": true
+    },
+    {
+     "who": "nana",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    },
+    {
+     "who": "nana",
+     "do": "face",
+     "at": "w1+0.15",
+     "face": "wink"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nana",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.5,
+     "punch": "w1+0.15"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "deck_chair",
+     "name": "chair",
+     "pos": [
+      2.7,
+      -1.8,
+      0.1
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w1+0.15",
+     0.8
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "\"Welcome to our home.\"",
+   "set": "street",
+   "place": {
+    "bank": [
+     -2.5,
+     -0.8,
+     -10
+    ],
+    "nana": [
+     2.7,
+     -2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nana",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 2.7,
+      "y": -1.4,
+      "yaw": 0,
+      "h": 1.4
+     },
+     "pre": true
+    },
+    {
+     "who": "nana",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "nana",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       70,
+       70
+      ],
+      "arms.raise": [
+       34,
+       34
+      ]
+     },
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "nana",
+     "do": "face",
+     "at": "w3",
+     "face": "evil"
+    },
+    {
+     "who": "bank",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:under",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "under",
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "size": [
+      11.0,
+      3,
+      8.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "deck_chair",
+     "name": "chair",
+     "pos": [
+      2.7,
+      -1.8,
+      0.1
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w1",
+     0.7
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "He stopped laughing.",
+   "set": "street",
+   "place": {
+    "bank": [
+     -2.5,
+     -0.8,
+     -10
+    ],
+    "nana": [
+     2.7,
+     -2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nana",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 2.7,
+      "y": -1.4,
+      "yaw": 0,
+      "h": 1.4
+     },
+     "pre": true
+    },
+    {
+     "who": "bank",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "bank",
+     "do": "face",
+     "at": "w1",
+     "face": "blank"
+    },
+    {
+     "who": "bank",
+     "do": "face",
+     "at": "w2",
+     "face": "terror"
+    },
+    {
+     "who": "bank",
+     "do": "look",
+     "at": "w2",
+     "turn": -25,
+     "nod": 0
+    },
+    {
+     "who": "nana",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "bank",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "deck_chair",
+     "name": "chair",
+     "pos": [
+      2.7,
+      -1.8,
+      0.1
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_scratch",
+     "w1",
+     1.0
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "\"How much?\"",
+   "set": "street",
+   "place": {
+    "bank": [
+     -2.5,
+     -0.8,
+     -10
+    ],
+    "nana": [
+     2.7,
+     -2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nana",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 2.7,
+      "y": -1.4,
+      "yaw": 0,
+      "h": 1.4
+     },
+     "pre": true
+    },
+    {
+     "who": "bank",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "bank",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug",
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "nana",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "bank",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "deck_chair",
+     "name": "chair",
+     "pos": [
+      2.7,
+      -1.8,
+      0.1
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Grandma smiled.",
+   "set": "street",
+   "place": {
+    "bank": [
+     -2.5,
+     -0.8,
+     -10
+    ],
+    "nana": [
+     2.7,
+     -2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nana",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 2.7,
+      "y": -1.4,
+      "yaw": 0,
+      "h": 1.4
+     },
+     "pre": true
+    },
+    {
+     "who": "nana",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "nana",
+     "do": "face",
+     "at": "w1",
+     "face": "grin"
+    },
+    {
+     "who": "bank",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nana",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "deck_chair",
+     "name": "chair",
+     "pos": [
+      2.7,
+      -1.8,
+      0.1
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "\"Everything.\"",
+   "set": "street",
+   "place": {
+    "bank": [
+     -2.5,
+     -0.8,
+     -10
+    ],
+    "nana": [
+     2.7,
+     -2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nana",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 2.7,
+      "y": -1.4,
+      "yaw": 0,
+      "h": 1.4
+     },
+     "pre": true
+    },
+    {
+     "who": "nana",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "nana",
+     "do": "pose",
+     "at": 0.05,
+     "pose": {
+      "rarm.swing": 84,
+      "rarm.raise": -4
+     },
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "bank",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nana",
+     "size": "medium",
+     "height": "shoulder",
+     "az": -6,
+     "world_az": true,
+     "amount": 0.4,
+     "kick": 0.1
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "deck_chair",
+     "name": "chair",
+     "pos": [
+      2.7,
+      -1.8,
+      0.1
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.1,
+     1.0
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Ding. Zero.",
+   "set": "street",
+   "place": {
+    "bank": [
+     -2.5,
+     -0.8,
+     -10
+    ],
+    "nana": [
+     2.7,
+     -2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nana",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 2.7,
+      "y": -1.4,
+      "yaw": 0,
+      "h": 1.4
+     },
+     "pre": true
+    },
+    {
+     "who": "bank",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "bank",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "nana",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:under",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2,
+     "kick": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "under",
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "size": [
+      11.0,
+      3,
+      9.0
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "deck_chair",
+     "name": "chair",
+     "pos": [
+      2.7,
+      -1.8,
+      0.1
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "robux_coin",
+     "name": "coin0",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0.0,
+       -2.5,
+       0.0,
+       0,
+       3.0,
+       0,
+       0.2
+      ],
+      [
+       0.25,
+       0.2,
+       0.3999999999999999,
+       120,
+       5.0,
+       40,
+       0.8
+      ],
+      [
+       0.5,
+       2.7,
+       0.0,
+       240,
+       2.6,
+       80,
+       0.5
+      ]
+     ],
+     "scale": 0.7
+    },
+    {
+     "prop": "robux_coin",
+     "name": "coin1",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0.03,
+       -2.5,
+       0.0,
+       0,
+       3.0,
+       0,
+       0.2
+      ],
+      [
+       0.28,
+       0.45,
+       0.3999999999999999,
+       120,
+       5.5,
+       40,
+       0.8
+      ],
+      [
+       0.53,
+       2.7,
+       0.0,
+       240,
+       2.6,
+       80,
+       0.5
+      ]
+     ],
+     "scale": 0.7
+    },
+    {
+     "prop": "robux_coin",
+     "name": "coin2",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0.06,
+       -2.5,
+       0.0,
+       0,
+       3.0,
+       0,
+       0.2
+      ],
+      [
+       0.31,
+       0.7,
+       0.3999999999999999,
+       120,
+       6.0,
+       40,
+       0.8
+      ],
+      [
+       0.56,
+       2.7,
+       0.0,
+       240,
+       2.6,
+       80,
+       0.5
+      ]
+     ],
+     "scale": 0.7
+    },
+    {
+     "prop": "robux_coin",
+     "name": "coin3",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0.09,
+       -2.5,
+       0.0,
+       0,
+       3.0,
+       0,
+       0.2
+      ],
+      [
+       0.33999999999999997,
+       0.2,
+       0.3999999999999999,
+       120,
+       6.5,
+       40,
+       0.8
+      ],
+      [
+       0.59,
+       2.7,
+       0.0,
+       240,
+       2.6,
+       80,
+       0.5
+      ]
+     ],
+     "scale": 0.7
+    },
+    {
+     "prop": "robux_coin",
+     "name": "coin4",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0.12,
+       -2.5,
+       0.0,
+       0,
+       3.0,
+       0,
+       0.2
+      ],
+      [
+       0.37,
+       0.45,
+       0.3999999999999999,
+       120,
+       5.0,
+       40,
+       0.8
+      ],
+      [
+       0.62,
+       2.7,
+       0.0,
+       240,
+       2.6,
+       80,
+       0.5
+      ]
+     ],
+     "scale": 0.7
+    },
+    {
+     "prop": "robux_coin",
+     "name": "coin5",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0.15,
+       -2.5,
+       0.0,
+       0,
+       3.0,
+       0,
+       0.2
+      ],
+      [
+       0.4,
+       0.7,
+       0.3999999999999999,
+       120,
+       5.5,
+       40,
+       0.8
+      ],
+      [
+       0.65,
+       2.7,
+       0.0,
+       240,
+       2.6,
+       80,
+       0.5
+      ]
+     ],
+     "scale": 0.7
+    },
+    {
+     "prop": "robux_coin",
+     "name": "coin6",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0.18,
+       -2.5,
+       0.0,
+       0,
+       3.0,
+       0,
+       0.2
+      ],
+      [
+       0.43,
+       0.2,
+       0.3999999999999999,
+       120,
+       6.0,
+       40,
+       0.8
+      ],
+      [
+       0.6799999999999999,
+       2.7,
+       0.0,
+       240,
+       2.6,
+       80,
+       0.5
+      ]
+     ],
+     "scale": 0.7
+    },
+    {
+     "prop": "robux_coin",
+     "name": "coin7",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0.21,
+       -2.5,
+       0.0,
+       0,
+       3.0,
+       0,
+       0.2
+      ],
+      [
+       0.45999999999999996,
+       0.45,
+       0.3999999999999999,
+       120,
+       6.5,
+       40,
+       0.8
+      ],
+      [
+       0.71,
+       2.7,
+       0.0,
+       240,
+       2.6,
+       80,
+       0.5
+      ]
+     ],
+     "scale": 0.7
+    },
+    {
+     "prop": "robux_coin",
+     "name": "coin8",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0.24,
+       -2.5,
+       0.0,
+       0,
+       3.0,
+       0,
+       0.2
+      ],
+      [
+       0.49,
+       0.7,
+       0.3999999999999999,
+       120,
+       5.0,
+       40,
+       0.8
+      ],
+      [
+       0.74,
+       2.7,
+       0.0,
+       240,
+       2.6,
+       80,
+       0.5
+      ]
+     ],
+     "scale": 0.7
+    },
+    {
+     "prop": "robux_coin",
+     "name": "coin9",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0.27,
+       -2.5,
+       0.0,
+       0,
+       3.0,
+       0,
+       0.2
+      ],
+      [
+       0.52,
+       0.2,
+       0.3999999999999999,
+       120,
+       5.5,
+       40,
+       0.8
+      ],
+      [
+       0.77,
+       2.7,
+       0.0,
+       240,
+       2.6,
+       80,
+       0.5
+      ]
+     ],
+     "scale": 0.7
+    }
+   ],
+   "signs": [
+    {
+     "text": "9,000,000",
+     "show": 0,
+     "color": "#22c55e",
+     "sfx": "ding",
+     "size": 0.42,
+     "hide": 0.18,
+     "pos": [
+      -1.2,
+      4.0,
+      7.7
+     ]
+    },
+    {
+     "text": "4,012",
+     "show": 0.18,
+     "color": "#f97316",
+     "sfx": "ui_pop",
+     "size": 0.5,
+     "hide": "w1",
+     "pos": [
+      -2.0,
+      4.0,
+      7.7
+     ]
+    },
+    {
+     "text": "0",
+     "show": "w1",
+     "color": "#ef4444",
+     "sfx": "ui_error",
+     "size": 0.9,
+     "pos": [
+      -2.0,
+      4.0,
+      7.7
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "metal",
+     0,
+     1.0
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Poof.",
+   "set": "street",
+   "place": {
+    "bank": [
+     -2.5,
+     -0.8,
+     0
+    ],
+    "nb": [
+     -2.5,
+     -0.8,
+     0
+    ],
+    "nana": [
+     2.2,
+     -2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nana",
+     "do": "sit",
+     "at": 0,
+     "on": {
+      "x": 2.7,
+      "y": -1.4,
+      "yaw": 0,
+      "h": 1.4
+     },
+     "pre": true
+    },
+    {
+     "who": "bank",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "bank",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "bank",
+     "do": "become",
+     "at": 0.1,
+     "to": "nb"
+    },
+    {
+     "who": "nb",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "nana",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:under",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.5,
+     "kick": 0.1
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "under",
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "size": [
+      11.0,
+      3,
+      8.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -2.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "deck_chair",
+     "name": "chair",
+     "pos": [
+      2.7,
+      -1.8,
+      0.1
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "poof_cloud",
+     "name": "poof",
+     "pos": [
+      -2.5,
+      0.6000000000000001,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       -2.5,
+       0.6000000000000001,
+       0,
+       0.6,
+       0,
+       0.05
+      ],
+      [
+       0.08,
+       -2.5,
+       0.6000000000000001,
+       0,
+       0.6,
+       0,
+       1.2
+      ],
+      [
+       0.16,
+       -2.5,
+       0.6000000000000001,
+       10,
+       0.8,
+       0,
+       1.3
+      ],
+      [
+       0.3,
+       -2.5,
+       0.6000000000000001,
+       20,
+       1.6,
+       0,
+       0.05
+      ]
+     ],
+     "hide": 0.3
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.1,
+     1.0
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Bye, knees.",
+   "set": "street",
+   "place": {
+    "nb": [
+     0,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nb",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "nb",
+     "do": "fall",
+     "at": "w1+0.05",
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:spot",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "world_az": true,
+     "kick": "w1+0.05"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "spot",
+     "pos": [
+      0,
+      1,
+      0
+     ],
+     "size": [
+      7.4,
+      5,
+      7.0
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -7,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "We were rich!",
+   "set": "street",
+   "place": {
+    "me": [
+     2.7,
+     -3.6,
+     0
+    ],
+    "mom": [
+     -2.7,
+     -3.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 0,
+     "item": "noob_hand_r"
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 0,
+     "item": "noob_hand_l"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "me",
+     "do": "hop",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:pile",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.3,
+     "kick": 0.03
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "pile",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "size": [
+      9.6,
+      3,
+      9.0
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -11,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "money_pile",
+     "name": "robux",
+     "pos": [
+      0,
+      -0.9,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.1
+    }
+   ],
+   "sfx": [
+    [
+     "metal",
+     0,
+     1.0
+    ],
+    [
+     "sparkle",
+     "w2",
+     1.0
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Mom's hands turned back.",
+   "set": "street",
+   "place": {
+    "mom": [
+     0,
+     -0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 0,
+     "item": "noob_hand_r",
+     "until": "w2"
+    },
+    {
+     "who": "mom",
+     "do": "wear",
+     "at": 0,
+     "item": "noob_hand_l",
+     "until": "w2"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "arms.swing": [
+       150,
+       150
+      ],
+      "arms.raise": [
+       26,
+       26
+      ]
+     },
+     "keep": true,
+     "pre": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.3,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -7,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     1.0
+    ]
+   ],
+   "look": "day",
+   "not_shown": {
+    "hands": "her own hands turn back"
+   }
+  },
+  {
+   "text": "She gave me all the money.",
+   "set": "street",
+   "place": {
+    "mom": [
+     -2.0,
+     -1,
+     -45
+    ],
+    "me": [
+     2.0,
+     -1,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "hold",
+     "at": 0,
+     "item": "money_bag",
+     "until": "w2"
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "at": "w2",
+     "item": "money_bag"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w3",
+     "pose": "neutral",
+     "keep": true,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:both",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.3,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "both",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "size": [
+      8.0,
+      3,
+      7.6
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -7,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "metal",
+     "w2",
+     0.9
+    ]
+   ],
+   "look": "day",
+   "not_shown": {
+    "gave": "the money bag moves from her hand to his"
+   }
+  },
+  {
+   "text": "\"Finn. Buy back our house.",
+   "set": "street",
+   "place": {
+    "mom": [
+     0,
+     -0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "keep": true,
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 6,
+     "world_az": true,
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -7,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "day",
+   "not_shown": {
+    "house": "the empty lot behind her"
+   }
+  },
+  {
+   "text": "Go straight to the bank.\"",
+   "set": "street",
+   "place": {
+    "mom": [
+     0,
+     -0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": {
+      "rarm.swing": 92,
+      "rarm.raise": -6
+     },
+     "keep": true,
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.6,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "hat_house",
+     "name": "hat",
+     "pos": [
+      0,
+      -7,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "I went straight to the bank.",
+   "set": "street",
+   "place": {
+    "me": [
+     8,
+     -3.4,
+     90
+    ],
+    "nb": [
+     -4.4,
+     -6.6,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -4,
+      -3.4
+     ],
+     "stop": false
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "at": 0,
+     "item": "money_bag"
+    },
+    {
+     "who": "nb",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "nb",
+     "do": "pose",
+     "at": "w2",
+     "pose": "shrug",
+     "keep": true,
+     "face": "teary"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:bankbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.1
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "bankbox",
+     "pos": [
+      -1.5,
+      -9,
+      0
+     ],
+     "size": [
+      12.0,
+      3,
+      13.2
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "bank_front",
+     "name": "bank",
+     "pos": [
+      -1.5,
+      -14,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "left home",
+     "pos": [
+      -15.5,
+      -16,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "right home",
+     "pos": [
+      14.5,
+      -16,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "show": 0,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "z": 8.2,
+     "size": 0.6,
+     "over": "nb"
+    }
+   ],
+   "look": "day"
+  },
+  {
+   "text": "But next to the bank, there were shoes.",
+   "set": "street",
+   "place": {
+    "me": [
+     -3.2,
+     -2.6,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "at": 0,
+     "item": "money_bag"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w3",
+     "turn": -40,
+     "nod": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w3",
+     "face": "sus"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": "w6",
+     "face": "love"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "shoulder",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2
+    },
+    {
+     "at": "w5",
+     "on": "prop:pairbox",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.1,
+     "kick": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "pairbox",
+     "pos": [
+      2.5,
+      -6,
+      0
+     ],
+     "size": [
+      16.2,
+      3,
+      13.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "bank_front",
+     "name": "bank",
+     "pos": [
+      -1.5,
+      -14,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "left home",
+     "pos": [
+      -15.5,
+      -16,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "right home",
+     "pos": [
+      14.5,
+      -16,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "shoe_left",
+     "name": "shoes",
+     "pos": [
+      7.4,
+      -6.4,
+      0
+     ],
+     "yaw": -8,
+     "scale": 0.72
+    },
+    {
+     "prop": "shoe_right",
+     "name": "shoe b",
+     "pos": [
+      2.8,
+      -6.4,
+      0
+     ],
+     "yaw": 8,
+     "scale": 0.72
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w5",
+     0.6
+    ],
+    [
+     "sparkle",
+     "w7",
+     1.0
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "So now we live in the left shoe.",
+   "set": "street",
+   "place": {
+    "me": [
+     3.5,
+     -6.2,
+     0
+    ],
+    "mom": [
+     5.9,
+     2.2,
+     6
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "zmove",
+     "at": 0,
+     "pre": true,
+     "from": 4.0,
+     "to": 4.0,
+     "dur": 0.01
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "blank"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "keep": true,
+     "face": "blank",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "wave",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "at": "w5",
+     "turn": 20,
+     "nod": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w5",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:shl",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.15,
+     "punch": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "shl",
+     "pos": [
+      4.0,
+      -4.0,
+      0
+     ],
+     "size": [
+      9.6,
+      5,
+      11.6
+     ]
+    },
+    {
+     "name": "shr",
+     "pos": [
+      -3.5,
+      -4.0,
+      0
+     ],
+     "size": [
+      7.6,
+      5,
+      11.6
+     ]
+    },
+    {
+     "name": "sh2",
+     "pos": [
+      0.5,
+      -4,
+      0
+     ],
+     "size": [
+      15.6,
+      5,
+      12.0
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "shoe_left",
+     "name": "shoe",
+     "pos": [
+      3.5,
+      -4.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "shoe_right",
+     "name": "other one",
+     "pos": [
+      -3.5,
+      -4.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     0,
+     0.6
+    ]
+   ],
+   "look": "day"
+  },
+  {
+   "text": "Grandma got the right one.",
+   "set": "street",
+   "place": {
+    "me": [
+     3.5,
+     -6.2,
+     0
+    ],
+    "mom": [
+     0,
+     2.6,
+     0
+    ],
+    "nana": [
+     -3.5,
+     -6.1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "zmove",
+     "at": 0,
+     "pre": true,
+     "from": 4.0,
+     "to": 4.0,
+     "dur": 0.01
+    },
+    {
+     "who": "nana",
+     "do": "zmove",
+     "at": 0,
+     "pre": true,
+     "from": 4.0,
+     "to": 4.0,
+     "dur": 0.01
+    },
+    {
+     "who": "nana",
+     "do": "wear",
+     "at": 0,
+     "item": "shades"
+    },
+    {
+     "who": "nana",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "nana",
+     "do": "hold",
+     "at": 0,
+     "item": "soda"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "keep": true,
+     "face": "sus",
+     "pre": true
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w3",
+     "turn": -40,
+     "nod": 0
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "at": "w3",
+     "turn": -40,
+     "nod": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:shr",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.2
+    },
+    {
+     "at": "w3",
+     "on": "prop:sh2",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "amount": 0.05
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "frames": [
+    {
+     "name": "shl",
+     "pos": [
+      4.0,
+      -4.0,
+      0
+     ],
+     "size": [
+      9.6,
+      5,
+      11.6
+     ]
+    },
+    {
+     "name": "shr",
+     "pos": [
+      -3.5,
+      -4.0,
+      0
+     ],
+     "size": [
+      7.6,
+      5,
+      11.6
+     ]
+    },
+    {
+     "name": "sh2",
+     "pos": [
+      0.5,
+      -4,
+      0
+     ],
+     "size": [
+      15.6,
+      5,
+      12.0
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "empty_lot",
+     "name": "lot",
+     "pos": [
+      0,
+      -13,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_a_dark",
+     "name": "homea",
+     "pos": [
+      -13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "house_c_dark",
+     "name": "homec",
+     "pos": [
+      13,
+      -15,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "shoe_left",
+     "name": "shoe",
+     "pos": [
+      3.5,
+      -4.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "shoe_right",
+     "name": "other one",
+     "pos": [
+      -3.5,
+      -4.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.8
+    ]
+   ],
+   "look": "day"
+  }
+ ]
+}
